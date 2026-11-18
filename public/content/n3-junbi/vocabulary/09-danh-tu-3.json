@@ -1,0 +1,1070 @@
+{
+  "id": "09-danh-tu-3",
+  "name": "Danh từ 3",
+  "description": "N3準備 文字語彙 — 第37課 (711–730): năm danh từ văn hoá, đô thị, chiến tranh rồi 15 động từ chuyển động",
+  "kind": "vocabulary",
+  "parent": "",
+  "group": "",
+  "groups": [
+    {
+      "label": "711–720",
+      "title": "Bài 37.1 · Văn hoá, đô thị, chiến tranh, hoà bình; lên, xuống, tiến, đi qua"
+    },
+    {
+      "label": "721–730",
+      "title": "Bài 37.2 · Xỏ, xuyên qua; vượt, trôi qua; dời, lây; dẫn, ghé; trao"
+    }
+  ],
+  "words": [
+    {
+      "id": "95ebfb4dca90e879",
+      "number": 711,
+      "group": "711–720",
+      "particle": "",
+      "japanese": "文化",
+      "reading": "ぶんか",
+      "hanViet": "VĂN HÓA",
+      "vietnamese": "Văn hoá",
+      "examples": [
+        {
+          "id": "9f833ae8e73f6670",
+          "japanese": "日本(の)文化。",
+          "vietnamese": "Văn hoá Nhật Bản.",
+          "reading": "にほん(の)ぶんか。",
+          "grammar": "",
+          "targets": [
+            "文化"
+          ]
+        },
+        {
+          "id": "6aebc77a7501148f",
+          "japanese": "食文化。",
+          "vietnamese": "Văn hoá ẩm thực.",
+          "reading": "しょくぶんか。",
+          "grammar": "",
+          "targets": [
+            "文化"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "世界文化遺産 (せかいぶんかいさん) = Di sản văn hoá thế giới"
+        },
+        {
+          "label": "合",
+          "text": "異文化交流 (いぶんかこうりゅう) = Sự giao lưu giữa các nền văn hoá khác nhau"
+        }
+      ]
+    },
+    {
+      "id": "fa83388510baac1a",
+      "number": 712,
+      "group": "711–720",
+      "particle": "",
+      "japanese": "都市",
+      "reading": "とし",
+      "hanViet": "ĐÔ THỊ",
+      "vietnamese": "Thành phố, đô thị",
+      "examples": [
+        {
+          "id": "ed6f232fe6247319",
+          "japanese": "大都市に人口が集中する。",
+          "vietnamese": "Dân số tập trung vào các thành phố lớn.",
+          "reading": "だいとしにじんこうがしゅうちゅうする。",
+          "grammar": "N に集中する = tập trung vào N",
+          "targets": [
+            "大都市"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "大都市 (だいとし) = Thành phố lớn → 東京 (とうきょう)・大阪 (おおさか)"
+        },
+        {
+          "label": "合",
+          "text": "工業／商業…＋都市 (こうぎょう／しょうぎょう…＋とし) = Thành phố phát triển công nghiệp / thương nghiệp → 愛知 (あいち)"
+        },
+        {
+          "label": "使い分け",
+          "text": "都会 (とかい) = dùng nhiều hơn trong hội thoại"
+        },
+        {
+          "label": "使い分け",
+          "text": "都心 (としん) = trung tâm của Tokyo-to (東京都の中心)"
+        }
+      ]
+    },
+    {
+      "id": "e19aae852230c0bc",
+      "number": 713,
+      "group": "711–720",
+      "particle": "",
+      "japanese": "地方",
+      "reading": "ちほう",
+      "hanViet": "ĐỊA PHƯƠNG",
+      "vietnamese": "Vùng, khu vực/ Địa phương, quê",
+      "examples": [
+        {
+          "id": "ed141138185e5f79",
+          "japanese": "雨が多い地方では、植物がよく育つ。",
+          "vietnamese": "Ở những vùng mưa nhiều, thực vật mọc rất tốt.",
+          "reading": "あめがおおいちほうでは、しょくぶつがよくそだつ。",
+          "grammar": "N では = ở N thì (nêu phạm vi); 育つ (そだつ) = lớn lên, mọc",
+          "targets": [
+            "地方"
+          ]
+        },
+        {
+          "id": "1691f7b299b9ed8f",
+          "japanese": "地方から都会へ出て働く。（≒ いなか）",
+          "vietnamese": "Từ quê lên thành phố làm việc.",
+          "reading": "ちほうからとかいへでてはたらく。",
+          "grammar": "V て＋V = làm lần lượt (出て → 働く)",
+          "targets": [
+            "地方"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "(東北／関東／熱帯…)＋地方 (とうほく／かんとう／ねったい…＋ちほう) = Khu vực (phạm vi rộng)"
+        },
+        {
+          "label": "類",
+          "text": "地域 (ちいき) = Khu vực (nhỏ hơn tỉnh)"
+        },
+        {
+          "label": "合",
+          "text": "地方都市 (ちほうとし) = Thị xã, thị trấn"
+        },
+        {
+          "label": "合",
+          "text": "地方自治体 (ちほうじちたい)（N2）"
+        },
+        {
+          "label": "対",
+          "text": "中央政府 (ちゅうおうせいふ) ＞＜ 地方政府 (ちほうせいふ)"
+        }
+      ]
+    },
+    {
+      "id": "9bebcc16796c2ba3",
+      "number": 714,
+      "group": "711–720",
+      "particle": "",
+      "japanese": "戦争",
+      "reading": "せんそう",
+      "hanViet": "CHIẾN TRANH",
+      "vietnamese": "Chiến tranh",
+      "examples": [
+        {
+          "id": "62f55688fdf109fb",
+          "japanese": "A国とB国の間で戦争が起きた。",
+          "vietnamese": "Chiến tranh nổ ra giữa nước A và nước B.",
+          "reading": "エーこくとビーこくのあいだでせんそうがおきた。",
+          "grammar": "AとBの間で = giữa A và B; 起きる (おきる) = xảy ra",
+          "targets": [
+            "戦争"
+          ]
+        },
+        {
+          "id": "e966c48e357ddbd8",
+          "japanese": "戦争が終わって平和になった。",
+          "vietnamese": "Chiến tranh kết thúc và hoà bình đã đến.",
+          "reading": "せんそうがおわってへいわになった。",
+          "grammar": "V て = sau khi ~; N になる = trở thành N",
+          "targets": [
+            "戦争"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "動",
+          "text": "戦争（を）する (せんそう（を）する)"
+        },
+        {
+          "label": "合",
+          "text": "受験戦争 (じゅけんせんそう) = Cạnh tranh thi cử"
+        }
+      ]
+    },
+    {
+      "id": "7903c37e03f10b06",
+      "number": 715,
+      "group": "711–720",
+      "particle": "",
+      "japanese": "平和",
+      "reading": "へいわ",
+      "hanViet": "BÌNH HÒA",
+      "vietnamese": "Hoà bình/ Hoà hợp, hiền hoà",
+      "examples": [
+        {
+          "id": "503c8f91b4deed1c",
+          "japanese": "世界の平和を願う。",
+          "vietnamese": "Cầu mong hoà bình thế giới.",
+          "reading": "せかいのへいわをねがう。",
+          "grammar": "N を願う (ねがう) = cầu mong N",
+          "targets": [
+            "平和"
+          ]
+        },
+        {
+          "id": "9cf9582f37878cc7",
+          "japanese": "争いを平和的に解決した。",
+          "vietnamese": "Đã giải quyết tranh chấp một cách hoà bình.",
+          "reading": "あらそいをへいわてきにかいけつした。",
+          "grammar": "～的に = (một cách) mang tính ~",
+          "targets": [
+            "平和的に"
+          ]
+        },
+        {
+          "id": "30a6a22cc0f87855",
+          "japanese": "平和な家庭で育った。（≒ 穏やかな）(N2)",
+          "vietnamese": "Tôi lớn lên trong một gia đình hoà thuận.",
+          "reading": "へいわなかていでそだった。（≒ おだやかな）",
+          "grammar": "育つ = lớn lên; 穏やかな (おだやかな) = ôn hoà, êm đềm",
+          "targets": [
+            "平和な"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "戦争 (せんそう)"
+        },
+        {
+          "label": "合",
+          "text": "平和的に (へいわてきに) = (một cách) hoà bình"
+        },
+        {
+          "label": "合",
+          "text": "平和運動 (へいわうんどう) = Hoạt động vì hoà bình → 戦争やめろ！ (せんそうやめろ！ = Dừng chiến tranh lại!)"
+        }
+      ]
+    },
+    {
+      "id": "a722cec7b394dc0b",
+      "number": 716,
+      "group": "711–720",
+      "particle": "が",
+      "japanese": "上る",
+      "reading": "のぼる",
+      "hanViet": "THƯỢNG",
+      "vietnamese": "Leo lên/ Bay lên/ Lên tới",
+      "examples": [
+        {
+          "id": "0f68185b351e892f",
+          "japanese": "（階段／坂／川／東京タワー…）を上る。",
+          "vietnamese": "Leo (cầu thang / dốc / ngược dòng sông / Tokyo Tower…).",
+          "reading": "（かいだん／さか／かわ／とうきょうタワー…）をのぼる。",
+          "grammar": "N を上る = leo, đi lên N — chỗ đi qua dùng を",
+          "targets": [
+            "上る"
+          ]
+        },
+        {
+          "id": "2b667de2e12f05b4",
+          "japanese": "煙が空に上る。",
+          "vietnamese": "Khói bay lên trời.",
+          "reading": "けむりがそらにのぼる。",
+          "grammar": "",
+          "targets": [
+            "上る"
+          ]
+        },
+        {
+          "id": "9cd2c0b9f2d001ad",
+          "japanese": "地震の死者は、7000人に上った。(N2)",
+          "vietnamese": "Số người chết vì động đất đã lên tới 7000 người.",
+          "reading": "じしんのししゃは、ななせんにんにのぼった。",
+          "grammar": "数字に上る = lên tới con số ~",
+          "targets": [
+            "上った"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "数字＋上る (すうじ＋のぼる) = Lên tới"
+        }
+      ]
+    },
+    {
+      "id": "13a33bbd33c9805b",
+      "number": 717,
+      "group": "711–720",
+      "particle": "が",
+      "japanese": "下る",
+      "reading": "くだる",
+      "hanViet": "HẠ",
+      "vietnamese": "Đi xuống",
+      "examples": [
+        {
+          "id": "365b23c9ba33e556",
+          "japanese": "（坂／川／山…）を下る。",
+          "vietnamese": "Đi xuống (dốc / xuôi dòng sông / xuống núi…).",
+          "reading": "（さか／かわ／やま…）をくだる。",
+          "grammar": "N を下る = đi xuống N — chỗ đi qua dùng を",
+          "targets": [
+            "下る"
+          ]
+        },
+        {
+          "id": "fb1bdf9bffca3d25",
+          "japanese": "階段を下る。（△）",
+          "vietnamese": "Đi xuống cầu thang. (không tự nhiên)",
+          "reading": "かいだんをくだる。（さんかく）",
+          "grammar": "xuống cầu thang nói 階段を降りる (おりる) mới tự nhiên (◯)",
+          "targets": [
+            "下る"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "名",
+          "text": "下り道 (くだりみち) = Đường xuống dốc"
+        },
+        {
+          "label": "名",
+          "text": "下り列車 (くだりれっしゃ)（△）→ 下り電車 (くだりでんしゃ)"
+        }
+      ]
+    },
+    {
+      "id": "935f146d3bff7de7",
+      "number": 718,
+      "group": "711–720",
+      "particle": "が",
+      "japanese": "進む",
+      "reading": "すすむ",
+      "hanViet": "TIẾN",
+      "vietnamese": "Tiến lên/ Tiến triển, phát triển/ Chạy nhanh/ Học lên, vào tới/ (Bệnh) nặng thêm",
+      "examples": [
+        {
+          "id": "87beae2d74da74b8",
+          "japanese": "頂上を目指して進む。",
+          "vietnamese": "Tiến lên hướng tới đỉnh.",
+          "reading": "ちょうじょうをめざしてすすむ。",
+          "grammar": "N を目指す (めざす) = nhắm tới N",
+          "targets": [
+            "進む"
+          ]
+        },
+        {
+          "id": "0a0dd18c8fa1c51d",
+          "japanese": "「1歩前にお進みください。」",
+          "vietnamese": "\"Xin hãy bước lên phía trước một bước.\"",
+          "reading": "「いっぽまえにおすすみください。」",
+          "grammar": "お＋V ます＋ください = lời nhờ lịch sự (kính ngữ)",
+          "targets": [
+            "進み"
+          ]
+        },
+        {
+          "id": "17f39c28028cc847",
+          "japanese": "「あと一歩、前へ進め！！」",
+          "vietnamese": "\"Thêm một bước nữa, tiến lên!!\"",
+          "reading": "「あといっぽ、まえへすすめ！！」",
+          "grammar": "進め = thể mệnh lệnh của 進む; あと一歩 = thêm một bước nữa",
+          "targets": [
+            "進め"
+          ]
+        },
+        {
+          "id": "7a5accdd1d223b22",
+          "japanese": "A：工事は予定通り進んでいますか？",
+          "vietnamese": "A: Công trình có đang tiến triển đúng kế hoạch không?",
+          "reading": "エー：こうじはよていどおりすすんでいますか？",
+          "grammar": "N 通り = đúng như N; ～ている = đang ở trạng thái ~",
+          "targets": [
+            "進んで"
+          ]
+        },
+        {
+          "id": "dd0d88d32d84ee92",
+          "japanese": "B：はい。予定通り進んでいます。",
+          "vietnamese": "B: Vâng, đang tiến triển đúng kế hoạch.",
+          "reading": "ビー：はい。よていどおりすすんでいます。",
+          "grammar": "",
+          "targets": [
+            "進んで"
+          ]
+        },
+        {
+          "id": "ccdc2c6c3ce9cd70",
+          "japanese": "日本は科学技術が進んでいる。",
+          "vietnamese": "Nhật Bản có khoa học kỹ thuật phát triển.",
+          "reading": "にほんはかがくぎじゅつがすすんでいる。",
+          "grammar": "N は N が V = chủ đề は + chủ ngữ が (Nhật Bản — khoa học kỹ thuật phát triển)",
+          "targets": [
+            "進んで"
+          ]
+        },
+        {
+          "id": "167ac63941b919f3",
+          "japanese": "この時計は5分進んでいる。",
+          "vietnamese": "Cái đồng hồ này chạy nhanh 5 phút.",
+          "reading": "このとけいはごふんすすんでいる。",
+          "grammar": "数量＋V ている = đang nhanh / chậm bao nhiêu",
+          "targets": [
+            "進んで"
+          ]
+        },
+        {
+          "id": "a3f2c800c7acc738",
+          "japanese": "4月から高校/大学に進みます。",
+          "vietnamese": "Từ tháng 4 tôi sẽ học lên cấp ba / đại học.",
+          "reading": "しがつからこうこう／だいがくにすすみます。",
+          "grammar": "N に進む = học lên, tiến vào N",
+          "targets": [
+            "進みます"
+          ]
+        },
+        {
+          "id": "65dc4d8f58d46b44",
+          "japanese": "日本チームは決勝戦へ進んだ。",
+          "vietnamese": "Đội Nhật Bản đã tiến vào trận chung kết.",
+          "reading": "にほんチームはけっしょうせんへすすんだ。",
+          "grammar": "",
+          "targets": [
+            "進んだ"
+          ]
+        },
+        {
+          "id": "64f085bd377938a6",
+          "japanese": "病気はかなり進んでいる。",
+          "vietnamese": "Bệnh đã tiến triển khá nặng.",
+          "reading": "びょうきはかなりすすんでいる。",
+          "grammar": "",
+          "targets": [
+            "進んで"
+          ]
+        },
+        {
+          "id": "3628f95d6716e275",
+          "japanese": "近視が進んだ。",
+          "vietnamese": "Cận thị đã nặng thêm.",
+          "reading": "きんしがすすんだ。",
+          "grammar": "",
+          "targets": [
+            "進んだ"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "下がる (さがる)"
+        }
+      ]
+    },
+    {
+      "id": "71d07d5d3a83f997",
+      "number": 719,
+      "group": "711–720",
+      "particle": "を",
+      "japanese": "進める",
+      "reading": "すすめる",
+      "hanViet": "TIẾN",
+      "vietnamese": "Tiến hành, thúc đẩy",
+      "examples": [
+        {
+          "id": "773de216af10d0e9",
+          "japanese": "会議の準備を進める。",
+          "vietnamese": "Tiến hành chuẩn bị cho cuộc họp.",
+          "reading": "かいぎのじゅんびをすすめる。",
+          "grammar": "",
+          "targets": [
+            "進める"
+          ]
+        },
+        {
+          "id": "d5e4810e602289f9",
+          "japanese": "オフィスの（IT）化を進める。",
+          "vietnamese": "Thúc đẩy việc IT hoá văn phòng.",
+          "reading": "オフィスの（アイティー）かをすすめる。",
+          "grammar": "N＋化 = hoá, biến thành N (IT化 = IT hoá)",
+          "targets": [
+            "進める"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "bb614c4628c5b7bc",
+      "number": 720,
+      "group": "711–720",
+      "particle": "が",
+      "japanese": "通る",
+      "reading": "とおる",
+      "hanViet": "THÔNG",
+      "vietnamese": "Qua lại/ Đi qua/ Chạy qua/ Chín/ Thi đỗ, (ý kiến) được thông qua",
+      "examples": [
+        {
+          "id": "630e34680e7ffe94",
+          "japanese": "この道は車がたくさん通る。",
+          "vietnamese": "Con đường này có nhiều xe qua lại.",
+          "reading": "このみちはくるまがたくさんとおる。",
+          "grammar": "",
+          "targets": [
+            "通る"
+          ]
+        },
+        {
+          "id": "f0884a94faad8ac9",
+          "japanese": "改札を通ってホームに上がる。",
+          "vietnamese": "Đi qua cổng soát vé rồi lên sân ga.",
+          "reading": "かいさつをとおってホームにあがる。",
+          "grammar": "N を通る = đi qua N — chỗ đi qua dùng を",
+          "targets": [
+            "通って"
+          ]
+        },
+        {
+          "id": "2ea65576cc4bf5fa",
+          "japanese": "大通りを歩く。",
+          "vietnamese": "Đi bộ trên đường lớn.",
+          "reading": "おおどおりをあるく。",
+          "grammar": "",
+          "targets": []
+        },
+        {
+          "id": "e77d86d4cddc0770",
+          "japanese": "私の町の真ん中には大きな川が通っている。",
+          "vietnamese": "Giữa thị trấn của tôi có một con sông lớn chảy qua.",
+          "reading": "わたしのまちのまんなかにはおおきなかわがとおっている。",
+          "grammar": "N には = ở N thì; ～ている = trạng thái (con sông nằm chạy qua)",
+          "targets": [
+            "通って"
+          ]
+        },
+        {
+          "id": "e8bbc55932ebfb91",
+          "japanese": "この肉はよく火が通っていない。",
+          "vietnamese": "Miếng thịt này chưa chín kỹ.",
+          "reading": "このにくはよくひがとおっていない。",
+          "grammar": "火が通る = (lửa thấm tới) chín; ～ていない = chưa ~",
+          "targets": [
+            "通って"
+          ]
+        },
+        {
+          "id": "6be2c6d79281d964",
+          "japanese": "無事、試験に通った。",
+          "vietnamese": "Bình an vô sự, tôi đã đỗ kỳ thi.",
+          "reading": "ぶじ、しけんにとおった。",
+          "grammar": "試験に通る = thi đỗ — trợ từ に",
+          "targets": [
+            "通った"
+          ]
+        },
+        {
+          "id": "c94d30d5fdbd59f3",
+          "japanese": "会議で私の意見が通った。",
+          "vietnamese": "Ý kiến của tôi đã được thông qua trong cuộc họp.",
+          "reading": "かいぎでわたしのいけんがとおった。",
+          "grammar": "N で = ở N (nơi diễn ra); 意見／提案が通る = ý kiến / đề xuất được chấp nhận",
+          "targets": [
+            "通った"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "大通り (おおどおり) = Đường lớn"
+        }
+      ]
+    },
+    {
+      "id": "cd02d4cacc492919",
+      "number": 721,
+      "group": "721–730",
+      "particle": "を",
+      "japanese": "通す",
+      "reading": "とおす",
+      "hanViet": "THÔNG",
+      "vietnamese": "Xỏ, luồn/ Làm cho chạy qua/ Cho đi qua/ Xuyên qua",
+      "examples": [
+        {
+          "id": "b70c9385a7aab4a8",
+          "japanese": "針に糸を通す。",
+          "vietnamese": "Xỏ chỉ vào kim.",
+          "reading": "はりにいとをとおす。",
+          "grammar": "N1 に N2 を通す = luồn N2 qua N1",
+          "targets": [
+            "通す"
+          ]
+        },
+        {
+          "id": "b725a91ef339c1f3",
+          "japanese": "隣の県まで鉄道を通す。",
+          "vietnamese": "Làm đường sắt chạy tới tận tỉnh bên cạnh.",
+          "reading": "となりのけんまでてつどうをとおす。",
+          "grammar": "N まで = tận tới N",
+          "targets": [
+            "通す"
+          ]
+        },
+        {
+          "id": "414ac6531e7f01bc",
+          "japanese": "（混雑した所で）「すみません、ちょっと通してください」",
+          "vietnamese": "(Ở chỗ đông người) \"Xin lỗi, cho tôi đi qua một chút.\"",
+          "reading": "（こんざつしたところで）「すみません、ちょっととおしてください」",
+          "grammar": "V て＋ください = xin hãy ~; 通してください = xin hãy cho tôi đi qua",
+          "targets": [
+            "通して"
+          ]
+        },
+        {
+          "id": "8bd192d7f586d103",
+          "japanese": "カーテンを通して光が部屋の中に入ってくる。",
+          "vietnamese": "Ánh sáng xuyên qua rèm chiếu vào trong phòng.",
+          "reading": "カーテンをとおしてひかりがへやのなかにはいってくる。",
+          "grammar": "N を通して = xuyên qua / thông qua N; V てくる = (di chuyển) tới phía người nói",
+          "targets": [
+            "通して"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d2a860db458181ed",
+      "number": 722,
+      "group": "721–730",
+      "particle": "",
+      "japanese": "越える",
+      "reading": "こえる",
+      "hanViet": "VIỆT",
+      "vietnamese": "Vượt qua, vượt quá",
+      "examples": [
+        {
+          "id": "14a5d21d8b48ff93",
+          "japanese": "この（山／川…）を越えると隣の県だ。",
+          "vietnamese": "Vượt qua ngọn núi / con sông này là tới tỉnh bên cạnh.",
+          "reading": "この（やま／かわ…）をこえるととなりのけんだ。",
+          "grammar": "V ると = hễ ~ thì; 場所＋越える = vượt qua một địa điểm",
+          "targets": [
+            "越える"
+          ]
+        },
+        {
+          "id": "0923fafd77a0f47c",
+          "japanese": "テストの平均点は80点を超えた。",
+          "vietnamese": "Điểm trung bình bài thi đã vượt quá 80 điểm.",
+          "reading": "テストのへいきんてんははちじゅってんをこえた。",
+          "grammar": "",
+          "targets": [
+            "超えた"
+          ]
+        },
+        {
+          "id": "78752ebc97037b1a",
+          "japanese": "最高気温が30度を超える日を真夏日という。",
+          "vietnamese": "Ngày có nhiệt độ cao nhất vượt quá 30 độ được gọi là \"ngày hè thực sự\".",
+          "reading": "さいこうきおんがさんじゅうどをこえるひをまなつびという。",
+          "grammar": "N を～という = gọi là N; 真夏日 (まなつび) = ngày nắng nóng từ 30 độ trở lên",
+          "targets": [
+            "超える"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "越える／超える (こえる) = cùng đọc; 越 thường là vượt qua một chỗ (núi, sông, biên giới), 超 là vượt quá một mức (điểm số, nhiệt độ)"
+        }
+      ]
+    },
+    {
+      "id": "d26663c74512a04c",
+      "number": 723,
+      "group": "721–730",
+      "particle": "が",
+      "japanese": "過ぎる",
+      "reading": "すぎる",
+      "hanViet": "QUÁ",
+      "vietnamese": "Đi qua/ Quá, vượt quá",
+      "examples": [
+        {
+          "id": "18af90f7ea5ab383",
+          "japanese": "電車は広島駅を過ぎた。（乗っている）",
+          "vietnamese": "Tàu đã qua ga Hiroshima. (đang ngồi trên tàu)",
+          "reading": "でんしゃはひろしまえきをすぎた。（のっている）",
+          "grammar": "N を過ぎる = đi qua N; nói khi chính mình ngồi trên tàu",
+          "targets": [
+            "過ぎた"
+          ]
+        },
+        {
+          "id": "e76427ca7057b943",
+          "japanese": "電車が通り過ぎていった。（見てる）",
+          "vietnamese": "Tàu đã chạy ngang qua. (đứng nhìn)",
+          "reading": "でんしゃがとおりすぎていった。（みてる）",
+          "grammar": "V ます＋過ぎる (複合動詞) = đi ngang qua mà không dừng; V ていく = đi xa dần",
+          "targets": [
+            "通り過ぎて"
+          ]
+        },
+        {
+          "id": "29003c40eb6076f4",
+          "japanese": "デモ行進が過ぎて行った。（△）",
+          "vietnamese": "Đoàn biểu tình diễu hành đã đi qua. (không tự nhiên)",
+          "reading": "デモこうしんがすぎていった。（さんかく）",
+          "grammar": "nhìn đoàn người đi ngang thì nói 通り過ぎて行った mới tự nhiên",
+          "targets": [
+            "過ぎて"
+          ]
+        },
+        {
+          "id": "4d89ed732907ff80",
+          "japanese": "約束の時間（が／を）過ぎても友だちは来なかった。",
+          "vietnamese": "Dù đã quá giờ hẹn, bạn tôi vẫn không đến.",
+          "reading": "やくそくのじかん（が／を）すぎてもともだちはこなかった。",
+          "grammar": "V ても = dù ~ thì vẫn; 時間が過ぎる = thời gian trôi qua / 時間を過ぎる = quá mốc giờ",
+          "targets": [
+            "過ぎて"
+          ]
+        },
+        {
+          "id": "46f44b477c2eb4d9",
+          "japanese": "東京に来てから10年が過ぎた。",
+          "vietnamese": "Đã 10 năm trôi qua kể từ khi tôi đến Tokyo.",
+          "reading": "とうきょうにきてからじゅうねんがすぎた。",
+          "grammar": "V てから = kể từ khi ~",
+          "targets": [
+            "過ぎた"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "9beff1fa52bc37c7",
+      "number": 724,
+      "group": "721–730",
+      "particle": "を",
+      "japanese": "過ごす",
+      "reading": "すごす",
+      "hanViet": "QUÁ",
+      "vietnamese": "Sống, trải qua",
+      "examples": [
+        {
+          "id": "5d53790a648b6bd7",
+          "japanese": "大学を東京で過ごした。",
+          "vietnamese": "Tôi đã trải qua thời đại học ở Tokyo.",
+          "reading": "だいがくをとうきょうですごした。",
+          "grammar": "",
+          "targets": [
+            "過ごした"
+          ]
+        },
+        {
+          "id": "0ee8acb055a092d4",
+          "japanese": "日曜日は家でテレビを見て過ごすことが多い。",
+          "vietnamese": "Chủ nhật tôi thường ở nhà xem TV cho hết ngày.",
+          "reading": "にちようびはいえでテレビをみてすごすことがおおい。",
+          "grammar": "V て過ごす = trải qua thời gian bằng cách ~; V ることが多い = thường ~",
+          "targets": [
+            "過ごす"
+          ]
+        },
+        {
+          "id": "e6eb179711b5ae73",
+          "japanese": "酔っぱらって、降りる駅を寝過ごした。",
+          "vietnamese": "Say rượu nên tôi ngủ quên quá ga cần xuống.",
+          "reading": "よっぱらって、おりるえきをねすごした。",
+          "grammar": "V て (nguyên nhân) = vì ~ nên; V る＋N = N mà tôi sẽ ~ (降りる駅 = ga tôi định xuống)",
+          "targets": [
+            "寝過ごした"
+          ]
+        },
+        {
+          "id": "f69ad42ba2395dc5",
+          "japanese": "あ！乗り過ごしてしまった！",
+          "vietnamese": "Ôi! Tôi đi quá ga mất rồi!",
+          "reading": "あ！のりすごしてしまった！",
+          "grammar": "～てしまう = lỡ ~ mất rồi",
+          "targets": [
+            "乗り過ごして"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "寝過ごす (ねすごす) = Ngủ quên"
+        },
+        {
+          "label": "合",
+          "text": "乗り過ごす (のりすごす) = Đi quá"
+        }
+      ]
+    },
+    {
+      "id": "fb8ff4f9b8916c6a",
+      "number": 725,
+      "group": "721–730",
+      "particle": "が",
+      "japanese": "移る",
+      "reading": "うつる",
+      "hanViet": "DI",
+      "vietnamese": "Di chuyển/ Bị lây, lây sang",
+      "examples": [
+        {
+          "id": "b46546c50f7038a6",
+          "japanese": "黒板の字が見えにくかったので、前の席に移った。",
+          "vietnamese": "Vì chữ trên bảng khó nhìn nên tôi đã chuyển lên ngồi hàng trước.",
+          "reading": "こくばんのじがみえにくかったので、まえのせきにうつった。",
+          "grammar": "V ます＋にくい = khó ~; ～ので = vì ~ nên",
+          "targets": [
+            "移った"
+          ]
+        },
+        {
+          "id": "6f15f2e8e6bb4f85",
+          "japanese": "来月から営業部に移ることになった。",
+          "vietnamese": "Từ tháng sau tôi được chuyển sang bộ phận kinh doanh.",
+          "reading": "らいげつからえいぎょうぶにうつることになった。",
+          "grammar": "～ことになった = (được) quyết định là ~",
+          "targets": [
+            "移る"
+          ]
+        },
+        {
+          "id": "2bd4393950381f71",
+          "japanese": "かぜをひいた。たぶん、田中さんから移ったのだと思う。",
+          "vietnamese": "Tôi bị cảm. Có lẽ là bị lây từ anh Tanaka.",
+          "reading": "かぜをひいた。たぶん、たなかさんからうつったのだとおもう。",
+          "grammar": "～のだと思う = tôi nghĩ là (vì) ~; かぜをひく = bị cảm",
+          "targets": [
+            "移った"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "ca938dfc1d3a5ff6",
+      "number": 726,
+      "group": "721–730",
+      "particle": "を",
+      "japanese": "移す",
+      "reading": "うつす",
+      "hanViet": "DI",
+      "vietnamese": "Chuyển, dời/ Lây cho",
+      "examples": [
+        {
+          "id": "83d973e1368d763a",
+          "japanese": "本社を大阪から東京に移した。",
+          "vietnamese": "Đã chuyển trụ sở chính từ Osaka lên Tokyo.",
+          "reading": "ほんしゃをおおさかからとうきょうにうつした。",
+          "grammar": "N1 を N2 から N3 に移す = chuyển N1 từ N2 sang N3",
+          "targets": [
+            "移した"
+          ]
+        },
+        {
+          "id": "4f8919dde86c1fc8",
+          "japanese": "田中さんにかぜをうつされてしまった。",
+          "vietnamese": "Tôi bị anh Tanaka lây cảm cho mất rồi.",
+          "reading": "たなかさんにかぜをうつされてしまった。",
+          "grammar": "V られる = thể bị động (bị ai làm gì); ～てしまう = ~ mất rồi",
+          "targets": [
+            "うつされて"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "7258029d171f9ed5",
+      "number": 727,
+      "group": "721–730",
+      "particle": "を",
+      "japanese": "連れる",
+      "reading": "つれる",
+      "hanViet": "LIÊN",
+      "vietnamese": "Dẫn",
+      "examples": [
+        {
+          "id": "dbcf236e3d211527",
+          "japanese": "社長！一回東京へ連れて行ってもらえませんか？",
+          "vietnamese": "Giám đốc ơi! Một lần thôi, anh dẫn tôi tới Tokyo được không ạ?",
+          "reading": "しゃちょう！いっかいとうきょうへつれていってもらえませんか？",
+          "grammar": "V てもらえませんか = nhờ (người khác làm cho mình) một cách lịch sự; 連れて行く = dẫn đi",
+          "targets": [
+            "連れて"
+          ]
+        },
+        {
+          "id": "2ae8387b16c01218",
+          "japanese": "あした娘が恋人を家に連れて来ることになって…",
+          "vietnamese": "Ngày mai con gái tôi sẽ dẫn người yêu về nhà nên…",
+          "reading": "あしたむすめがこいびとをいえにつれてくることになって…",
+          "grammar": "連れて来る = dẫn tới (phía người nói); ～ことになって = (đã) được quyết định là ~ nên… (câu bỏ lửng)",
+          "targets": [
+            "連れて"
+          ]
+        },
+        {
+          "id": "8827bbaa799181da",
+          "japanese": "子連れでいけるカフェとレストラン。",
+          "vietnamese": "Các quán cà phê và nhà hàng có thể đi cùng con nhỏ.",
+          "reading": "こづれでいけるカフェとレストラン。",
+          "grammar": "N で = trong tình trạng N (dẫn con theo); いける = thể khả năng của 行く",
+          "targets": [
+            "子連れ"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "子連れ (こづれ) = Dẫn con theo"
+        }
+      ]
+    },
+    {
+      "id": "bce8c8b6db5828ef",
+      "number": 728,
+      "group": "721–730",
+      "particle": "が",
+      "japanese": "寄る",
+      "reading": "よる",
+      "hanViet": "KÝ",
+      "vietnamese": "Tiến về phía ~/ Lệch/ Ghé vào",
+      "examples": [
+        {
+          "id": "99355f3ea1bb9822",
+          "japanese": "窓のそばに寄って空を見た。（≒ 近寄る）",
+          "vietnamese": "Tôi lại gần cửa sổ ngắm bầu trời.",
+          "reading": "まどのそばによってそらをみた。（≒ ちかよる）",
+          "grammar": "～のそばに = ở ngay cạnh ~; V て＋V = làm lần lượt; 近寄る (ちかよる) = lại gần",
+          "targets": [
+            "寄って"
+          ]
+        },
+        {
+          "id": "a31e695dc04f67c6",
+          "japanese": "ポスターが左に寄っているので、貼り直してください。",
+          "vietnamese": "Áp phích bị lệch sang trái nên hãy dán lại.",
+          "reading": "ポスターがひだりによっているので、はりなおしてください。",
+          "grammar": "V ます＋直す = làm lại ~",
+          "targets": [
+            "寄って"
+          ]
+        },
+        {
+          "id": "fa604bce2cd05cc5",
+          "japanese": "会社からの帰りに、雑誌を買いに本屋へ寄ってから帰った。（≒ 寄り道する）",
+          "vietnamese": "Trên đường từ công ty về, tôi ghé tiệm sách mua tạp chí rồi mới về nhà.",
+          "reading": "かいしゃからのかえりに、ざっしをかいにほんやへよってからかえった。",
+          "grammar": "V ます＋に行く／来る = đi để ~; V てから = sau khi ~; 寄り道する (よりみち) = ghé qua giữa đường",
+          "targets": [
+            "寄って"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "左寄り (ひだりより)・西寄り (にしより)・駅寄り (えきより)"
+        }
+      ]
+    },
+    {
+      "id": "de9c12fce7c0798a",
+      "number": 729,
+      "group": "721–730",
+      "particle": "を",
+      "japanese": "寄せる",
+      "reading": "よせる",
+      "hanViet": "KÝ",
+      "vietnamese": "Dịch chuyển ~ về phía",
+      "examples": [
+        {
+          "id": "df852cd20c51ac5f",
+          "japanese": "救急車が通るときは、車を道の端に寄せなければならない。",
+          "vietnamese": "Khi xe cứu thương đi qua, phải tấp xe vào lề đường.",
+          "reading": "きゅうきゅうしゃがとおるときは、くるまをみちのはしによせなければならない。",
+          "grammar": "V なければならない = phải ~; N に寄せる = dồn / tấp về phía N",
+          "targets": [
+            "寄せ"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "67ef93e304ddc519",
+      "number": 730,
+      "group": "721–730",
+      "particle": "に・を",
+      "japanese": "与える",
+      "reading": "あたえる",
+      "hanViet": "DỮ",
+      "vietnamese": "Trao, cho, dành cho/ Đem lại, gây ra",
+      "examples": [
+        {
+          "id": "6d52d3910e869776",
+          "japanese": "成績のよい学生には奨学金を与える。",
+          "vietnamese": "Trao học bổng cho những sinh viên có thành tích tốt.",
+          "reading": "せいせきのよいがくせいにはしょうがくきんをあたえる。",
+          "grammar": "N に N を与える = trao N cho N; には = に ＋ は (nhấn mạnh đối tượng)",
+          "targets": [
+            "与える"
+          ]
+        },
+        {
+          "id": "74590f2f4cc61984",
+          "japanese": "犬にえさを与える。（≒ あげる － 会話）",
+          "vietnamese": "Cho chó ăn. (trong hội thoại thì nói あげる)",
+          "reading": "いぬにえさをあたえる。（≒ あげる － かいわ）",
+          "grammar": "",
+          "targets": [
+            "与える"
+          ]
+        },
+        {
+          "id": "e7de78bc88383853",
+          "japanese": "（課題／時間／チャンス…）を与える。",
+          "vietnamese": "Giao (bài tập) / cho (thời gian) / trao (cơ hội)…",
+          "reading": "（かだい／じかん／チャンス…）をあたえる。",
+          "grammar": "",
+          "targets": [
+            "与える"
+          ]
+        },
+        {
+          "id": "970ac82459890b4b",
+          "japanese": "（被害／○○な印象…）を与える。",
+          "vietnamese": "Gây (thiệt hại) / để lại ấn tượng ~ …",
+          "reading": "（ひがい／○○ないんしょう…）をあたえる。",
+          "grammar": "",
+          "targets": [
+            "与える"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "受ける (うける)"
+        }
+      ]
+    }
+  ]
+}

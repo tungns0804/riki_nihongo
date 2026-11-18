@@ -1,0 +1,287 @@
+# N3 JUNBI — 文字語彙 · DANH TỪ 3 (711–730)
+# Nguồn: 第37課 của tài liệu N3準備 文字語彙 (PDF người dùng gửi 2026-11-17)
+# Định dạng: xem data-source/n3-junbi/vocabulary/README.md — giống bài "Động từ":
+# chữ in đỏ gạch chân trong câu viết trong [ ], trợ từ (が)／(を) trước từ được giữ lại.
+#
+# Tên bài "Danh từ 3" chép đúng tên bài trên web Riki (người dùng xác nhận 2026-11-18), dù
+# 第37課 chỉ có năm danh từ (711–715) rồi tới mười lăm động từ: Riki đặt tên theo loại từ
+# mở đầu buổi học.
+#
+# Sách in chung một ô cho bốn cặp tự / tha động từ (718–719, 720–721, 725–726, 728–729);
+# ở đây tách thành hai từ, mỗi từ mang đúng những câu dùng nó. Hai cặp 718–719 và 720–721
+# chỉ in MỘT khối nghĩa chung, nên nghĩa của tha động từ (719, 721) là phần suy ra từ
+# đúng những câu sách dành cho nó.
+
+# ── 第37課：711〜730 ────────────────────────────────────────────
+
+# nguồn: bai-371-tu-vung-cai-thien-711-720.pdf (bản PDF này in trọn 第37課: 711–730;
+# chỉ tên file cho biết buổi 37.1 là 711–720)
+## 711–720 = Bài 37.1 · Văn hoá, đô thị, chiến tranh, hoà bình; lên, xuống, tiến, đi qua
+711. 文化 (ぶんか) = VĂN HÓA ; Văn hoá
+・日本(の)[文化]。| Văn hoá Nhật Bản.
+読: にほん(の)ぶんか。
+・食[文化]。| Văn hoá ẩm thực.
+読: しょくぶんか。
+合: 世界文化遺産 (せかいぶんかいさん) = Di sản văn hoá thế giới
+合: 異文化交流 (いぶんかこうりゅう) = Sự giao lưu giữa các nền văn hoá khác nhau
+
+712. 都市 (とし) = ĐÔ THỊ ; Thành phố, đô thị
+・[大都市]に人口が集中する。| Dân số tập trung vào các thành phố lớn.
+読: だいとしにじんこうがしゅうちゅうする。
+文法: N に集中する = tập trung vào N
+合: 大都市 (だいとし) = Thành phố lớn → 東京 (とうきょう)・大阪 (おおさか)
+合: 工業／商業…＋都市 (こうぎょう／しょうぎょう…＋とし) = Thành phố phát triển công nghiệp / thương nghiệp → 愛知 (あいち)
+使い分け: 都会 (とかい) = dùng nhiều hơn trong hội thoại
+使い分け: 都心 (としん) = trung tâm của Tokyo-to (東京都の中心)
+
+713. 地方 (ちほう) = ĐỊA PHƯƠNG ; Vùng, khu vực/ Địa phương, quê
+# 意味① Vùng, khu vực: câu đầu. 意味② Địa phương, quê: câu sau.
+・雨が多い[地方]では、植物がよく育つ。| Ở những vùng mưa nhiều, thực vật mọc rất tốt.
+読: あめがおおいちほうでは、しょくぶつがよくそだつ。
+文法: N では = ở N thì (nêu phạm vi); 育つ (そだつ) = lớn lên, mọc
+・[地方]から都会へ出て働く。（≒ いなか）| Từ quê lên thành phố làm việc.
+読: ちほうからとかいへでてはたらく。
+文法: V て＋V = làm lần lượt (出て → 働く)
+合: (東北／関東／熱帯…)＋地方 (とうほく／かんとう／ねったい…＋ちほう) = Khu vực (phạm vi rộng)
+類: 地域 (ちいき) = Khu vực (nhỏ hơn tỉnh)
+合: 地方都市 (ちほうとし) = Thị xã, thị trấn
+合: 地方自治体 (ちほうじちたい)（N2）
+対: 中央政府 (ちゅうおうせいふ) ＞＜ 地方政府 (ちほうせいふ)
+
+714. 戦争 (せんそう) = CHIẾN TRANH ; Chiến tranh
+・A国とB国の間で[戦争]が起きた。| Chiến tranh nổ ra giữa nước A và nước B.
+読: エーこくとビーこくのあいだでせんそうがおきた。
+文法: AとBの間で = giữa A và B; 起きる (おきる) = xảy ra
+・[戦争]が終わって平和になった。| Chiến tranh kết thúc và hoà bình đã đến.
+読: せんそうがおわってへいわになった。
+文法: V て = sau khi ~; N になる = trở thành N
+動: 戦争（を）する (せんそう（を）する)
+合: 受験戦争 (じゅけんせんそう) = Cạnh tranh thi cử
+
+715. 平和 (へいわ) = BÌNH HÒA ; Hoà bình/ Hoà hợp, hiền hoà
+# 意味① Hoà bình: hai câu đầu. 意味② Hoà hợp, hiền hoà: câu cuối.
+・世界の[平和]を願う。| Cầu mong hoà bình thế giới.
+読: せかいのへいわをねがう。
+文法: N を願う (ねがう) = cầu mong N
+・争いを[平和的に]解決した。| Đã giải quyết tranh chấp một cách hoà bình.
+読: あらそいをへいわてきにかいけつした。
+文法: ～的に = (một cách) mang tính ~
+・[平和な]家庭で育った。（≒ 穏やかな）(N2) | Tôi lớn lên trong một gia đình hoà thuận.
+読: へいわなかていでそだった。（≒ おだやかな）
+文法: 育つ = lớn lên; 穏やかな (おだやかな) = ôn hoà, êm đềm
+対: 戦争 (せんそう)
+合: 平和的に (へいわてきに) = (một cách) hoà bình
+合: 平和運動 (へいわうんどう) = Hoạt động vì hoà bình → 戦争やめろ！ (せんそうやめろ！ = Dừng chiến tranh lại!)
+
+716. (が)上る (のぼる) = THƯỢNG ; Leo lên/ Bay lên/ Lên tới
+# 意味① Leo lên: câu đầu. 意味② Bay lên: câu thứ hai. Câu cuối: Lên tới (số).
+・（階段／坂／川／東京タワー…）を[上る]。| Leo (cầu thang / dốc / ngược dòng sông / Tokyo Tower…).
+読: （かいだん／さか／かわ／とうきょうタワー…）をのぼる。
+文法: N を上る = leo, đi lên N — chỗ đi qua dùng を
+・煙が空に[上る]。| Khói bay lên trời.
+読: けむりがそらにのぼる。
+・地震の死者は、7000人に[上った]。(N2) | Số người chết vì động đất đã lên tới 7000 người.
+読: じしんのししゃは、ななせんにんにのぼった。
+文法: 数字に上る = lên tới con số ~
+合: 数字＋上る (すうじ＋のぼる) = Lên tới
+
+717. (が)下る (くだる) = HẠ ; Đi xuống
+・（坂／川／山…）を[下る]。| Đi xuống (dốc / xuôi dòng sông / xuống núi…).
+読: （さか／かわ／やま…）をくだる。
+文法: N を下る = đi xuống N — chỗ đi qua dùng を
+・階段を[下る]。（△）| Đi xuống cầu thang. (không tự nhiên)
+読: かいだんをくだる。（さんかく）
+文法: xuống cầu thang nói 階段を降りる (おりる) mới tự nhiên (◯)
+名: 下り道 (くだりみち) = Đường xuống dốc
+名: 下り列車 (くだりれっしゃ)（△）→ 下り電車 (くだりでんしゃ)
+
+718. (が)進む (すすむ) = TIẾN ; Tiến lên/ Tiến triển, phát triển/ Chạy nhanh/ Học lên, vào tới/ (Bệnh) nặng thêm
+# 意味① Tiến lên: ba câu đầu. 意味② Tiến triển: ba câu tiếp. 意味③ Chạy nhanh: câu 5 phút.
+# 意味④ Học lên, vào tới: hai câu tiếp. 意味⑤ Bệnh nặng thêm: hai câu cuối.
+・頂上を目指して[進む]。| Tiến lên hướng tới đỉnh.
+読: ちょうじょうをめざしてすすむ。
+文法: N を目指す (めざす) = nhắm tới N
+・「1歩前にお[進み]ください。」| "Xin hãy bước lên phía trước một bước."
+読: 「いっぽまえにおすすみください。」
+文法: お＋V ます＋ください = lời nhờ lịch sự (kính ngữ)
+・「あと一歩、前へ[進め]！！」| "Thêm một bước nữa, tiến lên!!"
+読: 「あといっぽ、まえへすすめ！！」
+文法: 進め = thể mệnh lệnh của 進む; あと一歩 = thêm một bước nữa
+・A：工事は予定通り[進んで]いますか？| A: Công trình có đang tiến triển đúng kế hoạch không?
+読: エー：こうじはよていどおりすすんでいますか？
+文法: N 通り = đúng như N; ～ている = đang ở trạng thái ~
+・B：はい。予定通り[進んで]います。| B: Vâng, đang tiến triển đúng kế hoạch.
+読: ビー：はい。よていどおりすすんでいます。
+・日本は科学技術が[進んで]いる。| Nhật Bản có khoa học kỹ thuật phát triển.
+読: にほんはかがくぎじゅつがすすんでいる。
+文法: N は N が V = chủ đề は + chủ ngữ が (Nhật Bản — khoa học kỹ thuật phát triển)
+・この時計は5分[進んで]いる。| Cái đồng hồ này chạy nhanh 5 phút.
+読: このとけいはごふんすすんでいる。
+文法: 数量＋V ている = đang nhanh / chậm bao nhiêu
+・4月から高校/大学に[進みます]。| Từ tháng 4 tôi sẽ học lên cấp ba / đại học.
+読: しがつからこうこう／だいがくにすすみます。
+文法: N に進む = học lên, tiến vào N
+・日本チームは決勝戦へ[進んだ]。| Đội Nhật Bản đã tiến vào trận chung kết.
+読: にほんチームはけっしょうせんへすすんだ。
+・病気はかなり[進んで]いる。| Bệnh đã tiến triển khá nặng.
+読: びょうきはかなりすすんでいる。
+・近視が[進んだ]。| Cận thị đã nặng thêm.
+読: きんしがすすんだ。
+対: 下がる (さがる)
+
+719. (を)進める (すすめる) = TIẾN ; Tiến hành, thúc đẩy
+・会議の準備を[進める]。| Tiến hành chuẩn bị cho cuộc họp.
+読: かいぎのじゅんびをすすめる。
+・オフィスの（IT）化を[進める]。| Thúc đẩy việc IT hoá văn phòng.
+読: オフィスの（アイティー）かをすすめる。
+文法: N＋化 = hoá, biến thành N (IT化 = IT hoá)
+
+720. (が)通る (とおる) = THÔNG ; Qua lại/ Đi qua/ Chạy qua/ Chín/ Thi đỗ, (ý kiến) được thông qua
+# 意味① Qua lại: câu đầu. 意味② Đi qua: câu 改札. 意味③ Chạy qua: câu 大通り và câu con sông.
+# 意味④ Chín: câu thịt. 意味⑥ Thi đỗ, được thông qua: hai câu cuối.
+・この道は車がたくさん[通る]。| Con đường này có nhiều xe qua lại.
+読: このみちはくるまがたくさんとおる。
+・改札を[通って]ホームに上がる。| Đi qua cổng soát vé rồi lên sân ga.
+読: かいさつをとおってホームにあがる。
+文法: N を通る = đi qua N — chỗ đi qua dùng を
+・大通りを歩く。| Đi bộ trên đường lớn.
+読: おおどおりをあるく。
+・私の町の真ん中には大きな川が[通って]いる。| Giữa thị trấn của tôi có một con sông lớn chảy qua.
+読: わたしのまちのまんなかにはおおきなかわがとおっている。
+文法: N には = ở N thì; ～ている = trạng thái (con sông nằm chạy qua)
+・この肉はよく火が[通って]いない。| Miếng thịt này chưa chín kỹ.
+読: このにくはよくひがとおっていない。
+文法: 火が通る = (lửa thấm tới) chín; ～ていない = chưa ~
+・無事、試験に[通った]。| Bình an vô sự, tôi đã đỗ kỳ thi.
+読: ぶじ、しけんにとおった。
+文法: 試験に通る = thi đỗ — trợ từ に
+・会議で私の意見が[通った]。| Ý kiến của tôi đã được thông qua trong cuộc họp.
+読: かいぎでわたしのいけんがとおった。
+文法: N で = ở N (nơi diễn ra); 意見／提案が通る = ý kiến / đề xuất được chấp nhận
+合: 大通り (おおどおり) = Đường lớn
+
+# nguồn: bai-372-tu-vung-cai-thien-721-730.pdf (in lại trọn 第37課, nội dung trùng bản
+# bai-371; tên file xác nhận buổi 37.2 là 721–730)
+## 721–730 = Bài 37.2 · Xỏ, xuyên qua; vượt, trôi qua; dời, lây; dẫn, ghé; trao
+721. (を)通す (とおす) = THÔNG ; Xỏ, luồn/ Làm cho chạy qua/ Cho đi qua/ Xuyên qua
+# 意味② Xỏ, luồn: câu đầu. 意味③ Làm chạy qua: câu đường sắt. 意味⑤ Cho đi qua: câu 「すみません」. 意味⑦ Xuyên qua: câu cuối.
+・針に糸を[通す]。| Xỏ chỉ vào kim.
+読: はりにいとをとおす。
+文法: N1 に N2 を通す = luồn N2 qua N1
+・隣の県まで鉄道を[通す]。| Làm đường sắt chạy tới tận tỉnh bên cạnh.
+読: となりのけんまでてつどうをとおす。
+文法: N まで = tận tới N
+・（混雑した所で）「すみません、ちょっと[通して]ください」| (Ở chỗ đông người) "Xin lỗi, cho tôi đi qua một chút."
+読: （こんざつしたところで）「すみません、ちょっととおしてください」
+文法: V て＋ください = xin hãy ~; 通してください = xin hãy cho tôi đi qua
+・カーテンを[通して]光が部屋の中に入ってくる。| Ánh sáng xuyên qua rèm chiếu vào trong phòng.
+読: カーテンをとおしてひかりがへやのなかにはいってくる。
+文法: N を通して = xuyên qua / thông qua N; V てくる = (di chuyển) tới phía người nói
+
+722. 越える (こえる) = VIỆT ; Vượt qua, vượt quá
+# Ba câu dùng hai mặt chữ: 越える (vượt chỗ) ở câu đầu, 超える (vượt mức) ở hai câu sau — cùng đọc こえる.
+・この（山／川…）を[越える]と隣の県だ。| Vượt qua ngọn núi / con sông này là tới tỉnh bên cạnh.
+読: この（やま／かわ…）をこえるととなりのけんだ。
+文法: V ると = hễ ~ thì; 場所＋越える = vượt qua một địa điểm
+・テストの平均点は80点を[超えた]。| Điểm trung bình bài thi đã vượt quá 80 điểm.
+読: テストのへいきんてんははちじゅってんをこえた。
+・最高気温が30度を[超える]日を真夏日という。| Ngày có nhiệt độ cao nhất vượt quá 30 độ được gọi là "ngày hè thực sự".
+読: さいこうきおんがさんじゅうどをこえるひをまなつびという。
+文法: N を～という = gọi là N; 真夏日 (まなつび) = ngày nắng nóng từ 30 độ trở lên
+関: 越える／超える (こえる) = cùng đọc; 越 thường là vượt qua một chỗ (núi, sông, biên giới), 超 là vượt quá một mức (điểm số, nhiệt độ)
+
+723. (が)過ぎる (すぎる) = QUÁ ; Đi qua/ Quá, vượt quá
+# 意味① Đi qua: ba câu đầu. 意味② Quá giờ, thời gian trôi qua: hai câu cuối.
+・電車は広島駅を[過ぎた]。（乗っている）| Tàu đã qua ga Hiroshima. (đang ngồi trên tàu)
+読: でんしゃはひろしまえきをすぎた。（のっている）
+文法: N を過ぎる = đi qua N; nói khi chính mình ngồi trên tàu
+・電車が[通り過ぎて]いった。（見てる）| Tàu đã chạy ngang qua. (đứng nhìn)
+読: でんしゃがとおりすぎていった。（みてる）
+文法: V ます＋過ぎる (複合動詞) = đi ngang qua mà không dừng; V ていく = đi xa dần
+・デモ行進が[過ぎて]行った。（△）| Đoàn biểu tình diễu hành đã đi qua. (không tự nhiên)
+読: デモこうしんがすぎていった。（さんかく）
+文法: nhìn đoàn người đi ngang thì nói 通り過ぎて行った mới tự nhiên
+・約束の時間（が／を）[過ぎて]も友だちは来なかった。| Dù đã quá giờ hẹn, bạn tôi vẫn không đến.
+読: やくそくのじかん（が／を）すぎてもともだちはこなかった。
+文法: V ても = dù ~ thì vẫn; 時間が過ぎる = thời gian trôi qua / 時間を過ぎる = quá mốc giờ
+・東京に来てから10年が[過ぎた]。| Đã 10 năm trôi qua kể từ khi tôi đến Tokyo.
+読: とうきょうにきてからじゅうねんがすぎた。
+文法: V てから = kể từ khi ~
+
+724. (を)過ごす (すごす) = QUÁ ; Sống, trải qua
+・大学を東京で[過ごした]。| Tôi đã trải qua thời đại học ở Tokyo.
+読: だいがくをとうきょうですごした。
+・日曜日は家でテレビを見て[過ごす]ことが多い。| Chủ nhật tôi thường ở nhà xem TV cho hết ngày.
+読: にちようびはいえでテレビをみてすごすことがおおい。
+文法: V て過ごす = trải qua thời gian bằng cách ~; V ることが多い = thường ~
+合: 寝過ごす (ねすごす) = Ngủ quên
+・酔っぱらって、降りる駅を[寝過ごした]。| Say rượu nên tôi ngủ quên quá ga cần xuống.
+読: よっぱらって、おりるえきをねすごした。
+文法: V て (nguyên nhân) = vì ~ nên; V る＋N = N mà tôi sẽ ~ (降りる駅 = ga tôi định xuống)
+合: 乗り過ごす (のりすごす) = Đi quá
+・あ！[乗り過ごして]しまった！| Ôi! Tôi đi quá ga mất rồi!
+読: あ！のりすごしてしまった！
+文法: ～てしまう = lỡ ~ mất rồi
+
+725. (が)移る (うつる) = DI ; Di chuyển/ Bị lây, lây sang
+# 意味① Di chuyển: hai câu đầu. 意味② Bị lây: câu cuối.
+・黒板の字が見えにくかったので、前の席に[移った]。| Vì chữ trên bảng khó nhìn nên tôi đã chuyển lên ngồi hàng trước.
+読: こくばんのじがみえにくかったので、まえのせきにうつった。
+文法: V ます＋にくい = khó ~; ～ので = vì ~ nên
+・来月から営業部に[移る]ことになった。| Từ tháng sau tôi được chuyển sang bộ phận kinh doanh.
+読: らいげつからえいぎょうぶにうつることになった。
+文法: ～ことになった = (được) quyết định là ~
+・かぜをひいた。たぶん、田中さんから[移った]のだと思う。| Tôi bị cảm. Có lẽ là bị lây từ anh Tanaka.
+読: かぜをひいた。たぶん、たなかさんからうつったのだとおもう。
+文法: ～のだと思う = tôi nghĩ là (vì) ~; かぜをひく = bị cảm
+
+726. (を)移す (うつす) = DI ; Chuyển, dời/ Lây cho
+・本社を大阪から東京に[移した]。| Đã chuyển trụ sở chính từ Osaka lên Tokyo.
+読: ほんしゃをおおさかからとうきょうにうつした。
+文法: N1 を N2 から N3 に移す = chuyển N1 từ N2 sang N3
+・田中さんにかぜを[うつされて]しまった。| Tôi bị anh Tanaka lây cảm cho mất rồi.
+読: たなかさんにかぜをうつされてしまった。
+文法: V られる = thể bị động (bị ai làm gì); ～てしまう = ~ mất rồi
+
+727. (を)連れる (つれる) = LIÊN ; Dẫn
+・社長！一回東京へ[連れて]行ってもらえませんか？| Giám đốc ơi! Một lần thôi, anh dẫn tôi tới Tokyo được không ạ?
+読: しゃちょう！いっかいとうきょうへつれていってもらえませんか？
+文法: V てもらえませんか = nhờ (người khác làm cho mình) một cách lịch sự; 連れて行く = dẫn đi
+・あした娘が恋人を家に[連れて]来ることになって…| Ngày mai con gái tôi sẽ dẫn người yêu về nhà nên…
+読: あしたむすめがこいびとをいえにつれてくることになって…
+文法: 連れて来る = dẫn tới (phía người nói); ～ことになって = (đã) được quyết định là ~ nên… (câu bỏ lửng)
+合: 子連れ (こづれ) = Dẫn con theo
+・[子連れ]でいけるカフェとレストラン。| Các quán cà phê và nhà hàng có thể đi cùng con nhỏ.
+読: こづれでいけるカフェとレストラン。
+文法: N で = trong tình trạng N (dẫn con theo); いける = thể khả năng của 行く
+
+728. (が)寄る (よる) = KÝ ; Tiến về phía ~/ Lệch/ Ghé vào
+# 意味① Tiến về phía ~: câu đầu. 意味② Lệch: câu áp phích. 意味③ Ghé vào: câu cuối.
+・窓のそばに[寄って]空を見た。（≒ 近寄る）| Tôi lại gần cửa sổ ngắm bầu trời.
+読: まどのそばによってそらをみた。（≒ ちかよる）
+文法: ～のそばに = ở ngay cạnh ~; V て＋V = làm lần lượt; 近寄る (ちかよる) = lại gần
+・ポスターが左に[寄って]いるので、貼り直してください。| Áp phích bị lệch sang trái nên hãy dán lại.
+読: ポスターがひだりによっているので、はりなおしてください。
+文法: V ます＋直す = làm lại ~
+・会社からの帰りに、雑誌を買いに本屋へ[寄って]から帰った。（≒ 寄り道する）| Trên đường từ công ty về, tôi ghé tiệm sách mua tạp chí rồi mới về nhà.
+読: かいしゃからのかえりに、ざっしをかいにほんやへよってからかえった。
+文法: V ます＋に行く／来る = đi để ~; V てから = sau khi ~; 寄り道する (よりみち) = ghé qua giữa đường
+合: 左寄り (ひだりより)・西寄り (にしより)・駅寄り (えきより)
+
+729. (を)寄せる (よせる) = KÝ ; Dịch chuyển ~ về phía
+・救急車が通るときは、車を道の端に[寄せ]なければならない。| Khi xe cứu thương đi qua, phải tấp xe vào lề đường.
+読: きゅうきゅうしゃがとおるときは、くるまをみちのはしによせなければならない。
+文法: V なければならない = phải ~; N に寄せる = dồn / tấp về phía N
+
+730. (に・を)与える (あたえる) = DỮ ; Trao, cho, dành cho/ Đem lại, gây ra
+# 意味① Trao, cho: ba câu đầu. 意味② Đem lại, gây ra: câu cuối.
+・成績のよい学生には奨学金を[与える]。| Trao học bổng cho những sinh viên có thành tích tốt.
+読: せいせきのよいがくせいにはしょうがくきんをあたえる。
+文法: N に N を与える = trao N cho N; には = に ＋ は (nhấn mạnh đối tượng)
+・犬にえさを[与える]。（≒ あげる － 会話）| Cho chó ăn. (trong hội thoại thì nói あげる)
+読: いぬにえさをあたえる。（≒ あげる － かいわ）
+・（課題／時間／チャンス…）を[与える]。| Giao (bài tập) / cho (thời gian) / trao (cơ hội)…
+読: （かだい／じかん／チャンス…）をあたえる。
+・（被害／○○な印象…）を[与える]。| Gây (thiệt hại) / để lại ấn tượng ~ …
+読: （ひがい／○○ないんしょう…）をあたえる。
+対: 受ける (うける)

@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-11-07T03:52:03.865Z",
+  "generatedAt": "2026-11-18T05:36:21.551Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -272,6 +272,27 @@
           ]
         },
         {
+          "id": "09-danh-tu-3",
+          "name": "Danh từ 3",
+          "description": "N3準備 文字語彙 — 第37課 (711–730): năm danh từ văn hoá, đô thị, chiến tranh rồi 15 động từ chuyển động",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 20,
+          "order": 9,
+          "file": "vocabulary/09-danh-tu-3.json",
+          "groups": [
+            {
+              "label": "711–720",
+              "title": "Bài 37.1 · Văn hoá, đô thị, chiến tranh, hoà bình; lên, xuống, tiến, đi qua"
+            },
+            {
+              "label": "721–730",
+              "title": "Bài 37.2 · Xỏ, xuyên qua; vượt, trôi qua; dời, lây; dẫn, ghé; trao"
+            }
+          ]
+        },
+        {
           "id": "01-danh-tu-btvn-01-10",
           "name": "BTVN 1–10",
           "description": "Bài tập về nhà của cụm 01–10 (Bài 1.1 · Con người và thứ bậc trên dưới) — 9 câu.",
@@ -457,6 +478,17 @@
           "itemCount": 12,
           "order": 605,
           "file": "vocabulary/06-danh-tu-2-btvn-399-410.json"
+        },
+        {
+          "id": "09-danh-tu-3-trac-nghiem-711-720",
+          "name": "Trắc nghiệm 711–720",
+          "description": "Bài tập trắc nghiệm của cụm 711–720 (Bài 37.1 · Văn hoá, đô thị, chiến tranh, hoà bình; lên, xuống, tiến, đi qua) — 10 câu về 都市・戦争・平和・地方・文化・上る・下る・通る・進む. Hai câu 8 và 9 hỏi tình huống / cách nói cùng nghĩa, đề không có chỗ trống.",
+          "kind": "test",
+          "parent": "09-danh-tu-3",
+          "group": "711–720",
+          "itemCount": 10,
+          "order": 901,
+          "file": "vocabulary/09-danh-tu-3-trac-nghiem-711-720.json"
         }
       ]
     },

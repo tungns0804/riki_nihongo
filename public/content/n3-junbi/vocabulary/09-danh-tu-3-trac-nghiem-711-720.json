@@ -1,0 +1,398 @@
+{
+  "id": "09-danh-tu-3-trac-nghiem-711-720",
+  "name": "Trắc nghiệm 711–720",
+  "description": "Bài tập trắc nghiệm của cụm 711–720 (Bài 37.1 · Văn hoá, đô thị, chiến tranh, hoà bình; lên, xuống, tiến, đi qua) — 10 câu về 都市・戦争・平和・地方・文化・上る・下る・通る・進む. Hai câu 8 và 9 hỏi tình huống / cách nói cùng nghĩa, đề không có chỗ trống.",
+  "kind": "test",
+  "parent": "09-danh-tu-3",
+  "group": "711–720",
+  "sections": [
+    {
+      "id": "trac-nghiem-711-720",
+      "title": "文字語彙 — Trắc nghiệm 711–720 (10 câu)",
+      "instructions": "",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dt3-tn-711720-01",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "大（　　）には、たくさんの大きな会社がある。",
+          "promptReading": "だい（　　）には、たくさんの おおきな かいしゃが ある。",
+          "promptTranslation": "Ở 大（　　） (thành phố lớn) có rất nhiều công ty lớn.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "戦争",
+              "translation": "せんそう · Chiến tranh",
+              "note": "大戦争 không đi với câu \"có nhiều công ty lớn\"; chữ 大 đứng trước 戦争 cũng không tạo thành cách nói này."
+            },
+            {
+              "id": "c2",
+              "text": "都市",
+              "translation": "とし · Thành phố, đô thị",
+              "note": "Đúng: 大都市 (だいとし) = thành phố lớn — nơi tập trung nhiều công ty lớn (東京・大阪)."
+            },
+            {
+              "id": "c3",
+              "text": "地方",
+              "translation": "ちほう · Vùng, địa phương",
+              "note": "大地方 không phải từ; 地方 là vùng hoặc quê, nơi đối lập với thành phố lớn."
+            },
+            {
+              "id": "c4",
+              "text": "文化",
+              "translation": "ぶんか · Văn hoá",
+              "note": "大文化 không phải từ; muốn nói \"văn hoá lớn\" thì không ghép 大 như vậy."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "大＋都市 = 大都市 (だいとし): 大都市に人口が集中する. Từ ghép khác: 工業都市・商業都市 (thành phố công nghiệp / thương nghiệp), 地方都市 (thị xã, thị trấn). Phân biệt: 都会 (とかい) dùng nhiều hơn trong hội thoại; 都心 (としん) là trung tâm của Tokyo.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-02",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "（　　）の歴史は二度と繰り返してはならない。",
+          "promptReading": "（　　）の れきしは にどと くりかえしては ならない。",
+          "promptTranslation": "Lịch sử của （　　） tuyệt đối không được lặp lại lần thứ hai.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "戦争",
+              "translation": "せんそう · Chiến tranh",
+              "note": "Đúng: 戦争の歴史は二度と繰り返してはならない = lịch sử chiến tranh không được lặp lại."
+            },
+            {
+              "id": "c2",
+              "text": "平和",
+              "translation": "へいわ · Hoà bình",
+              "note": "Bẫy: 平和 là thứ cần giữ gìn, không phải thứ \"không được lặp lại\"; trái nghĩa với ý câu."
+            },
+            {
+              "id": "c3",
+              "text": "都会",
+              "translation": "とかい · Thành phố, đô hội",
+              "note": "都会の歴史 chỉ là lịch sử một thành phố, không có lý do gì để \"không bao giờ lặp lại\"."
+            },
+            {
+              "id": "c4",
+              "text": "地方",
+              "translation": "ちほう · Vùng, địa phương",
+              "note": "地方の歴史 cũng chỉ là lịch sử một vùng, không hợp với giọng cảnh báo của câu."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "戦争 (せんそう) ＞＜ 平和 (へいわ). V てはならない = tuyệt đối không được ~ (văn viết, giọng cấm đoán mạnh). 二度と＋phủ định = không bao giờ nữa. 繰り返す (くりかえす) = lặp lại.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-03",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "戦争が終わり、（　　）な時代になった。",
+          "promptReading": "せんそうが おわり、（　　）な じだいに なった。",
+          "promptTranslation": "Chiến tranh kết thúc, và đã bước vào một thời đại （　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "現代",
+              "translation": "げんだい · Hiện đại, thời nay",
+              "note": "現代 là danh từ, đứng trước 時代 phải là 現代の時代 (hoặc 現代的な); 現代な không dùng được."
+            },
+            {
+              "id": "c2",
+              "text": "文化",
+              "translation": "ぶんか · Văn hoá",
+              "note": "文化 là danh từ; 文化な時代 không tự nhiên (dùng 文化的な)."
+            },
+            {
+              "id": "c3",
+              "text": "世紀",
+              "translation": "せいき · Thế kỷ",
+              "note": "世紀 là danh từ chỉ thế kỷ, không đi với な."
+            },
+            {
+              "id": "c4",
+              "text": "平和",
+              "translation": "へいわ · Hoà bình",
+              "note": "Đúng: 平和な時代 = thời đại hoà bình — 平和 dùng như tính từ な (平和な家庭), đối lập với 戦争."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "平和 vừa là danh từ (世界の平和を願う) vừa là tính từ な (平和な家庭・平和な時代) = hoà hợp, hiền hoà, yên bình. Câu có 戦争が終わり nên đáp án là từ đối nghĩa với 戦争. Ghép: 平和的に (một cách hoà bình), 平和運動.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-04",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "このマンションはエスカレーターがないので、階段を（　　）ないといけない。",
+          "promptReading": "この マンションは エスカレーターが ないので、かいだんを（　　）ないと いけない。",
+          "promptTranslation": "Chung cư này không có thang cuốn nên phải （　　） cầu thang.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "上がる",
+              "translation": "あがる · Lên, đi lên",
+              "note": "Bẫy: 階段を上がる đời thường cũng nghe được (上がる nhấn vào việc tới tầng trên), nhưng 上る mới là cách nói của bài này khi đi lên cả một quãng đường như cầu thang."
+            },
+            {
+              "id": "c2",
+              "text": "上る",
+              "translation": "のぼる · Leo lên, đi lên (một quãng đường)",
+              "note": "Đúng: 階段を上る = leo cầu thang — 上る đi với 坂・川・階段 và chỗ đi qua dùng を."
+            },
+            {
+              "id": "c3",
+              "text": "下る",
+              "translation": "くだる · Đi xuống",
+              "note": "下る là đi xuống, ngược với ý \"không có thang cuốn nên phải đi lên\"."
+            },
+            {
+              "id": "c4",
+              "text": "昇る",
+              "translation": "のぼる · Lên cao (mặt trời, chức vụ)",
+              "note": "昇る cũng đọc のぼる nhưng dùng cho mặt trời mọc, thăng chức; không dùng cho cầu thang."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "（階段／坂／川／東京タワー）を上る (のぼる) = leo, đi lên. Chỗ đi qua dùng を. Trái nghĩa: 下る (くだる) — nhưng xuống cầu thang thì nói 階段を降りる (下る △). V ないといけない = phải ~.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-05",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "船で川を（　　）。",
+          "promptReading": "ふねで かわを（　　）。",
+          "promptTranslation": "Đi thuyền （　　） sông.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "さがる",
+              "translation": "さがる · Lùi lại, hạ xuống",
+              "note": "下がる là lùi lại, tụt xuống (値段が下がる・一歩下がる); không đi với 川を."
+            },
+            {
+              "id": "c2",
+              "text": "のぼる",
+              "translation": "のぼる · Leo lên, đi ngược lên",
+              "note": "Bẫy: 川を上る (đi ngược dòng) cũng thuộc bài này, nên câu có thể hiểu theo hướng ngược lại nếu đề có thêm 上流へ; không có chữ nào chỉ hướng thì cách nói quen thuộc là 川を下る."
+            },
+            {
+              "id": "c3",
+              "text": "下る",
+              "translation": "くだる · Đi xuống, xuôi theo",
+              "note": "Đúng: 船で川を下る = đi thuyền xuôi dòng sông."
+            },
+            {
+              "id": "c4",
+              "text": "通る",
+              "translation": "とおる · Đi qua",
+              "note": "通る cũng đi với を (道を通る) nhưng chỉ nói \"đi ngang qua\", không nói hướng xuôi hay ngược như câu này."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "（坂／川／山）を下る (くだる) = đi xuống, xuôi theo; ngược lại 川を上る (のぼる). Cặp 上る／下る đi với を cho chỗ di chuyển. Đừng nhầm くだる (下る, đi xuống) với さがる (下がる, tụt xuống, lùi).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-06",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "東京でずっと勤務していたが、来年から（　　）勤務らしい。そこは電車がないので、車を買わないと生活できないそうだ。",
+          "promptReading": "とうきょうで ずっと きんむしていたが、らいねんから（　　）きんむ らしい。そこは でんしゃが ないので、くるまを かわないと せいかつできないそうだ。",
+          "promptTranslation": "Tôi đã làm việc ở Tokyo suốt, nhưng nghe nói từ năm sau sẽ làm việc ở （　　）. Nghe bảo ở đó không có tàu điện, nên không mua xe thì không sống được.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "地方",
+              "translation": "ちほう · Vùng, địa phương, quê",
+              "note": "Đúng: 地方勤務 = làm việc ở địa phương — đối lập với Tokyo, và \"không có tàu điện\" khớp với vùng quê."
+            },
+            {
+              "id": "c2",
+              "text": "中央",
+              "translation": "ちゅうおう · Trung ương, trung tâm",
+              "note": "中央 (trung ương) nằm ở phía Tokyo, là chỗ vừa rời đi; nói \"không có tàu điện\" thì sai hẳn."
+            },
+            {
+              "id": "c3",
+              "text": "郊外",
+              "translation": "こうがい · Ngoại ô",
+              "note": "郊外 là ngoại ô của một thành phố, thường vẫn có tàu điện; ngoại ô nghe nhẹ hơn nhiều so với \"phải mua xe mới sống được\"."
+            },
+            {
+              "id": "c4",
+              "text": "都会",
+              "translation": "とかい · Thành phố, đô hội",
+              "note": "都会 là chỗ đông đúc như Tokyo, ngược với ý \"không có tàu điện\"."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "地方 (ちほう) = vùng, quê (≒ いなか). 地方から都会へ出て働く là chiều ngược lại với câu này. Ghép: 地方都市 (thị xã, thị trấn), 地方政府 ＞＜ 中央政府. らしい = nghe nói; V ないと～できない = không ~ thì không thể ~.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-07",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "異（　　）を理解するために、日本とベトナムの国家間における（　　）交流を始める。",
+          "promptReading": "い（　　）を りかいするために、にほんと ベトナムの こっかかんに おける（　　）こうりゅうを はじめる。",
+          "promptTranslation": "Để hiểu những nét khác biệt giữa các 異（　　）, Nhật Bản và Việt Nam bắt đầu giao lưu （　　） giữa hai quốc gia. (cả hai chỗ trống cùng một từ)",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "宗教",
+              "translation": "しゅうきょう · Tôn giáo",
+              "note": "異宗教 không phải một từ ghép quen thuộc như 異文化; câu nói về giao lưu giữa hai quốc gia, không phải giữa các tôn giáo."
+            },
+            {
+              "id": "c2",
+              "text": "言い分",
+              "translation": "いいぶん · Điều muốn nói, lý lẽ của mình",
+              "note": "言い分 là ý kiến, lý lẽ của mỗi bên; không ghép được với 異 và 交流."
+            },
+            {
+              "id": "c3",
+              "text": "文化",
+              "translation": "ぶんか · Văn hoá",
+              "note": "Đúng: 異文化 (いぶんか) và 異文化交流 (いぶんかこうりゅう) — cả hai chỗ trống đều là 文化."
+            },
+            {
+              "id": "c4",
+              "text": "文明",
+              "translation": "ぶんめい · Văn minh",
+              "note": "Bẫy: 文明 gần nghĩa với 文化 nhưng không có cách nói 異文明交流; từ ghép đúng với 異 là 異文化."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "異文化交流 (いぶんかこうりゅう) = giao lưu giữa các nền văn hoá khác nhau; 異文化理解 = hiểu văn hoá khác. Một lựa chọn phải điền được vào CẢ HAI chỗ trống. Ghép khác: 世界文化遺産 (di sản văn hoá thế giới), 食文化 (văn hoá ẩm thực). ～間における = trong khoảng giữa ~ (văn viết).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-08",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "ある人が人混みの電車から降りようとしている。",
+          "promptReading": "ある ひとが ひとごみの でんしゃから おりようとしている。",
+          "promptTranslation": "Có một người đang định xuống khỏi chuyến tàu đông nghẹt người. — Người ấy sẽ nói câu nào để nhờ mọi người nhường đường?",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "下がります",
+              "translation": "さがります · Tôi lùi lại / hạ xuống",
+              "note": "下がります là người nói tự lùi lại, không phải xin chỗ để mình đi ra."
+            },
+            {
+              "id": "c2",
+              "text": "通ります",
+              "translation": "とおります · Tôi đi qua",
+              "note": "Đúng: すみません、通ります (hoặc 通してください) = xin cho tôi đi qua — nói ở chỗ đông người."
+            },
+            {
+              "id": "c3",
+              "text": "移ります",
+              "translation": "うつります · Tôi chuyển sang chỗ khác",
+              "note": "移ります là tự chuyển sang chỗ khác (前の席に移る); không nhờ người khác nhường lối."
+            },
+            {
+              "id": "c4",
+              "text": "向きます",
+              "translation": "むきます · Tôi quay về phía ~",
+              "note": "向きます là quay mặt về một hướng, không giúp xuống được tàu."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "(混雑した所で)「すみません、ちょっと通してください」 — 通す／通る ở nghĩa \"cho đi qua\" (意味⑤). Ở chỗ đông người, người đi ra nói 通ります, người đứng chắn thì được nhờ 通してください. Đề dán vào không giữ lại câu lệnh in của đề, nên câu hỏi Việt là cách hiểu hợp lý nhất của tình huống.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-09",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "プロジェクトは予定通り動いてますか？",
+          "promptReading": "プロジェクトは よていどおり うごいてますか？",
+          "promptTranslation": "Dự án có đang chạy đúng như kế hoạch không? — Chọn cách nói cùng nghĩa với phần 「動いてますか」.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "超えてますか",
+              "translation": "こえてますか · Có vượt (mức) chưa?",
+              "note": "超える là vượt quá một mức (80点を超える), không nói công việc có tiến triển đúng kế hoạch không."
+            },
+            {
+              "id": "c2",
+              "text": "通ってますか",
+              "translation": "とおってますか · Có đỗ / có chạy qua chưa?",
+              "note": "通る là đi qua, thi đỗ, được thông qua; 予定通り通ってますか không thành nghĩa \"tiến triển\"."
+            },
+            {
+              "id": "c3",
+              "text": "遅れてますか",
+              "translation": "おくれてますか · Có bị chậm không?",
+              "note": "Bẫy: 遅れてますか hỏi ngược lại (có chậm không) — cùng đề tài nhưng không cùng nghĩa với \"đang chạy đúng kế hoạch\"."
+            },
+            {
+              "id": "c4",
+              "text": "進んでますか",
+              "translation": "すすんでますか · Có đang tiến triển không?",
+              "note": "Đúng: 予定通り進んでますか = có đang tiến triển đúng kế hoạch không — cách nói này nằm sẵn trong bài (工事は予定通り進んでいますか)."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "進む (すすむ) ở nghĩa ② = công việc tiến triển, diễn ra suôn sẻ: 工事は予定通り進んでいる. Cách nói đi cùng: 予定通り (đúng kế hoạch). Trái nghĩa gần: 遅れる (bị chậm). Đề in có gạch chân một cụm; bản chép không giữ dấu gạch nên cụm đó được hiểu là 「動いてますか」.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dt3-tn-711720-10",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "この提案が部長にOKもらったら、仕事が何倍も早くなる。",
+          "promptReading": "この ていあんが ぶちょうに オーケー もらったら、しごとが なんばいも はやく なる。",
+          "promptTranslation": "Nếu đề xuất này được trưởng phòng đồng ý, công việc sẽ nhanh gấp nhiều lần. — Chọn cách nói cùng nghĩa với phần 「OKもらったら」.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "過ぎたら",
+              "translation": "すぎたら · Nếu đã quá / trôi qua",
+              "note": "過ぎる là đi qua / quá một mốc thời gian (約束の時間が過ぎる), không nói đề xuất được chấp nhận."
+            },
+            {
+              "id": "c2",
+              "text": "超えたら",
+              "translation": "こえたら · Nếu vượt quá",
+              "note": "超える là vượt quá một mức, không nói đề xuất được chấp nhận."
+            },
+            {
+              "id": "c3",
+              "text": "通ったら",
+              "translation": "とおったら · Nếu được thông qua",
+              "note": "Đúng: 提案が通ったら = nếu đề xuất được thông qua ≒ OKをもらったら — 通る nghĩa ⑥ (ý kiến được chấp nhận)."
+            },
+            {
+              "id": "c4",
+              "text": "通したら",
+              "translation": "とおしたら · Nếu (ai đó) cho thông qua",
+              "note": "Bẫy: 通す là tha động từ — chủ ngữ phải là người có quyền duyệt (部長が提案を通す); câu này chủ ngữ là 提案 nên dùng 通る."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "（が）通る nghĩa ⑥ = thi đỗ, (ý kiến) được thông qua: 会議で私の意見が通った. Cặp tự / tha: 提案が通る ＞＜ (部長が)提案を通す. Đề in có gạch chân một cụm; bản chép không giữ dấu gạch nên cụm đó được hiểu là 「OKもらったら」.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}
