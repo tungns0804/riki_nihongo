@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-11-18T05:36:21.551Z",
+  "generatedAt": "2026-11-22T12:45:46.138Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -505,6 +505,17 @@
           "itemCount": 21,
           "order": 1,
           "file": "kanji/01-bai-1.json"
+        },
+        {
+          "id": "03-bai-3",
+          "name": "Bài 3",
+          "description": "11 chữ: bộ Xích 彳 (徒 術 得 役), bộ Thù 殳 (投 般 段) và nhóm có 直 (直 値 植 置)",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 11,
+          "order": 3,
+          "file": "kanji/03-bai-3.json"
         },
         {
           "id": "09-bai-9",

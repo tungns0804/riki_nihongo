@@ -1,0 +1,694 @@
+{
+  "id": "03-bai-3",
+  "name": "Bài 3",
+  "description": "11 chữ: bộ Xích 彳 (徒 術 得 役), bộ Thù 殳 (投 般 段) và nhóm có 直 (直 値 植 置)",
+  "kind": "kanji",
+  "parent": "",
+  "group": "",
+  "kanji": [
+    {
+      "id": "1a05138d602ce9fa",
+      "character": "徒",
+      "hanViet": "ĐỒ",
+      "meaning": "học sinh",
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "0c69b4f8527216ea",
+          "japanese": "徒歩",
+          "reading": "とほ",
+          "vietnamese": "đi bộ"
+        },
+        {
+          "id": "6b78b0870de69ef6",
+          "japanese": "生徒",
+          "reading": "せいと",
+          "vietnamese": "học sinh"
+        }
+      ],
+      "mnemonic": "Người (彳) chạy (走) đến trường là HỌC SINH.",
+      "examples": [
+        {
+          "id": "f9783a2b8d62c148",
+          "japanese": "毎日、徒歩で学校へ行く。",
+          "reading": "まいにち、とほでがっこうへいく。",
+          "vietnamese": "Hằng ngày tôi đi bộ đến trường.",
+          "note": ""
+        },
+        {
+          "id": "e9727e07e24d5791",
+          "japanese": "オンライン授業を受ける生徒",
+          "reading": "オンラインじゅぎょうをうけるせいと",
+          "vietnamese": "Học sinh học trực tuyến",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "94188e2e8ee22c52",
+      "character": "術",
+      "hanViet": "THUẬT",
+      "meaning": "nghệ thuật",
+      "onyomi": [
+        "ジュツ"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "0a8a96b218aa2723",
+          "japanese": "技術力",
+          "reading": "ぎじゅつりょく",
+          "vietnamese": "năng lực kỹ thuật"
+        },
+        {
+          "id": "d0270949c7767211",
+          "japanese": "手術",
+          "reading": "しゅじゅつ",
+          "vietnamese": "phẫu thuật"
+        },
+        {
+          "id": "f99905afca43ae6b",
+          "japanese": "芸術",
+          "reading": "げいじゅつ",
+          "vietnamese": "nghệ thuật"
+        },
+        {
+          "id": "d6000c148e267679",
+          "japanese": "美術",
+          "reading": "びじゅつ",
+          "vietnamese": "mỹ thuật"
+        }
+      ],
+      "mnemonic": "Hô hào (朮) mọi người (彳) đi xem (行) NGHỆ THUẬT đường phố.",
+      "examples": [
+        {
+          "id": "5b98b5b2c30f2228",
+          "japanese": "日本の技術力",
+          "reading": "にほんのぎじゅつりょく",
+          "vietnamese": "Năng lực kỹ thuật của Nhật Bản",
+          "note": ""
+        },
+        {
+          "id": "fd0ef03d08f23bfd",
+          "japanese": "医者が手術を始める。",
+          "reading": "いしゃがしゅじゅつをはじめる。",
+          "vietnamese": "Bác sĩ bắt đầu ca phẫu thuật.",
+          "note": ""
+        },
+        {
+          "id": "21d302baf51fe4bc",
+          "japanese": "ドラえもんが描かれた芸術作品",
+          "reading": "ドラえもんがえがかれたげいじゅつさくひん",
+          "vietnamese": "Tác phẩm nghệ thuật có vẽ Doraemon",
+          "note": ""
+        },
+        {
+          "id": "bed8c468104256f4",
+          "japanese": "彼は美術の才能がある。",
+          "reading": "かれはびじゅつのさいのうがある。",
+          "vietnamese": "Anh ấy có năng khiếu mỹ thuật.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "8586945ed3feaac8",
+      "character": "得",
+      "hanViet": "ĐẮC",
+      "meaning": "có được",
+      "onyomi": [
+        "トク"
+      ],
+      "kunyomi": [
+        "え.る"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "e6217debefc9107b",
+          "japanese": "得点王",
+          "reading": "とくてんおう",
+          "vietnamese": "vua phá lưới"
+        },
+        {
+          "id": "cbd6b95a24838efd",
+          "japanese": "得意",
+          "reading": "とくい",
+          "vietnamese": "giỏi, sở trường"
+        },
+        {
+          "id": "fe3704f42d1614ab",
+          "japanese": "得る",
+          "reading": "える",
+          "vietnamese": "có được, thu được"
+        }
+      ],
+      "mnemonic": "Người (彳) đi đi lại lại chắp 2 tay (寸) kể cả chủ nhật (日). Mong CÓ ĐƯỢC (得) kết quả tốt.",
+      "examples": [
+        {
+          "id": "3e55b9f0232da01a",
+          "japanese": "サッカーの得点王",
+          "reading": "サッカーのとくてんおう",
+          "vietnamese": "Vua phá lưới bóng đá",
+          "note": ""
+        },
+        {
+          "id": "20245a1bbf6b5e56",
+          "japanese": "得意科目は日本語です。",
+          "reading": "とくいかもくはにほんごです。",
+          "vietnamese": "Môn sở trường của tôi là tiếng Nhật.",
+          "note": ""
+        },
+        {
+          "id": "a37f56dae7fa6906",
+          "japanese": "料理の知識を得る。",
+          "reading": "りょうりのちしきをえる。",
+          "vietnamese": "Thu được kiến thức về nấu ăn.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "2d666e40c43a4b5b",
+      "character": "役",
+      "hanViet": "DỊCH",
+      "meaning": "làm",
+      "onyomi": [
+        "ヤク"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "ae233cd421fba7fe",
+          "japanese": "市役所",
+          "reading": "しやくしょ",
+          "vietnamese": "tòa thị chính"
+        },
+        {
+          "id": "dd34a9c438669730",
+          "japanese": "役に立つ",
+          "reading": "やくにたつ",
+          "vietnamese": "có ích"
+        },
+        {
+          "id": "bafc473599ae6128",
+          "japanese": "役割",
+          "reading": "やくわり",
+          "vietnamese": "vai trò"
+        }
+      ],
+      "mnemonic": "Các binh sĩ LÀM (役) công việc cầm vũ khí (殳) đi lại (彳) bảo vệ cung điện.",
+      "examples": [
+        {
+          "id": "b3ddf7306c14c507",
+          "japanese": "市役所で働いている。",
+          "reading": "しやくしょではたらいている。",
+          "vietnamese": "Tôi đang làm việc ở tòa thị chính.",
+          "note": ""
+        },
+        {
+          "id": "698dfaa1c28f9aa0",
+          "japanese": "この授業は役に立つ。",
+          "reading": "このじゅぎょうはやくにたつ。",
+          "vietnamese": "Giờ học này có ích.",
+          "note": ""
+        },
+        {
+          "id": "a0c0e47147a77a99",
+          "japanese": "母の役割",
+          "reading": "ははのやくわり",
+          "vietnamese": "Vai trò của mẹ",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "6aff313e126a87c1",
+      "character": "投",
+      "hanViet": "ĐẦU",
+      "meaning": "ném",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "な.げる"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "92d4bee95a35a2d0",
+          "japanese": "投資",
+          "reading": "とうし",
+          "vietnamese": "đầu tư"
+        },
+        {
+          "id": "b5910dd64e30a264",
+          "japanese": "投げる",
+          "reading": "なげる",
+          "vietnamese": "ném"
+        }
+      ],
+      "mnemonic": "Tay (扌) cầm vũ khí (殳) NÉM vào giặc.",
+      "examples": [
+        {
+          "id": "ce3b3ed7330c8530",
+          "japanese": "友人の会社に投資する。",
+          "reading": "ゆうじんのかいしゃにとうしする。",
+          "vietnamese": "Đầu tư vào công ty của bạn.",
+          "note": ""
+        },
+        {
+          "id": "6c91fc7cc842619a",
+          "japanese": "うんこを投げる。",
+          "reading": "うんこをなげる。",
+          "vietnamese": "Ném \"bãi phân\".",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "58259deca10f2b95",
+      "character": "般",
+      "hanViet": "BÀN",
+      "meaning": "chung",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "8067e8f4f31b5b1b",
+          "japanese": "一般市民",
+          "reading": "いっぱんしみん",
+          "vietnamese": "người dân bình thường"
+        },
+        {
+          "id": "08138a8e257e1baa",
+          "japanese": "一般的",
+          "reading": "いっぱんてき",
+          "vietnamese": "thông thường, phổ biến"
+        }
+      ],
+      "mnemonic": "Bàn đi Bàn lại cuối cùng quyết định CHUNG nhất là đóng thuyền (舟) bằng cái thù (殳).",
+      "examples": [
+        {
+          "id": "52d45c2fe7a6fea5",
+          "japanese": "一般市民には買えない家＝お金持ちの家（豪邸）",
+          "reading": "いっぱんしみんにはかえないいえ＝おかねもちのいえ（ごうてい）",
+          "vietnamese": "Ngôi nhà người dân bình thường không mua nổi = nhà của người giàu (dinh thự)",
+          "note": ""
+        },
+        {
+          "id": "1ad8db8a4a676b01",
+          "japanese": "私は一般的な家庭で育った。",
+          "reading": "わたしはいっぱんてきなかていでそだった。",
+          "vietnamese": "Tôi lớn lên trong một gia đình bình thường.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "a23591b5563e1cab",
+      "character": "段",
+      "hanViet": "ĐOẠN",
+      "meaning": "đoạn",
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "308db90a8835e351",
+          "japanese": "階段",
+          "reading": "かいだん",
+          "vietnamese": "cầu thang"
+        },
+        {
+          "id": "61e64d361f46b7d5",
+          "japanese": "段階",
+          "reading": "だんかい",
+          "vietnamese": "giai đoạn"
+        },
+        {
+          "id": "7b0e63ea71a756fe",
+          "japanese": "値段",
+          "reading": "ねだん",
+          "vietnamese": "giá cả"
+        },
+        {
+          "id": "ae5a848e44ff58aa",
+          "japanese": "交通手段",
+          "reading": "こうつうしゅだん",
+          "vietnamese": "phương tiện giao thông"
+        }
+      ],
+      "mnemonic": "Lấy binh khí (殳) cắt bậc (段) đá ra thành 4 ĐOẠN.",
+      "examples": [
+        {
+          "id": "51d4bb30e2053536",
+          "japanese": "階段を上る。",
+          "reading": "かいだんをのぼる。",
+          "vietnamese": "Leo cầu thang.",
+          "note": ""
+        },
+        {
+          "id": "37b69f83fece748c",
+          "japanese": "学びには3つの段階がある。",
+          "reading": "まなびにはみっつのだんかいがある。",
+          "vietnamese": "Việc học có 3 giai đoạn.",
+          "note": ""
+        },
+        {
+          "id": "cedf5cbfd26e7c38",
+          "japanese": "あの自転車の値段は高い。",
+          "reading": "あのじてんしゃのねだんはたかい。",
+          "vietnamese": "Chiếc xe đạp kia giá đắt.",
+          "note": ""
+        },
+        {
+          "id": "edfa597742bdc551",
+          "japanese": "交通手段を調べる。",
+          "reading": "こうつうしゅだんをしらべる。",
+          "vietnamese": "Tra phương tiện giao thông.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "91496d54febbd5cd",
+      "character": "直",
+      "hanViet": "TRỰC",
+      "meaning": "trực tiếp",
+      "onyomi": [
+        "チョク",
+        "ジキ"
+      ],
+      "kunyomi": [
+        "なお.る",
+        "なお.す"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "6a3690d6c35bd601",
+          "japanese": "直接",
+          "reading": "ちょくせつ",
+          "vietnamese": "trực tiếp"
+        },
+        {
+          "id": "40846d174895a8c9",
+          "japanese": "直角",
+          "reading": "ちょっかく",
+          "vietnamese": "góc vuông"
+        },
+        {
+          "id": "89ed1e143b5412cf",
+          "japanese": "正直",
+          "reading": "しょうじき",
+          "vietnamese": "thật thà, thành thật"
+        },
+        {
+          "id": "80a36bc0c35b3477",
+          "japanese": "直る",
+          "reading": "なおる",
+          "vietnamese": "được sửa, khỏi"
+        },
+        {
+          "id": "448b19571deb7900",
+          "japanese": "仲直り",
+          "reading": "なかなおり",
+          "vietnamese": "làm lành"
+        },
+        {
+          "id": "9313b0878479ad7f",
+          "japanese": "直す",
+          "reading": "なおす",
+          "vietnamese": "sửa"
+        }
+      ],
+      "mnemonic": "Mắt (目) nhìn TRỰC TIẾP mười (十) lần để xác nhận.",
+      "examples": [
+        {
+          "id": "18bea8bafb4826e1",
+          "japanese": "うんちを直接触る。",
+          "reading": "うんちをちょくせつさわる。",
+          "vietnamese": "Chạm trực tiếp vào phân.",
+          "note": ""
+        },
+        {
+          "id": "0c457b0c83414d37",
+          "japanese": "髪型が直角の犬",
+          "reading": "かみがたがちょっかくのいぬ",
+          "vietnamese": "Con chó có kiểu tóc vuông góc",
+          "note": ""
+        },
+        {
+          "id": "43e5f6104a9152d4",
+          "japanese": "正直に言うと、彼は私のタイプじゃないです。",
+          "reading": "しょうじきにいうと、かれはわたしのタイプじゃないです。",
+          "vietnamese": "Nói thật thì anh ấy không phải mẫu người của tôi.",
+          "note": ""
+        },
+        {
+          "id": "01e5e893fc482f79",
+          "japanese": "スマホの画面が直った。",
+          "reading": "スマホのがめんがなおった。",
+          "vietnamese": "Màn hình điện thoại đã được sửa xong.",
+          "note": ""
+        },
+        {
+          "id": "ab8d2dc675a076d4",
+          "japanese": "けんかの後、仲直りする。",
+          "reading": "けんかのあと、なかなおりする。",
+          "vietnamese": "Sau khi cãi nhau thì làm lành.",
+          "note": ""
+        },
+        {
+          "id": "a3f632cf78b5b536",
+          "japanese": "彼女が機嫌を直してくれない。",
+          "reading": "かのじょがきげんをなおしてくれない。",
+          "vietnamese": "Cô ấy mãi không chịu nguôi giận.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "1b96712416363412",
+      "character": "値",
+      "hanViet": "TRỊ",
+      "meaning": "giá trị",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "ね"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "375b6b9b8e9e01c5",
+          "japanese": "価値",
+          "reading": "かち",
+          "vietnamese": "giá trị"
+        },
+        {
+          "id": "7b0e63ea71a756fe",
+          "japanese": "値段",
+          "reading": "ねだん",
+          "vietnamese": "giá cả"
+        },
+        {
+          "id": "badf5a4beabd4547",
+          "japanese": "値上げ",
+          "reading": "ねあげ",
+          "vietnamese": "tăng giá"
+        },
+        {
+          "id": "a9a74ec61d83f95d",
+          "japanese": "値下げ",
+          "reading": "ねさげ",
+          "vietnamese": "giảm giá"
+        }
+      ],
+      "mnemonic": "Con người (亻) trực tiếp (直) quyết định GIÁ TRỊ của đồ vật.",
+      "examples": [
+        {
+          "id": "1b4b08c745e66d61",
+          "japanese": "金は銀より価値がある。",
+          "reading": "きんはぎんよりかちがある。",
+          "vietnamese": "Vàng có giá trị hơn bạc.",
+          "note": ""
+        },
+        {
+          "id": "29cbbbf31479fd80",
+          "japanese": "商品に値段をつける。",
+          "reading": "しょうひんにねだんをつける。",
+          "vietnamese": "Định giá cho sản phẩm.",
+          "note": ""
+        },
+        {
+          "id": "d347f331c09f34e9",
+          "japanese": "野菜が値上げされた ＞＜ 値下げ",
+          "reading": "やさいがねあげされた ＞＜ ねさげ",
+          "vietnamese": "Rau bị tăng giá ⇔ giảm giá",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "25366294c975949b",
+      "character": "植",
+      "hanViet": "THỰC",
+      "meaning": "trồng",
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "う.える"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "062c60328f9101fb",
+          "japanese": "植物",
+          "reading": "しょくぶつ",
+          "vietnamese": "thực vật"
+        },
+        {
+          "id": "968725daaaeab939",
+          "japanese": "動植物園",
+          "reading": "どうしょくぶつえん",
+          "vietnamese": "vườn bách thú và thực vật"
+        },
+        {
+          "id": "37b27f66cf641754",
+          "japanese": "植える",
+          "reading": "うえる",
+          "vietnamese": "trồng"
+        },
+        {
+          "id": "8a541c81b48f25fc",
+          "japanese": "植木",
+          "reading": "うえき",
+          "vietnamese": "cây trồng, cây cảnh"
+        }
+      ],
+      "mnemonic": "TRỒNG cây (木) trực tiếp (直) lên đất cây sẽ phát triển tốt hơn là trồng vào chậu.",
+      "examples": [
+        {
+          "id": "5513a5880bfb9d13",
+          "japanese": "とても大きな植物",
+          "reading": "とてもおおきなしょくぶつ",
+          "vietnamese": "Một cái cây rất lớn",
+          "note": ""
+        },
+        {
+          "id": "d77db32298ffd068",
+          "japanese": "動植物園へ行く。",
+          "reading": "どうしょくぶつえんへいく。",
+          "vietnamese": "Đi vườn bách thú và thực vật.",
+          "note": ""
+        },
+        {
+          "id": "bbe88462cade5dcf",
+          "japanese": "子供たちと植物を植える。",
+          "reading": "こどもたちとしょくぶつをうえる。",
+          "vietnamese": "Trồng cây cùng bọn trẻ.",
+          "note": ""
+        },
+        {
+          "id": "46cb9fd2c98f0bfb",
+          "japanese": "植木を階段に飾る。",
+          "reading": "うえきをかいだんにかざる。",
+          "vietnamese": "Trang trí cây cảnh ở cầu thang.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "a27093c49c55bfda",
+      "character": "置",
+      "hanViet": "TRÍ",
+      "meaning": "vị trí",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "お.く"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "0f142f518dbd8f02",
+          "japanese": "位置",
+          "reading": "いち",
+          "vietnamese": "vị trí"
+        },
+        {
+          "id": "34b13070867b7060",
+          "japanese": "設置",
+          "reading": "せっち",
+          "vietnamese": "lắp đặt"
+        },
+        {
+          "id": "0f9501407ace82bf",
+          "japanese": "置く",
+          "reading": "おく",
+          "vietnamese": "đặt, để"
+        },
+        {
+          "id": "a4f4382d16da3ea5",
+          "japanese": "置き場",
+          "reading": "おきば",
+          "vietnamese": "chỗ để"
+        }
+      ],
+      "mnemonic": "Mắt (罒) nhìn trực tiếp (直) để tìm VỊ TRÍ đặt đồ vật.",
+      "examples": [
+        {
+          "id": "5063bb1362eb7a90",
+          "japanese": "グーグルマップでお店の位置を調べる。",
+          "reading": "グーグルマップでおみせのいちをしらべる。",
+          "vietnamese": "Tra vị trí cửa hàng bằng Google Maps.",
+          "note": ""
+        },
+        {
+          "id": "dc8904ac5d0efeb0",
+          "japanese": "テレビを設置する。",
+          "reading": "テレビをせっちする。",
+          "vietnamese": "Lắp đặt tivi.",
+          "note": ""
+        },
+        {
+          "id": "e4ffcd7f282de4eb",
+          "japanese": "ああ！財布を家に置いて来てしまった。",
+          "reading": "ああ！さいふをいえにおいてきてしまった。",
+          "vietnamese": "Ôi! Tôi để quên ví ở nhà mất rồi.",
+          "note": ""
+        },
+        {
+          "id": "cd5d385e552997d4",
+          "japanese": "ゴミ置き場",
+          "reading": "ゴミおきば",
+          "vietnamese": "Chỗ để rác",
+          "note": ""
+        },
+        {
+          "id": "0cb3b33386039d93",
+          "japanese": "植木鉢を机に置く。",
+          "reading": "うえきばちをつくえにおく。",
+          "vietnamese": "Đặt chậu cây lên bàn.",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}
