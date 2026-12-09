@@ -39,6 +39,7 @@ xem gợi ý hay không.
 | `05-the-ta` | Tổng hợp ngữ pháp thể た | 問題2: 6 câu ghép câu (★) — たら・たばかり・たほうがいい・たあとで・たところ・たまま |
 | `06-the-thuong-1` | Tổng hợp ngữ pháp thể thường (1) | 問題1: 15 câu điền chỗ trống — んです・ので・のに・し・かどうか・ために・ように・ようになる・ようにする |
 | `07-the-thuong-2` | Tổng hợp ngữ pháp thể thường (2) | 問題1: câu 16–30 điền chỗ trống — ようになる・sai khiến・ように／ために・予定・ようだ・はず・hai そうだ・bị động sai khiến・かもしれない・でしょう |
+| `08-the-thuong-3` | Tổng hợp ngữ pháp thể thường (3) | 問題2: 14 câu ghép câu (★) — し・のに・んですが・かどうか・ないように・ようになる・てみるつもり・ようにしている・そうだ・かもしれない・はず・ようだ・bị động sai khiến |
 
 Bài "Liên từ" trên Riki mới chép được 練習2; thêm 練習 khác của cùng bài thì thêm một
 `section` nữa vào `test.json` (mỗi 練習 một section, `title` ghi đúng số 練習), rồi chạy

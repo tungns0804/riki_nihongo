@@ -1,0 +1,550 @@
+{
+  "id": "08-the-thuong-3",
+  "name": "Tổng hợp ngữ pháp thể thường (3)",
+  "description": "問題2: 14 câu ghép câu, chọn từ vào ★ — 〜し、〜し, 〜のに, 〜んですが, 〜かどうか, 〜ないように, 〜ようになる, 〜てみるつもり, 〜ようにしている, 〜そうだ, 〜かもしれない, 〜はず, 〜ようだ, bị động sai khiến.",
+  "kind": "test",
+  "parent": "",
+  "group": "",
+  "sections": [
+    {
+      "id": "the-thuong-3-mondai-2",
+      "title": "文法 問題2 — Ghép câu, chọn từ vào ★ (14 câu)",
+      "instructions": "問題2：★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n4cs-tth3-01",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：「新しい　先生は　どうですか。」\nB：「きれい　＿＿＿　＿＿＿　★　＿＿＿です。」",
+          "promptReading": "A：「あたらしい　せんせいは　どうですか。」\nB：「きれい　＿＿＿　＿＿＿　★　＿＿＿です。」",
+          "promptTranslation": "A: \"Thầy/cô giáo mới thế nào?\"\nB: \"Vừa xinh đẹp lại vừa hiền, tôi rất thích.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "大好き",
+              "translation": "rất thích (大好き)",
+              "note": "Ô thứ 4 — 大好き đứng ngay trước です: 大好きです."
+            },
+            {
+              "id": "c2",
+              "text": "し",
+              "translation": "và (nối, し)",
+              "note": "Đúng: ô ★ (ô thứ 3) — し nối sau tính từ い やさしい: やさしいし."
+            },
+            {
+              "id": "c3",
+              "text": "だし",
+              "translation": "là … và (だし)",
+              "note": "Ô thứ 1 — きれい là tính từ な nên nối bằng だ＋し: きれいだし."
+            },
+            {
+              "id": "c4",
+              "text": "やさしい",
+              "translation": "hiền, tốt bụng (やさしい)",
+              "note": "Ô thứ 2 — やさしい nối tiếp sau きれいだし."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thứ tự đúng: きれい だし やさしい し 大好きです (3-4-2-1). 〜し、〜し: liệt kê nhiều lý do (thể thường + し; tính từ な / danh từ thêm だ: きれいだし). Hai lý do → kết luận 大好きです.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-02",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：「となりの　家族、犬と　一緒に　旅行に　行ったよ。」\nB：「そう。いつも　犬が　＿＿＿　＿＿＿　★　＿＿＿と　思って　たよ。」",
+          "promptReading": "A：「となりの　かぞく、いぬと　いっしょに　りょこうに　いったよ。」\nB：「そう。いつも　いぬが　＿＿＿　＿＿＿　★　＿＿＿と　おもって　たよ。」",
+          "promptTranslation": "A: \"Nhà bên cạnh đi du lịch cùng con chó rồi đấy.\"\nB: \"Thế à. Con chó lúc nào cũng ồn mà mấy hôm nay yên ắng, tớ cứ thấy lạ.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "静かなので",
+              "translation": "vì yên tĩnh (静かなので)",
+              "note": "Đúng: ô ★ (ô thứ 3) — 静かなので (tính từ な + なので) nêu lý do thấy lạ."
+            },
+            {
+              "id": "c2",
+              "text": "へんだ",
+              "translation": "lạ (へんだ)",
+              "note": "Ô thứ 4 — へんだ đứng ngay trước と思ってた: へんだと思ってた."
+            },
+            {
+              "id": "c3",
+              "text": "うるさい",
+              "translation": "ồn ào (うるさい)",
+              "note": "Ô thứ 1 — いつも犬がうるさい: chuyện thường ngày."
+            },
+            {
+              "id": "c4",
+              "text": "のに",
+              "translation": "vậy mà (のに)",
+              "note": "Ô thứ 2 — のに: \"vậy mà\" — trái với thường ngày."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "Thứ tự đúng: いつも犬が うるさい のに 静かなので へんだ と思ってたよ (3-4-1-2). 〜のに = vậy mà (trái với điều thường thấy); tính từ な + なので = vì. 思ってた = 思っていた (văn nói).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-03",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "さっきまで　＿＿＿　＿＿＿　★　＿＿＿　急に　雨が　降り出した。",
+          "promptReading": "さっきまで　＿＿＿　＿＿＿　★　＿＿＿　きゅうに　あめが　ふりだした。",
+          "promptTranslation": "Vừa nãy trời còn nắng vậy mà bầu trời tối sầm lại, rồi đột nhiên đổ mưa.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "のに",
+              "translation": "vậy mà (のに)",
+              "note": "Ô thứ 2 — のに nối sau 晴れていた: vừa nãy còn nắng vậy mà…"
+            },
+            {
+              "id": "c2",
+              "text": "空が暗く",
+              "translation": "bầu trời tối (空が暗く)",
+              "note": "Đúng: ô ★ (ô thứ 3) — 空が暗く nối với なってきて: 暗くなってくる = tối dần lại."
+            },
+            {
+              "id": "c3",
+              "text": "なってきて",
+              "translation": "trở nên (なってきて)",
+              "note": "Ô thứ 4 — なってきて nối sang vế sau 急に雨が降り出した."
+            },
+            {
+              "id": "c4",
+              "text": "晴れていた",
+              "translation": "đã nắng (晴れていた)",
+              "note": "Ô thứ 1 — さっきまで晴れていた: trạng thái kéo dài tới lúc nãy."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thứ tự đúng: さっきまで 晴れていた のに 空が暗く なってきて 急に雨が降り出した (4-1-2-3). 〜のに = vậy mà (trái với mong đợi); Aい bỏ い + くなってくる = trở nên ~ dần; V-ます + 出す = bắt đầu (đột ngột).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-04",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：「遅かったですね。どう　しましたか。」\nB：「朝、＿＿＿　＿＿＿　★　＿＿＿大丈夫です。」",
+          "promptReading": "A：「おそかったですね。どう　しましたか。」\nB：「あさ、＿＿＿　＿＿＿　★　＿＿＿だいじょうぶです。」",
+          "promptTranslation": "A: \"Anh đến muộn nhỉ. Có chuyện gì vậy?\"\nB: \"Sáng nay bụng tôi không được khỏe, nhưng giờ thì ổn rồi.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ぐあいが",
+              "translation": "tình trạng (ぐあいが)",
+              "note": "Ô thứ 2 — ぐあいが đi sau おなかの: おなかのぐあい = tình trạng bụng."
+            },
+            {
+              "id": "c2",
+              "text": "もう",
+              "translation": "đã … rồi (もう)",
+              "note": "Ô thứ 4 — もう đứng ngay trước 大丈夫です: giờ đã ổn rồi."
+            },
+            {
+              "id": "c3",
+              "text": "おなかの",
+              "translation": "của bụng (おなかの)",
+              "note": "Ô thứ 1 — おなかの mở đầu cụm おなかのぐあいが."
+            },
+            {
+              "id": "c4",
+              "text": "悪かったんですが",
+              "translation": "đã không tốt, nhưng (悪かったんですが)",
+              "note": "Đúng: ô ★ (ô thứ 3) — 悪かったんですが: ぐあいが悪い = không khỏe; 〜んですが giải thích lý do đến muộn."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "Thứ tự đúng: 朝、おなかの ぐあいが 悪かったんですが もう 大丈夫です (3-1-4-2). 〜んです: giải thích lý do (trả lời どうしましたか); 〜が = nhưng; もう大丈夫 = giờ đã ổn.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-05",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "田中：「ホンさん、来週の　研究会に　行きますか。」\nホン：「まだ　わかりませんが、あさってまでには　＿＿＿　＿＿＿　★　＿＿＿しますね。」",
+          "promptReading": "たなか：「ホンさん、らいしゅうの　けんきゅうかいに　いきますか。」\nホン：「まだ　わかりませんが、あさってまでには　＿＿＿　＿＿＿　★　＿＿＿しますね。」",
+          "promptTranslation": "Tanaka: \"Chị Hong có đi buổi hội thảo nghiên cứu tuần sau không?\"\nHong: \"Tôi vẫn chưa biết, nhưng muộn nhất ngày kia tôi sẽ báo là có tham dự hay không nhé.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "するか",
+              "translation": "có làm không (するか)",
+              "note": "Ô thứ 2 — するか nối sau 出席: 出席するか."
+            },
+            {
+              "id": "c2",
+              "text": "出席",
+              "translation": "tham dự (出席)",
+              "note": "Ô thứ 1 — 出席 mở đầu: 出席するかどうか."
+            },
+            {
+              "id": "c3",
+              "text": "どうか",
+              "translation": "hay không (どうか)",
+              "note": "Đúng: ô ★ (ô thứ 3) — どうか khép cụm 〜かどうか (có … hay không)."
+            },
+            {
+              "id": "c4",
+              "text": "連絡",
+              "translation": "liên lạc (連絡)",
+              "note": "Ô thứ 4 — 連絡 đứng trước します: 連絡します."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Thứ tự đúng: あさってまでには 出席 するか どうか 連絡 しますね (2-1-3-4). Thể thường + かどうか = có ~ hay không (câu hỏi có / không lồng trong câu). までに = trước (hạn chót).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-06",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "一度　間違えたことは　＿＿＿　★　＿＿＿　＿＿＿　書いて　います。",
+          "promptReading": "いちど　まちがえたことは　＿＿＿　★　＿＿＿　＿＿＿　かいて　います。",
+          "promptTranslation": "Những điều đã từng sai một lần, tôi ghi vào sổ để tuyệt đối không quên.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "けっして",
+              "translation": "tuyệt đối (けっして, đi với phủ định)",
+              "note": "Ô thứ 1 — けっして đi với phủ định: けっして忘れない."
+            },
+            {
+              "id": "c2",
+              "text": "ように",
+              "translation": "để (ように)",
+              "note": "Ô thứ 3 — ように sau thể ない: 忘れないように = để không quên."
+            },
+            {
+              "id": "c3",
+              "text": "忘れない",
+              "translation": "không quên (忘れない)",
+              "note": "Đúng: ô ★ (ô thứ 2) — 忘れない đứng giữa けっして và ように."
+            },
+            {
+              "id": "c4",
+              "text": "ノートに",
+              "translation": "vào sổ (ノートに)",
+              "note": "Ô thứ 4 — ノートに đứng ngay trước 書いています."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Thứ tự đúng: けっして 忘れない ように ノートに 書いています (1-3-2-4). Ở câu này ★ là ô thứ 2. V-ない + ように = để không ~ (mục đích với động từ không ý chí / thể phủ định); けっして〜ない = tuyệt đối không.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-07",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：「日本での　生活は　どうですか。」\nB：「＿＿＿　＿＿＿　★　＿＿＿なりました。」",
+          "promptReading": "A：「にほんでの　せいかつは　どうですか。」\nB：「＿＿＿　＿＿＿　★　＿＿＿なりました。」",
+          "promptTranslation": "A: \"Cuộc sống ở Nhật thế nào?\"\nB: \"Từ khi nói được tiếng Nhật thì tôi thấy vui hơn.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "日本語が話せる",
+              "translation": "nói được tiếng Nhật",
+              "note": "Ô thứ 1 — 日本語が話せる (thể khả năng) mở đầu."
+            },
+            {
+              "id": "c2",
+              "text": "楽しく",
+              "translation": "vui (楽しく)",
+              "note": "Ô thứ 4 — 楽しく đứng ngay trước なりました: 楽しくなりました."
+            },
+            {
+              "id": "c3",
+              "text": "なってから",
+              "translation": "sau khi trở nên (なってから)",
+              "note": "Đúng: ô ★ (ô thứ 3) — なってから: 話せるようになってから = từ khi nói được."
+            },
+            {
+              "id": "c4",
+              "text": "ように",
+              "translation": "(trở nên) có thể (ように)",
+              "note": "Ô thứ 2 — ように nối sau thể khả năng: 話せるようになる."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Thứ tự đúng: 日本語が話せる ように なってから 楽しく なりました (1-4-3-2). V khả năng + ようになる = trở nên làm được; V-て + から = sau khi; Aい bỏ い + くなる = trở nên.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-08",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "試験に　合格する　＿＿＿　＿＿＿　★　＿＿＿です。",
+          "promptReading": "しけんに　ごうかくする　＿＿＿　＿＿＿　★　＿＿＿です。",
+          "promptTranslation": "Tôi không biết có đỗ kỳ thi hay không, nhưng tôi định thi thử.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "受けてみる",
+              "translation": "thi thử (受けてみる)",
+              "note": "Đúng: ô ★ (ô thứ 3) — 受けてみる: V-てみる = thử làm; đứng trước つもり."
+            },
+            {
+              "id": "c2",
+              "text": "わかりませんが",
+              "translation": "không biết, nhưng (わかりませんが)",
+              "note": "Ô thứ 2 — わかりませんが: 〜かどうかわかりません = không biết có ~ không."
+            },
+            {
+              "id": "c3",
+              "text": "かどうか",
+              "translation": "hay không (かどうか)",
+              "note": "Ô thứ 1 — かどうか nối ngay sau 合格する."
+            },
+            {
+              "id": "c4",
+              "text": "つもり",
+              "translation": "định (つもり)",
+              "note": "Ô thứ 4 — つもり đứng ngay trước です: 受けてみるつもりです."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "Thứ tự đúng: 合格する かどうか わかりませんが 受けてみる つもりです (3-2-1-4). 〜かどうかわかりません = không biết có ~ hay không; V thể từ điển + つもりです = định; V-てみる = thử.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-09",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "授業で　習ったことは、家に　＿＿＿　＿＿＿　★　＿＿＿　ように　して　います。",
+          "promptReading": "じゅぎょうで　ならったことは、いえに　＿＿＿　＿＿＿　★　＿＿＿　ように　して　います。",
+          "promptTranslation": "Những gì học trên lớp, tôi cố gắng về đến nhà là ôn lại ngay.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "帰って",
+              "translation": "về (帰って)",
+              "note": "Ô thứ 1 — 帰って đi sau 家に: 家に帰って."
+            },
+            {
+              "id": "c2",
+              "text": "すぐに",
+              "translation": "ngay (すぐに)",
+              "note": "Đúng: ô ★ (ô thứ 3) — すぐに đứng trước động từ 復習する: ôn ngay."
+            },
+            {
+              "id": "c3",
+              "text": "復習する",
+              "translation": "ôn tập (復習する)",
+              "note": "Ô thứ 4 — 復習する (thể từ điển) đứng ngay trước ように."
+            },
+            {
+              "id": "c4",
+              "text": "から",
+              "translation": "rồi, sau khi (から)",
+              "note": "Ô thứ 2 — から sau thể て: 帰ってから = sau khi về."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thứ tự đúng: 家に 帰って から すぐに 復習する ようにしています (1-4-2-3). V-てから = sau khi; V thể từ điển + ようにしている = cố gắng duy trì thói quen.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-10",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "ヤンさんは　山田さんに　＿＿＿　＿＿＿　★　＿＿＿です。",
+          "promptReading": "ヤンさんは　やまださんに　＿＿＿　＿＿＿　★　＿＿＿です。",
+          "promptTranslation": "Nghe nói chị Yan được anh Yamada rủ đi xem phim.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "誘われた",
+              "translation": "được rủ (誘われた, bị động)",
+              "note": "Đúng: ô ★ (ô thứ 3) — 誘われた: bị động của 誘う (Yan được Yamada rủ)."
+            },
+            {
+              "id": "c2",
+              "text": "に",
+              "translation": "(rủ đi) đến (に)",
+              "note": "Ô thứ 2 — に sau 映画: 映画に誘う = rủ đi xem phim."
+            },
+            {
+              "id": "c3",
+              "text": "そう",
+              "translation": "nghe nói (そう)",
+              "note": "Ô thứ 4 — そう đứng ngay trước です: 〜そうです = nghe nói."
+            },
+            {
+              "id": "c4",
+              "text": "映画",
+              "translation": "phim (映画)",
+              "note": "Ô thứ 1 — 映画 mở đầu cụm 映画に."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "Thứ tự đúng: 山田さんに 映画 に 誘われた そうです (4-2-1-3). Bị động: [người bị]は [người làm]に V-られる; 映画に誘う = rủ đi xem phim; thể thường + そうです = nghe nói.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-11",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "ピーターさんは　薬指＿＿＿　＿＿＿　★　＿＿＿かもしれない。",
+          "promptReading": "ピーターさんは　くすりゆび＿＿＿　＿＿＿　★　＿＿＿かもしれない。",
+          "promptTranslation": "Anh Peter đeo nhẫn ở ngón áp út, nên có lẽ anh ấy đã kết hôn.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "指輪をしている",
+              "translation": "đang đeo nhẫn",
+              "note": "Ô thứ 2 — 指輪をしている: 薬指に指輪をしている = đeo nhẫn ở ngón áp út."
+            },
+            {
+              "id": "c2",
+              "text": "結婚している",
+              "translation": "đã kết hôn (結婚している)",
+              "note": "Ô thứ 4 — 結婚している đứng ngay trước かもしれない."
+            },
+            {
+              "id": "c3",
+              "text": "し",
+              "translation": "và (nêu lý do, し)",
+              "note": "Đúng: ô ★ (ô thứ 3) — し nêu lý do (căn cứ) cho phán đoán phía sau."
+            },
+            {
+              "id": "c4",
+              "text": "に",
+              "translation": "ở (に)",
+              "note": "Ô thứ 1 — に đi ngay sau 薬指: 薬指に."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Thứ tự đúng: 薬指 に 指輪をしている し 結婚している かもしれない (4-1-3-2). 〜し: nêu lý do / căn cứ; thể thường + かもしれない = có lẽ; 指輪をする = đeo nhẫn.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-12",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "リーさんと　１時間前に　＿＿＿　＿＿＿　★　＿＿＿はずです。",
+          "promptReading": "リーさんと　いちじかんまえに　＿＿＿　＿＿＿　★　＿＿＿はずです。",
+          "promptTranslation": "Tôi đã gọi điện với anh Lee một tiếng trước, nên chắc chắn anh ấy sắp tới nơi rồi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "電話した",
+              "translation": "đã gọi điện (電話した)",
+              "note": "Ô thứ 1 — 電話した nối sau 1時間前に."
+            },
+            {
+              "id": "c2",
+              "text": "そろそろ",
+              "translation": "sắp, đến lúc (そろそろ)",
+              "note": "Đúng: ô ★ (ô thứ 3) — そろそろ đứng trước động từ 着く: sắp đến."
+            },
+            {
+              "id": "c3",
+              "text": "着く",
+              "translation": "đến nơi (着く)",
+              "note": "Ô thứ 4 — 着く (thể từ điển) đứng ngay trước はずです."
+            },
+            {
+              "id": "c4",
+              "text": "から",
+              "translation": "vì (から)",
+              "note": "Ô thứ 2 — から sau 電話した: nêu căn cứ."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thứ tự đúng: 1時間前に 電話した から そろそろ 着く はずです (1-4-2-3). V thể từ điển + はずです = chắc chắn (có căn cứ: 〜から); そろそろ = sắp, đến lúc.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-13",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "あのレストランは　＿＿＿　＿＿＿　★　＿＿＿ようです。",
+          "promptReading": "あのレストランは　＿＿＿　＿＿＿　★　＿＿＿ようです。",
+          "promptTranslation": "Nhà hàng kia có nhiều người xếp hàng, có vẻ là đông khách.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "人気がある",
+              "translation": "được ưa chuộng (人気がある)",
+              "note": "Ô thứ 4 — 人気がある đứng ngay trước ようです: 人気があるようです."
+            },
+            {
+              "id": "c2",
+              "text": "し",
+              "translation": "và (nêu lý do, し)",
+              "note": "Đúng: ô ★ (ô thứ 3) — し sau 並んでいる, nêu căn cứ."
+            },
+            {
+              "id": "c3",
+              "text": "並んでいる",
+              "translation": "đang xếp hàng (並んでいる)",
+              "note": "Ô thứ 2 — 並んでいる nối sau 人がたくさん."
+            },
+            {
+              "id": "c4",
+              "text": "人がたくさん",
+              "translation": "nhiều người (人がたくさん)",
+              "note": "Ô thứ 1 — 人がたくさん mở đầu."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thứ tự đúng: 人がたくさん 並んでいる し 人気がある ようです (4-3-2-1). 〜し: căn cứ quan sát được; thể thường + ようです = có vẻ (suy đoán từ điều thấy).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth3-14",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：「山田さん、店を　辞めたんですか。」\nB：「遅刻が　＿＿＿　＿＿＿　★　＿＿＿よ。」",
+          "promptReading": "A：「やまださん、みせを　やめたんですか。」\nB：「ちこくが　＿＿＿　＿＿＿　★　＿＿＿よ。」",
+          "promptTranslation": "A: \"Anh Yamada nghỉ làm ở cửa hàng rồi à?\"\nB: \"Nghe nói vì đi muộn nhiều quá nên bị cho thôi việc đấy.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "多かった",
+              "translation": "nhiều (多かった)",
+              "note": "Ô thứ 1 — 多かった nối sau 遅刻が: 遅刻が多かった."
+            },
+            {
+              "id": "c2",
+              "text": "ので",
+              "translation": "vì (ので)",
+              "note": "Ô thứ 2 — ので sau 多かった: nêu lý do."
+            },
+            {
+              "id": "c3",
+              "text": "と聞いています",
+              "translation": "nghe nói (と聞いています)",
+              "note": "Ô thứ 4 — と聞いています đứng ngay trước よ: truyền đạt điều nghe được."
+            },
+            {
+              "id": "c4",
+              "text": "やめさせられた",
+              "translation": "bị bắt thôi việc (やめさせられた)",
+              "note": "Đúng: ô ★ (ô thứ 3) — やめさせられた: bị động sai khiến của やめる = bị (buộc) cho thôi việc."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "Thứ tự đúng: 遅刻が 多かった ので やめさせられた と聞いています よ (1-2-4-3). V-させられる = bị bắt làm (bị động sai khiến); thể thường + と聞いています = nghe nói.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}

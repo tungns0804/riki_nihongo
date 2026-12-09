@@ -4,7 +4,7 @@
     "name": "BTVN N4 CHUYÊN SÂU",
     "level": "N3"
   },
-  "generatedAt": "2026-12-09T05:31:15.767Z",
+  "generatedAt": "2026-12-09T05:35:17.405Z",
   "modules": [
     {
       "id": "vocabulary",
@@ -128,6 +128,17 @@
           "itemCount": 15,
           "order": 7,
           "file": "grammar/07-the-thuong-2.json"
+        },
+        {
+          "id": "08-the-thuong-3",
+          "name": "Tổng hợp ngữ pháp thể thường (3)",
+          "description": "問題2: 14 câu ghép câu, chọn từ vào ★ — 〜し、〜し, 〜のに, 〜んですが, 〜かどうか, 〜ないように, 〜ようになる, 〜てみるつもり, 〜ようにしている, 〜そうだ, 〜かもしれない, 〜はず, 〜ようだ, bị động sai khiến.",
+          "kind": "test",
+          "parent": "",
+          "group": "",
+          "itemCount": 14,
+          "order": 8,
+          "file": "grammar/08-the-thuong-3.json"
         }
       ]
     }
