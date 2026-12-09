@@ -6,8 +6,10 @@ import {
   afterNextRender,
   computed,
   inject,
+  linkedSignal,
   signal,
   viewChild,
+  viewChildren,
 } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
 import { FormsModule } from '@angular/forms';
@@ -30,9 +32,9 @@ import { QuestionNote } from '../shared/question-note/question-note';
  * chọn đúng: khoảnh khắc học được nhiều nhất là lúc nhìn đáp án đúng bên cạnh câu
  * mình vừa trả lời, và nhịp đó phải do người học quyết định lúc nào kết thúc.
  *
- * Một câu có thể có HAI phần trên cùng một thẻ: câu hỏi về từ, rồi câu ví dụ đi kèm
- * (`followUp`). Phần sau hiện ngay khi phần trước vừa chấm xong, và nút "Câu tiếp
- * theo" chỉ hiện khi đã chấm xong cả hai.
+ * Một câu có thể có NHIỀU phần trên cùng một thẻ: câu hỏi về từ rồi câu ví dụ đi kèm,
+ * hay âm Hán Việt rồi âm On, âm Kun của một chữ (`followUps`). Mỗi phần hiện ngay khi
+ * phần trước vừa chấm xong, và nút "Câu tiếp theo" chỉ hiện khi đã chấm xong tất cả.
  *
  * Phiên luyện chỉ nằm trong bộ nhớ (xem PracticeSessionStore), nên F5 giữa chừng là
  * mất — `practiceGuard` đưa về trang của bài thay vì hiện một màn hình trống.
@@ -74,22 +76,33 @@ export class Practice {
   /** Chuỗi người học vừa trả lời phần chính — ô nhập ở chế độ gõ, hoặc lựa chọn đã bấm. */
   protected readonly given = signal('');
 
-  /** Câu ví dụ đi kèm của câu đang hỏi; null nếu câu này không có. */
-  protected readonly followUp = computed(() => this.question()?.followUp ?? null);
-
-  /** Câu ví dụ đang hiện trên thẻ: chỉ sau khi phần chính đã chấm. */
-  protected readonly shownFollowUp = computed(() => (this.checked() ? this.followUp() : null));
-
-  protected readonly followChecked = signal(false);
-  protected readonly followCorrect = signal(false);
-  protected readonly followGiven = signal('');
+  /** Các phần đi kèm của câu đang hỏi; rỗng nếu thẻ chỉ có một phần. */
+  protected readonly followUps = computed(() => this.question()?.followUps ?? []);
 
   /**
-   * Cả thẻ đã chấm xong: phần chính, và câu ví dụ đi kèm nếu có. Chỉ lúc này mới hiện
+   * Trạng thái của từng phần đi kèm, cùng thứ tự với `followUps`. Tự làm mới mỗi khi
+   * sang câu khác.
+   */
+  protected readonly steps = linkedSignal(() => this.followUps().map(blankStep));
+
+  /**
+   * Số phần đi kèm đang hiện trên thẻ: phần thứ i chỉ hiện khi phần chính và mọi phần
+   * trước nó đã chấm — hiện sớm thì âm On đứng ngay dưới, chưa trả lời âm Hán Việt đã
+   * thấy câu hỏi kế tiếp.
+   */
+  protected readonly shownSteps = computed(() => {
+    if (!this.checked()) return 0;
+    const steps = this.steps();
+    const firstOpen = steps.findIndex((step) => !step.checked);
+    return firstOpen === -1 ? this.followUps().length : firstOpen + 1;
+  });
+
+  /**
+   * Cả thẻ đã chấm xong: phần chính, và mọi phần đi kèm nếu có. Chỉ lúc này mới hiện
    * danh sách câu ví dụ và nút sang câu sau.
    */
   protected readonly done = computed(
-    () => this.checked() && (this.followUp() === null || this.followChecked()),
+    () => this.checked() && this.steps().every((step) => step.checked),
   );
 
   protected readonly isChoiceMode = computed(() => this.config()?.answerMode === 'choice');
@@ -115,7 +128,7 @@ export class Practice {
   /** Ô một dòng, hoặc ô nhiều dòng khi đáp án là cả một câu dịch. */
   private readonly answerInput =
     viewChild<ElementRef<HTMLInputElement | HTMLTextAreaElement>>('answerInput');
-  private readonly followInput = viewChild<ElementRef<HTMLInputElement>>('followInput');
+  private readonly followInputs = viewChildren<ElementRef<HTMLInputElement>>('followInput');
   private readonly nextButton = viewChild<ElementRef<HTMLButtonElement>>('nextButton');
 
   /** Chọn một đáp án trắc nghiệm: bấm là chấm luôn, không cần bấm thêm nút. */
@@ -131,9 +144,9 @@ export class Practice {
     this.sound.verdict(correct);
     this.wasCorrect.set(correct);
     this.checked.set(true);
-    // Có câu ví dụ thì đưa con trỏ xuống ô của nó luôn: gõ từ, Enter, gõ tiếp vào câu
+    // Có phần đi kèm thì đưa con trỏ xuống ô của nó luôn: gõ từ, Enter, gõ tiếp vào câu
     // mà không phải với tay ra chuột. Không có thì đưa tới nút sang câu sau.
-    this.focusAfterRender(this.followUp() ? this.followInput : this.nextButton);
+    this.focusNext(0);
   }
 
   /**
@@ -170,19 +183,40 @@ export class Practice {
     return splitAround(question.prompt, question.promptHighlights);
   }
 
-  protected chooseFollowUp(choice: string): void {
-    if (this.followChecked()) return;
-    this.followGiven.set(choice);
-    this.checkFollowUp();
+  protected setFollowGiven(step: number, given: string): void {
+    this.updateStep(step, { given });
   }
 
-  protected checkFollowUp(): void {
-    if (!this.checked() || this.followChecked() || !this.followGiven().trim()) return;
-    const correct = this.session.answerFollowUp(this.followGiven());
+  protected chooseFollowUp(step: number, choice: string): void {
+    if (this.steps()[step]?.checked) return;
+    this.updateStep(step, { given: choice });
+    this.checkFollowUp(step);
+  }
+
+  protected checkFollowUp(step: number): void {
+    const state = this.steps()[step];
+    if (!this.checked() || !state || state.checked || !state.given.trim()) return;
+    // Chỉ phần đang mở mới chấm được: các phần trước nó phải xong rồi.
+    if (step !== this.shownSteps() - 1) return;
+    const correct = this.session.answerFollowUp(step, state.given);
     this.sound.verdict(correct);
-    this.followCorrect.set(correct);
-    this.followChecked.set(true);
-    this.focusAfterRender(this.nextButton);
+    this.updateStep(step, { checked: true, correct });
+    this.focusNext(step + 1);
+  }
+
+  private updateStep(step: number, patch: Partial<StepState>): void {
+    this.steps.update((steps) =>
+      steps.map((state, index) => (index === step ? { ...state, ...patch } : state)),
+    );
+  }
+
+  /** Đưa focus tới ô của phần đi kèm thứ `step`, hết phần thì tới nút sang câu sau. */
+  private focusNext(step: number): void {
+    if (step < this.followUps().length) {
+      this.focusAfterRender(() => this.followInputs()[step]);
+    } else {
+      this.focusAfterRender(this.nextButton);
+    }
   }
 
   protected next(): void {
@@ -198,9 +232,6 @@ export class Practice {
     this.given.set('');
     this.selfGraded.set(false);
     this.showPromptReading.set(false);
-    this.followChecked.set(false);
-    this.followCorrect.set(false);
-    this.followGiven.set('');
     this.focusAfterRender(this.answerInput);
   }
 
@@ -220,10 +251,11 @@ export class Practice {
     return question && this.checked() ? choiceState(choice, question, this.given()) : '';
   }
 
-  /** Lớp CSS của một lựa chọn ở câu ví dụ sau khi đã chấm. */
-  protected followStateOf(choice: string): string {
-    const follow = this.followUp();
-    return follow && this.followChecked() ? choiceState(choice, follow, this.followGiven()) : '';
+  /** Lớp CSS của một lựa chọn ở phần đi kèm thứ `step` sau khi đã chấm. */
+  protected followStateOf(step: number, choice: string): string {
+    const follow = this.followUps()[step];
+    const state = this.steps()[step];
+    return follow && state?.checked ? choiceState(choice, follow, state.given) : '';
   }
 
   /** Kết thúc phiên: ghi lại tiến độ rồi sang màn hình kết quả của đúng bài này. */
@@ -262,6 +294,17 @@ export class Practice {
       injector: this.injector,
     });
   }
+}
+
+/** Trạng thái một phần đi kèm trên thẻ. */
+interface StepState {
+  given: string;
+  checked: boolean;
+  correct: boolean;
+}
+
+function blankStep(): StepState {
+  return { given: '', checked: false, correct: false };
 }
 
 /** Sau khi chấm: đáp án đúng luôn xanh, lựa chọn sai người học vừa bấm thì đỏ. */

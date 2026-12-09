@@ -373,6 +373,7 @@ export const MESSAGES = {
   'vocab.col.example': { vi: 'Ví dụ', ja: '例文' },
 
   // ── Kanji ──────────────────────────────────────────────────────────────
+  'kanji.hanViet': { vi: 'Âm Hán Việt', ja: '漢越音' },
   'kanji.onyomi': { vi: 'Âm On', ja: '音読み' },
   'kanji.kunyomi': { vi: 'Âm Kun', ja: '訓読み' },
   'kanji.strokes': { vi: '{count} nét', ja: '{count}画' },
@@ -480,6 +481,11 @@ export const MESSAGES = {
   'practice.direction.jpToHanViet': { vi: 'Nhật → Hán Việt', ja: '日本語 → 漢越音' },
   'practice.direction.hanVietToJp': { vi: 'Hán Việt → Nhật', ja: '漢越音 → 日本語' },
   'practice.direction.jpToReading': { vi: 'Nhật → Cách đọc', ja: '日本語 → 読み方' },
+  'practice.direction.kanjiReadings': { vi: 'Chữ → Hán Việt · On · Kun', ja: '漢字 → 漢越音・音・訓' },
+  'practice.kanjiReadingsHint': {
+    vi: 'Mỗi chữ là một thẻ ba phần: chọn âm Hán Việt, rồi âm On, rồi âm Kun. Đúng cả ba mới tính đúng; chữ thẻ không in âm On hay Kun thì bỏ phần đó.',
+    ja: '1字につき1枚のカードで3問：漢越音、音読み、訓読みの順に答えます。3つとも正解で正解。カードにない読みは出題しません。',
+  },
   'practice.direction.sentence': { vi: 'Điền từ vào câu', ja: '例文の穴埋め' },
   'practice.direction.translateJpToVi': { vi: 'Dịch câu: Nhật → Việt', ja: '例文訳 日本語 → ベトナム語' },
   'practice.direction.translateViToJp': { vi: 'Dịch câu: Việt → Nhật', ja: '例文訳 ベトナム語 → 日本語' },

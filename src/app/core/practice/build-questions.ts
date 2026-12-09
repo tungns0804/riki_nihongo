@@ -8,6 +8,7 @@ import {
   VocabExample,
   VocabWord,
 } from '../models/content.model';
+import type { MessageKey } from '../i18n/messages';
 import {
   CHOICE_COUNT,
   PracticeConfig,
@@ -95,7 +96,7 @@ function vocabHint(word: VocabWord, direction: PracticeDirection): string {
 }
 
 /**
- * Chiều này có kèm câu ví dụ để điền (`followUp`) không: chỉ khi mặt chữ Nhật là ĐÁP ÁN.
+ * Chiều này có kèm câu ví dụ để điền (`followUps`) không: chỉ khi mặt chữ Nhật là ĐÁP ÁN.
  *
  * Ở Nhật → Việt / Hán Việt / Cách đọc, từ cần điền đang in to ở đầu thẻ, nên câu điền
  * chỉ là chép lại chữ ngay phía trên. Ở Việt → Nhật và Hán Việt → Nhật thì người học
@@ -126,7 +127,7 @@ function vocabExamples(word: VocabWord): PracticeExample[] {
  * nó. Câu ví dụ bắt người học đưa từ vừa nhớ vào ngữ cảnh — với động từ còn phải chia
  * cho hợp câu — mà đề 文字語彙 của kỳ thi hỏi đúng theo kiểu đó.
  *
- * Câu ví dụ nằm TRONG câu hỏi về từ (`followUp`) chứ không đứng thành câu kế tiếp: màn
+ * Câu ví dụ nằm TRONG câu hỏi về từ (`followUps`) chứ không đứng thành câu kế tiếp: màn
  * luyện tập hiện nó ngay dưới phần vừa chấm, không phải bấm "Câu tiếp theo" giữa chừng.
  * Chọn ngẫu nhiên mỗi phiên, để lần luyện sau gặp một ngữ cảnh khác. Từ không có câu
  * nào khoét được (vài danh từ sách không cho ví dụ) thì chỉ hỏi về từ.
@@ -164,6 +165,7 @@ function fromVocabulary(
       promptIsJapanese: isJapaneseField(prompt),
       promptHighlights: [],
       promptReading: '',
+      stepKey: null,
       hint: vocabHint(word, direction),
       hintIsJapanese: false,
       answer: correct,
@@ -181,7 +183,7 @@ function fromVocabulary(
       // Cách đọc là đáp án rồi thì không lặp lại nó thành một dòng "Cách đọc" nữa.
       reading: answer === 'reading' ? '' : word.reading,
       notes: word.notes,
-      followUp: follow ? sentenceQuestion(follow, sentences, withChoices, true) : null,
+      followUps: follow ? [sentenceQuestion(follow, sentences, withChoices, true)] : [],
     };
   });
 }
@@ -313,6 +315,7 @@ function sentenceQuestion(
     promptReading: '',
     // Gợi ý là NGHĨA của từ cần điền: không có nó thì nhiều câu điền từ nào cũng
     // xuôi, nhất là khi bốn lựa chọn đều cùng loại từ.
+    stepKey: null,
     hint: word.vietnamese,
     hintIsJapanese: false,
     answer: blank,
@@ -333,7 +336,7 @@ function sentenceQuestion(
     reading,
     // Đi kèm câu hỏi về từ thì phần trên đã in ghi chú rồi, không in lại lần hai.
     notes: asFollowUp ? [] : word.notes,
-    followUp: null,
+    followUps: [],
   };
 }
 
@@ -400,6 +403,7 @@ function fromVocabularyTranslations(
       promptReading: toJapanese ? '' : example.reading,
       // Dịch sang tiếng Nhật thì gợi ý TỪ phải dùng: câu nằm trong bài từ vựng để luyện
       // đúng từ đó, mà một ý tiếng Việt thường nói được bằng vài từ khác nhau.
+      stepKey: null,
       hint: toJapanese ? withParticle(word) : '',
       hintIsJapanese: toJapanese,
       answer: correct,
@@ -420,7 +424,7 @@ function fromVocabularyTranslations(
       // Mẫu ngữ pháp của câu: tài liệu 文字語彙 chỉ dạy từ, nên câu ví dụ hay dùng mẫu
       // người học chưa gặp — dịch sai vì mẫu đó thì phải biết là mẫu đó.
       notes: example.grammar ? [{ label: '文法', text: example.grammar }] : [],
-      followUp: null,
+      followUps: [],
     };
   });
 }
@@ -474,6 +478,7 @@ function fromKanji(
       promptIsJapanese: !askForCharacter,
       promptHighlights: [],
       promptReading: '',
+      stepKey: null,
       hint: askForCharacter || hanVietIsAnswer ? '' : entry.hanViet,
       hintIsJapanese: false,
       answer: correct,
@@ -508,7 +513,107 @@ function fromKanji(
       // còn ghi chú thì thẻ kanji không có.
       reading: '',
       notes: [],
-      followUp: null,
+      followUps: [],
+    };
+  });
+}
+
+// ── Kanji: Hán Việt · âm On · âm Kun ──────────────────────────────────────
+
+/**
+ * Các cách viết được chấp nhận cho một nhóm âm đọc: cả nhóm như thẻ in (セイ・ショウ),
+ * từng âm một, và âm Kun bỏ dấu ngắt đuôi (た.りる → たりる) — người học gõ "たりる"
+ * chứ không ai gõ dấu chấm.
+ */
+function readingAnswers(readings: readonly string[]): string[] {
+  const forms = [readings.join('・'), ...readings, ...readings.map((value) => value.replace(/\./g, ''))];
+  return [...new Set(forms.filter((value) => value.length > 0))];
+}
+
+/** Một phần của thẻ "Hán Việt · On · Kun": câu dẫn luôn là chính chữ Hán. */
+function kanjiPart(
+  entry: KanjiEntry,
+  part: 'hanViet' | 'onyomi' | 'kunyomi',
+  pool: readonly string[],
+  withChoices: boolean,
+): PracticeQuestion {
+  const isHanViet = part === 'hanViet';
+  const answer = isHanViet ? entry.hanViet : entry[part].join('・');
+  const stepKey: MessageKey = isHanViet
+    ? 'kanji.hanViet'
+    : part === 'onyomi'
+      ? 'kanji.onyomi'
+      : 'kanji.kunyomi';
+
+  return {
+    id: `${entry.id}:kanji-readings:${part}`,
+    noteId: entry.id,
+    skill: 'kanji' as SkillId,
+    prompt: entry.character,
+    promptIsJapanese: true,
+    promptHighlights: [],
+    promptReading: '',
+    stepKey,
+    hint: '',
+    hintIsJapanese: false,
+    answer,
+    answerIsJapanese: !isHanViet,
+    // Âm Hán Việt phải gõ đúng dấu: TỰ (自), TỪ (辞), TỨ (四) bỏ dấu đều thành "tu".
+    answerIsHanViet: isHanViet,
+    acceptedAnswers: isHanViet ? [answer] : readingAnswers(entry[part]),
+    isSentence: false,
+    selfGradable: false,
+    choices: withChoices ? buildChoices(answer, pool) : [],
+    choiceNotes: [],
+    explanation: '',
+    passage: [],
+    examples: [],
+    reading: '',
+    // Chấm xong âm Hán Việt thì hiện luôn nghĩa: nối âm vừa nhớ với nghĩa của chữ.
+    notes:
+      isHanViet && entry.meaning ? [{ label: entry.character, text: entry.meaning }] : [],
+    followUps: [],
+  };
+}
+
+/**
+ * Nhìn chữ, chọn lần lượt âm Hán Việt, âm On, âm Kun — ba phần trên CÙNG một thẻ, đếm
+ * là một câu, đúng cả ba mới tính đúng.
+ *
+ * Chữ không có âm On (耳 chỉ in みみ) hay không có âm Kun thì bỏ phần đó chứ không hỏi
+ * "không có": thẻ in để trống là vì giáo trình không dạy âm đó, không phải chữ không có.
+ * Mồi nhiễu lấy từ các chữ khác cùng bài, cùng loại âm.
+ */
+function fromKanjiReadings(
+  entries: readonly KanjiEntry[],
+  withChoices: boolean,
+): PracticeQuestion[] {
+  const usable = entries.filter(
+    (entry) => entry.hanViet && (entry.onyomi.length > 0 || entry.kunyomi.length > 0),
+  );
+  const hanVietPool = usable.map((entry) => entry.hanViet);
+  const onPool = usable.filter((e) => e.onyomi.length > 0).map((e) => e.onyomi.join('・'));
+  const kunPool = usable.filter((e) => e.kunyomi.length > 0).map((e) => e.kunyomi.join('・'));
+
+  return usable.map((entry) => {
+    const main = kanjiPart(entry, 'hanViet', hanVietPool, withChoices);
+    const followUps: PracticeQuestion[] = [];
+    if (entry.onyomi.length > 0) followUps.push(kanjiPart(entry, 'onyomi', onPool, withChoices));
+    if (entry.kunyomi.length > 0) followUps.push(kanjiPart(entry, 'kunyomi', kunPool, withChoices));
+
+    return {
+      ...main,
+      id: `${entry.id}:kanji-readings`,
+      followUps,
+      // Từ ghép của chữ hiện sau khi chấm xong cả thẻ, như chiều hỏi chữ khác.
+      examples: entry.words.map((word) => ({
+        id: word.id,
+        japanese: word.reading ? `${word.japanese}（${word.reading}）` : word.japanese,
+        vietnamese: word.vietnamese,
+        reading: '',
+        grammar: '',
+        highlights: [entry.character],
+      })),
     };
   });
 }
@@ -648,6 +753,7 @@ function fromGrammar(
       // Câu dẫn tiếng Nhật thì cách đọc cả câu nằm sau nút hiện / ẩn dưới câu, như câu
       // dịch của phần Từ vựng — không đợi chấm xong mới hiện.
       promptReading: askForJapanese ? '' : example.reading,
+      stepKey: null,
       hint: point.title,
       hintIsJapanese: true,
       answer: correct,
@@ -682,7 +788,7 @@ function fromGrammar(
       // trên, còn phần giải thích thì nằm ở `explanation`.
       reading: '',
       notes: [],
-      followUp: null,
+      followUps: [],
     };
   });
 }
@@ -708,6 +814,7 @@ export function fromQuizQuestions(questions: readonly QuizQuestion[]): PracticeQ
         promptIsJapanese: question.promptJapanese.length > 0,
         promptHighlights: [],
         promptReading: '',
+        stepKey: null,
         hint: question.promptJapanese ? question.prompt : '',
         hintIsJapanese: false,
         answer: answer.text,
@@ -726,7 +833,7 @@ export function fromQuizQuestions(questions: readonly QuizQuestion[]): PracticeQ
         // vào một câu hỏi của đề thi.
         reading: '',
         notes: [],
-        followUp: null,
+        followUps: [],
       },
     ];
   });
@@ -762,6 +869,15 @@ export function directionIsUsable(unit: Unit, direction: PracticeDirection): boo
     return (
       unit.kind === 'vocabulary' &&
       unit.words.some((word) => translatableExamples(word).length > 0)
+    );
+  }
+
+  if (direction === 'kanji-readings') {
+    return (
+      unit.kind === 'kanji' &&
+      unit.kanji.some(
+        (entry) => entry.hanViet && (entry.onyomi.length > 0 || entry.kunyomi.length > 0),
+      )
     );
   }
 
@@ -819,7 +935,9 @@ export function buildQuestions(unit: Unit, config: PracticeConfig): PracticeQues
             return fromVocabulary(words, config.direction, withChoices);
         }
       case 'kanji':
-        return fromKanji(unit.kanji, config.direction, withChoices);
+        return config.direction === 'kanji-readings'
+          ? fromKanjiReadings(unit.kanji, withChoices)
+          : fromKanji(unit.kanji, config.direction, withChoices);
       case 'grammar':
         return fromGrammar(unit.points, config.direction, withChoices);
       case 'reading':

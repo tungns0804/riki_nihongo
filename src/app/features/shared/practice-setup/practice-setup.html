@@ -60,6 +60,9 @@
              đang chọn. Luôn có nhóm này để nằm vào: câu ví dụ đi kèm chỉ khi bài có
              chiều "Điền từ vào câu" VÀ đang chọn Việt → Nhật hoặc Hán Việt → Nhật, tức
              ít nhất hai chiều. -->
+        @if (direction() === 'kanji-readings') {
+          <p class="hint">{{ t('practice.kanjiReadingsHint') }}</p>
+        }
         @if (pairsWithExample()) {
           <p class="hint">{{ t('practice.withExample') }}</p>
         }

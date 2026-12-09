@@ -73,22 +73,22 @@ export class PracticeSessionStore {
    * Chấm ở đây chứ không ở component: màn hình luyện tập chỉ biết người dùng vừa
    * gõ gì, còn "gõ thế có đúng không" là luật của cả ứng dụng.
    *
-   * Câu có câu ví dụ đi kèm thì lúc này CHƯA biết cả câu đúng hay sai: phần câu ví dụ
-   * ghi tạm là bỏ qua, chờ `answerFollowUp` điền nốt. Dừng luyện giữa chừng thì nó giữ
-   * nguyên là bỏ qua — đúng với việc người học chưa trả lời phần đó.
+   * Câu có phần đi kèm (câu ví dụ, âm On / Kun) thì lúc này CHƯA biết cả câu đúng hay
+   * sai: các phần đó ghi tạm là bỏ qua, chờ `answerFollowUp` điền nốt. Dừng luyện giữa
+   * chừng thì chúng giữ nguyên là bỏ qua — đúng với việc người học chưa trả lời.
    */
   answer(given: string): boolean {
     const question = this.current();
     if (!question) return false;
 
     const main: AnswerRecord = { given, isCorrect: grade(question, given) };
-    const followUp: AnswerRecord | null = question.followUp ? { given: '', isCorrect: false } : null;
+    const followUps = question.followUps.map(blankRecord);
     this.resultsRef.update((results) => [
       ...results,
-      { question, main, followUp, isCorrect: main.isCorrect && followUp === null },
+      { question, main, followUps, isCorrect: main.isCorrect && followUps.length === 0 },
     ]);
-    // Câu có câu ví dụ đi kèm thì chưa xong: đếm lúc chấm nốt phần đó.
-    if (!followUp) this.activity.recordAnswer(main.isCorrect);
+    // Câu có phần đi kèm thì chưa xong: đếm lúc chấm phần cuối.
+    if (followUps.length === 0) this.activity.recordAnswer(main.isCorrect);
     return main.isCorrect;
   }
 
@@ -111,25 +111,29 @@ export class PracticeSessionStore {
     const main: AnswerRecord = { given: last.main.given, isCorrect: true, selfGraded: true };
     this.resultsRef.set([
       ...results.slice(0, -1),
-      { ...last, main, isCorrect: last.followUp === null || last.followUp.isCorrect },
+      { ...last, main, isCorrect: last.followUps.every((record) => record.isCorrect) },
     ]);
     return true;
   }
 
-  /** Chấm câu ví dụ đi kèm của câu đang hỏi. Chỉ có nghĩa sau khi đã gọi `answer`. */
-  answerFollowUp(given: string): boolean {
+  /**
+   * Chấm phần đi kèm thứ `step` (đếm từ 0) của câu đang hỏi. Chỉ có nghĩa sau khi đã gọi
+   * `answer`; màn hình hỏi các phần theo đúng thứ tự.
+   */
+  answerFollowUp(step: number, given: string): boolean {
     const question = this.current();
     const results = this.resultsRef();
     const last = results[results.length - 1];
-    if (!question?.followUp || last?.question !== question) return false;
+    const part = question?.followUps[step];
+    if (!part || last?.question !== question) return false;
 
-    const followUp: AnswerRecord = { given, isCorrect: grade(question.followUp, given) };
-    this.resultsRef.set([
-      ...results.slice(0, -1),
-      { ...last, followUp, isCorrect: last.main.isCorrect && followUp.isCorrect },
-    ]);
-    this.activity.recordAnswer(last.main.isCorrect && followUp.isCorrect);
-    return followUp.isCorrect;
+    const record: AnswerRecord = { given, isCorrect: grade(part, given) };
+    const followUps = last.followUps.map((item, index) => (index === step ? record : item));
+    const isCorrect = last.main.isCorrect && followUps.every((item) => item.isCorrect);
+    this.resultsRef.set([...results.slice(0, -1), { ...last, followUps, isCorrect }]);
+    // Cả thẻ là một câu: chuỗi ngày học đếm một lần, lúc chấm phần cuối.
+    if (step === followUps.length - 1) this.activity.recordAnswer(isCorrect);
+    return record.isCorrect;
   }
 
   /**
@@ -152,7 +156,7 @@ export class PracticeSessionStore {
     const results = questions.map((question): QuestionResult => {
       const given = givenById.get(question.id) ?? '';
       const isCorrect = given.length > 0 && grade(question, given);
-      return { question, main: { given, isCorrect }, followUp: null, isCorrect };
+      return { question, main: { given, isCorrect }, followUps: [], isCorrect };
     });
     this.resultsRef.set(results);
 
@@ -187,7 +191,7 @@ export class PracticeSessionStore {
       .map((question) => ({
         question,
         main: { given: '', isCorrect: false },
-        followUp: question.followUp ? { given: '', isCorrect: false } : null,
+        followUps: question.followUps.map(blankRecord),
         isCorrect: false,
       }));
 
@@ -229,4 +233,9 @@ function grade(question: PracticeQuestion, given: string): boolean {
     // âm Hán Việt, nơi dấu là chỗ phân biệt chữ (xem `answerIsHanViet`).
     ignoreDiacritics: !question.answerIsJapanese && !question.answerIsHanViet,
   });
+}
+
+/** Phần chưa trả lời: ghi là bỏ qua. */
+function blankRecord(): AnswerRecord {
+  return { given: '', isCorrect: false };
 }

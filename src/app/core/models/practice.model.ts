@@ -16,6 +16,7 @@ export type PracticeDirection =
   | 'jp-han'
   | 'han-jp'
   | 'jp-reading'
+  | 'kanji-readings'
   | 'jp-sentence'
   | 'translate-jp-vi'
   | 'translate-vi-jp';
@@ -34,6 +35,10 @@ export const DIRECTIONS: readonly DirectionInfo[] = [
   { id: 'jp-han', labelKey: 'practice.direction.jpToHanViet' },
   { id: 'han-jp', labelKey: 'practice.direction.hanVietToJp' },
   { id: 'jp-reading', labelKey: 'practice.direction.jpToReading' },
+  // Chỉ bài kanji: nhìn chữ, chọn lần lượt âm Hán Việt, âm On, âm Kun — ba phần trên
+  // CÙNG một thẻ, như ba dòng đầu của thẻ kanji. "Chữ → Cách đọc" gộp On với Kun làm
+  // một, còn đề 漢字読み hỏi riêng âm On (人口) và âm Kun (口) của cùng một chữ.
+  { id: 'kanji-readings', labelKey: 'practice.direction.kanjiReadings' },
   // Hỏi trên CÂU VÍ DỤ: khoét từ cần học khỏi câu rồi bắt điền lại. Nhớ nghĩa của
   // một từ đứng một mình khác hẳn với dùng được nó trong câu, mà đề N3 phần 文字語彙
   // hỏi đúng theo kiểu này.
@@ -107,6 +112,11 @@ export interface PracticeQuestion {
    * `reading` (hiện sau khi chấm), vì đây là cách đọc của đề chứ không của đáp án.
    */
   promptReading: string;
+  /**
+   * Nhãn của phần này trên thẻ ("Âm Hán Việt", "Âm On"…), khi thẻ hỏi nhiều thứ về cùng
+   * một câu dẫn. null = không có nhãn; với phần đi kèm thì null là "điền vào câu ví dụ".
+   */
+  stepKey: MessageKey | null;
   /** Dòng phụ dưới câu dẫn (âm Hán Việt, tên mẫu ngữ pháp…). Rỗng nghĩa là không có. */
   hint: string;
   /** Dòng phụ là chữ Nhật (tên mẫu ngữ pháp, từ phải dùng khi dịch sang tiếng Nhật). */
@@ -157,7 +167,11 @@ export interface PracticeQuestion {
    */
   passage: string[];
   /**
-   * Câu ví dụ hỏi NGAY TRÊN CÙNG THẺ, sau khi đã chấm câu này. null nghĩa là không có.
+   * Các phần hỏi tiếp NGAY TRÊN CÙNG THẺ, lần lượt, sau khi đã chấm câu này. Rỗng nghĩa
+   * là thẻ chỉ có một phần.
+   *
+   * Thẻ kanji ở chiều "Hán Việt · On · Kun" có hai phần đi kèm (âm On, âm Kun); thẻ từ
+   * vựng có tối đa một (câu ví dụ).
    *
    * Bài từ vựng hỏi về từ, rồi bắt điền chính từ đó vào một câu ví dụ của nó. Hai phần
    * là MỘT câu chứ không phải hai câu nối nhau: tách thành câu riêng thì phải bấm "Câu
@@ -169,7 +183,7 @@ export interface PracticeQuestion {
    * bằng chính mặt chữ (Nhật → Việt, Nhật → Hán Việt, Nhật → Cách đọc), từ cần điền
    * đang in to ở đầu thẻ — điền vào chỉ là chép lại, không luyện được gì.
    */
-  followUp: PracticeQuestion | null;
+  followUps: PracticeQuestion[];
   /**
    * Câu ví dụ của mục đang hỏi, hiện SAU KHI chấm xong cả thẻ — tức là sau cả câu ví
    * dụ đi kèm, nếu có: hiện sớm hơn thì câu điền chỉ còn là chép lại chỗ vừa đọc.
@@ -240,10 +254,10 @@ export interface QuestionResult {
   question: PracticeQuestion;
   /** Phần chính của thẻ: câu hỏi về từ, hoặc câu hỏi duy nhất của thẻ. */
   main: AnswerRecord;
-  /** Câu ví dụ đi kèm; null khi thẻ không có (`question.followUp === null`). */
-  followUp: AnswerRecord | null;
+  /** Các phần đi kèm, cùng thứ tự với `question.followUps`. Chưa trả lời = `given` rỗng. */
+  followUps: AnswerRecord[];
   /**
-   * Cả thẻ đúng: phần chính đúng VÀ câu ví dụ đi kèm (nếu có) cũng đúng.
+   * Cả thẻ đúng: phần chính đúng VÀ mọi phần đi kèm (nếu có) cũng đúng.
    *
    * Tính gộp chứ không đếm hai phần thành hai câu, để "8/10 câu đúng" ở màn kết quả
    * khớp với "Câu 10/10" lúc làm bài. Nhớ nghĩa mà không đặt được từ vào câu thì cũng

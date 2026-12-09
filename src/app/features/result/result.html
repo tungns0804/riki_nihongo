@@ -68,6 +68,9 @@
                 <p class="result-prompt" [class.jp]="item.question.promptIsJapanese">
                   {{ item.question.prompt }}
                 </p>
+                @if (item.question.stepKey; as stepKey) {
+                  <span class="label">{{ t(stepKey) }}</span>
+                }
                 <p [class.jp]="item.question.answerIsJapanese">
                   {{ t('practice.answerWas', { answer: item.question.answer }) }}
                 </p>
@@ -116,19 +119,22 @@
                   <p class="result-explanation">{{ item.question.explanation }}</p>
                 }
 
-                <!-- Câu ví dụ đi kèm, ngay trong cùng thẻ kết quả: cả câu bị tính sai có khi
-                     chỉ vì phần này, nên phải thấy được nó sai chỗ nào. -->
-                @if (item.question.followUp; as f) {
+                <!-- Các phần đi kèm, ngay trong cùng thẻ kết quả: cả câu bị tính sai có khi
+                     chỉ vì một phần, nên phải thấy được nó sai chỗ nào. -->
+                @for (f of item.question.followUps; track $index; let i = $index) {
+                  @let record = item.followUps[i];
                   <div class="result-follow stack stack-sm">
-                    <span class="label">{{ t('practice.exampleStep') }}</span>
-                    <p class="result-prompt" [class.jp]="f.promptIsJapanese">{{ f.prompt }}</p>
+                    <span class="label">{{ t(f.stepKey ?? 'practice.exampleStep') }}</span>
+                    @if (!f.stepKey) {
+                      <p class="result-prompt" [class.jp]="f.promptIsJapanese">{{ f.prompt }}</p>
+                    }
                     <p [class.jp]="f.answerIsJapanese">
                       {{ t('practice.answerWas', { answer: f.answer }) }}
                     </p>
-                    @if (item.followUp && !item.followUp.isCorrect) {
+                    @if (record && !record.isCorrect) {
                       <p class="muted small" [class.jp]="f.answerIsJapanese">
-                        @if (item.followUp.given) {
-                          {{ t('result.yourAnswer', { answer: item.followUp.given }) }}
+                        @if (record.given) {
+                          {{ t('result.yourAnswer', { answer: record.given }) }}
                         } @else {
                           {{ t('result.skipped') }}
                         }
