@@ -307,3 +307,120 @@
   padding-top: var(--sp-3);
   border-top: 1px dashed var(--border-strong);
 }
+
+/* --- Thẻ nhiều phần song song (kanji: Hán Việt · On · Kun) -------------------
+   Chữ Hán đứng giữa, thật to như mặt trước của thẻ chữ; ba phần xếp thành ba cột
+   ngang hàng bên dưới để nhìn một lượt là thấy cả ba câu hỏi. Màn hình hẹp thì tự
+   xuống thành một cột. */
+.prompt.is-kanji {
+  align-self: center;
+  font-size: clamp(4rem, 3rem + 5vw, 6.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.parts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: var(--sp-3);
+}
+
+.part {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-subtle);
+  transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease);
+}
+
+.part.is-correct {
+  border-color: var(--success-border);
+  background: var(--success-soft);
+}
+
+.part.is-wrong {
+  border-color: var(--danger-border);
+  background: var(--danger-soft);
+}
+
+.part-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.part-label {
+  color: var(--accent);
+  font-size: var(--fs-sm);
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.part.is-correct .part-mark {
+  color: var(--success);
+}
+
+.part.is-wrong .part-mark {
+  color: var(--danger);
+}
+
+.part-mark {
+  font-weight: 700;
+}
+
+.part-choices {
+  display: grid;
+  gap: var(--sp-2);
+}
+
+.part-choice {
+  min-height: 46px;
+  justify-content: center;
+  text-align: center;
+}
+
+.part-input {
+  flex: none;
+  width: 100%;
+}
+
+.part-answer {
+  margin: 0;
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.parts-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+/* Cột của âm mà thẻ không in: giữ chỗ cho đủ ba cột, viền đứt và mờ để không ai
+   tưởng là câu chưa trả lời. Ô chữ căn giữa theo chiều cao của hai cột bên cạnh. */
+.part.is-missing {
+  border-style: dashed;
+  background: transparent;
+  opacity: 0.75;
+}
+
+.part.is-missing .part-label {
+  color: var(--text-muted);
+}
+
+.part-missing {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  min-height: 46px;
+  text-align: center;
+}

@@ -38,7 +38,7 @@
             <!-- Viết dồn một dòng cùng lý do với câu ví dụ ở cuối thẻ: xuống dòng giữa các
                  mảnh thì thành dấu cách giữa câu tiếng Nhật. -->
             <!-- prettier-ignore -->
-            <p class="prompt" [class.jp]="q.promptIsJapanese" [class.is-sentence]="q.isSentence">@for (part of promptParts(q); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</p>
+            <p class="prompt" [class.jp]="q.promptIsJapanese" [class.is-kanji]="parallel()" [class.is-sentence]="q.isSentence">@for (part of promptParts(q); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</p>
             @if (q.hint) {
               <p class="muted small" [class.jp]="q.hintIsJapanese">{{ q.hint }}</p>
             }
@@ -65,6 +65,104 @@
               </div>
             }
           </div>
+
+          @if (parallel()) {
+            <!-- Thẻ "Hán Việt · On · Kun": cả ba phần hiện CÙNG LÚC, mỗi phần một cột, như
+                 ba dòng đầu của thẻ kanji. Chọn theo thứ tự nào cũng được, đổi ý được tới
+                 khi bấm Kiểm tra — rồi chấm cả ba một lượt. -->
+            <div class="parts-grid">
+              @for (part of cardParts(); track $index; let i = $index) {
+                <section
+                  class="part"
+                  [class.is-correct]="checked() && partCorrect(i)"
+                  [class.is-wrong]="checked() && !partCorrect(i)"
+                  [attr.aria-label]="t(part.stepKey ?? 'practice.exampleStep')"
+                >
+                  <header class="part-head">
+                    <span class="part-label">{{ t(part.stepKey ?? 'practice.exampleStep') }}</span>
+                    @if (checked()) {
+                      <span class="part-mark" aria-hidden="true">{{ partCorrect(i) ? '✓' : '✗' }}</span>
+                    }
+                  </header>
+
+                  @if (isChoiceMode()) {
+                    <div class="part-choices">
+                      @for (choice of part.choices; track choice) {
+                        <button
+                          type="button"
+                          class="option choice part-choice"
+                          [class]="partStateOf(i, choice)"
+                          [class.jp]="part.answerIsJapanese"
+                          [attr.aria-pressed]="partGiven(i) === choice"
+                          [disabled]="checked()"
+                          (click)="pickPart(i, choice)"
+                        >
+                          {{ choice }}
+                        </button>
+                      }
+                    </div>
+                  } @else {
+                    <input
+                      #partInput
+                      type="text"
+                      class="input answer-input part-input"
+                      [class.jp]="part.answerIsJapanese"
+                      [placeholder]="t('practice.typeHere')"
+                      [attr.aria-label]="t(part.stepKey ?? 'practice.exampleStep')"
+                      [readOnly]="checked()"
+                      [ngModel]="partGiven(i)"
+                      (ngModelChange)="pickPart(i, $event)"
+                      (keydown.enter)="submitPartsOnEnter($event, i)"
+                      autocomplete="off"
+                      autocapitalize="off"
+                      spellcheck="false"
+                    />
+                  }
+
+                  @if (checked() && !partCorrect(i)) {
+                    <p class="part-answer" [class.jp]="part.answerIsJapanese">
+                      {{ t('practice.answerWas', { answer: part.answer }) }}
+                    </p>
+                  }
+                </section>
+              }
+              @for (key of missingParts(); track key) {
+                <section class="part is-missing" [attr.aria-label]="t(key)">
+                  <header class="part-head">
+                    <span class="part-label">{{ t(key) }}</span>
+                  </header>
+                  <p class="muted small part-missing">{{ t('practice.partMissing') }}</p>
+                </section>
+              }
+            </div>
+
+            @if (!checked()) {
+              <div class="parts-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-lg"
+                  [disabled]="!allPicked()"
+                  (click)="checkParts()"
+                >
+                  {{ t('practice.check') }}
+                </button>
+                <span class="muted small">
+                  {{ t('practice.partsHint', { picked: pickedCount(), total: cardParts().length }) }}
+                </span>
+              </div>
+            } @else {
+              <div class="feedback" [class.is-correct]="done() && cardCorrect()">
+                <strong>
+                  @if (cardCorrect()) {
+                    <app-t key="practice.correct" />
+                  } @else {
+                    {{ t('practice.partsScore', { correct: correctParts(), total: cardParts().length }) }}
+                  }
+                </strong>
+              </div>
+              <ng-container *ngTemplateOutlet="aids; context: { $implicit: q }" />
+            }
+          } @else {
 
           <!-- Nhãn phần đang hỏi khi cùng một câu dẫn hỏi nhiều thứ (âm Hán Việt, rồi
                âm On, âm Kun của chữ). -->
@@ -283,6 +381,8 @@
                 }
               </section>
             }
+          }
+
           }
 
           @if (done()) {

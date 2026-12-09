@@ -481,10 +481,16 @@ export const MESSAGES = {
   'practice.direction.jpToHanViet': { vi: 'Nhật → Hán Việt', ja: '日本語 → 漢越音' },
   'practice.direction.hanVietToJp': { vi: 'Hán Việt → Nhật', ja: '漢越音 → 日本語' },
   'practice.direction.jpToReading': { vi: 'Nhật → Cách đọc', ja: '日本語 → 読み方' },
+  'practice.partsHint': {
+    vi: 'Đã chọn {picked}/{total} phần — chọn đủ rồi bấm Kiểm tra.',
+    ja: '{picked}/{total} 選択済み — すべて選んでから答え合わせ。',
+  },
+  'practice.partMissing': { vi: 'Thẻ chữ không ghi âm này', ja: 'この読みはカードにありません' },
+  'practice.partsScore': { vi: 'Đúng {correct}/{total} phần', ja: '{total}問中{correct}問正解' },
   'practice.direction.kanjiReadings': { vi: 'Chữ → Hán Việt · On · Kun', ja: '漢字 → 漢越音・音・訓' },
   'practice.kanjiReadingsHint': {
-    vi: 'Mỗi chữ là một thẻ ba phần: chọn âm Hán Việt, rồi âm On, rồi âm Kun. Đúng cả ba mới tính đúng; chữ thẻ không in âm On hay Kun thì bỏ phần đó.',
-    ja: '1字につき1枚のカードで3問：漢越音、音読み、訓読みの順に答えます。3つとも正解で正解。カードにない読みは出題しません。',
+    vi: 'Mỗi chữ là một thẻ: chọn cùng lúc âm Hán Việt, âm On và âm Kun rồi bấm Kiểm tra. Đúng cả ba mới tính đúng; chữ thẻ không in âm On hay Kun thì bỏ phần đó.',
+    ja: '1字につき1枚のカード：漢越音・音読み・訓読みをまとめて選んで答え合わせ。3つとも正解で正解。カードにない読みは出題しません。',
   },
   'practice.direction.sentence': { vi: 'Điền từ vào câu', ja: '例文の穴埋め' },
   'practice.direction.translateJpToVi': { vi: 'Dịch câu: Nhật → Việt', ja: '例文訳 日本語 → ベトナム語' },

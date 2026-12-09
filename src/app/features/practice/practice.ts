@@ -17,6 +17,7 @@ import { Router } from '@angular/router';
 
 import { COURSE, moduleOf } from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
+import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
 import { PracticeExample, PracticeQuestion } from '../../core/models/practice.model';
 import { FeedbackSound } from '../../core/services/feedback-sound';
@@ -232,7 +233,8 @@ export class Practice {
     this.given.set('');
     this.selfGraded.set(false);
     this.showPromptReading.set(false);
-    this.focusAfterRender(this.answerInput);
+    // Thẻ nhiều phần song song không có ô chính: đưa con trỏ vào ô của phần đầu.
+    this.focusAfterRender(() => this.answerInput() ?? this.partInputs()[0]);
   }
 
   /**
@@ -256,6 +258,108 @@ export class Practice {
     const follow = this.followUps()[step];
     const state = this.steps()[step];
     return follow && state?.checked ? choiceState(choice, follow, state.given) : '';
+  }
+
+  // ── Thẻ nhiều phần song song (kanji: Hán Việt · On · Kun) ─────────────────
+
+  /**
+   * Thẻ hiện mọi phần CÙNG LÚC thay vì lần lượt: phần chính có nhãn (`stepKey`), tức
+   * là các phần cùng hỏi về một câu dẫn — chữ Hán in to ở đầu thẻ. Thẻ từ vựng (từ rồi
+   * câu ví dụ) vẫn hỏi lần lượt: câu ví dụ hiện sớm thì đọc ra luôn đáp án của từ.
+   */
+  protected readonly parallel = computed(() => (this.question()?.stepKey ?? null) !== null);
+
+  /** Mọi phần của thẻ: phần chính rồi các phần đi kèm. */
+  protected readonly cardParts = computed(() => {
+    const question = this.question();
+    return question ? [question, ...question.followUps] : [];
+  });
+
+  /**
+   * Phần của thẻ kanji mà chữ này không có (thẻ không in âm On hay âm Kun). Vẫn hiện
+   * thành một cột mờ ghi "không có" để thẻ nào cũng đủ ba cột cố định — cột tự biến mất
+   * thì người học tưởng thiếu câu, và vị trí âm Kun nhảy qua lại giữa các thẻ.
+   */
+  protected readonly missingParts = computed((): MessageKey[] => {
+    if (this.question()?.stepKey !== 'kanji.hanViet') return [];
+    const present = new Set(this.cardParts().map((part) => part.stepKey));
+    return KANJI_PARTS.filter((key) => !present.has(key));
+  });
+
+  private readonly partInputs = viewChildren<ElementRef<HTMLInputElement>>('partInput');
+
+  protected partGiven(index: number): string {
+    return index === 0 ? this.given() : (this.steps()[index - 1]?.given ?? '');
+  }
+
+  protected readonly pickedCount = computed(
+    () => this.cardParts().filter((_, index) => this.partGiven(index).trim().length > 0).length,
+  );
+
+  protected readonly allPicked = computed(
+    () => this.cardParts().length > 0 && this.pickedCount() === this.cardParts().length,
+  );
+
+  /** Chọn (hoặc gõ) đáp án cho một phần. Chưa chấm: đổi ý thoải mái. */
+  protected pickPart(index: number, value: string): void {
+    if (this.checked()) return;
+    if (index === 0) this.given.set(value);
+    else this.updateStep(index - 1, { given: value });
+  }
+
+  protected partCorrect(index: number): boolean {
+    return index === 0 ? this.wasCorrect() : (this.steps()[index - 1]?.correct ?? false);
+  }
+
+  protected readonly correctParts = computed(
+    () => this.cardParts().filter((_, index) => this.partCorrect(index)).length,
+  );
+
+  protected readonly cardCorrect = computed(() => this.correctParts() === this.cardParts().length);
+
+  /** Chấm cả thẻ một lượt: phần chính trước, rồi từng phần đi kèm theo thứ tự. */
+  protected checkParts(): void {
+    if (this.checked() || !this.allPicked()) return;
+    const mainCorrect = this.session.answer(this.given());
+    this.wasCorrect.set(mainCorrect);
+    this.checked.set(true);
+    let allCorrect = mainCorrect;
+    this.steps().forEach((state, step) => {
+      const correct = this.session.answerFollowUp(step, state.given);
+      this.updateStep(step, { checked: true, correct });
+      allCorrect &&= correct;
+    });
+    this.sound.verdict(allCorrect);
+    this.focusAfterRender(this.nextButton);
+  }
+
+  /**
+   * Enter trong một ô gõ: còn ô trống thì nhảy sang ô đó, đủ cả thì chấm. Bộ gõ tiếng
+   * Nhật đang chốt chữ thì Enter là để chọn chữ, không làm gì.
+   */
+  protected submitPartsOnEnter(event: Event, index: number): void {
+    if ((event as KeyboardEvent).isComposing) return;
+    event.preventDefault();
+    if (this.allPicked()) {
+      this.checkParts();
+      return;
+    }
+    const count = this.cardParts().length;
+    for (let offset = 1; offset <= count; offset++) {
+      const next = (index + offset) % count;
+      if (!this.partGiven(next).trim()) {
+        this.partInputs()[next]?.nativeElement.focus();
+        return;
+      }
+    }
+  }
+
+  /** Lớp CSS của một lựa chọn: đang chọn (chưa chấm), hoặc đúng / sai sau khi chấm. */
+  protected partStateOf(index: number, choice: string): string {
+    const part = this.cardParts()[index];
+    if (!part) return '';
+    if (this.checked()) return choiceState(choice, part, this.partGiven(index));
+    return choice === this.partGiven(index) ? 'is-active' : '';
   }
 
   /** Kết thúc phiên: ghi lại tiến độ rồi sang màn hình kết quả của đúng bài này. */
@@ -295,6 +399,9 @@ export class Practice {
     });
   }
 }
+
+/** Ba cột của thẻ kanji "Hán Việt · On · Kun", đúng thứ tự trên thẻ chữ. */
+const KANJI_PARTS: readonly MessageKey[] = ['kanji.hanViet', 'kanji.onyomi', 'kanji.kunyomi'];
 
 /** Trạng thái một phần đi kèm trên thẻ. */
 interface StepState {
