@@ -11,6 +11,7 @@ import {
   withComponentInputBinding,
   withHashLocation,
   withInMemoryScrolling,
+  withViewTransitions,
 } from '@angular/router';
 
 import { routes } from './app.routes';
@@ -21,6 +22,9 @@ const isFileProtocol = typeof location !== 'undefined' && location.protocol === 
 
 const routerFeatures: RouterFeatures[] = [
   withInMemoryScrolling({ scrollPositionRestoration: 'top' }),
+  // Chuyển trang mờ dần thay vì cắt phụt (kiểu ở styles.css, "Chuyển trang"). Trình duyệt
+  // chưa hỗ trợ View Transitions thì tự bỏ qua, điều hướng vẫn như cũ.
+  withViewTransitions({ skipInitialTransition: true }),
   // Tham số đường dẫn (:id) và `data` của route vào thẳng input của component, nên
   // component không phải tự inject ActivatedRoute rồi bóc từng trường ra.
   withComponentInputBinding(),

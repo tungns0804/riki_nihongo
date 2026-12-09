@@ -1613,3 +1613,222 @@ kbd {
     min-height: 36px;
   }
 }
+
+
+/* ============================================================================
+   Chuyển động bổ sung — cho trang bớt "đứng hình"
+
+   Nguyên tắc giữ nguyên như khối hiệu ứng ở trên: ngắn (0.2–0.45s), chỉ một lần,
+   chỉ dùng transform / opacity (không làm xô lệch bố cục), và gắn với một thao tác
+   vừa xảy ra. Tất cả bị tắt bởi @media (prefers-reduced-motion: reduce) ở trên —
+   quy tắc đó dùng !important nên đứng trước hay sau khối này đều thắng.
+   ========================================================================= */
+
+/* --- Chuyển trang (View Transitions, bật ở app.config.ts) --------------------
+   Trang cũ mờ đi trong lúc trang mới hiện lên, thay cho cú "cắt" trắng giữa hai trang.
+   Thanh trên cùng và thanh bên có tên riêng nên đứng yên — chỉ phần nội dung đổi. */
+.app-header {
+  view-transition-name: app-header;
+}
+
+.app-sidebar {
+  view-transition-name: app-sidebar;
+}
+
+::view-transition-old(root) {
+  animation: vt-fade-out 0.16s var(--ease) both;
+}
+
+::view-transition-new(root) {
+  animation: vt-fade-in 0.22s var(--ease) both;
+}
+
+::view-transition-group(app-header),
+::view-transition-group(app-sidebar) {
+  animation: none;
+}
+
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/* --- Thẻ nổi lên khi rê chuột -------------------------------------------------
+   Thẻ bấm được (thẻ bài, thẻ chữ Hán) nhấc nhẹ lên và đổ bóng: báo "cái này phản hồi
+   lại tay mình" mà không cần thêm chữ. */
+.lesson-card,
+.kanji-card {
+  transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease),
+    border-color var(--dur) var(--ease);
+}
+
+.lesson-card:hover,
+.kanji-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px -14px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+/* Thẻ chữ Hán hiện lần lượt như thẻ bài — lưới chỉ vài chục thẻ nên trễ tới thẻ thứ
+   sáu rồi dừng. */
+.kanji-card {
+  animation: pop-in 0.3s var(--ease) backwards;
+}
+
+.kanji-card:nth-child(2) {
+  animation-delay: 0.04s;
+}
+
+.kanji-card:nth-child(3) {
+  animation-delay: 0.08s;
+}
+
+.kanji-card:nth-child(4) {
+  animation-delay: 0.12s;
+}
+
+.kanji-card:nth-child(5) {
+  animation-delay: 0.16s;
+}
+
+.kanji-card:nth-child(n + 6) {
+  animation-delay: 0.2s;
+}
+
+/* Chữ Hán to trên thẻ (nút mở "Cấu tạo chữ") phồng nhẹ khi rê chuột. */
+button.kanji-char {
+  transition: transform 0.2s var(--ease), background-color var(--dur) var(--ease),
+    color var(--dur) var(--ease);
+}
+
+button.kanji-char:hover {
+  transform: scale(1.06);
+}
+
+/* --- Nút bấm ------------------------------------------------------------------
+   Nút chính nhích lên khi rê chuột, lún xuống khi bấm: cảm giác "bấm thật". */
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.option:active:not(:disabled),
+.chip:active {
+  transform: scale(0.97);
+}
+
+/* --- Phản hồi đúng / sai ------------------------------------------------------
+   Đúng: lựa chọn nảy lên một nhịp. Sai: lắc ngang hai lần, như cái lắc đầu. Chạy
+   đúng lúc lớp is-correct / is-wrong được gắn — tức ngay sau khi chấm. */
+@keyframes answer-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes answer-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-5px);
+  }
+  40%,
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+.choice.is-correct,
+.part.is-correct {
+  animation: answer-pop 0.36s var(--ease);
+}
+
+.choice.is-wrong,
+.part.is-wrong {
+  animation: answer-shake 0.36s ease-in-out;
+}
+
+/* Lựa chọn vừa chọn (chưa chấm) ở thẻ "Hán Việt · On · Kun". */
+.option.is-active {
+  animation: answer-pop 0.24s var(--ease);
+}
+
+/* --- Thanh tiến độ ------------------------------------------------------------
+   Thanh dài ra mượt sau mỗi câu. Riêng thanh của màn làm bài có thêm một vệt sáng chạy
+   qua cho thấy là đang tiến — các thanh khác (kết quả, hôm nay) đứng yên cho đỡ rối. */
+.progress-fill {
+  position: relative;
+  overflow: hidden;
+  transition: width 0.4s var(--ease);
+}
+
+.practice-header .progress-fill::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.35), transparent);
+  transform: translateX(-100%);
+  animation: progress-sheen 2.4s ease-in-out infinite;
+  content: '';
+}
+
+@keyframes progress-sheen {
+  60%,
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .practice-header .progress-fill::after {
+    animation: none !important;
+    display: none;
+  }
+}
+
+/* --- Ngọn lửa chuỗi ngày ------------------------------------------------------
+   Đã giữ chuỗi hôm nay thì ngọn lửa trên thanh trên cùng lập loè nhè nhẹ. */
+@keyframes flame-flicker {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+  30% {
+    transform: scale(1.08) rotate(-4deg);
+  }
+  60% {
+    transform: scale(0.96) rotate(3deg);
+  }
+}
+
+.streak-chip[data-state='done'] svg {
+  animation: flame-flicker 1.8s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .streak-chip[data-state='done'] svg {
+    animation: none !important;
+  }
+}
