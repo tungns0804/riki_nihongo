@@ -150,7 +150,7 @@ bài đọc GIỐNG HỆT NHAU được gom lại và bài đọc chỉ in một
 Đề nằm trong một phần học (bài dạng đề có trang riêng với khung bắt đầu) có thể khai thêm
 `summary` ở cấp gốc, cạnh `sections` — mảng các dòng `{ title, meaning, lines }`. Trang
 bài hiện nó thành bảng "Tóm tắt bài" ngay trên khung bắt đầu. Dòng thiếu `title` bị bỏ
-kèm cảnh báo. Ví dụ: `data-source/combo-kanji-n5-n4/kanji/03-bai-3/test.json`.
+kèm cảnh báo.
 
 ## Dấu 「」 thay cho gạch chân
 

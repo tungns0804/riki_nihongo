@@ -1,6 +1,6 @@
 # Riki Nihongo
 
-Trang học tiếng Nhật cá nhân theo các học phần của Riki Nihongo. Bốn học phần đã có nội
+Trang học tiếng Nhật cá nhân theo các học phần của Riki Nihongo. Ba học phần đã có nội
 dung:
 
 **N3 JUNBI** (`/n3-junbi`) — bảy phần:
@@ -35,11 +35,8 @@ mỗi bài là một ĐỀ chứ không phải bảng từ hay bảng chữ:
   用法 — cho một phó từ rồi chọn câu dùng nó đúng
   ([cách chép](data-source/btvn-n4-chuyen-sau/kanji/README.md)).
 
-**Combo Kanji N5-N4** (`/combo-kanji-n5-n4`) — khoá kanji sơ cấp, chỉ một phần Kanji. Phạm
-vi N5 là Bài 1–25, 125 chữ, mỗi bài 5 thẻ kanji (âm On/Kun, từ ghép, cách nhớ, câu ví dụ)
-chép từ PDF của Riki. Đề trắc nghiệm của bài (問題1 đọc chữ Hán, 問題2 chọn chữ Hán, 20 câu)
-là bài con, hiện trên trang bài thẻ — đang có đề của Bài 2, 3, 4, 6, 7, 14 và 16
-([cách chép](data-source/combo-kanji-n5-n4/kanji/README.md)).
+Khoá **Combo Kanji N5-N4** đã chuyển sang [riki_n4](https://github.com/tungns0804/riki_n4)
+(`/combo-kanji-n5-n4` bên đó).
 
 Địa chỉ cũ chưa có tên học phần (`/vocabulary/01-danh-tu`) tự chuyển sang N3 JUNBI.
 
@@ -323,9 +320,8 @@ trên cùng chỉ còn breadcrumb (`Riki Nihongo / N3 JUNBI ▾ / Từ vựng`) 
 giao diện.
 
 Website Riki có năm học phần: **N3 JUNBI**, **BTVN CƠ BẢN (MỚI)**, BTVN N4 CHUYÊN SÂU, N3
-TAISAKU, N3 LUYỆN ĐỀ — cộng khoá kanji sơ cấp **Combo Kanji N5-N4**, xếp ngay sau các học
-phần đã mở. Trang gốc là trang chọn học phần; bấm một học phần thì vào trang của
-nó (`/n3-junbi`, `/btvn-co-ban`, `/btvn-n4-chuyen-sau`, `/combo-kanji-n5-n4`). Thanh bên và breadcrumb luôn theo đúng cấp đang đứng:
+TAISAKU, N3 LUYỆN ĐỀ. Trang gốc là trang chọn học phần; bấm một học phần thì vào trang của
+nó (`/n3-junbi`, `/btvn-co-ban`, `/btvn-n4-chuyen-sau`). Thanh bên và breadcrumb luôn theo đúng cấp đang đứng:
 ở trang gốc thanh bên liệt kê các học phần và breadcrumb chỉ có `Riki Nihongo`; trong một
 học phần thanh bên là các phần học của nó (BTVN chỉ có Từ vựng) và breadcrumb đi đủ cấp
 `Riki Nihongo / BTVN CƠ BẢN (MỚI) ▾ / Từ vựng / Danh từ / Luyện tập`, cấp nào có trang thì

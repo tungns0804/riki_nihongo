@@ -17,15 +17,11 @@ data-source/
 │   │   └── 01-bai-1/ 02-bai-2/ …
 │   └── grammar/
 │       └── 09-bai-9/
-├── btvn-n4-chuyen-sau/           BTVN N4 CHUYÊN SÂU — mỗi bài là một đề
-│   ├── vocabulary/
-│   │   └── 01-danh-tu/
-│   └── kanji/
-│       └── 02-buoi-2/
-└── combo-kanji-n5-n4/            Combo Kanji N5-N4 — chỉ có Kanji: thẻ kanji, đề là bài con
+└── btvn-n4-chuyen-sau/           BTVN N4 CHUYÊN SÂU — mỗi bài là một đề
+    ├── vocabulary/
+    │   └── 01-danh-tu/
     └── kanji/
-        ├── 01-so-dem/ … 15-dong-vat/   bài thẻ (kanji.txt)
-        └── 01-chu-so/ 03-bai-3/ …      đề (test.json, "parent")
+        └── 02-buoi-2/
 ```
 
 Tên thư mục học phần là `id` trong `COURSES` (`src/app/core/course/course.config.ts`),
