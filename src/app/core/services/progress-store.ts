@@ -12,7 +12,7 @@ import { readJson, writeJson } from './local-storage';
  * là người học mất sạch tiến độ đã có. Học phần khác thêm hậu tố, vì tiến độ tra theo
  * id bài mà id bài trùng nhau giữa các học phần (cả hai đều có `01-danh-tu`).
  */
-function storageKeyOf(course: CourseDef): string {
+export function storageKeyOf(course: CourseDef): string {
   return course.id === 'n3-junbi' ? 'riki:progress' : `riki:progress:${course.id}`;
 }
 

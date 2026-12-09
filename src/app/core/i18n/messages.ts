@@ -71,7 +71,6 @@ export const MESSAGES = {
   'course.count': { vi: '{count} học phần', ja: '{count}コース' },
   // Nhãn trên thẻ ở trang gốc. Không dùng "Đang học": có hai học phần mở thì cả hai thẻ
   // cùng ghi "Đang học", đọc như đang học hai khoá một lúc.
-  'course.open': { vi: 'Đã mở', ja: '公開中' },
   // Tên học phần là tên riêng của Riki nên giữ nguyên ở cả hai ngôn ngữ.
   'course.n3-junbi.name': { vi: 'N3 JUNBI', ja: 'N3 JUNBI' },
   'course.btvn-co-ban.name': { vi: 'BTVN CƠ BẢN (MỚI)', ja: 'BTVN CƠ BẢN (MỚI)' },

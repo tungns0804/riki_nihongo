@@ -22,36 +22,55 @@
             <span class="muted small">{{ t(group.descKey) }}</span>
             <span class="level-count small">{{ t('course.count', { count: group.courses.length }) }}</span>
           </header>
-          <div class="card-grid">
-            @for (course of group.courses; track course.id) {
+          <div class="card-grid course-grid">
+            @for (course of group.active; track course.id) {
+              @let names = namesOf(course);
               @if (course.status === 'active') {
-                <a class="card link-card" [routerLink]="linkOf(course)">
-                  <span class="card-title">
+                <a class="card link-card course-card" [routerLink]="linkOf(course)">
+                  <!-- Tên ngắn làm tiêu đề ("Bài 26"), phần còn lại của tên bài Riki làm phụ
+                       đề — tên đầy đủ "Bài 26 : Cách hình thành…" xuống ba dòng làm thẻ lệch. -->
+                  <div class="course-head">
                     <span class="card-icon jp" aria-hidden="true">{{ course.icon }}</span>
-                    <app-t [key]="course.nameKey" />
-                  </span>
-                  <p class="muted small course-desc"><app-t [key]="course.descKey" block /></p>
+                    <span class="course-titles">
+                      <span class="course-title">{{ names.title }}</span>
+                      @if (names.subtitle) {
+                        <span class="course-sub jp">{{ names.subtitle }}</span>
+                      }
+                    </span>
+                  </div>
+                  <p class="muted small course-desc" [title]="t(course.descKey)">{{ t(course.descKey) }}</p>
+                  <!-- Các phần học có trong học phần: liếc là biết học phần gồm những gì. -->
+                  <div class="course-modules" [attr.aria-label]="t('home.moduleCount', { count: course.modules.length })">
+                    @for (module of modulesOf(course); track module.id) {
+                      <span class="module-chip jp" [title]="t(module.labelKey)">{{ module.icon }}</span>
+                    }
+                  </div>
                   <div class="card-foot">
-                    <span class="badge badge-accent">{{ t('course.open') }}</span>
+                    @if (studied.get(course.id); as count) {
+                      <span class="badge badge-success">{{ t('home.studiedCount', { count: count }) }}</span>
+                    } @else {
+                      <span class="badge">{{ t('progress.never') }}</span>
+                    }
                     <span class="spacer"></span>
                     <span class="card-go" aria-hidden="true">→</span>
                   </div>
                 </a>
-              } @else {
-                <!-- Không phải liên kết: chưa có trang nào để dẫn tới. -->
-                <div class="card link-card is-empty" aria-disabled="true">
-                  <span class="card-title">
-                    <span class="card-icon jp" aria-hidden="true">{{ course.icon }}</span>
-                    <app-t [key]="course.nameKey" />
-                  </span>
-                  <p class="muted small course-desc"><app-t [key]="course.descKey" block /></p>
-                  <div class="card-foot">
-                    <span class="badge">{{ t('course.soon') }}</span>
-                  </div>
-                </div>
               }
             }
           </div>
+          <!-- Học phần "Sắp có": một dòng gọn dưới lưới, không chiếm chỗ bằng thẻ học được
+               (và không làm thẻ bị kéo cao / rớt hàng). Vẫn hiện để thấy lộ trình đủ. -->
+          @if (group.soon.length > 0) {
+            <p class="soon-row small">
+              <span class="badge">{{ t('course.soon') }}</span>
+              @for (course of group.soon; track course.id) {
+                <span class="soon-item" aria-disabled="true">
+                  <span class="jp soon-icon" aria-hidden="true">{{ course.icon }}</span>
+                  <app-t [key]="course.nameKey" />
+                </span>
+              }
+            </p>
+          }
         </section>
       }
     </section>

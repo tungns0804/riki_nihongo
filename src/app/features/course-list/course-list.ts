@@ -7,10 +7,13 @@ import {
   LEVELS,
   coursesOfLevel,
   courseEntryLink,
+  modulesOf,
 } from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
 import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
+import { readJson } from '../../core/services/local-storage';
+import { storageKeyOf } from '../../core/services/progress-store';
 import { TodayPanel } from './today-panel/today-panel';
 
 /**
@@ -50,7 +53,37 @@ export class CourseList {
     nameKey: LEVEL_KEYS[level].name,
     descKey: LEVEL_KEYS[level].desc,
     courses: coursesOfLevel(level),
+    active: coursesOfLevel(level).filter((course) => course.status === 'active'),
+    soon: coursesOfLevel(level).filter((course) => course.status !== 'active'),
   })).filter((group) => group.courses.length > 0);
+
+  /**
+   * Số bài đã luyện của từng học phần, đọc thẳng từ khoá tiến độ trong localStorage —
+   * trang gốc không có ProgressStore của từng học phần (store gắn theo route học phần).
+   * Thay cho nhãn "Đã mở" trước đây: học phần nào cũng mở, còn đã học tới đâu thì mới
+   * là điều người học muốn biết khi chọn.
+   */
+  protected readonly studied = new Map(
+    this.groups.flatMap((group) => group.courses).map((course) => [
+      course.id,
+      Object.keys(readJson<Record<string, unknown>>(storageKeyOf(course), {}) ?? {}).length,
+    ]),
+  );
+
+  protected readonly modulesOf = modulesOf;
+
+  /**
+   * Tiêu đề và phụ đề của thẻ. Tên bài Riki dài ("Bài 26 : Cách hình thành và sử dụng
+   * んです") thì tách: tên ngắn làm tiêu đề, phần sau dấu ":" làm phụ đề. Học phần không
+   * có tên ngắn, hoặc tên ngắn không phải phần đầu của tên đầy đủ, thì giữ tên đầy đủ.
+   */
+  protected namesOf(course: CourseDef): { title: string; subtitle: string } {
+    const name = this.t(course.nameKey);
+    if (!course.shortKey) return { title: name, subtitle: '' };
+    const short = this.t(course.shortKey);
+    if (short === name || !name.startsWith(short)) return { title: name, subtitle: '' };
+    return { title: short, subtitle: name.slice(short.length).replace(/^\s*[:：]\s*/, '').trim() };
+  }
 
   /** Học phần chỉ có một phần học thì vào thẳng phần đó (xem courseEntryLink). */
   protected linkOf(course: CourseDef): string[] {
