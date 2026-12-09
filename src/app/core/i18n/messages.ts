@@ -652,6 +652,7 @@ export const MESSAGES = {
   'result.attemptNumber': { vi: 'Lần luyện thứ {count}', ja: '{count}回目の練習' },
   'result.score': { vi: '{correct}/{total} câu đúng', ja: '{total}問中{correct}問正解' },
   'result.again': { vi: 'Luyện lại', ja: 'もう一度' },
+  'result.backToUnit': { vi: 'Về bài học', ja: 'レッスンに戻る' },
   'result.relearned': {
     vi: 'Đã học lại cho đúng {count} câu sai ngay trong phiên. Điểm vẫn tính theo lần trả lời đầu.',
     ja: '間違えた{count}問をセッション中に復習して正解しました。点数は最初の解答で計算します。',

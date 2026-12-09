@@ -55,6 +55,8 @@
                 [class.btn-primary]="wrongQuestions().length === 0"
                 (click)="again()"
               >{{ t('result.again') }}</button>
+              <!-- Về đúng bài vừa luyện (luyện xong vài chữ thì quay lại chọn chữ khác). -->
+              <a class="btn" [routerLink]="retryLink()">{{ t('result.backToUnit') }}</a>
               <a class="btn" [routerLink]="courseHome">{{ t('common.backHome') }}</a>
             </div>
           </div>
