@@ -27,6 +27,11 @@ export interface DirectionInfo {
 }
 
 export const DIRECTIONS: readonly DirectionInfo[] = [
+  // Chỉ bài kanji, và là chiều chọn sẵn của bài kanji (đứng đầu hàng): nhìn chữ, chọn
+  // âm Hán Việt, âm On, âm Kun — ba phần trên CÙNG một thẻ, như ba dòng đầu của thẻ
+  // kanji. "Chữ → Cách đọc" gộp On với Kun làm một, còn đề 漢字読み hỏi riêng âm On
+  // (人口) và âm Kun (口) của cùng một chữ.
+  { id: 'kanji-readings', labelKey: 'practice.direction.kanjiReadings' },
   { id: 'jp-vi', labelKey: 'practice.direction.jpToVi' },
   { id: 'vi-jp', labelKey: 'practice.direction.viToJp' },
   // Âm Hán Việt là cầu nối riêng của người Việt tới chữ Hán: nhớ 事故 = SỰ CỐ thì gặp
@@ -35,10 +40,6 @@ export const DIRECTIONS: readonly DirectionInfo[] = [
   { id: 'jp-han', labelKey: 'practice.direction.jpToHanViet' },
   { id: 'han-jp', labelKey: 'practice.direction.hanVietToJp' },
   { id: 'jp-reading', labelKey: 'practice.direction.jpToReading' },
-  // Chỉ bài kanji: nhìn chữ, chọn lần lượt âm Hán Việt, âm On, âm Kun — ba phần trên
-  // CÙNG một thẻ, như ba dòng đầu của thẻ kanji. "Chữ → Cách đọc" gộp On với Kun làm
-  // một, còn đề 漢字読み hỏi riêng âm On (人口) và âm Kun (口) của cùng một chữ.
-  { id: 'kanji-readings', labelKey: 'practice.direction.kanjiReadings' },
   // Hỏi trên CÂU VÍ DỤ: khoét từ cần học khỏi câu rồi bắt điền lại. Nhớ nghĩa của
   // một từ đứng một mình khác hẳn với dùng được nó trong câu, mà đề N3 phần 文字語彙
   // hỏi đúng theo kiểu này.

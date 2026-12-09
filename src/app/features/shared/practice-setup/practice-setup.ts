@@ -121,7 +121,8 @@ export class PracticeSetup {
   protected readonly limit = linkedSignal<number | null>(() => (this.group() === null ? 20 : null));
   protected readonly limits = QUESTION_LIMITS;
 
-  private readonly directionRef = signal<PracticeDirection>('jp-vi');
+  /** Chiều người học đã bấm chọn; null = chưa chọn, dùng chiều mặc định của bài. */
+  private readonly directionRef = signal<PracticeDirection | null>(null);
 
   /** Các chiều luyện được với bài đang mở. */
   protected readonly directions = computed(() =>
@@ -137,8 +138,8 @@ export class PracticeSetup {
    * quay về chiều đầu tiên còn dùng được, chứ không giữ một lựa chọn đã vô nghĩa.
    */
   protected readonly direction = computed<PracticeDirection>(() => {
-    const current = this.directionRef();
     const usable = this.directions();
+    const current = this.directionRef() ?? defaultDirection(usable);
     return usable.some((info) => info.id === current) ? current : usable[0]?.id ?? 'jp-vi';
   });
 
@@ -227,4 +228,13 @@ export class PracticeSetup {
       'practice',
     ]);
   }
+}
+
+/**
+ * Chiều chọn sẵn khi mở bài: bài chữ Hán thì "Chữ → Hán Việt · On · Kun" — nhìn chữ nhớ
+ * đủ âm Hán Việt, âm On, âm Kun là việc chính của một bài kanji. Bài khác (và luyện từ
+ * ghép của bài kanji) thì Nhật → Việt như trước.
+ */
+function defaultDirection(usable: readonly { id: PracticeDirection }[]): PracticeDirection {
+  return usable.some((info) => info.id === 'kanji-readings') ? 'kanji-readings' : 'jp-vi';
 }

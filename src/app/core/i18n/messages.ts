@@ -489,8 +489,8 @@ export const MESSAGES = {
   'practice.partsScore': { vi: 'Đúng {correct}/{total} phần', ja: '{total}問中{correct}問正解' },
   'practice.direction.kanjiReadings': { vi: 'Chữ → Hán Việt · On · Kun', ja: '漢字 → 漢越音・音・訓' },
   'practice.kanjiReadingsHint': {
-    vi: 'Mỗi chữ là một thẻ: chọn cùng lúc âm Hán Việt, âm On và âm Kun rồi bấm Kiểm tra. Đúng cả ba mới tính đúng; chữ thẻ không in âm On hay Kun thì bỏ phần đó.',
-    ja: '1字につき1枚のカード：漢越音・音読み・訓読みをまとめて選んで答え合わせ。3つとも正解で正解。カードにない読みは出題しません。',
+    vi: 'Mỗi chữ là một thẻ: chọn cùng lúc âm Hán Việt, âm On và âm Kun rồi bấm Kiểm tra. Đúng cả ba mới tính đúng; âm nào thẻ chữ không ghi thì cột đó để trống.',
+    ja: '1字につき1枚のカード：漢越音・音読み・訓読みをまとめて選んで答え合わせ。3つとも正解で正解。カードにない読みの欄は空欄になります。',
   },
   'practice.direction.sentence': { vi: 'Điền từ vào câu', ja: '例文の穴埋め' },
   'practice.direction.translateJpToVi': { vi: 'Dịch câu: Nhật → Việt', ja: '例文訳 日本語 → ベトナム語' },
