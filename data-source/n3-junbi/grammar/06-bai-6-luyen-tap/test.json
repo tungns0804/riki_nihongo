@@ -1,0 +1,343 @@
+{
+  "sections": [
+    {
+      "id": "b6-bia",
+      "title": "Trang bìa — Đố bạn làm đúng!",
+      "instructions": "Đố bạn làm đúng!",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-01",
+          "promptJapanese": "この植物は九州北部（　　　）中部（　　　）見られる。",
+          "promptReading": "このしょくぶつはきゅうしゅうほくぶ（　　　）ちゅうぶ（　　　）みられる。",
+          "promptVietnamese": "Loài cây này có thể thấy ở khoảng từ miền Bắc Kyushu đến miền Trung.",
+          "choices": [
+            "から・まで",
+            "から・にかけて",
+            "から・X"
+          ],
+          "choicesVietnamese": [
+            "từ… đến… (giới hạn rõ ràng)",
+            "từ… đến… (khoảng không rõ ràng)",
+            "từ… (để trống chỗ sau)"
+          ],
+          "choiceNotes": [
+            "から〜まで dùng khi mốc đầu cuối rõ ràng; vùng phân bố của một loài cây trải ra không có ranh giới rõ, nên tự nhiên hơn là にかけて.",
+            "Đúng: N1からN2にかけて = trong khoảng từ N1 đến N2, ranh giới không rõ — hợp với vùng phân bố của cây.",
+            "Bỏ trống chỗ thứ hai thì 中部見られる thiếu trợ từ, câu không thành."
+          ],
+          "answer": 2,
+          "explanation": "Trang cuối PDF khoanh đáp án 2. から・にかけて. ～から～にかけて: phạm vi không gian / thời gian với giới hạn không rõ ràng."
+        }
+      ]
+    },
+    {
+      "id": "b6-souninai",
+      "title": "1. ～そうもない · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-02",
+          "promptJapanese": "もう10時なのに、まだたくさん仕事が残ってる。今日中には（　　　）。",
+          "promptReading": "もうじゅうじなのに、まだたくさんしごとがのこってる。きょうじゅうには（　　　）。",
+          "promptVietnamese": "Đã 10 giờ rồi mà vẫn còn bao nhiêu việc. Trong hôm nay chắc là không xong nổi.",
+          "choices": [
+            "終わりそうにない",
+            "終わりそうじゃない"
+          ],
+          "choicesVietnamese": [
+            "khó mà xong",
+            "(dạng sai)"
+          ],
+          "choiceNotes": [
+            "Đúng: Vます＋そうにない = có vẻ không thể ~ / khó mà ~ — phủ định của そうだ (suy đoán).",
+            "そうだ (dáng vẻ) gắn thân ます không phủ định bằng そうじゃない; phủ định đúng là そうにない／そうもない."
+          ],
+          "answer": 1,
+          "explanation": "Vます＋そうにない／そうもない = khó mà ~ (suy đoán việc khó xảy ra). 今日中に = trong ngày hôm nay."
+        },
+        {
+          "id": "n3j-b6-03",
+          "promptJapanese": "この曲は、私には難しすぎて（　　　）そうにない。",
+          "promptReading": "このきょくは、わたしにはむずかしすぎて（　　　）そうにない。",
+          "promptVietnamese": "Bản nhạc này quá khó với tôi, chắc là không chơi nổi.",
+          "choices": [
+            "弾ける",
+            "弾け"
+          ],
+          "choicesVietnamese": [
+            "chơi được (thể khả năng, dạng từ điển)",
+            "thân ます của 弾ける"
+          ],
+          "choiceNotes": [
+            "そうにない gắn vào THÂN ます chứ không gắn vào thể từ điển.",
+            "Đúng: 弾ける (chơi được) → thân ます 弾け → 弾けそうにない."
+          ],
+          "answer": 2,
+          "explanation": "Cấu trúc: Vます＋そうにない. Thể khả năng 弾ける cũng chia như động từ nhóm II: 弾けます → 弾け＋そうにない."
+        }
+      ]
+    },
+    {
+      "id": "b6-hazuganai",
+      "title": "2. ～はずがない · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-04",
+          "promptJapanese": "わたしはこんなに健康に注意しているのだ。（　　　）はずがない。",
+          "promptReading": "わたしはこんなにけんこうにちゅういしているのだ。（　　　）はずがない。",
+          "promptVietnamese": "Tôi chú ý giữ gìn sức khỏe thế này cơ mà. Làm gì có chuyện bị ốm.",
+          "choices": [
+            "病気になる",
+            "病気にならない"
+          ],
+          "choicesVietnamese": [
+            "bị ốm",
+            "không bị ốm"
+          ],
+          "choiceNotes": [
+            "Đúng: chú ý sức khỏe như thế → làm gì có chuyện BỊ ỐM: 病気になるはずがない.",
+            "病気にならないはずがない = không thể nào không ốm (chắc chắn sẽ ốm) — ngược nghĩa với vế trước."
+          ],
+          "answer": 1,
+          "explanation": "V thể thường＋はずがない = làm gì có chuyện ~, chắc chắn không ~ (phủ định mạnh, chủ quan)."
+        },
+        {
+          "id": "n3j-b6-05",
+          "promptJapanese": "A：「冷蔵庫から変な音がするよ。壊れたのかな。」\nB：「先週買ったばかりだから、（　　　）。」",
+          "promptReading": "A：「れいぞうこからへんなおとがするよ。こわれたのかな。」\nB：「せんしゅうかったばかりだから、（　　　）。」",
+          "promptVietnamese": "A: \"Tủ lạnh kêu tiếng lạ quá. Hỏng rồi chăng?\"\nB: \"Mới mua tuần trước thôi mà, làm gì có chuyện hỏng.\"",
+          "choices": [
+            "壊れるはずだ",
+            "壊れるはずがない"
+          ],
+          "choicesVietnamese": [
+            "chắc chắn sẽ hỏng",
+            "làm gì có chuyện hỏng"
+          ],
+          "choiceNotes": [
+            "壊れるはずだ = chắc chắn sẽ hỏng — không hợp với lý do \"mới mua\".",
+            "Đúng: mới mua tuần trước → làm gì có chuyện hỏng: 壊れるはずがない."
+          ],
+          "answer": 2,
+          "explanation": "～ばかりだから、～はずがない: căn cứ (mới ~) dẫn tới phủ định mạnh. はずだ là khẳng định chắc chắn, はずがない là phủ định chắc chắn."
+        }
+      ]
+    },
+    {
+      "id": "b6-tatokoro",
+      "title": "3. ～たところ～た · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-06",
+          "promptJapanese": "知らない人に道を（　　　）、一緒にその場所まで案内してくれた。",
+          "promptReading": "しらないひとにみちを（　　　）、いっしょにそのばしょまであんないしてくれた。",
+          "promptVietnamese": "Tôi hỏi đường một người lạ thì họ đã dẫn tôi đến tận chỗ đó.",
+          "choices": [
+            "聞いたところ",
+            "聞くところ"
+          ],
+          "choicesVietnamese": [
+            "(sau khi) đã hỏi thì",
+            "(định) hỏi"
+          ],
+          "choiceNotes": [
+            "Đúng: V1たところ、V2た = làm ~ thì (kết quả) ~: 聞いたところ、案内してくれた.",
+            "Mẫu này luôn dùng thể た ở vế trước; 聞くところ không mang nghĩa \"hỏi thì…\"."
+          ],
+          "answer": 1,
+          "explanation": "V1た＋ところ、V2た: sau khi thử làm V1 thì có kết quả V2 (thường bất ngờ). Vế sau chia quá khứ."
+        },
+        {
+          "id": "n3j-b6-07",
+          "promptJapanese": "メールを送ったところ、（　　　）。",
+          "promptReading": "めーるをおくったところ、（　　　）。",
+          "promptVietnamese": "Gửi mail đi thì nhận được trả lời ngay.",
+          "choices": [
+            "すぐに返事がもらえるだろう",
+            "すぐに返事が来た"
+          ],
+          "choicesVietnamese": [
+            "chắc sẽ nhận được trả lời ngay",
+            "đã có trả lời ngay"
+          ],
+          "choiceNotes": [
+            "Vế sau của ～たところ là kết quả đã xảy ra (quá khứ), không phải suy đoán だろう.",
+            "Đúng: kết quả thực tế ở quá khứ — すぐに返事が来た."
+          ],
+          "answer": 2,
+          "explanation": "～たところ、～た: vế sau là kết quả đã xảy ra, chia quá khứ."
+        }
+      ]
+    },
+    {
+      "id": "b6-tokoro",
+      "title": "4. ～ところを・へ・に・で · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-08",
+          "promptJapanese": "教室に入った（　　　）Quyen先生の宿題をまだしていなかったと思い出した。",
+          "promptReading": "きょうしつにはいった（　　　）Quyenせんせいのしゅくだいをまだしていなかったとおもいだした。",
+          "promptVietnamese": "Vừa bước vào lớp thì tôi sực nhớ ra mình chưa làm bài tập của cô Quyên.",
+          "choices": [
+            "ところで",
+            "ところに"
+          ],
+          "choicesVietnamese": [
+            "ngay sau khi",
+            "đúng lúc (+ động từ di chuyển)"
+          ],
+          "choiceNotes": [
+            "Đúng: Vた＋ところで = ngay sau khi ~ thì (việc tiếp theo xảy ra): 入ったところで思い出した.",
+            "ところに đi với động từ di chuyển ở vế sau (来る・帰る…); 思い出す không phải di chuyển."
+          ],
+          "answer": 1,
+          "explanation": "ところで: vế trước chia Vた, vế sau là việc xảy ra ngay sau đó."
+        },
+        {
+          "id": "n3j-b6-09",
+          "promptJapanese": "ドラマを見て泣いている（　　　）客が訪ねてきて、困りました。",
+          "promptReading": "どらまをみてないている（　　　）きゃくがたずねてきて、こまりました。",
+          "promptVietnamese": "Đúng lúc tôi đang xem phim mà khóc thì có khách đến thăm, thật khó xử.",
+          "choices": [
+            "ところに",
+            "ところを"
+          ],
+          "choicesVietnamese": [
+            "đúng lúc (+ động từ di chuyển)",
+            "đúng lúc (+ hành động hướng vào việc đó)"
+          ],
+          "choiceNotes": [
+            "Đúng: vế sau 訪ねてくる là sự di chuyển (đến thăm) → ところに.",
+            "ところを đi với hành động hướng thẳng vào tình huống ở vế trước (見られる, 注意される…); 訪ねてくる thì dùng ところに."
+          ],
+          "answer": 1,
+          "explanation": "ところに: vế sau là động từ chỉ sự di chuyển (来る・帰る・Vてくる…)."
+        },
+        {
+          "id": "n3j-b6-10",
+          "promptJapanese": "試験中、隣の人の答えを見ている（　　　）先生に注意された。",
+          "promptReading": "しけんちゅう、となりのひとのこたえをみている（　　　）せんせいにちゅういされた。",
+          "promptVietnamese": "Trong giờ thi, tôi bị thầy nhắc nhở đúng lúc đang nhìn bài của người bên cạnh.",
+          "choices": [
+            "ところに",
+            "ところを"
+          ],
+          "choicesVietnamese": [
+            "đúng lúc (+ động từ di chuyển)",
+            "đúng lúc (+ hành động hướng vào việc đó)"
+          ],
+          "choiceNotes": [
+            "注意される không phải động từ di chuyển nên không dùng ところに.",
+            "Đúng: Vている＋ところを＋(見られる／注意される…) — hành động nhắm thẳng vào lúc đang làm việc đó."
+          ],
+          "answer": 2,
+          "explanation": "ところを: vế trước Vている, vế sau là hành động hướng tới chính tình huống ấy (thường là bị động: 見られた, 注意された)."
+        }
+      ]
+    },
+    {
+      "id": "b6-karanikakete",
+      "title": "5. ～から～にかけて · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-11",
+          "promptJapanese": "昨日の夜から明け方（　　　）弱い地震が数回あった。",
+          "promptReading": "きのうのよるからあけがた（　　　）よわいじしんがすうかいあった。",
+          "promptVietnamese": "Từ tối qua đến rạng sáng đã có vài trận động đất nhẹ.",
+          "choices": [
+            "にかけて",
+            "かけて"
+          ],
+          "choicesVietnamese": [
+            "(から〜)にかけて",
+            "(thiếu に)"
+          ],
+          "choiceNotes": [
+            "Đúng: N1からN2にかけて — cần trợ từ に trước かけて.",
+            "Thiếu に: かけて đứng một mình không thành mẫu."
+          ],
+          "answer": 1,
+          "explanation": "N1から N2にかけて = trong khoảng từ N1 đến N2 (thời gian / không gian, ranh giới không rõ)."
+        },
+        {
+          "id": "n3j-b6-12",
+          "promptJapanese": "この植物は九州北部（　　　）中部に（　　　）見られます。",
+          "promptReading": "このしょくぶつはきゅうしゅうほくぶ（　　　）ちゅうぶに（　　　）みられます。",
+          "promptVietnamese": "Loài cây này có thể thấy ở khoảng từ miền Bắc Kyushu đến miền Trung.",
+          "choices": [
+            "から・まで",
+            "から・かけて"
+          ],
+          "choicesVietnamese": [
+            "から … まで",
+            "から … (に)かけて"
+          ],
+          "choiceNotes": [
+            "Chỗ thứ hai đứng sau に: に＋まで (にまで = đến tận cả) không phải nghĩa \"từ… đến…\" ở đây; vùng phân bố cây cũng không có ranh giới rõ.",
+            "Đúng: 九州北部から中部にかけて — に đã in sẵn, chỉ cần điền かけて."
+          ],
+          "answer": 2,
+          "explanation": "Cùng câu đố trang bìa, nhưng ở đây に đã in sẵn trong câu nên lựa chọn là から・かけて."
+        }
+      ]
+    },
+    {
+      "id": "b6-shikanai",
+      "title": "6. ～しかない · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-13",
+          "promptJapanese": "この病気を治すには、手術する（　　　）ない。",
+          "promptReading": "このびょうきをなおすには、しゅじゅつする（　　　）ない。",
+          "promptVietnamese": "Để chữa bệnh này thì chỉ còn cách phẫu thuật.",
+          "choices": [
+            "しか",
+            "だけ"
+          ],
+          "choicesVietnamese": [
+            "chỉ (đi với phủ định)",
+            "chỉ (đi với khẳng định)"
+          ],
+          "choiceNotes": [
+            "Đúng: Vる＋しかない = chỉ còn cách ~.",
+            "だけ đi với câu khẳng định (〜するだけだ); だけない không phải mẫu đúng."
+          ],
+          "answer": 1,
+          "explanation": "Vる＋しかない／（より）ほかない = chỉ còn cách ~, không còn cách nào khác."
+        },
+        {
+          "id": "n3j-b6-14",
+          "promptJapanese": "バスだと間に合いそうにないから、タクシーで行く（　　　）。",
+          "promptReading": "ばすだとまにあいそうにないから、たくしーでいく（　　　）。",
+          "promptVietnamese": "Đi xe buýt thì chắc không kịp, nên chỉ còn cách đi taxi.",
+          "choices": [
+            "はずがない",
+            "ほかない"
+          ],
+          "choicesVietnamese": [
+            "làm gì có chuyện",
+            "chỉ còn cách"
+          ],
+          "choiceNotes": [
+            "タクシーで行くはずがない = làm gì có chuyện đi taxi — ngược với ý của vế trước.",
+            "Đúng: xe buýt không kịp → chỉ còn cách đi taxi: 行くほかない."
+          ],
+          "answer": 2,
+          "explanation": "Vる＋（より）ほかない = chỉ còn cách ~ (như しかない). Câu cũng dùng lại mẫu 1: 間に合いそうにない."
+        }
+      ]
+    }
+  ]
+}

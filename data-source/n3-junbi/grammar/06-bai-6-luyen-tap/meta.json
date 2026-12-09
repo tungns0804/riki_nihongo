@@ -1,0 +1,7 @@
+{
+  "name": "Luyện tập Bài 6",
+  "description": "Các câu chọn đáp án của Bài 6 — 14 câu, kể cả câu đố ở trang bìa.",
+  "kind": "test",
+  "parent": "06-bai-6",
+  "order": 6001
+}

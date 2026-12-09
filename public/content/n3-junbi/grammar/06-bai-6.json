@@ -1,0 +1,397 @@
+{
+  "id": "06-bai-6",
+  "name": "Bài 6",
+  "description": "悪口を言っているところを聞かれてしまった。— ～そうもない · ～はずがない · ～たところ～た · ～ところを・へ・に・で · ～から～にかけて · ～しかない",
+  "kind": "grammar",
+  "parent": "",
+  "group": "",
+  "points": [
+    {
+      "id": "33d22c29d3d89ea5",
+      "title": "～そうもない／～そうに（も）ない",
+      "summary": "Không có vẻ gì là…/ Khó mà…",
+      "structures": [
+        "Vます ＋ そうもない",
+        "Vます ＋ そうに（も）ない"
+      ],
+      "explanation": [
+        "Việc khó có khả năng xảy ra (suy đoán).",
+        "Dạng phủ định của「そうだ」(suy đoán).",
+        "Thể hiện tâm trạng tiếc nuối (dù có cố cũng không được)."
+      ],
+      "notes": [],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "～そうもない／～そうに（も）ない",
+          "detail": "",
+          "examples": [
+            {
+              "id": "748bea72accd0f69",
+              "japanese": "（電話で）\n急いで約束の場所に向かっているが、道が混んでいて、約束の時間に間に合いそうにない。",
+              "reading": "（でんわで）\nいそいでやくそくのばしょにむかっているが、みちがこんでいて、やくそくのじかんにまにあいそうにない。",
+              "vietnamese": "(Qua điện thoại)\nTôi đang vội đến chỗ hẹn nhưng đường đông quá, có vẻ không kịp giờ hẹn rồi.",
+              "note": ""
+            },
+            {
+              "id": "bde73c18e5366c48",
+              "japanese": "A：Bさん、まだ帰ってこないんですか？\nB：ちょっと工場でトラブルがあってね。\nA：それは大変ですね。\nB：うん。今日は帰れそうにないよ。",
+              "reading": "A：びーさん、まだかえってこないんですか？\nB：ちょっとこうじょうでとらぶるがあってね。\nA：それはたいへんですね。\nB：うん。きょうはかえれそうにないよ。",
+              "vietnamese": "A: Anh B vẫn chưa về à?\nB: Ở xưởng có chút sự cố.\nA: Thế thì vất vả quá.\nB: Ừ. Hôm nay chắc không về được rồi.",
+              "note": ""
+            },
+            {
+              "id": "f7f0eee0533b5229",
+              "japanese": "A：今夜の飲み会、どう？\nB：風邪をひいてしまったので、参加できそうもないよ。",
+              "reading": "A：こんやののみかい、どう？\nB：かぜをひいてしまったので、さんかできそうもないよ。",
+              "vietnamese": "A: Buổi nhậu tối nay, cậu thấy sao?\nB: Tớ bị cảm mất rồi nên chắc không tham gia được đâu.",
+              "note": ""
+            },
+            {
+              "id": "3ee072d6db337652",
+              "japanese": "筋肉痛で今日は歩けそうにない。",
+              "reading": "きんにくつうできょうはあるけそうにない。",
+              "vietnamese": "Vì đau cơ nên hôm nay chắc tôi không đi nổi.",
+              "note": "Luyện tập 問題2 · Dịch câu — câu tiếng Nhật của PDF, bản dịch tự viết (PDF không in đáp án). 歩け là thân ます của thể khả năng 歩ける."
+            },
+            {
+              "id": "f0a9dfb00410fa58",
+              "japanese": "あの人はもう他の人と結婚しているから、私はあの人と結婚できそうにない。",
+              "reading": "あのひとはもうほかのひととけっこんしているから、わたしはあのひととけっこんできそうにない。",
+              "vietnamese": "Người ấy đã kết hôn với người khác rồi, nên tôi khó mà cưới được người ấy.",
+              "note": "Luyện tập 問題3 · Đuổi hình bắt chữ (tranh một chàng trai nằm gục xuống sàn, phía sau là cảnh đám cưới; bóng nghĩ là hình anh với một cô gái bị gạch chéo đỏ) — vế sau là đáp án gợi ý, PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            },
+            {
+              "id": "74575607e4b1812e",
+              "japanese": "今の私の安い給料では、自分の家を買えそうもない。",
+              "reading": "いまのわたしのやすいきゅうりょうでは、じぶんのいえをかえそうもない。",
+              "vietnamese": "Với mức lương thấp của tôi bây giờ, tôi không nghĩ mình có thể mua được nhà riêng cho mình.",
+              "note": "チャレンジ 1 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "984624467458a2fc",
+      "title": "～はずがない",
+      "summary": "Làm gì có chuyện…/ Chắc chắn không…",
+      "structures": [
+        "V 普通形 ＋ はずがない",
+        "Aい ＋ はずがない",
+        "Aな ＋ はずがない",
+        "Nの ＋ はずがない"
+      ],
+      "explanation": [
+        "Phủ định mạnh mẽ một việc hoàn toàn không thể xảy ra.",
+        "Phán đoán mang tính chủ quan."
+      ],
+      "notes": [],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "～はずがない",
+          "detail": "",
+          "examples": [
+            {
+              "id": "32599948619e374c",
+              "japanese": "国家試験なのだからやさしいはずがない。頑張らなくては．．．",
+              "reading": "こっかしけんなのだからやさしいはずがない。がんばらなくては．．．",
+              "vietnamese": "Là kỳ thi quốc gia nên làm gì có chuyện dễ. Phải cố gắng thôi…",
+              "note": ""
+            },
+            {
+              "id": "12b770a6a8683f3f",
+              "japanese": "ちゃんと約束したんだから、彼が来ないはずがない。どうしたのかなあ。",
+              "reading": "ちゃんとやくそくしたんだから、かれがこないはずがない。どうしたのかなあ。",
+              "vietnamese": "Đã hẹn đàng hoàng rồi nên chắc chắn không có chuyện anh ấy không đến. Không biết có chuyện gì nhỉ.",
+              "note": ""
+            },
+            {
+              "id": "8146a09e079eb905",
+              "japanese": "A：この漢字を、明日までに全部覚えてきてください！\nB：こんなにたくさん、覚えられるはずがないよ〜",
+              "reading": "A：このかんじを、あしたまでにぜんぶおぼえてきてください！\nB：こんなにたくさん、おぼえられるはずがないよ〜",
+              "vietnamese": "A: Hãy học thuộc hết chỗ chữ Hán này trước ngày mai nhé!\nB: Nhiều thế này làm sao mà nhớ nổi~",
+              "note": ""
+            },
+            {
+              "id": "173232b409df033a",
+              "japanese": "夏に雪が降るはずがない。",
+              "reading": "なつにゆきがふるはずがない。",
+              "vietnamese": "Mùa hè thì làm gì có chuyện tuyết rơi.",
+              "note": "Luyện tập 問題2 · Đuổi hình bắt chữ (tranh bãi biển mùa hè có chữ SUMMER cạnh tranh một người thổi tuyết, tranh tuyết bị gạch chéo đỏ) — PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            },
+            {
+              "id": "f4ade5dca09798e3",
+              "japanese": "言うはずが無いだろうそんなことを俺の家族が。",
+              "reading": "いうはずがないだろうそんなことをおれのかぞくが。",
+              "vietnamese": "Gia đình tao làm gì có chuyện nói ra điều như thế chứ.",
+              "note": "Luyện tập 問題3 · Dịch câu — bản dịch tự viết. Câu đảo ngữ của văn nói; trật tự thường là 俺の家族がそんなことを言うはずが無いだろう."
+            },
+            {
+              "id": "1dcb7e6aea3aef41",
+              "japanese": "フォー・ティンはとても人気があるから、おいしくないはずがない。",
+              "reading": "ふぉー・てぃんはとてもにんきがあるから、おいしくないはずがない。",
+              "vietnamese": "Phở Thìn rất được yêu thích nên chắc chắn không có chuyện không ngon được.",
+              "note": "チャレンジ 2 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e3ac19a7cd9f343",
+      "title": "～たところ～た",
+      "summary": "Sau khi…thì…",
+      "structures": [
+        "V1た ＋ ところ、V2た"
+      ],
+      "explanation": [
+        "Sau khi thử làm thì có kết quả như vậy.",
+        "Vế sau thường chia ở quá khứ.",
+        "Nhấn mạnh cảm xúc ngạc nhiên, ngoài ý muốn."
+      ],
+      "notes": [],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "～たところ～た",
+          "detail": "",
+          "examples": [
+            {
+              "id": "d0bdc4a09d2c9302",
+              "japanese": "初めてQuyen先生に会うとき、怖そうな人だと思ったが、話したところ、優しい人だとわかった。",
+              "reading": "はじめてQuyenせんせいにあうとき、こわそうなひとだとおもったが、はなしたところ、やさしいひとだとわかった。",
+              "vietnamese": "Lần đầu gặp cô Quyên, tôi nghĩ cô trông đáng sợ, nhưng nói chuyện rồi mới biết cô là người hiền lành.",
+              "note": ""
+            },
+            {
+              "id": "91ec541ba33498ce",
+              "japanese": "体重を測ったところ、太ったと気づいた。ダイエット中なのに．．．",
+              "reading": "たいじゅうをはかったところ、ふとったときづいた。だいえっとちゅうなのに．．．",
+              "vietnamese": "Cân thử thì tôi nhận ra mình đã béo lên. Đang ăn kiêng mà…",
+              "note": ""
+            },
+            {
+              "id": "b6daef4d5d439f3a",
+              "japanese": "A：ね、N3の文法は難しい？\nB：そう思ったけど、Quyen先生のビデオを見たところ、簡単だと思ったよ。\nA：私も見たいなあ。",
+              "reading": "A：ね、N3のぶんぽうはむずかしい？\nB：そうおもったけど、Quyenせんせいのびでおをみたところ、かんたんだとおもったよ。\nA：わたしもみたいなあ。",
+              "vietnamese": "A: Này, ngữ pháp N3 có khó không?\nB: Tớ cũng tưởng thế, nhưng xem video của cô Quyên xong thì thấy dễ đấy.\nA: Tớ cũng muốn xem quá.",
+              "note": ""
+            },
+            {
+              "id": "89485ebf616c258d",
+              "japanese": "A：この店に行きたいです。\nB：開いてるかな？聞いてみますね。\nA：この店に電話したところ、今日は閉まっていたよ。\nB：え〜残念ですね。",
+              "reading": "A：このみせにいきたいです。\nB：あいてるかな？きいてみますね。\nA：このみせにでんわしたところ、きょうはしまっていたよ。\nB：え〜ざんねんですね。",
+              "vietnamese": "A: Tôi muốn đến quán này.\nB: Không biết có mở cửa không nhỉ? Để tôi hỏi thử nhé.\nA: Gọi điện cho quán thì hôm nay họ đóng cửa rồi.\nB: Ôi, tiếc quá nhỉ.",
+              "note": "PDF in 残念んですね — chữ ん thừa, chép lại thành 残念ですね."
+            },
+            {
+              "id": "64e9b16cb33cf9c2",
+              "japanese": "彼女に結婚を申し込んだところ、断られた。",
+              "reading": "かのじょにけっこんをもうしこんだところ、ことわられた。",
+              "vietnamese": "Tôi cầu hôn cô ấy thì bị từ chối.",
+              "note": "Luyện tập 問題2 · Hoàn thành câu với từ gợi ý（結婚・申し込む、彼女・断られる）— PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            },
+            {
+              "id": "20663a61b7529d89",
+              "japanese": "N3に合格したことを先生に知らせたところ、先生はとても喜んでくれた。",
+              "reading": "N3にごうかくしたことをせんせいにしらせたところ、せんせいはとてもよろこんでくれた。",
+              "vietnamese": "Sau khi thông báo cho thầy giáo về việc tôi đã đỗ N3 thì thầy giáo đã rất vui cho tôi.",
+              "note": "チャレンジ 3 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "77975846f9feb8e6",
+      "title": "～ところを・へ・に・で",
+      "summary": "Đúng lúc…/ Trong lúc…thì…",
+      "structures": [
+        "Vている ＋ ところを・へ・に・で",
+        "Vた ＋ ところを・へ・に・で",
+        "Aい ＋ ところを・へ・に・で"
+      ],
+      "explanation": [
+        "Sự việc, hành động xảy ra vào thời điểm, hoàn cảnh nào đó.",
+        "Trợ từ đi kèm ところ phụ thuộc vào động từ phía sau:",
+        "ところへ: đi với từ đằng sau chỉ phương hướng.",
+        "ところに: đi với những từ chỉ sự di chuyển (行く・来る・帰る・Vて来る・Vて行く).",
+        "ところを: đi trước những từ thể hiện hành động hướng tới điều được đề cập ở phía trước. Vế trước chia ở dạng Vている.",
+        "ところで: đằng sau là những hành động xảy ra ngay sau hành động trước. Vế trước chia ở dạng Vた."
+      ],
+      "notes": [],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "～ところを・へ・に・で",
+          "detail": "",
+          "examples": [
+            {
+              "id": "add364aee1350847",
+              "japanese": "一人で泣いているところを友達に見られてしまった。",
+              "reading": "ひとりでないているところをともだちにみられてしまった。",
+              "vietnamese": "Tôi bị bạn nhìn thấy đúng lúc đang khóc một mình.",
+              "note": ""
+            },
+            {
+              "id": "7fbce694816877fd",
+              "japanese": "A：ただいま。\nB：いいところに帰ってきたわね。\nA：なんで？\nB：今、パンを焼いたところなのよ。",
+              "reading": "A：ただいま。\nB：いいところにかえってきたわね。\nA：なんで？\nB：いま、ぱんをやいたところなのよ。",
+              "vietnamese": "A: Con về rồi ạ.\nB: Con về đúng lúc lắm.\nA: Sao thế ạ?\nB: Mẹ vừa nướng bánh mì xong đấy.",
+              "note": ""
+            },
+            {
+              "id": "b9be817636cb662b",
+              "japanese": "A：この二人は恋人になるのかな？\nB：どうだろう？気になるね。\nAB：えー！ドラマが終わったー！！！\n→ 話が面白くなってきたところで、ドラマが終わってしまった。",
+              "reading": "A：このふたりはこいびとになるのかな？\nB：どうだろう？きになるね。\nAB：えー！どらまがおわったー！！！\n→ はなしがおもしろくなってきたところで、どらまがおわってしまった。",
+              "vietnamese": "A: Hai người này có thành người yêu không nhỉ?\nB: Không biết nữa? Tò mò ghê.\nAB: Ơ! Phim hết rồi!!!\n→ Đúng lúc câu chuyện đang trở nên hay thì phim lại kết thúc mất.",
+              "note": ""
+            },
+            {
+              "id": "ad03c3d71d8ea1fb",
+              "japanese": "スーパーで彼氏と買い物をしているところを友達に見られてしまった。",
+              "reading": "すーぱーでかれしとかいものをしているところをともだちにみられてしまった。",
+              "vietnamese": "Tôi bị bạn bắt gặp đúng lúc đang đi siêu thị cùng bạn trai.",
+              "note": "Luyện tập 問題2 · Đuổi hình bắt chữ (tranh một đôi nam nữ đứng sát nhau giữa các kệ hàng siêu thị, một cô gái nấp sau kệ ló đầu ra cười) — PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            },
+            {
+              "id": "50642f506345ff18",
+              "japanese": "学校を休んで遊んでいるところを友達のお母さんに見られてしまった。",
+              "reading": "がっこうをやすんであそんでいるところをともだちのおかあさんにみられてしまった。",
+              "vietnamese": "Trong lúc đang nghỉ học ở trường đi chơi thì tôi bị mẹ của bạn tôi nhìn thấy.",
+              "note": "チャレンジ 4 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37bc471518c572e8",
+      "title": "～から～にかけて",
+      "summary": "Từ…đến…",
+      "structures": [
+        "N1 から N2 にかけて"
+      ],
+      "explanation": [
+        "Phạm vi của không gian hoặc thời gian.",
+        "Giới hạn không rõ ràng."
+      ],
+      "notes": [
+        "A駅からB駅にかけて、私のアパートがあります。✕ ／ A駅からB駅にかけて、アパートがたくさん並んでいます。〇 — にかけて nói về thứ trải ra trên cả một khoảng, không dùng cho một điểm.",
+        "Phân biệt「～から～にかけて」và「～から～まで」: cùng nghĩa \"từ… đến…\"; にかけて dùng cho khoảng từ A đến B không rõ ràng, まで cho khoảng thời gian rõ ràng.",
+        "例：今日は、昼過ぎから夕方にかけて急な雨にご注意ください。／ 12時から15時まで、お出かけの方は、必ず傘を持っていってください。"
+      ],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "～から～にかけて",
+          "detail": "",
+          "examples": [
+            {
+              "id": "6687db01430ad975",
+              "japanese": "台風の影響で、昨夜から今朝にかけて激しい雨が降り続いた。",
+              "reading": "たいふうのえいきょうで、さくやからけさにかけてはげしいあめがふりつづいた。",
+              "vietnamese": "Do ảnh hưởng của bão, mưa lớn kéo dài liên tục từ đêm qua đến sáng nay.",
+              "note": ""
+            },
+            {
+              "id": "e18d39aacea62cb7",
+              "japanese": "A：え、あの人、Quyen先生じゃないの？すごい！\nB：そうだよ。先生はベトナムから日本にかけて、色々なボランティア活動を行っているよ。",
+              "reading": "A：え、あのひと、Quyenせんせいじゃないの？すごい！\nB：そうだよ。せんせいはべとなむからにほんにかけて、いろいろなぼらんてぃあかつどうをおこなっているよ。",
+              "vietnamese": "A: Ơ, người kia chẳng phải cô Quyên sao? Giỏi quá!\nB: Đúng rồi. Cô tham gia nhiều hoạt động tình nguyện từ Việt Nam đến Nhật Bản đấy.",
+              "note": ""
+            },
+            {
+              "id": "76186b423e9ae010",
+              "japanese": "今日は、昼過ぎから夕方にかけて急な雨にご注意ください。",
+              "reading": "きょうは、ひるすぎからゆうがたにかけてきゅうなあめにごちゅういください。",
+              "vietnamese": "Hôm nay, từ quá trưa đến chiều tối, xin hãy chú ý mưa bất chợt.",
+              "note": "プラス · Phân biệt với ～から～まで — khoảng thời gian không rõ ràng nên dùng にかけて."
+            },
+            {
+              "id": "1f8ce1b7e42e5e6d",
+              "japanese": "28日から29日にかけて北部中心に大雪の恐れ。",
+              "reading": "にじゅうはちにちからにじゅうくにちにかけてほくぶちゅうしんにおおゆきのおそれ。",
+              "vietnamese": "Từ ngày 28 đến ngày 29 có nguy cơ tuyết rơi dày, tập trung ở khu vực phía Bắc.",
+              "note": "Luyện tập 問題2 ① · Dịch câu — bản dịch tự viết. Kiểu câu tiêu đề bản tin, lược động từ cuối câu."
+            },
+            {
+              "id": "631b4442f970d0c2",
+              "japanese": "奥歯から耳にかけて痛い。",
+              "reading": "おくばからみみにかけていたい。",
+              "vietnamese": "Tôi bị đau từ răng hàm lan đến tai.",
+              "note": "Luyện tập 問題2 ② · Dịch câu — bản dịch tự viết. にかけて cũng dùng cho khoảng trên cơ thể."
+            },
+            {
+              "id": "dfbb949088b2d189",
+              "japanese": "日本では、大学入試は2月から3月にかけて行われる。",
+              "reading": "にほんでは、だいがくにゅうしはにがつからさんがつにかけておこなわれる。",
+              "vietnamese": "Ở Nhật, thi đại học được tổ chức khoảng từ tháng 2 đến tháng 3.",
+              "note": "チャレンジ 5 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48866f8b4a09b6cf",
+      "title": "～しかない／～（より）ほかない",
+      "summary": "Chỉ còn cách…",
+      "structures": [
+        "Vる ＋ しかない",
+        "Vる ＋ （より）ほかない"
+      ],
+      "explanation": [
+        "Diễn tả chỉ còn cách này, không còn cách nào khác.",
+        "Thể hiện tâm trạng bất mãn, tiếc nuối."
+      ],
+      "notes": [],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "～しかない／～（より）ほかない",
+          "detail": "",
+          "examples": [
+            {
+              "id": "f5235fd68fcbb77a",
+              "japanese": "皆さんが宿題をしなかったら、ハンマーを使うしかないよ。",
+              "reading": "みなさんがしゅくだいをしなかったら、はんまーをつかうしかないよ。",
+              "vietnamese": "Nếu các bạn không làm bài tập thì chỉ còn cách dùng búa thôi đấy.",
+              "note": ""
+            },
+            {
+              "id": "9572819b65adf235",
+              "japanese": "（新しい仕事をする前に）\nA：うまくいくのかな？\nB：とりあえずやってみるしかないね。",
+              "reading": "（あたらしいしごとをするまえに）\nA：うまくいくのかな？\nB：とりあえずやってみるしかないね。",
+              "vietnamese": "(Trước khi bắt đầu công việc mới)\nA: Liệu có suôn sẻ không nhỉ?\nB: Trước mắt thì chỉ còn cách cứ làm thử thôi.",
+              "note": ""
+            },
+            {
+              "id": "ccbe01b8cd189d47",
+              "japanese": "A：昨日、スマホをトイレに落として壊しちゃった。\nB：そっか．．．新しいのを買うよりほかないね。",
+              "reading": "A：きのう、すまほをといれにおとしてこわしちゃった。\nB：そっか．．．あたらしいのをかうよりほかないね。",
+              "vietnamese": "A: Hôm qua tớ đánh rơi điện thoại vào bồn cầu, hỏng mất rồi.\nB: Thế à… Chỉ còn cách mua cái mới thôi nhỉ.",
+              "note": ""
+            },
+            {
+              "id": "a1e29594ed6def1f",
+              "japanese": "あんなお金持ちになるには、夢を見るしかない。",
+              "reading": "あんなおかねもちになるには、ゆめをみるしかない。",
+              "vietnamese": "Muốn giàu được như thế thì chỉ còn cách nằm mơ thôi.",
+              "note": "Luyện tập 問題3 · Đuổi hình bắt chữ (tranh một ông lão ngồi giữa đống tiền, bên cạnh là tranh một người nằm ngủ trôi trong đường hầm màu xanh như giấc mơ) — vế sau là đáp án gợi ý, PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            },
+            {
+              "id": "a4fa78a7d1884d98",
+              "japanese": "できることは全部やった。あとは祈るしかない。",
+              "reading": "できることはぜんぶやった。あとはいのるしかない。",
+              "vietnamese": "Việc có thể làm thì tôi đã làm hết rồi. Bây giờ chỉ còn cách cầu nguyện thôi.",
+              "note": "チャレンジ 6 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
