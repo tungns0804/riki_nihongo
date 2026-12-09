@@ -1,0 +1,383 @@
+{
+  "sections": [
+    {
+      "id": "b6-btvn-1",
+      "title": "文法 問題1 — Điền chỗ trống (10 câu)",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-btvn-01",
+          "promptJapanese": "今日の午後から明日に（　　　）台風が日本を通過するらしい。",
+          "promptReading": "きょうの ごごから あしたに（　　　）たいふうが にほんを つうかするらしい。",
+          "promptVietnamese": "Nghe nói từ chiều nay đến ngày mai bão sẽ đi qua Nhật Bản.",
+          "choices": [
+            "まで",
+            "かけて",
+            "つれて",
+            "わたって"
+          ],
+          "choicesVietnamese": [
+            "đến (まで)",
+            "(từ … đến) suốt khoảng (～にかけて)",
+            "càng … càng (～につれて)",
+            "suốt, trải dài (～にわたって)"
+          ],
+          "choiceNotes": [
+            "に＋まで không đi được với nhau: chỉ nói 明日まで, không nói 明日にまで trong câu này.",
+            "Đúng: ～から～にかけて = từ khoảng … đến khoảng … (thời gian / nơi chốn, ranh giới không rõ ràng).",
+            "～につれて = càng … thì càng … — đi sau động từ / danh từ chỉ sự thay đổi, không đi với から.",
+            "～にわたって = suốt cả (một khoảng dài: 3日間にわたって) — không ghép với から～に."
+          ],
+          "answer": 2,
+          "explanation": "～から～にかけて: nói một khoảng thời gian / không gian không rõ điểm đầu cuối — 午後から明日にかけて. Khác ～から～まで (ranh giới rõ ràng)."
+        },
+        {
+          "id": "n3j-b6-btvn-02",
+          "promptJapanese": "レストランに予約の電話をした（　　　）、もう席がないと言われた。",
+          "promptReading": "レストランに よやくの でんわを した（　　　）、もう せきが ないと いわれた。",
+          "promptVietnamese": "Tôi gọi điện đặt bàn nhà hàng thì được báo là đã hết chỗ.",
+          "choices": [
+            "ところ",
+            "なら",
+            "ので",
+            "かわりに"
+          ],
+          "choicesVietnamese": [
+            "thì (～たところ: làm thử thì thấy …)",
+            "nếu (なら)",
+            "vì (ので)",
+            "thay vì (かわりに)"
+          ],
+          "choiceNotes": [
+            "Đúng: ～たところ、～た = làm việc A xong thì (phát hiện / có kết quả) B.",
+            "なら là giả định — không đi được với vế sau ở quá khứ là kết quả thực tế.",
+            "ので là nguyên nhân: \"vì gọi điện nên hết chỗ\" — vô lý.",
+            "かわりに = thay vì / bù lại — không hợp nghĩa."
+          ],
+          "answer": 1,
+          "explanation": "～たところ（、）～た: làm A rồi mới biết / mới có kết quả B (B ngoài ý muốn hay chưa biết trước). Vế sau thường ở thể quá khứ."
+        },
+        {
+          "id": "n3j-b6-btvn-03",
+          "promptJapanese": "今日は雨は（　　　）から、かさは持っていかなくてもいいだろう。",
+          "promptReading": "きょうは あめは（　　　）から、かさは もっていかなくても いいだろう。",
+          "promptVietnamese": "Hôm nay có vẻ không mưa nên chắc không cần mang ô.",
+          "choices": [
+            "降ろうとしない",
+            "降りそうもない",
+            "降るにちがいない",
+            "降るつもりがない"
+          ],
+          "choicesVietnamese": [
+            "không chịu rơi (～ようとしない)",
+            "có vẻ không thể mưa (～そうもない)",
+            "chắc chắn mưa (～にちがいない)",
+            "không định mưa (～つもりがない)"
+          ],
+          "choiceNotes": [
+            "～ようとしない = (người) không chịu làm — dùng cho ý chí con người, không dùng cho mưa.",
+            "Đúng: 降りそうもない = trông không có vẻ gì là sẽ mưa → nên không cần ô.",
+            "降るにちがいない = chắc chắn mưa — ngược với vế sau \"không cần mang ô\".",
+            "～つもり là dự định của người, mưa không có \"dự định\"."
+          ],
+          "answer": 2,
+          "explanation": "Vます（bỏ ます）＋そうもない／そうにない: nhìn tình hình thì gần như không có khả năng xảy ra. 降りそうもない."
+        },
+        {
+          "id": "n3j-b6-btvn-04",
+          "promptJapanese": "こんなに大きな花束をもらって、女性がよろこばない（　　　）。",
+          "promptReading": "こんなに おおきな はなたばを もらって、じょせいが よろこばない（　　　）。",
+          "promptVietnamese": "Nhận được bó hoa to thế này, không có lý nào phụ nữ lại không vui.",
+          "choices": [
+            "はずがない",
+            "こともない",
+            "ほどではない",
+            "わけではない"
+          ],
+          "choicesVietnamese": [
+            "không có lý nào (～はずがない)",
+            "cũng không phải là không … (～こともない)",
+            "không đến mức (～ほどではない)",
+            "không hẳn là (～わけではない)"
+          ],
+          "choiceNotes": [
+            "Đúng: よろこばないはずがない = không lý nào lại không vui → chắc chắn vui.",
+            "～ないこともない = cũng có thể … (khẳng định yếu, lưỡng lự) — không hợp với \"bó hoa to thế này\".",
+            "～ほどではない = không đến mức — cần một mức độ để so sánh.",
+            "～わけではない = không hẳn là — phủ định một phần, không hợp ngữ cảnh."
+          ],
+          "answer": 1,
+          "explanation": "～はずがない: người nói tin chắc điều đó không thể xảy ra. ～ないはずがない (phủ định hai lần) = chắc chắn là có."
+        },
+        {
+          "id": "n3j-b6-btvn-05",
+          "promptJapanese": "病院に通ってもなかなかなおらないが、それでも、医者の言うことを聞く（　　　）。",
+          "promptReading": "びょういんに かよっても なかなか なおらないが、それでも、いしゃの いうことを きく（　　　）。",
+          "promptVietnamese": "Dù đi viện mãi mà mãi không khỏi, nhưng dù vậy cũng chỉ còn cách nghe theo lời bác sĩ.",
+          "choices": [
+            "ほかない",
+            "かのようだ",
+            "はずがない",
+            "せいだ"
+          ],
+          "choicesVietnamese": [
+            "chỉ còn cách (～ほかない)",
+            "cứ như là (～かのようだ)",
+            "không lý nào (～はずがない)",
+            "là tại vì (～せいだ)"
+          ],
+          "choiceNotes": [
+            "Đúng: 聞くほかない = không còn cách nào khác ngoài nghe theo (= 聞くしかない).",
+            "～かのようだ = cứ như thể — so sánh, không hợp nghĩa.",
+            "聞くはずがない = không lý nào nghe theo — ngược với それでも.",
+            "～せいだ = do lỗi của … — chỉ nguyên nhân xấu, không hợp."
+          ],
+          "answer": 1,
+          "explanation": "Vる＋ほかない／しかない: không còn lựa chọn nào khác ngoài việc đó. ほかない trang trọng hơn しかない."
+        },
+        {
+          "id": "n3j-b6-btvn-06",
+          "promptJapanese": "今、赤ちゃんが寝た（　　　）だから、静かに入ってきてください。",
+          "promptReading": "いま、あかちゃんが ねた（　　　）だから、しずかに はいってきて ください。",
+          "promptVietnamese": "Em bé vừa mới ngủ nên hãy vào nhẹ nhàng thôi.",
+          "choices": [
+            "とたん",
+            "ところ",
+            "とき",
+            "ころ"
+          ],
+          "choicesVietnamese": [
+            "vừa … thì liền (～たとたん)",
+            "vừa mới (～たところ)",
+            "khi (とき)",
+            "khoảng lúc (ころ)"
+          ],
+          "choiceNotes": [
+            "～たとたん(に) phải có vế sau là việc xảy ra bất ngờ ngay lúc đó, không đi với だ.",
+            "Đúng: 寝たところだ = vừa mới ngủ xong (ngay lúc này).",
+            "寝たときだ không diễn tả \"vừa mới\" và không hợp với 今.",
+            "ころ = khoảng thời gian — 寝たころだ không tự nhiên với 今."
+          ],
+          "answer": 2,
+          "explanation": "Vた＋ところだ: hành động vừa mới kết thúc (今～たところだ). Phân biệt: Vる＋ところだ sắp làm, Vている＋ところだ đang làm."
+        },
+        {
+          "id": "n3j-b6-btvn-07",
+          "promptJapanese": "台風の影響で、今夜から明日の朝（　　　）雨と風が強くなるでしょう。",
+          "promptReading": "たいふうの えいきょうで、こんやから あしたの あさ（　　　）あめと かぜが つよくなるでしょう。",
+          "promptVietnamese": "Do ảnh hưởng của bão, từ tối nay đến sáng mai mưa gió sẽ mạnh lên.",
+          "choices": [
+            "にかけて",
+            "において",
+            "につれて",
+            "をはじめ"
+          ],
+          "choicesVietnamese": [
+            "(từ …) đến khoảng (～にかけて)",
+            "tại, trong (～において)",
+            "càng … càng (～につれて)",
+            "tiêu biểu là (～をはじめ)"
+          ],
+          "choiceNotes": [
+            "Đúng: 今夜から明日の朝にかけて = khoảng từ tối nay đến sáng mai.",
+            "～において = tại / trong (bối cảnh trang trọng) — không ghép với から.",
+            "～につれて = càng … càng — đi với sự thay đổi, không với mốc thời gian.",
+            "～をはじめ = tiêu biểu là, trước hết là — không chỉ khoảng thời gian."
+          ],
+          "answer": 1,
+          "explanation": "～から～にかけて: khoảng thời gian / không gian có ranh giới mơ hồ, hay dùng trong dự báo thời tiết."
+        },
+        {
+          "id": "n3j-b6-btvn-08",
+          "promptJapanese": "ちょうどメールを書いている（　　　）本人が来た。",
+          "promptReading": "ちょうど メールを かいている（　　　）ほんにんが きた。",
+          "promptVietnamese": "Đúng lúc tôi đang viết email thì chính người đó đến.",
+          "choices": [
+            "ところに",
+            "たびに",
+            "はずがない",
+            "つもり"
+          ],
+          "choicesVietnamese": [
+            "đúng lúc (～ところに)",
+            "mỗi lần (～たびに)",
+            "không lý nào (～はずがない)",
+            "định (つもり)"
+          ],
+          "choiceNotes": [
+            "Đúng: 書いているところに本人が来た = đúng lúc đang viết thì người đó đến (có sự xuất hiện / tác động từ bên ngoài).",
+            "～たびに = mỗi lần — cần việc lặp lại, và đi sau Vる chứ không Vている.",
+            "はずがない là kết câu, không nối được vế sau.",
+            "つもり là dự định, không nối thẳng vào vế sau như thế này."
+          ],
+          "answer": 1,
+          "explanation": "Vている＋ところに／へ: đúng lúc đang làm thì có ai / cái gì đến (来る・電話が来る…). ところを: lúc đang làm thì bị (見られる・見つかる…)."
+        },
+        {
+          "id": "n3j-b6-btvn-09",
+          "promptJapanese": "プロでもうまくできないのだから、わたしにできる（　　　）よ。",
+          "promptReading": "プロでも うまく できないのだから、わたしに できる（　　　）よ。",
+          "promptVietnamese": "Đến dân chuyên nghiệp còn không làm tốt được thì tôi làm sao mà làm được.",
+          "choices": [
+            "まで",
+            "はずがない",
+            "こともない",
+            "ことになった"
+          ],
+          "choicesVietnamese": [
+            "đến (まで)",
+            "không lý nào (～はずがない)",
+            "cũng không phải là không (～こともない)",
+            "đã được quyết định (～ことになった)"
+          ],
+          "choiceNotes": [
+            "できるまでよ không thành câu có nghĩa ở đây.",
+            "Đúng: できるはずがない = không thể nào làm được (suy từ \"đến dân chuyên còn không làm được\").",
+            "できることもない là khẳng định yếu, không hợp với のだから mạnh như vậy.",
+            "～ことになった = đã được quyết định — không hợp nghĩa."
+          ],
+          "answer": 2,
+          "explanation": "～のだから＋～はずがない: từ một căn cứ rõ ràng, người nói kết luận chắc chắn điều đó không thể xảy ra."
+        },
+        {
+          "id": "n3j-b6-btvn-10",
+          "promptJapanese": "自分で授業料を払えないのなら、誰かに借りる（　　　）だろう。",
+          "promptReading": "じぶんで じゅぎょうりょうを はらえないのなら、だれかに かりる（　　　）だろう。",
+          "promptVietnamese": "Nếu không tự trả được học phí thì chắc chỉ còn cách vay ai đó thôi.",
+          "choices": [
+            "しかない",
+            "はずがない",
+            "わけがない",
+            "ほど"
+          ],
+          "choicesVietnamese": [
+            "chỉ còn cách (～しかない)",
+            "không lý nào (～はずがない)",
+            "không lý nào (～わけがない)",
+            "đến mức (ほど)"
+          ],
+          "choiceNotes": [
+            "Đúng: 借りるしかないだろう = chắc chỉ còn cách đi vay.",
+            "借りるはずがないだろう = không lý nào vay — ngược với vế trước.",
+            "～わけがない cũng = không lý nào, cùng lý do sai như はずがない.",
+            "借りるほどだろう không có nghĩa trong câu này."
+          ],
+          "answer": 1,
+          "explanation": "Vる＋しかない: không còn cách nào khác. Hay đi sau một điều kiện ～なら／～のだから."
+        }
+      ]
+    },
+    {
+      "id": "b6-btvn-2",
+      "title": "文法 問題2 — Ghép câu, chọn từ vào ★ (4 câu)",
+      "instructions": "★に 入る ものは どれですか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b6-btvn-11",
+          "promptJapanese": "まじめな　＿＿＿　★　＿＿＿　＿＿＿。",
+          "promptReading": "まじめな　＿＿＿　★　＿＿＿　＿＿＿。",
+          "promptVietnamese": "Anh Chan nghiêm túc như thế thì không lý nào lại đi gian lận trong thi cử.",
+          "choices": [
+            "カンニング",
+            "するはずがない",
+            "チャンさんが",
+            "なんか"
+          ],
+          "choicesVietnamese": [
+            "gian lận trong thi cử",
+            "không lý nào lại làm",
+            "anh Chan (chủ ngữ)",
+            "những thứ như (coi nhẹ)"
+          ],
+          "choiceNotes": [
+            "Đúng: ô ★ (ô thứ 2) — カンニング là việc bị nói tới.",
+            "Ô thứ 4 — kết câu: するはずがない.",
+            "Ô thứ 1 — まじめなチャンさんが: tính từ な bổ nghĩa cho チャンさん.",
+            "Ô thứ 3 — なんか đứng sau danh từ để coi nhẹ: カンニングなんか."
+          ],
+          "answer": 1,
+          "explanation": "Thứ tự đúng: まじめな チャンさんが カンニング なんか するはずがない (3-1-4-2). N＋なんか＋Vるはずがない: nhấn mạnh việc đó không thể nào xảy ra."
+        },
+        {
+          "id": "n3j-b6-btvn-12",
+          "promptJapanese": "授業中に　＿＿＿　＿＿＿　＿＿＿　★　しまった。",
+          "promptReading": "じゅぎょうちゅうに　＿＿＿　＿＿＿　＿＿＿　★　しまった。",
+          "promptVietnamese": "Tôi bị thầy giáo bắt gặp đang ngủ gật trong giờ học.",
+          "choices": [
+            "先生に",
+            "見つかって",
+            "ところを",
+            "居眠りしている"
+          ],
+          "choicesVietnamese": [
+            "bởi thầy giáo",
+            "bị phát hiện",
+            "(đúng) lúc đang",
+            "đang ngủ gật"
+          ],
+          "choiceNotes": [
+            "Ô thứ 3 — 先生に: người bắt gặp (tác nhân của 見つかる).",
+            "Đúng: ô ★ (ô thứ 4) — 見つかって đứng ngay trước しまった.",
+            "Ô thứ 2 — ところを đi sau Vている.",
+            "Ô thứ 1 — 居眠りしている nối ngay sau 授業中に."
+          ],
+          "answer": 2,
+          "explanation": "Thứ tự đúng: 授業中に 居眠りしている ところを 先生に 見つかって しまった (4-3-1-2). Vている＋ところを＋見つかる／見られる: bị bắt gặp đúng lúc đang làm."
+        },
+        {
+          "id": "n3j-b6-btvn-13",
+          "promptJapanese": "日本では、＿＿＿　＿＿＿、＿＿＿　★　行われる。",
+          "promptReading": "にほんでは、＿＿＿　＿＿＿、＿＿＿　★　おこなわれる。",
+          "promptVietnamese": "Ở Nhật, kỳ thi tuyển sinh đại học thường được tổ chức từ khoảng tháng 2 đến tháng 3.",
+          "choices": [
+            "3月にかけて",
+            "大学の",
+            "普通 2月から",
+            "入学試験は"
+          ],
+          "choicesVietnamese": [
+            "đến khoảng tháng 3",
+            "của đại học",
+            "thường thì từ tháng 2",
+            "kỳ thi tuyển sinh (chủ đề)"
+          ],
+          "choiceNotes": [
+            "Đúng: ô ★ (ô thứ 4) — 3月にかけて đứng ngay trước động từ 行われる.",
+            "Ô thứ 1 — 大学の bổ nghĩa cho 入学試験.",
+            "Ô thứ 3 — 普通2月から mở đầu khoảng thời gian.",
+            "Ô thứ 2 — 入学試験は là chủ đề, đứng trước dấu phẩy."
+          ],
+          "answer": 1,
+          "explanation": "Thứ tự đúng: 日本では、大学の 入学試験は、普通 2月から 3月にかけて 行われる (2-4-3-1). ～から～にかけて: khoảng thời gian không rõ mốc."
+        },
+        {
+          "id": "n3j-b6-btvn-14",
+          "promptJapanese": "＿＿＿　★　＿＿＿、＿＿＿　いつも込んでいるそうだ。",
+          "promptReading": "＿＿＿　★　＿＿＿、＿＿＿　いつも こんでいるそうだ。",
+          "promptVietnamese": "Hỏi thử người hàng xóm thì nghe nói bệnh viện đó lúc nào cũng đông.",
+          "choices": [
+            "近所の人に",
+            "ところ",
+            "その病院は",
+            "聞いてみた"
+          ],
+          "choicesVietnamese": [
+            "người hàng xóm (hỏi ai)",
+            "thì (～たところ)",
+            "bệnh viện đó (chủ đề)",
+            "đã thử hỏi"
+          ],
+          "choiceNotes": [
+            "Ô thứ 1 — 近所の人に: hỏi AI.",
+            "Ô thứ 3 — ところ đứng sau 聞いてみた, trước dấu phẩy.",
+            "Ô thứ 4 — その病院は mở đầu vế sau.",
+            "Đúng: ô ★ (ô thứ 2) — 聞いてみた."
+          ],
+          "answer": 4,
+          "explanation": "Thứ tự đúng: 近所の人に 聞いてみた ところ、その病院は いつも込んでいるそうだ (1-4-2-3). ～たところ: làm thử A thì biết được B."
+        }
+      ]
+    }
+  ]
+}
