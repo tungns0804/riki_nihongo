@@ -384,6 +384,7 @@ export const MESSAGES = {
     vi: 'Chữ đơn, không tách thành bộ phận nhỏ hơn.',
     ja: 'これ以上分けられない単体の漢字です。',
   },
+  'composition.unknown': { vi: 'Chưa có dữ liệu cấu tạo cho chữ này.', ja: 'この漢字の部品データはまだありません。' },
   'composition.credit': { vi: 'Dữ liệu cấu tạo: KanjiVG (CC BY-SA 3.0)', ja: '部品データ：KanjiVG（CC BY-SA 3.0）' },
   'breakdown.hint': { vi: 'Bấm để xem từ này ghép bởi những chữ nào', ja: 'タップして漢字ごとに分解' },
   'breakdown.loading': { vi: 'Đang tải…', ja: '読み込み中…' },

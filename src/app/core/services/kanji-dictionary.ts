@@ -1,4 +1,4 @@
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpHeaders } from '@angular/common/http';
 import { Injectable, inject, signal } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 
@@ -17,8 +17,11 @@ export interface KanjiDictEntry {
   mnemonic: string;
   onyomi: string[];
   kunyomi: string[];
-  /** Bộ phận ở tầng thứ nhất (仕 → 亻, 士), theo KanjiVG. Rỗng = chữ đơn, không tách. */
-  parts: string[];
+  /**
+   * Bộ phận ở tầng thứ nhất (仕 → 亻, 士), theo KanjiVG. Rỗng = chữ đơn, không tách;
+   * null = chưa có dữ liệu cấu tạo cho chữ này (đừng nói nhầm là chữ đơn).
+   */
+  parts: string[] | null;
   units: KanjiDictUnit[];
 }
 
@@ -74,8 +77,13 @@ export class KanjiDictionary {
   private async fetch(): Promise<void> {
     try {
       const base = typeof document !== 'undefined' && document.baseURI ? document.baseURI : '/';
+      // no-cache: vẫn dùng bản trong bộ nhớ đệm, nhưng HỎI LẠI server trước (ETag, 304 nếu
+      // không đổi). Không có nó thì trình duyệt giữ bản cũ tới 10 phút sau mỗi lần deploy
+      // (GitHub Pages: max-age=600) — bản cũ thiếu dữ liệu mới, chữ nào cũng thành "chữ đơn".
       const file = await firstValueFrom(
-        this.http.get<unknown>(new URL('content/kanji-dict.json', base).href),
+        this.http.get<unknown>(new URL('content/kanji-dict.json', base).href, {
+          headers: new HttpHeaders({ 'Cache-Control': 'no-cache' }),
+        }),
       );
       this.chars.set(sanitize(file));
       this.components.set(sanitizeComponents(file));
@@ -109,7 +117,7 @@ function sanitize(raw: unknown): Map<string, KanjiDictEntry> {
       mnemonic: text(item['mnemonic']),
       onyomi: texts(item['onyomi']),
       kunyomi: texts(item['kunyomi']),
-      parts: texts(item['parts']),
+      parts: Array.isArray(item['parts']) ? texts(item['parts']) : null,
       units: Array.isArray(item['units'])
         ? item['units'].flatMap((unit): KanjiDictUnit[] => {
             const u = unit as Record<string, unknown> | null;

@@ -18,9 +18,7 @@
         "バン"
       ],
       "kunyomi": [],
-      "parts": [
-        "一"
-      ],
+      "parts": [],
       "units": []
     },
     "上": {
@@ -66,9 +64,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "一"
-      ],
+      "parts": [],
       "units": []
     },
     "世": {
@@ -77,9 +73,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "廿"
-      ],
+      "parts": [],
       "units": []
     },
     "中": {
@@ -1139,9 +1133,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "儿"
-      ],
+      "parts": [],
       "units": []
     },
     "光": {
@@ -1227,9 +1219,7 @@
       "kunyomi": [
         "まる.い"
       ],
-      "parts": [
-        "冂"
-      ],
+      "parts": [],
       "units": []
     },
     "最": {
@@ -1823,9 +1813,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "口"
-      ],
+      "parts": [],
       "units": []
     },
     "員": {
@@ -2117,9 +2105,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "士"
-      ],
+      "parts": [],
       "units": []
     },
     "売": {
@@ -2200,9 +2186,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "夕"
-      ],
+      "parts": [],
       "units": []
     },
     "夜": {
@@ -2605,9 +2589,7 @@
       "kunyomi": [
         "ぬの"
       ],
-      "parts": [
-        "巾"
-      ],
+      "parts": [],
       "units": []
     },
     "希": {
@@ -2687,9 +2669,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "干"
-      ],
+      "parts": [],
       "units": []
     },
     "年": {
@@ -4044,9 +4024,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "亠"
-      ],
+      "parts": [],
       "units": []
     },
     "旅": {
@@ -4206,9 +4184,7 @@
       "kunyomi": [
         "すえ"
       ],
-      "parts": [
-        "木"
-      ],
+      "parts": [],
       "units": []
     },
     "札": {
@@ -4467,9 +4443,7 @@
         "と.まる",
         "と.める"
       ],
-      "parts": [
-        "卜"
-      ],
+      "parts": [],
       "units": []
     },
     "正": {
@@ -4566,9 +4540,7 @@
         "ダン"
       ],
       "kunyomi": [],
-      "parts": [
-        "殳"
-      ],
+      "parts": [],
       "units": [
         {
           "course": "n3-junbi",
@@ -4596,9 +4568,7 @@
       "kunyomi": [
         "たみ"
       ],
-      "parts": [
-        "氏"
-      ],
+      "parts": [],
       "units": []
     },
     "気": {
@@ -5875,9 +5845,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "亠"
-      ],
+      "parts": [],
       "units": []
     },
     "算": {
@@ -6202,9 +6170,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "目"
-      ],
+      "parts": [],
       "units": []
     },
     "臭": {
@@ -6383,9 +6349,7 @@
       "kunyomi": [
         "ち"
       ],
-      "parts": [
-        "皿"
-      ],
+      "parts": [],
       "units": []
     },
     "行": {
@@ -6394,9 +6358,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "彳"
-      ],
+      "parts": [],
       "units": []
     },
     "術": {
@@ -6550,9 +6512,7 @@
         "かど",
         "つの"
       ],
-      "parts": [
-        "𠂊"
-      ],
+      "parts": [],
       "units": []
     },
     "解": {
@@ -7766,9 +7726,7 @@
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
-      "parts": [
-        "升"
-      ],
+      "parts": [],
       "units": []
     },
     "食": {
@@ -7807,9 +7765,7 @@
       "kunyomi": [
         "ほね"
       ],
-      "parts": [
-        "月"
-      ],
+      "parts": [],
       "units": []
     },
     "高": {
@@ -8461,10 +8417,6 @@
     "区": {
       "name": "KHU",
       "meaning": "khu vực"
-    },
-    "升": {
-      "name": "THĂNG",
-      "meaning": "thăng/ đơn vị đo"
     },
     "占": {
       "name": "CHIẾM",

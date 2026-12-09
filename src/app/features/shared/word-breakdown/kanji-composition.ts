@@ -21,11 +21,13 @@ import { KanjiDictionary } from '../../../core/services/kanji-dictionary';
       <span class="composition-label">{{ t('composition.title') }}</span>
       @if (!dictionary.ready()) {
         <p class="muted small">{{ t('breakdown.loading') }}</p>
-      } @else if (parts().length === 0) {
+      } @else if (parts() === null) {
+        <p class="muted small">{{ t('composition.unknown') }}</p>
+      } @else if (parts()!.length === 0) {
         <p class="muted small">{{ t('composition.single') }}</p>
       } @else {
         <div class="equation">
-          @for (part of parts(); track $index; let last = $last) {
+          @for (part of parts()!; track $index; let last = $last) {
             <div class="tile">
               <span class="jp tile-char">{{ part.char }}</span>
               @if (part.info; as info) {
@@ -136,12 +138,13 @@ export class KanjiComposition {
   readonly hanViet = input('');
   readonly meaning = input('');
 
-  protected readonly parts = computed(() =>
-    (this.dictionary.lookup(this.char())?.parts ?? []).map((char) => ({
-      char,
-      info: this.dictionary.partInfo(char),
-    })),
-  );
+  /** null = chưa có dữ liệu cấu tạo; [] = chữ đơn. */
+  protected readonly parts = computed(() => {
+    const parts = this.dictionary.lookup(this.char())?.parts ?? null;
+    return parts === null
+      ? null
+      : parts.map((char) => ({ char, info: this.dictionary.partInfo(char) }));
+  });
 
   constructor() {
     void this.dictionary.load();

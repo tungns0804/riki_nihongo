@@ -406,7 +406,7 @@ const HAN = /\p{Script=Han}/u;
 function dictEntry(char) {
   let entry = kanjiDict.get(char);
   if (!entry) {
-    entry = { hanViet: '', meaning: '', mnemonic: '', onyomi: [], kunyomi: [], parts: [], units: [] };
+    entry = { hanViet: '', meaning: '', mnemonic: '', onyomi: [], kunyomi: [], parts: null, units: [] };
     kanjiDict.set(char, entry);
   }
   return entry;
@@ -478,7 +478,8 @@ function collectKanjiParts() {
     const [char, rest = ''] = line.split('\t');
     const parts = rest.trim().split(/\s+/).filter(Boolean);
     const entry = kanjiDict.get(char.trim());
-    if (!entry || parts.length === 0) continue;
+    if (!entry) continue;
+    // [] = chữ đơn (KanjiVG không tách); null (mặc định) = chưa có dữ liệu.
     entry.parts = parts;
     for (const part of parts) used.add(part);
   }
