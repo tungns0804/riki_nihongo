@@ -949,6 +949,13 @@ export function buildQuestions(unit: Unit, config: PracticeConfig): PracticeQues
     }
   })();
 
+  // Chỉ hỏi những từ đã chọn (từ ghép của một chữ) — lọc SAU khi dựng, để mồi nhiễu và
+  // câu ví dụ vẫn lấy trong cả bài (xem `wordIds`).
+  if (config.wordIds) {
+    const keep = new Set(config.wordIds);
+    all.splice(0, all.length, ...all.filter((question) => keep.has(question.noteId)));
+  }
+
   // Dòng "đang hỏi gì" cho câu tự dựng từ bảng dữ liệu (xem `askKey`).
   if (unit.kind === 'vocabulary' || unit.kind === 'kanji' || unit.kind === 'grammar') {
     const askKey = askKeyOf(unit.kind, config.direction);

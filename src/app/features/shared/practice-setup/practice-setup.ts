@@ -67,7 +67,29 @@ export class PracticeSetup {
    * thì vẫn chưa dùng được chữ đó. Luyện từ thì dùng nguyên các chiều của phần Từ vựng
    * (xem `kanjiWordsUnit`), kể cả câu ví dụ đi kèm để điền từ.
    */
-  protected readonly target = signal<'kanji' | 'words'>('kanji');
+  readonly target = model<'kanji' | 'words'>('kanji');
+
+  /**
+   * Khi luyện từ ghép: chỉ luyện từ của chữ này (mặt chữ, ví dụ 賃); null = cả bài.
+   *
+   * Là `model` để nút "Luyện từ của chữ này" trên từng thẻ chữ của trang bài chọn sẵn
+   * được, như bảng tóm tắt của trang từ vựng chọn sẵn cụm.
+   */
+  readonly kanjiChar = model<string | null>(null);
+
+  /** Các chữ của bài có từ ghép — mỗi chữ một nút ở hàng "Chữ". */
+  protected readonly charsWithWords = computed(() =>
+    this.unit().kind === 'kanji'
+      ? this.unit().kanji.filter((entry) => entry.words.length > 0)
+      : [],
+  );
+
+  /** Thẻ chữ đang chọn, khi đang luyện từ ghép của một chữ. */
+  private readonly selectedEntry = computed(() => {
+    const char = this.kanjiChar();
+    if (!this.practicingWords() || char === null) return null;
+    return this.charsWithWords().find((entry) => entry.character === char) ?? null;
+  });
 
   /** Bài kanji nhìn như bài từ vựng gồm các từ ghép; null với bài loại khác. */
   private readonly wordsUnit = computed(() =>
@@ -118,7 +140,9 @@ export class PracticeSetup {
    * `linkedSignal` chứ không đặt lại trong hàm chọn cụm: cụm còn đổi được từ bên ngoài
    * khung này (bảng "Tóm tắt bài" của trang từ vựng), đổi từ đâu số câu cũng phải theo.
    */
-  protected readonly limit = linkedSignal<number | null>(() => (this.group() === null ? 20 : null));
+  protected readonly limit = linkedSignal<number | null>(() =>
+    this.group() === null && this.selectedEntry() === null ? 20 : null,
+  );
   protected readonly limits = QUESTION_LIMITS;
 
   /** Chiều người học đã bấm chọn; null = chưa chọn, dùng chiều mặc định của bài. */
@@ -176,14 +200,17 @@ export class PracticeSetup {
 
   private config(): PracticeConfig {
     const unit = this.unit();
+    const entry = this.selectedEntry();
     return {
       moduleId: unit.moduleId,
       unitId: unit.id,
-      unitName: unit.name,
+      // Tên phiên nói rõ đang luyện từ của chữ nào — nhãn trên thanh tiến độ, màn kết quả.
+      unitName: entry ? `${unit.name} · ${entry.character}` : unit.name,
       answerMode: this.answerMode(),
       direction: this.direction(),
       questionLimit: this.limit(),
       group: this.group(),
+      wordIds: entry ? entry.words.map((word) => word.id) : null,
     };
   }
 
@@ -193,6 +220,10 @@ export class PracticeSetup {
 
   protected setTarget(target: 'kanji' | 'words'): void {
     this.target.set(target);
+  }
+
+  protected setKanjiChar(char: string | null): void {
+    this.kanjiChar.set(char);
   }
 
   protected setMode(mode: AnswerMode): void {

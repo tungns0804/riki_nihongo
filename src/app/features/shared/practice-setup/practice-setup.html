@@ -40,6 +40,38 @@
       </div>
     }
 
+    <!-- Luyện từ ghép của MỘT chữ thôi: một chữ chỉ hai ba từ, học xong chữ nào ôn ngay
+         từ của chữ đó. Mồi nhiễu vẫn lấy trong cả bài (xem PracticeConfig.wordIds). -->
+    @if (target() === 'words' && charsWithWords().length > 1) {
+      <div class="field">
+        <span class="label">{{ t('practice.kanjiChar') }}</span>
+        <div class="chips">
+          <button
+            type="button"
+            class="chip"
+            [class.is-active]="kanjiChar() === null"
+            [attr.aria-pressed]="kanjiChar() === null"
+            (click)="setKanjiChar(null)"
+          >
+            {{ t('common.all') }}
+          </button>
+          @for (entry of charsWithWords(); track entry.id) {
+            <button
+              type="button"
+              class="chip"
+              [class.is-active]="kanjiChar() === entry.character"
+              [attr.aria-pressed]="kanjiChar() === entry.character"
+              [attr.title]="entry.hanViet"
+              (click)="setKanjiChar(entry.character)"
+            >
+              <span class="jp">{{ entry.character }}</span>
+              <span class="muted small tnum">{{ entry.words.length }}</span>
+            </button>
+          }
+        </div>
+      </div>
+    }
+
     @if (directions().length > 1) {
       <div class="field">
         <span class="label">{{ t('practice.direction') }}</span>

@@ -1,4 +1,13 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input, linkedSignal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  ElementRef,
+  computed,
+  inject,
+  input,
+  linkedSignal,
+  viewChild,
+} from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { COURSE, moduleOf } from '../../core/course/course.config';
@@ -66,6 +75,34 @@ export class KanjiDetail {
     source: () => this.id(),
     computation: () => null,
   });
+
+  /**
+   * Khung luyện tập đang luyện chữ hay từ ghép, và từ ghép của chữ nào — ràng buộc hai
+   * chiều với khung, để nút trên từng thẻ chữ chọn sẵn được. Sang bài khác thì về mặc định.
+   */
+  protected readonly practiceTarget = linkedSignal<string, 'kanji' | 'words'>({
+    source: () => this.id(),
+    computation: () => 'kanji',
+  });
+  protected readonly practiceChar = linkedSignal<string, string | null>({
+    source: () => this.id(),
+    computation: () => null,
+  });
+
+  private readonly setupRef = viewChild('setup', { read: ElementRef });
+
+  /**
+   * "Luyện từ của chữ này": chọn sẵn luyện từ ghép của đúng chữ đó rồi cuộn lên khung
+   * luyện tập — người học vẫn chọn được chiều hỏi trước khi bấm Bắt đầu.
+   */
+  protected practiceWordsOf(char: string): void {
+    this.practiceTarget.set('words');
+    this.practiceChar.set(char);
+    (this.setupRef()?.nativeElement as HTMLElement | undefined)?.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start',
+    });
+  }
 
   protected toggleChar(entryId: string): void {
     this.openChar.update((current) => (current === entryId ? null : entryId));

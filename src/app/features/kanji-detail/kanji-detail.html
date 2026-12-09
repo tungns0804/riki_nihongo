@@ -70,7 +70,12 @@
           </section>
         }
 
-        <app-practice-setup [unit]="data" />
+        <app-practice-setup
+          #setup
+          [unit]="data"
+          [(target)]="practiceTarget"
+          [(kanjiChar)]="practiceChar"
+        />
 
         <div class="kanji-grid">
           @for (entry of entries(); track entry.id) {
@@ -130,7 +135,16 @@
 
               @if (entry.words.length > 0) {
                 <div class="kanji-words">
-                  <span class="label"><app-t key="kanji.words" /></span>
+                  <div class="kanji-words-head">
+                    <span class="label"><app-t key="kanji.words" /></span>
+                    <button
+                      type="button"
+                      class="btn btn-sm btn-ghost"
+                      (click)="practiceWordsOf(entry.character)"
+                    >
+                      {{ t('kanji.practiceWords', { count: entry.words.length }) }}
+                    </button>
+                  </div>
                   <ul>
                     @for (word of entry.words; track word.id) {
                       @let key = entry.id + ':' + word.id;

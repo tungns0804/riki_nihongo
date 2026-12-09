@@ -77,6 +77,14 @@ export interface PracticeConfig {
    * tiến độ của bài — làm lại 3 câu vừa sai mà đúng cả 3 thì không phải là "đạt 100% bài".
    */
   retryWrong?: boolean;
+  /**
+   * Chỉ hỏi những từ có id này; null / thiếu = mọi từ (sau khi đã lọc theo cụm).
+   *
+   * Dùng cho "luyện từ ghép của MỘT chữ" trong bài kanji. Khác `group` ở chỗ chỉ lọc CÂU
+   * HỎI, còn mồi nhiễu vẫn lấy trong cả bài: một chữ thường chỉ có hai ba từ ghép, lấy
+   * mồi nhiễu trong số đó thì không đủ bốn lựa chọn.
+   */
+  wordIds?: readonly string[] | null;
 }
 
 /**
