@@ -1,0 +1,7 @@
+{
+  "name": "BTVN Bài 2",
+  "description": "Bài tập về nhà của Bài 2 trên website (chữ 他・借・優・候・便・供・価・係・仲・停, đã gộp vào Bài 1) — 20 câu: 5 câu chọn chữ Hán, 15 câu chọn cách đọc.",
+  "kind": "test",
+  "parent": "01-bai-1",
+  "order": 102
+}

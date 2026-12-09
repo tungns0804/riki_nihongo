@@ -1,0 +1,778 @@
+{
+  "id": "02-bai-2-btvn",
+  "name": "BTVN Bài 2",
+  "description": "Bài tập về nhà của Bài 2 trên website (chữ 他・借・優・候・便・供・価・係・仲・停, đã gộp vào Bài 1) — 20 câu: 5 câu chọn chữ Hán, 15 câu chọn cách đọc.",
+  "kind": "test",
+  "parent": "01-bai-1",
+  "group": "",
+  "sections": [
+    {
+      "id": "btvn-b2",
+      "title": "漢字 — Chữ Hán và cách đọc (20 câu)",
+      "instructions": "",
+      "skill": "kanji",
+      "questions": [
+        {
+          "id": "kj-b2-01",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "家を「かりる」。",
+          "promptReading": "いえを かりる。",
+          "promptTranslation": "Thuê nhà.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "貸",
+              "translation": "かす · Cho mượn, cho thuê (貸す)",
+              "note": "貸 (THẢI) âm Kun か.す — CHO mượn, CHO thuê: ngược chiều với かりる. Hai chữ này rất hay bị đem ra bẫy nhau."
+            },
+            {
+              "id": "c2",
+              "text": "昔",
+              "translation": "むかし · Ngày xưa (昔)",
+              "note": "昔 (TÍCH) là phần bên phải của 借 nhưng thiếu bộ Nhân đứng 亻; đọc むかし = ngày xưa."
+            },
+            {
+              "id": "c3",
+              "text": "倍",
+              "translation": "バイ · Gấp đôi, lần (倍)",
+              "note": "倍 (BỘI) đọc バイ — gấp bao nhiêu lần (二倍), không đọc か."
+            },
+            {
+              "id": "c4",
+              "text": "借",
+              "translation": "かりる · Mượn, thuê, vay (借りる)",
+              "note": "Đúng: 借 (TÁ) âm Kun か.りる — đi mượn, đi thuê, đi vay: 家を借りる = thuê nhà."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "借りる (かりる) = mượn / thuê / vay (mình nhận về); 貸す (かす) = cho mượn / cho thuê (mình đưa đi). Nhớ: 借 = người (亻) + ngày xưa (昔). Cùng chữ 借: 借金 (しゃっきん) tiền nợ.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-02",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "「ほか」に意見無いですか。",
+          "promptReading": "ほかに いけん ないですか。",
+          "promptTranslation": "Còn ý kiến nào khác không?",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "地",
+              "translation": "チ・ジ · Đất (地)",
+              "note": "地 (ĐỊA) đọc チ / ジ: 地図, 地震 — không đọc ほか."
+            },
+            {
+              "id": "c2",
+              "text": "他",
+              "translation": "ほか · Khác, ngoài ra (他)",
+              "note": "Đúng: 他 (THA) âm Kun ほか — 他に = ngoài ra, khác nữa."
+            },
+            {
+              "id": "c3",
+              "text": "備",
+              "translation": "そな.える · Chuẩn bị (備)",
+              "note": "備 (BỊ) đọc ビ, âm Kun そな.える (備える = chuẩn bị)."
+            },
+            {
+              "id": "c4",
+              "text": "外",
+              "translation": "そと・ほか · Bên ngoài (外)",
+              "note": "外 cũng có cách đọc ほか, nhưng 外 nói về phía ngoài (〜の外); \"ngoài ra, cái khác\" như trong câu này viết 他に — đúng chữ của bài."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "他に (ほかに) = ngoài ra, khác nữa. Cùng chữ 他: 他人 (たにん) người khác, 他国 (たこく) nước khác, 他社 (たしゃ) công ty khác.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-03",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "「他国」の文化を学ぶ。",
+          "promptReading": "たこくの ぶんかを まなぶ。",
+          "promptTranslation": "Học văn hoá của nước khác.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "たこっく",
+              "translation": "không có từ này",
+              "note": "国 đọc こく, không có âm ngắt っ ở giữa: た＋こく."
+            },
+            {
+              "id": "c2",
+              "text": "たこうくう",
+              "translation": "không có từ này",
+              "note": "Sai cả hai chỗ: 国 không kéo dài thành こう, cũng không thêm う ở cuối."
+            },
+            {
+              "id": "c3",
+              "text": "たこうく",
+              "translation": "không có từ này",
+              "note": "国 đọc こく ngắn, không kéo dài thành こう."
+            },
+            {
+              "id": "c4",
+              "text": "たこく",
+              "translation": "他国 · Nước khác, ngoại quốc",
+              "note": "Đúng: 他国 (たこく). 他 (THA) âm On タ + 国 (QUỐC) âm On コク."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "他 âm On タ: 他国 (たこく), 他人 (たにん), 他社 (たしゃ). Âm Kun ほか: 他に (ほかに).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-04",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "「すぐれた」作品を作る。",
+          "promptReading": "すぐれた さくひんを つくる。",
+          "promptTranslation": "Làm ra một tác phẩm xuất sắc.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "優",
+              "translation": "すぐ.れる・やさ.しい · Xuất sắc; hiền dịu (優)",
+              "note": "Đúng: 優 (ƯU) âm Kun すぐ.れる — 優れた = xuất sắc, vượt trội."
+            },
+            {
+              "id": "c2",
+              "text": "係",
+              "translation": "かか.り · Phụ trách (係)",
+              "note": "係 (HỆ) đọc ケイ / かか.り: 関係, 係員 — không đọc すぐ."
+            },
+            {
+              "id": "c3",
+              "text": "停",
+              "translation": "テイ · Dừng (停)",
+              "note": "停 (ĐÌNH) đọc テイ: 停止, 停電 — chữ dừng lại."
+            },
+            {
+              "id": "c4",
+              "text": "憂",
+              "translation": "うれ.える · Lo âu (憂)",
+              "note": "憂 (ƯU) chính là phần bên phải của 優 nhưng thiếu bộ Nhân đứng 亻; đọc うれ.える = lo âu. Cùng âm Hán Việt ƯU nên rất dễ lẫn."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "優 có hai âm Kun: すぐ.れる (xuất sắc — 優れた作品) và やさ.しい (hiền dịu — 優しい人). Âm On ユウ: 優勝 (ゆうしょう) vô địch, 優秀 (ゆうしゅう) ưu tú, 俳優 (はいゆう) diễn viên.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-05",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "「優しい」田中さんはこんなひどいことをするはずがない。",
+          "promptReading": "やさしい たなかさんは こんな ひどいことを するはずが ない。",
+          "promptTranslation": "Anh Tanaka hiền lành không thể nào làm điều tồi tệ như thế này.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "やさし",
+              "translation": "không có từ này",
+              "note": "Thiếu đuôi い: tính từ đuôi い đứng trước danh từ giữ nguyên い (優しい田中さん)."
+            },
+            {
+              "id": "c2",
+              "text": "やさしい",
+              "translation": "優しい · Hiền lành, dịu dàng",
+              "note": "Đúng: 優しい (やさしい) = hiền lành, dịu dàng."
+            },
+            {
+              "id": "c3",
+              "text": "やさっし",
+              "translation": "không có từ này",
+              "note": "Không có âm ngắt っ: やさ＋しい."
+            },
+            {
+              "id": "c4",
+              "text": "やさしえ",
+              "translation": "không có từ này",
+              "note": "Đuôi tính từ là い, không phải え."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "優しい (やさしい) = hiền, tốt bụng — viết chữ 優. Đừng lẫn với 易しい (cũng đọc やさしい) = dễ. 〜はずがない = không thể nào ….",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-06",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "初秋の「候」、夜空には涼しい風がそよぎ、星が輝いています。",
+          "promptReading": "しょしゅうの こう、よぞらには すずしい かぜが そよぎ、ほしが かがやいています。",
+          "promptTranslation": "Tiết đầu thu, trên bầu trời đêm gió mát hiu hiu thổi, những vì sao lấp lánh.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "こ",
+              "translation": "không có từ này",
+              "note": "候 âm On có trường âm: コウ, không đọc ngắn こ."
+            },
+            {
+              "id": "c2",
+              "text": "こお",
+              "translation": "không có từ này",
+              "note": "Trường âm của お-đoạn viết bằng う (こう), không phải お."
+            },
+            {
+              "id": "c3",
+              "text": "こう",
+              "translation": "候 · Tiết, mùa (trong thư từ)",
+              "note": "Đúng: 候 (HẬU) âm On コウ — 〜の候 = vào tiết …, câu chào mở đầu thư trang trọng."
+            },
+            {
+              "id": "c4",
+              "text": "こい",
+              "translation": "không có từ này",
+              "note": "こい là 恋 / 鯉 — không liên quan tới 候."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "〜の候 (こう) là cách mở đầu thư theo mùa: 初秋の候 = tiết đầu thu. Cùng chữ 候: 気候 (きこう) khí hậu, 候補 (こうほ) ứng cử viên.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-07",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "「便利」でも、パソコンを使いません。",
+          "promptReading": "べんりでも、パソコンを つかいません。",
+          "promptTranslation": "Dù tiện lợi nhưng tôi không dùng máy tính.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "べんり",
+              "translation": "便利 · Tiện lợi",
+              "note": "Đúng: 便利 (べんり). 便 (TIỆN) âm On ベン + 利 (LỢI) âm On リ."
+            },
+            {
+              "id": "c2",
+              "text": "べり",
+              "translation": "không có từ này",
+              "note": "Thiếu ん: 便 đọc べん chứ không phải べ."
+            },
+            {
+              "id": "c3",
+              "text": "へんり",
+              "translation": "không có từ này",
+              "note": "便 đọc âm đục べん, không phải へん (へん là 変 / 辺)."
+            },
+            {
+              "id": "c4",
+              "text": "でんり",
+              "translation": "không có từ này",
+              "note": "でん là 電 (điện), không phải 便."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "便 có hai âm On: ベン (便利 べんり, 不便 ふべん) và ビン (郵便 ゆうびん, 航空便 こうくうびん).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-08",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "亡くなった父のために、毎朝ぶつだんに花とお茶を「供える」。",
+          "promptReading": "なくなった ちちのために、まいあさ ぶつだんに はなと おちゃを そなえる。",
+          "promptTranslation": "Mỗi sáng tôi dâng hoa và trà lên bàn thờ Phật cho người cha đã mất.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "たくわえる",
+              "translation": "蓄える · Tích trữ, để dành",
+              "note": "たくわえる là 蓄える (tích trữ) — chữ khác."
+            },
+            {
+              "id": "c2",
+              "text": "そなえる",
+              "translation": "供える · Dâng, cúng",
+              "note": "Đúng: 供える (そなえる) = dâng lên, cúng (hoa, trà, đồ ăn lên bàn thờ)."
+            },
+            {
+              "id": "c3",
+              "text": "ささえる",
+              "translation": "支える · Chống đỡ, nâng đỡ",
+              "note": "ささえる là 支える (chống đỡ, hỗ trợ)."
+            },
+            {
+              "id": "c4",
+              "text": "さしえる",
+              "translation": "không có từ này",
+              "note": "Không có động từ さしえる (さしえ là 挿絵 = tranh minh hoạ)."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "供 (CUNG) âm Kun そな.える = dâng cúng; とも trong 子供 (こども). Âm On キョウ: 提供 (ていきょう) cung cấp, 供給 (きょうきゅう) cung ứng. Đừng lẫn với 備える (cũng đọc そなえる) = chuẩn bị, phòng bị.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-09",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "日本とベトナムの気「こう」は違う。",
+          "promptReading": "にほんと ベトナムの きこうは ちがう。",
+          "promptTranslation": "Khí hậu của Nhật Bản và Việt Nam khác nhau.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "備",
+              "translation": "ビ · Chuẩn bị (備)",
+              "note": "備 (BỊ) đọc ビ: 準備 (じゅんび) — không đọc こう."
+            },
+            {
+              "id": "c2",
+              "text": "候",
+              "translation": "コウ · Khí hậu, mùa (候)",
+              "note": "Đúng: 候 (HẬU) âm On コウ — 気候 (きこう) = khí hậu."
+            },
+            {
+              "id": "c3",
+              "text": "値",
+              "translation": "チ · Giá trị (値)",
+              "note": "値 (TRỊ) đọc チ / ね: 価値 (かち), 値段 (ねだん)."
+            },
+            {
+              "id": "c4",
+              "text": "優",
+              "translation": "ユウ · Ưu tú (優)",
+              "note": "優 (ƯU) đọc ユウ: 優勝 (ゆうしょう)."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "気候 (きこう) = khí hậu. Cùng chữ 候: 候補 (こうほ) ứng cử viên, 〜の候 (こう) tiết … (trong thư).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-10",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "テニスの全国大会で「ゆうしょう」し、トロフィーをもらった。",
+          "promptReading": "テニスの ぜんこくたいかいで ゆうしょうし、トロフィーを もらった。",
+          "promptTranslation": "Tôi vô địch giải quần vợt toàn quốc và nhận được cúp.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "勝優",
+              "translation": "không có từ này",
+              "note": "Đúng hai chữ nhưng đảo thứ tự: 優 (ゆう) đứng trước, 勝 (しょう) đứng sau."
+            },
+            {
+              "id": "c2",
+              "text": "優勝",
+              "translation": "優勝 · Vô địch, chiến thắng",
+              "note": "Đúng: 優勝 (ゆうしょう). 優 (ƯU) âm On ユウ + 勝 (THẮNG) âm On ショウ."
+            },
+            {
+              "id": "c3",
+              "text": "優値",
+              "translation": "không có từ này",
+              "note": "値 (TRỊ) đọc チ, không đọc しょう."
+            },
+            {
+              "id": "c4",
+              "text": "便暖",
+              "translation": "không có từ này",
+              "note": "便 (TIỆN) đọc ベン, 暖 (NOÃN) đọc ダン — không ra ゆうしょう."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "優勝 (ゆうしょう) = giành chức vô địch. Cùng chữ 優: 優秀 (ゆうしゅう) ưu tú, 俳優 (はいゆう) diễn viên.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-11",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "候補",
+          "promptReading": "",
+          "promptTranslation": "Ứng cử viên, ứng viên.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "こうほ",
+              "translation": "候補 · Ứng cử viên",
+              "note": "Đúng: 候補 (こうほ). 候 (HẬU) âm On コウ + 補 (BỔ) âm On ホ."
+            },
+            {
+              "id": "c2",
+              "text": "ごうこ",
+              "translation": "không có từ này",
+              "note": "候 không đục thành ご, và 補 đọc ほ chứ không phải こ."
+            },
+            {
+              "id": "c3",
+              "text": "こうぼ",
+              "translation": "酵母 · Men (nấm men)",
+              "note": "補 đọc ほ trong, không đục thành ぼ (こうぼ là 酵母 = men)."
+            },
+            {
+              "id": "c4",
+              "text": "ごうほ",
+              "translation": "không có từ này",
+              "note": "候 đọc こう trong, không đục thành ごう."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "候補 (こうほ) = ứng cử viên: 候補者 (こうほしゃ) người ứng cử, 立候補 (りっこうほ) ra ứng cử.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-12",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "価格",
+          "promptReading": "",
+          "promptTranslation": "Giá cả.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "かかく",
+              "translation": "価格 · Giá cả",
+              "note": "Đúng: 価格 (かかく). 価 (GIÁ) âm On カ + 格 (CÁCH) âm On カク."
+            },
+            {
+              "id": "c2",
+              "text": "はがく",
+              "translation": "không có từ này",
+              "note": "価 đọc か, không đọc は; 格 cũng không đục thành がく."
+            },
+            {
+              "id": "c3",
+              "text": "はかく",
+              "translation": "không có từ này",
+              "note": "価 đọc か, không đọc は."
+            },
+            {
+              "id": "c4",
+              "text": "かがく",
+              "translation": "科学 · Khoa học",
+              "note": "かがく là 科学 (khoa học) / 化学 (hoá học) — 格 đọc かく trong, không đục."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "価 (GIÁ) âm On カ: 価格 (かかく) giá cả, 価値 (かち) giá trị, 評価 (ひょうか) đánh giá. Đề gốc ghi はがく hai lần; ở đây đổi một lựa chọn thành はかく để bốn lựa chọn khác nhau.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-13",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "便利",
+          "promptReading": "",
+          "promptTranslation": "Tiện lợi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "へんじ",
+              "translation": "返事 · Trả lời",
+              "note": "へんじ là 返事 (trả lời) — 便 đọc べん đục, và 利 đọc り."
+            },
+            {
+              "id": "c2",
+              "text": "べんし",
+              "translation": "弁士 · Người diễn thuyết",
+              "note": "利 đọc り, không phải し."
+            },
+            {
+              "id": "c3",
+              "text": "へんしん",
+              "translation": "返信 · Hồi âm",
+              "note": "へんしん là 返信 (hồi âm) / 変身 (biến hình) — sai cả hai chữ."
+            },
+            {
+              "id": "c4",
+              "text": "べんり",
+              "translation": "便利 · Tiện lợi",
+              "note": "Đúng: 便利 (べんり). 便 (TIỆN) âm On ベン + 利 (LỢI) âm On リ."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "便利 (べんり) tiện lợi ↔ 不便 (ふべん) bất tiện. Âm On thứ hai của 便 là ビン: 郵便局 (ゆうびんきょく) bưu điện.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-14",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "関係",
+          "promptReading": "",
+          "promptTranslation": "Quan hệ, liên quan.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "かんけい",
+              "translation": "関係 · Quan hệ",
+              "note": "Đúng: 関係 (かんけい). 関 (QUAN) âm On カン + 係 (HỆ) âm On ケイ."
+            },
+            {
+              "id": "c2",
+              "text": "かんせつ",
+              "translation": "間接 · Gián tiếp",
+              "note": "かんせつ là 間接 (gián tiếp) — 係 không đọc せつ."
+            },
+            {
+              "id": "c3",
+              "text": "かんし",
+              "translation": "監視 · Giám sát",
+              "note": "かんし là 監視 (giám sát)."
+            },
+            {
+              "id": "c4",
+              "text": "かんげい",
+              "translation": "歓迎 · Hoan nghênh",
+              "note": "かんげい là 歓迎 (hoan nghênh) — 係 đọc けい trong, không đục."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "係 (HỆ) âm On ケイ: 関係 (かんけい). Âm Kun かか.り: 係員 (かかりいん) nhân viên phụ trách, 係長 (かかりちょう) tổ trưởng.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-15",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "他人",
+          "promptReading": "",
+          "promptTranslation": "Người khác, người dưng.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "たにん",
+              "translation": "他人 · Người khác",
+              "note": "Đúng: 他人 (たにん). 他 (THA) âm On タ + 人 âm On ニン."
+            },
+            {
+              "id": "c2",
+              "text": "だにん",
+              "translation": "không có từ này",
+              "note": "他 đọc た trong, không đục thành だ."
+            },
+            {
+              "id": "c3",
+              "text": "たじん",
+              "translation": "không có từ này",
+              "note": "人 ở đây đọc にん, không phải じん (じん là cách đọc trong 日本人, 外国人)."
+            },
+            {
+              "id": "c4",
+              "text": "だじん",
+              "translation": "không có từ này",
+              "note": "Sai cả hai chỗ."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "人 có hai âm On: ニン (他人 たにん, 三人 さんにん) và ジン (日本人 にほんじん). Cùng chữ 他: 他国 (たこく), 他社 (たしゃ).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-16",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "提供",
+          "promptReading": "",
+          "promptTranslation": "Cung cấp, tài trợ.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "てきゅう",
+              "translation": "không có từ này",
+              "note": "提 đọc てい có trường âm, và 供 đọc きょう (có ょ)."
+            },
+            {
+              "id": "c2",
+              "text": "ていぎょう",
+              "translation": "không có từ này",
+              "note": "供 đọc きょう trong, không đục thành ぎょう."
+            },
+            {
+              "id": "c3",
+              "text": "ていきょう",
+              "translation": "提供 · Cung cấp",
+              "note": "Đúng: 提供 (ていきょう). 提 (ĐỀ) âm On テイ + 供 (CUNG) âm On キョウ."
+            },
+            {
+              "id": "c4",
+              "text": "ていきゅう",
+              "translation": "không có từ này",
+              "note": "供 là きょう (よ), không phải きゅう (ゆ) — きゅう là âm của 給, 休, 急."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "供 âm On キョウ: 提供 (ていきょう), 供給 (きょうきゅう) — từ sau có cả hai âm dễ lẫn: きょう rồi tới きゅう.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-17",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "借金",
+          "promptReading": "",
+          "promptTranslation": "Tiền nợ, vay nợ.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "かりかね",
+              "translation": "không có từ này",
+              "note": "Ghép hai âm Kun (借り＋金) — từ Hán ghép này đọc âm On."
+            },
+            {
+              "id": "c2",
+              "text": "しゃっきん",
+              "translation": "借金 · Tiền nợ, khoản vay",
+              "note": "Đúng: 借金 (しゃっきん). 借 (TÁ) âm On シャク, gặp き thì ク thành っ: しゃく＋きん → しゃっきん."
+            },
+            {
+              "id": "c3",
+              "text": "かりがね",
+              "translation": "không có từ này",
+              "note": "Cũng là ghép âm Kun như かりかね, thêm cả âm đục."
+            },
+            {
+              "id": "c4",
+              "text": "じゃっきん",
+              "translation": "không có từ này",
+              "note": "借 đọc しゃ trong, không đục thành じゃ."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "借 âm On シャク, đứng trước âm hàng カ thì ngắt: 借金 (しゃっきん). Âm Kun か.りる: 借りる (かりる) mượn, vay.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-18",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "停止",
+          "promptReading": "",
+          "promptTranslation": "Dừng lại, đình chỉ.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "でし",
+              "translation": "弟子 · Đệ tử, học trò",
+              "note": "でし là 弟子 (đệ tử) — 停 đọc てい trong, có trường âm."
+            },
+            {
+              "id": "c2",
+              "text": "ていし",
+              "translation": "停止 · Dừng lại",
+              "note": "Đúng: 停止 (ていし). 停 (ĐÌNH) âm On テイ + 止 (CHỈ) âm On シ."
+            },
+            {
+              "id": "c3",
+              "text": "てじ",
+              "translation": "không có từ này",
+              "note": "停 thiếu trường âm い, và 止 đọc し trong."
+            },
+            {
+              "id": "c4",
+              "text": "ていじ",
+              "translation": "定時 · Đúng giờ quy định",
+              "note": "ていじ là 定時 (giờ quy định) — 止 không đục thành じ."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "停 (ĐÌNH) âm On テイ: 停止 (ていし) dừng, 停電 (ていでん) cúp điện, バス停 (バスてい) trạm xe buýt.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-19",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "仲間",
+          "promptReading": "",
+          "promptTranslation": "Bạn bè, đồng đội.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "じかん",
+              "translation": "時間 · Thời gian",
+              "note": "じかん là 時間 — cùng chữ 間 nhưng chữ đầu là 時."
+            },
+            {
+              "id": "c2",
+              "text": "なかなお",
+              "translation": "không có từ này",
+              "note": "なかなお(り) là 仲直り (làm lành) — 間 không đọc なお."
+            },
+            {
+              "id": "c3",
+              "text": "なかま",
+              "translation": "仲間 · Bạn bè, đồng đội",
+              "note": "Đúng: 仲間 (なかま). 仲 âm Kun なか + 間 âm Kun ま."
+            },
+            {
+              "id": "c4",
+              "text": "なかよし",
+              "translation": "仲良し · Bạn thân, thân thiết",
+              "note": "なかよし là 仲良し (bạn thân) — cùng chữ 仲 nhưng chữ sau là 良し."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "仲 (TRỌNG) âm Kun なか = quan hệ: 仲間 (なかま) đồng đội, 仲良し (なかよし) thân thiết, 仲直り (なかなおり) làm lành. Âm On チュウ: 仲介 (ちゅうかい) môi giới.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "kj-b2-20",
+          "skill": "kanji",
+          "prompt": "",
+          "promptJapanese": "優勝",
+          "promptReading": "",
+          "promptTranslation": "Vô địch, chiến thắng.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "じゅうしょう",
+              "translation": "重傷 · Vết thương nặng",
+              "note": "じゅうしょう là 重傷 (bị thương nặng) — 優 đọc ゆう."
+            },
+            {
+              "id": "c2",
+              "text": "じゅうよう",
+              "translation": "重要 · Quan trọng",
+              "note": "じゅうよう là 重要 (quan trọng) — sai cả hai chữ."
+            },
+            {
+              "id": "c3",
+              "text": "ゆうよう",
+              "translation": "有用 · Hữu dụng",
+              "note": "ゆうよう là 有用 (hữu dụng) — 勝 đọc しょう, không phải よう."
+            },
+            {
+              "id": "c4",
+              "text": "ゆうしょう",
+              "translation": "優勝 · Vô địch",
+              "note": "Đúng: 優勝 (ゆうしょう). 優 (ƯU) âm On ユウ + 勝 (THẮNG) âm On ショウ."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "優勝 (ゆうしょう) = vô địch. Cùng chữ 優: 優秀 (ゆうしゅう) ưu tú, 俳優 (はいゆう) diễn viên, 優しい (やさしい) hiền dịu.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}

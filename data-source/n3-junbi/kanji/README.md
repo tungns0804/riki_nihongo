@@ -57,6 +57,7 @@ của đúng những chữ đó bên `btvn-co-ban/kanji/` — cùng một websit
 | ---------------- | ---------- | ------------------------------------------------- |
 | `01-bai-1`       | Bài 1      | 21 chữ bộ Nhân đứng 亻 (gộp Bài 1 và Bài 2 của website) |
 | `01-bai-1-btvn`  | BTVN Bài 1 | Đề 20 câu, bài CON của `01-bai-1`                 |
+| `02-bai-2-btvn`  | BTVN Bài 2 | Đề 20 câu của Bài 2 trên website (5 chọn chữ Hán, 15 cách đọc, giữ thứ tự đề gốc), cũng là bài CON của `01-bai-1` vì Bài 2 đã gộp vào đó |
 | `03-bai-3`       | Bài 3      | 11 chữ bộ 彳, 殳 và nhóm 直, chép từ PDF 漢字ハンバーガー BUỔI 03, có cách nhớ và câu ví dụ |
 | `09-bai-9`       | Bài 9      | 10 chữ bộ Bối 貝, chép từ PDF 漢字ハンバーガー BUỔI 09, có cách nhớ và câu ví dụ |
 | `09-bai-9-btvn`  | BTVN Bài 9 | Đề 20 câu (10 viết chữ Hán, 10 cách đọc), bài CON của `09-bai-9` |

@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-09T05:42:24.090Z",
+  "generatedAt": "2026-12-09T15:22:07.594Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -538,6 +538,17 @@
           "itemCount": 20,
           "order": 101,
           "file": "kanji/01-bai-1-btvn.json"
+        },
+        {
+          "id": "02-bai-2-btvn",
+          "name": "BTVN Bài 2",
+          "description": "Bài tập về nhà của Bài 2 trên website (chữ 他・借・優・候・便・供・価・係・仲・停, đã gộp vào Bài 1) — 20 câu: 5 câu chọn chữ Hán, 15 câu chọn cách đọc.",
+          "kind": "test",
+          "parent": "01-bai-1",
+          "group": "",
+          "itemCount": 20,
+          "order": 102,
+          "file": "kanji/02-bai-2-btvn.json"
         },
         {
           "id": "09-bai-9-btvn",

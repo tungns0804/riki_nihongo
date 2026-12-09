@@ -1,0 +1,521 @@
+{
+  "sections": [
+    {
+      "id": "btvn-b2",
+      "title": "漢字 — Chữ Hán và cách đọc (20 câu)",
+      "skill": "kanji",
+      "questions": [
+        {
+          "id": "kj-b2-01",
+          "promptJapanese": "家を「かりる」。",
+          "promptReading": "いえを かりる。",
+          "promptVietnamese": "Thuê nhà.",
+          "choices": [
+            "貸",
+            "昔",
+            "倍",
+            "借"
+          ],
+          "choicesVietnamese": [
+            "かす · Cho mượn, cho thuê (貸す)",
+            "むかし · Ngày xưa (昔)",
+            "バイ · Gấp đôi, lần (倍)",
+            "かりる · Mượn, thuê, vay (借りる)"
+          ],
+          "choiceNotes": [
+            "貸 (THẢI) âm Kun か.す — CHO mượn, CHO thuê: ngược chiều với かりる. Hai chữ này rất hay bị đem ra bẫy nhau.",
+            "昔 (TÍCH) là phần bên phải của 借 nhưng thiếu bộ Nhân đứng 亻; đọc むかし = ngày xưa.",
+            "倍 (BỘI) đọc バイ — gấp bao nhiêu lần (二倍), không đọc か.",
+            "Đúng: 借 (TÁ) âm Kun か.りる — đi mượn, đi thuê, đi vay: 家を借りる = thuê nhà."
+          ],
+          "answer": 4,
+          "explanation": "借りる (かりる) = mượn / thuê / vay (mình nhận về); 貸す (かす) = cho mượn / cho thuê (mình đưa đi). Nhớ: 借 = người (亻) + ngày xưa (昔). Cùng chữ 借: 借金 (しゃっきん) tiền nợ."
+        },
+        {
+          "id": "kj-b2-02",
+          "promptJapanese": "「ほか」に意見無いですか。",
+          "promptReading": "ほかに いけん ないですか。",
+          "promptVietnamese": "Còn ý kiến nào khác không?",
+          "choices": [
+            "地",
+            "他",
+            "備",
+            "外"
+          ],
+          "choicesVietnamese": [
+            "チ・ジ · Đất (地)",
+            "ほか · Khác, ngoài ra (他)",
+            "そな.える · Chuẩn bị (備)",
+            "そと・ほか · Bên ngoài (外)"
+          ],
+          "choiceNotes": [
+            "地 (ĐỊA) đọc チ / ジ: 地図, 地震 — không đọc ほか.",
+            "Đúng: 他 (THA) âm Kun ほか — 他に = ngoài ra, khác nữa.",
+            "備 (BỊ) đọc ビ, âm Kun そな.える (備える = chuẩn bị).",
+            "外 cũng có cách đọc ほか, nhưng 外 nói về phía ngoài (〜の外); \"ngoài ra, cái khác\" như trong câu này viết 他に — đúng chữ của bài."
+          ],
+          "answer": 2,
+          "explanation": "他に (ほかに) = ngoài ra, khác nữa. Cùng chữ 他: 他人 (たにん) người khác, 他国 (たこく) nước khác, 他社 (たしゃ) công ty khác."
+        },
+        {
+          "id": "kj-b2-03",
+          "promptJapanese": "「他国」の文化を学ぶ。",
+          "promptReading": "たこくの ぶんかを まなぶ。",
+          "promptVietnamese": "Học văn hoá của nước khác.",
+          "choices": [
+            "たこっく",
+            "たこうくう",
+            "たこうく",
+            "たこく"
+          ],
+          "choicesVietnamese": [
+            "không có từ này",
+            "không có từ này",
+            "không có từ này",
+            "他国 · Nước khác, ngoại quốc"
+          ],
+          "choiceNotes": [
+            "国 đọc こく, không có âm ngắt っ ở giữa: た＋こく.",
+            "Sai cả hai chỗ: 国 không kéo dài thành こう, cũng không thêm う ở cuối.",
+            "国 đọc こく ngắn, không kéo dài thành こう.",
+            "Đúng: 他国 (たこく). 他 (THA) âm On タ + 国 (QUỐC) âm On コク."
+          ],
+          "answer": 4,
+          "explanation": "他 âm On タ: 他国 (たこく), 他人 (たにん), 他社 (たしゃ). Âm Kun ほか: 他に (ほかに)."
+        },
+        {
+          "id": "kj-b2-04",
+          "promptJapanese": "「すぐれた」作品を作る。",
+          "promptReading": "すぐれた さくひんを つくる。",
+          "promptVietnamese": "Làm ra một tác phẩm xuất sắc.",
+          "choices": [
+            "優",
+            "係",
+            "停",
+            "憂"
+          ],
+          "choicesVietnamese": [
+            "すぐ.れる・やさ.しい · Xuất sắc; hiền dịu (優)",
+            "かか.り · Phụ trách (係)",
+            "テイ · Dừng (停)",
+            "うれ.える · Lo âu (憂)"
+          ],
+          "choiceNotes": [
+            "Đúng: 優 (ƯU) âm Kun すぐ.れる — 優れた = xuất sắc, vượt trội.",
+            "係 (HỆ) đọc ケイ / かか.り: 関係, 係員 — không đọc すぐ.",
+            "停 (ĐÌNH) đọc テイ: 停止, 停電 — chữ dừng lại.",
+            "憂 (ƯU) chính là phần bên phải của 優 nhưng thiếu bộ Nhân đứng 亻; đọc うれ.える = lo âu. Cùng âm Hán Việt ƯU nên rất dễ lẫn."
+          ],
+          "answer": 1,
+          "explanation": "優 có hai âm Kun: すぐ.れる (xuất sắc — 優れた作品) và やさ.しい (hiền dịu — 優しい人). Âm On ユウ: 優勝 (ゆうしょう) vô địch, 優秀 (ゆうしゅう) ưu tú, 俳優 (はいゆう) diễn viên."
+        },
+        {
+          "id": "kj-b2-05",
+          "promptJapanese": "「優しい」田中さんはこんなひどいことをするはずがない。",
+          "promptReading": "やさしい たなかさんは こんな ひどいことを するはずが ない。",
+          "promptVietnamese": "Anh Tanaka hiền lành không thể nào làm điều tồi tệ như thế này.",
+          "choices": [
+            "やさし",
+            "やさしい",
+            "やさっし",
+            "やさしえ"
+          ],
+          "choicesVietnamese": [
+            "không có từ này",
+            "優しい · Hiền lành, dịu dàng",
+            "không có từ này",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "Thiếu đuôi い: tính từ đuôi い đứng trước danh từ giữ nguyên い (優しい田中さん).",
+            "Đúng: 優しい (やさしい) = hiền lành, dịu dàng.",
+            "Không có âm ngắt っ: やさ＋しい.",
+            "Đuôi tính từ là い, không phải え."
+          ],
+          "answer": 2,
+          "explanation": "優しい (やさしい) = hiền, tốt bụng — viết chữ 優. Đừng lẫn với 易しい (cũng đọc やさしい) = dễ. 〜はずがない = không thể nào …."
+        },
+        {
+          "id": "kj-b2-06",
+          "promptJapanese": "初秋の「候」、夜空には涼しい風がそよぎ、星が輝いています。",
+          "promptReading": "しょしゅうの こう、よぞらには すずしい かぜが そよぎ、ほしが かがやいています。",
+          "promptVietnamese": "Tiết đầu thu, trên bầu trời đêm gió mát hiu hiu thổi, những vì sao lấp lánh.",
+          "choices": [
+            "こ",
+            "こお",
+            "こう",
+            "こい"
+          ],
+          "choicesVietnamese": [
+            "không có từ này",
+            "không có từ này",
+            "候 · Tiết, mùa (trong thư từ)",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "候 âm On có trường âm: コウ, không đọc ngắn こ.",
+            "Trường âm của お-đoạn viết bằng う (こう), không phải お.",
+            "Đúng: 候 (HẬU) âm On コウ — 〜の候 = vào tiết …, câu chào mở đầu thư trang trọng.",
+            "こい là 恋 / 鯉 — không liên quan tới 候."
+          ],
+          "answer": 3,
+          "explanation": "〜の候 (こう) là cách mở đầu thư theo mùa: 初秋の候 = tiết đầu thu. Cùng chữ 候: 気候 (きこう) khí hậu, 候補 (こうほ) ứng cử viên."
+        },
+        {
+          "id": "kj-b2-07",
+          "promptJapanese": "「便利」でも、パソコンを使いません。",
+          "promptReading": "べんりでも、パソコンを つかいません。",
+          "promptVietnamese": "Dù tiện lợi nhưng tôi không dùng máy tính.",
+          "choices": [
+            "べんり",
+            "べり",
+            "へんり",
+            "でんり"
+          ],
+          "choicesVietnamese": [
+            "便利 · Tiện lợi",
+            "không có từ này",
+            "không có từ này",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "Đúng: 便利 (べんり). 便 (TIỆN) âm On ベン + 利 (LỢI) âm On リ.",
+            "Thiếu ん: 便 đọc べん chứ không phải べ.",
+            "便 đọc âm đục べん, không phải へん (へん là 変 / 辺).",
+            "でん là 電 (điện), không phải 便."
+          ],
+          "answer": 1,
+          "explanation": "便 có hai âm On: ベン (便利 べんり, 不便 ふべん) và ビン (郵便 ゆうびん, 航空便 こうくうびん)."
+        },
+        {
+          "id": "kj-b2-08",
+          "promptJapanese": "亡くなった父のために、毎朝ぶつだんに花とお茶を「供える」。",
+          "promptReading": "なくなった ちちのために、まいあさ ぶつだんに はなと おちゃを そなえる。",
+          "promptVietnamese": "Mỗi sáng tôi dâng hoa và trà lên bàn thờ Phật cho người cha đã mất.",
+          "choices": [
+            "たくわえる",
+            "そなえる",
+            "ささえる",
+            "さしえる"
+          ],
+          "choicesVietnamese": [
+            "蓄える · Tích trữ, để dành",
+            "供える · Dâng, cúng",
+            "支える · Chống đỡ, nâng đỡ",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "たくわえる là 蓄える (tích trữ) — chữ khác.",
+            "Đúng: 供える (そなえる) = dâng lên, cúng (hoa, trà, đồ ăn lên bàn thờ).",
+            "ささえる là 支える (chống đỡ, hỗ trợ).",
+            "Không có động từ さしえる (さしえ là 挿絵 = tranh minh hoạ)."
+          ],
+          "answer": 2,
+          "explanation": "供 (CUNG) âm Kun そな.える = dâng cúng; とも trong 子供 (こども). Âm On キョウ: 提供 (ていきょう) cung cấp, 供給 (きょうきゅう) cung ứng. Đừng lẫn với 備える (cũng đọc そなえる) = chuẩn bị, phòng bị."
+        },
+        {
+          "id": "kj-b2-09",
+          "promptJapanese": "日本とベトナムの気「こう」は違う。",
+          "promptReading": "にほんと ベトナムの きこうは ちがう。",
+          "promptVietnamese": "Khí hậu của Nhật Bản và Việt Nam khác nhau.",
+          "choices": [
+            "備",
+            "候",
+            "値",
+            "優"
+          ],
+          "choicesVietnamese": [
+            "ビ · Chuẩn bị (備)",
+            "コウ · Khí hậu, mùa (候)",
+            "チ · Giá trị (値)",
+            "ユウ · Ưu tú (優)"
+          ],
+          "choiceNotes": [
+            "備 (BỊ) đọc ビ: 準備 (じゅんび) — không đọc こう.",
+            "Đúng: 候 (HẬU) âm On コウ — 気候 (きこう) = khí hậu.",
+            "値 (TRỊ) đọc チ / ね: 価値 (かち), 値段 (ねだん).",
+            "優 (ƯU) đọc ユウ: 優勝 (ゆうしょう)."
+          ],
+          "answer": 2,
+          "explanation": "気候 (きこう) = khí hậu. Cùng chữ 候: 候補 (こうほ) ứng cử viên, 〜の候 (こう) tiết … (trong thư)."
+        },
+        {
+          "id": "kj-b2-10",
+          "promptJapanese": "テニスの全国大会で「ゆうしょう」し、トロフィーをもらった。",
+          "promptReading": "テニスの ぜんこくたいかいで ゆうしょうし、トロフィーを もらった。",
+          "promptVietnamese": "Tôi vô địch giải quần vợt toàn quốc và nhận được cúp.",
+          "choices": [
+            "勝優",
+            "優勝",
+            "優値",
+            "便暖"
+          ],
+          "choicesVietnamese": [
+            "không có từ này",
+            "優勝 · Vô địch, chiến thắng",
+            "không có từ này",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "Đúng hai chữ nhưng đảo thứ tự: 優 (ゆう) đứng trước, 勝 (しょう) đứng sau.",
+            "Đúng: 優勝 (ゆうしょう). 優 (ƯU) âm On ユウ + 勝 (THẮNG) âm On ショウ.",
+            "値 (TRỊ) đọc チ, không đọc しょう.",
+            "便 (TIỆN) đọc ベン, 暖 (NOÃN) đọc ダン — không ra ゆうしょう."
+          ],
+          "answer": 2,
+          "explanation": "優勝 (ゆうしょう) = giành chức vô địch. Cùng chữ 優: 優秀 (ゆうしゅう) ưu tú, 俳優 (はいゆう) diễn viên."
+        },
+        {
+          "id": "kj-b2-11",
+          "promptJapanese": "候補",
+          "promptVietnamese": "Ứng cử viên, ứng viên.",
+          "choices": [
+            "こうほ",
+            "ごうこ",
+            "こうぼ",
+            "ごうほ"
+          ],
+          "choicesVietnamese": [
+            "候補 · Ứng cử viên",
+            "không có từ này",
+            "酵母 · Men (nấm men)",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "Đúng: 候補 (こうほ). 候 (HẬU) âm On コウ + 補 (BỔ) âm On ホ.",
+            "候 không đục thành ご, và 補 đọc ほ chứ không phải こ.",
+            "補 đọc ほ trong, không đục thành ぼ (こうぼ là 酵母 = men).",
+            "候 đọc こう trong, không đục thành ごう."
+          ],
+          "answer": 1,
+          "explanation": "候補 (こうほ) = ứng cử viên: 候補者 (こうほしゃ) người ứng cử, 立候補 (りっこうほ) ra ứng cử."
+        },
+        {
+          "id": "kj-b2-12",
+          "promptJapanese": "価格",
+          "promptVietnamese": "Giá cả.",
+          "choices": [
+            "かかく",
+            "はがく",
+            "はかく",
+            "かがく"
+          ],
+          "choicesVietnamese": [
+            "価格 · Giá cả",
+            "không có từ này",
+            "không có từ này",
+            "科学 · Khoa học"
+          ],
+          "choiceNotes": [
+            "Đúng: 価格 (かかく). 価 (GIÁ) âm On カ + 格 (CÁCH) âm On カク.",
+            "価 đọc か, không đọc は; 格 cũng không đục thành がく.",
+            "価 đọc か, không đọc は.",
+            "かがく là 科学 (khoa học) / 化学 (hoá học) — 格 đọc かく trong, không đục."
+          ],
+          "answer": 1,
+          "explanation": "価 (GIÁ) âm On カ: 価格 (かかく) giá cả, 価値 (かち) giá trị, 評価 (ひょうか) đánh giá. Đề gốc ghi はがく hai lần; ở đây đổi một lựa chọn thành はかく để bốn lựa chọn khác nhau."
+        },
+        {
+          "id": "kj-b2-13",
+          "promptJapanese": "便利",
+          "promptVietnamese": "Tiện lợi.",
+          "choices": [
+            "へんじ",
+            "べんし",
+            "へんしん",
+            "べんり"
+          ],
+          "choicesVietnamese": [
+            "返事 · Trả lời",
+            "弁士 · Người diễn thuyết",
+            "返信 · Hồi âm",
+            "便利 · Tiện lợi"
+          ],
+          "choiceNotes": [
+            "へんじ là 返事 (trả lời) — 便 đọc べん đục, và 利 đọc り.",
+            "利 đọc り, không phải し.",
+            "へんしん là 返信 (hồi âm) / 変身 (biến hình) — sai cả hai chữ.",
+            "Đúng: 便利 (べんり). 便 (TIỆN) âm On ベン + 利 (LỢI) âm On リ."
+          ],
+          "answer": 4,
+          "explanation": "便利 (べんり) tiện lợi ↔ 不便 (ふべん) bất tiện. Âm On thứ hai của 便 là ビン: 郵便局 (ゆうびんきょく) bưu điện."
+        },
+        {
+          "id": "kj-b2-14",
+          "promptJapanese": "関係",
+          "promptVietnamese": "Quan hệ, liên quan.",
+          "choices": [
+            "かんけい",
+            "かんせつ",
+            "かんし",
+            "かんげい"
+          ],
+          "choicesVietnamese": [
+            "関係 · Quan hệ",
+            "間接 · Gián tiếp",
+            "監視 · Giám sát",
+            "歓迎 · Hoan nghênh"
+          ],
+          "choiceNotes": [
+            "Đúng: 関係 (かんけい). 関 (QUAN) âm On カン + 係 (HỆ) âm On ケイ.",
+            "かんせつ là 間接 (gián tiếp) — 係 không đọc せつ.",
+            "かんし là 監視 (giám sát).",
+            "かんげい là 歓迎 (hoan nghênh) — 係 đọc けい trong, không đục."
+          ],
+          "answer": 1,
+          "explanation": "係 (HỆ) âm On ケイ: 関係 (かんけい). Âm Kun かか.り: 係員 (かかりいん) nhân viên phụ trách, 係長 (かかりちょう) tổ trưởng."
+        },
+        {
+          "id": "kj-b2-15",
+          "promptJapanese": "他人",
+          "promptVietnamese": "Người khác, người dưng.",
+          "choices": [
+            "たにん",
+            "だにん",
+            "たじん",
+            "だじん"
+          ],
+          "choicesVietnamese": [
+            "他人 · Người khác",
+            "không có từ này",
+            "không có từ này",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "Đúng: 他人 (たにん). 他 (THA) âm On タ + 人 âm On ニン.",
+            "他 đọc た trong, không đục thành だ.",
+            "人 ở đây đọc にん, không phải じん (じん là cách đọc trong 日本人, 外国人).",
+            "Sai cả hai chỗ."
+          ],
+          "answer": 1,
+          "explanation": "人 có hai âm On: ニン (他人 たにん, 三人 さんにん) và ジン (日本人 にほんじん). Cùng chữ 他: 他国 (たこく), 他社 (たしゃ)."
+        },
+        {
+          "id": "kj-b2-16",
+          "promptJapanese": "提供",
+          "promptVietnamese": "Cung cấp, tài trợ.",
+          "choices": [
+            "てきゅう",
+            "ていぎょう",
+            "ていきょう",
+            "ていきゅう"
+          ],
+          "choicesVietnamese": [
+            "không có từ này",
+            "không có từ này",
+            "提供 · Cung cấp",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "提 đọc てい có trường âm, và 供 đọc きょう (có ょ).",
+            "供 đọc きょう trong, không đục thành ぎょう.",
+            "Đúng: 提供 (ていきょう). 提 (ĐỀ) âm On テイ + 供 (CUNG) âm On キョウ.",
+            "供 là きょう (よ), không phải きゅう (ゆ) — きゅう là âm của 給, 休, 急."
+          ],
+          "answer": 3,
+          "explanation": "供 âm On キョウ: 提供 (ていきょう), 供給 (きょうきゅう) — từ sau có cả hai âm dễ lẫn: きょう rồi tới きゅう."
+        },
+        {
+          "id": "kj-b2-17",
+          "promptJapanese": "借金",
+          "promptVietnamese": "Tiền nợ, vay nợ.",
+          "choices": [
+            "かりかね",
+            "しゃっきん",
+            "かりがね",
+            "じゃっきん"
+          ],
+          "choicesVietnamese": [
+            "không có từ này",
+            "借金 · Tiền nợ, khoản vay",
+            "không có từ này",
+            "không có từ này"
+          ],
+          "choiceNotes": [
+            "Ghép hai âm Kun (借り＋金) — từ Hán ghép này đọc âm On.",
+            "Đúng: 借金 (しゃっきん). 借 (TÁ) âm On シャク, gặp き thì ク thành っ: しゃく＋きん → しゃっきん.",
+            "Cũng là ghép âm Kun như かりかね, thêm cả âm đục.",
+            "借 đọc しゃ trong, không đục thành じゃ."
+          ],
+          "answer": 2,
+          "explanation": "借 âm On シャク, đứng trước âm hàng カ thì ngắt: 借金 (しゃっきん). Âm Kun か.りる: 借りる (かりる) mượn, vay."
+        },
+        {
+          "id": "kj-b2-18",
+          "promptJapanese": "停止",
+          "promptVietnamese": "Dừng lại, đình chỉ.",
+          "choices": [
+            "でし",
+            "ていし",
+            "てじ",
+            "ていじ"
+          ],
+          "choicesVietnamese": [
+            "弟子 · Đệ tử, học trò",
+            "停止 · Dừng lại",
+            "không có từ này",
+            "定時 · Đúng giờ quy định"
+          ],
+          "choiceNotes": [
+            "でし là 弟子 (đệ tử) — 停 đọc てい trong, có trường âm.",
+            "Đúng: 停止 (ていし). 停 (ĐÌNH) âm On テイ + 止 (CHỈ) âm On シ.",
+            "停 thiếu trường âm い, và 止 đọc し trong.",
+            "ていじ là 定時 (giờ quy định) — 止 không đục thành じ."
+          ],
+          "answer": 2,
+          "explanation": "停 (ĐÌNH) âm On テイ: 停止 (ていし) dừng, 停電 (ていでん) cúp điện, バス停 (バスてい) trạm xe buýt."
+        },
+        {
+          "id": "kj-b2-19",
+          "promptJapanese": "仲間",
+          "promptVietnamese": "Bạn bè, đồng đội.",
+          "choices": [
+            "じかん",
+            "なかなお",
+            "なかま",
+            "なかよし"
+          ],
+          "choicesVietnamese": [
+            "時間 · Thời gian",
+            "không có từ này",
+            "仲間 · Bạn bè, đồng đội",
+            "仲良し · Bạn thân, thân thiết"
+          ],
+          "choiceNotes": [
+            "じかん là 時間 — cùng chữ 間 nhưng chữ đầu là 時.",
+            "なかなお(り) là 仲直り (làm lành) — 間 không đọc なお.",
+            "Đúng: 仲間 (なかま). 仲 âm Kun なか + 間 âm Kun ま.",
+            "なかよし là 仲良し (bạn thân) — cùng chữ 仲 nhưng chữ sau là 良し."
+          ],
+          "answer": 3,
+          "explanation": "仲 (TRỌNG) âm Kun なか = quan hệ: 仲間 (なかま) đồng đội, 仲良し (なかよし) thân thiết, 仲直り (なかなおり) làm lành. Âm On チュウ: 仲介 (ちゅうかい) môi giới."
+        },
+        {
+          "id": "kj-b2-20",
+          "promptJapanese": "優勝",
+          "promptVietnamese": "Vô địch, chiến thắng.",
+          "choices": [
+            "じゅうしょう",
+            "じゅうよう",
+            "ゆうよう",
+            "ゆうしょう"
+          ],
+          "choicesVietnamese": [
+            "重傷 · Vết thương nặng",
+            "重要 · Quan trọng",
+            "有用 · Hữu dụng",
+            "優勝 · Vô địch"
+          ],
+          "choiceNotes": [
+            "じゅうしょう là 重傷 (bị thương nặng) — 優 đọc ゆう.",
+            "じゅうよう là 重要 (quan trọng) — sai cả hai chữ.",
+            "ゆうよう là 有用 (hữu dụng) — 勝 đọc しょう, không phải よう.",
+            "Đúng: 優勝 (ゆうしょう). 優 (ƯU) âm On ユウ + 勝 (THẮNG) âm On ショウ."
+          ],
+          "answer": 4,
+          "explanation": "優勝 (ゆうしょう) = vô địch. Cùng chữ 優: 優秀 (ゆうしゅう) ưu tú, 俳優 (はいゆう) diễn viên, 優しい (やさしい) hiền dịu."
+        }
+      ]
+    }
+  ]
+}
