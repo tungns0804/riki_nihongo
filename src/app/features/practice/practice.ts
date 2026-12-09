@@ -19,7 +19,13 @@ import { COURSE, moduleOf } from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
 import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
-import { PracticeExample, PracticeQuestion, isAnswered } from '../../core/models/practice.model';
+import {
+  PracticeExample,
+  PracticeQuestion,
+  StudyEntry,
+  isAnswered,
+} from '../../core/models/practice.model';
+import { KanjiDictionary, isKanji } from '../../core/services/kanji-dictionary';
 import { FeedbackSound } from '../../core/services/feedback-sound';
 import { PracticeSessionStore } from '../../core/services/practice-session-store';
 import { ProgressStore } from '../../core/services/progress-store';
@@ -56,8 +62,32 @@ export class Practice {
   private readonly lang = inject(LanguageStore);
   private readonly injector = inject(Injector);
   private readonly course = inject(COURSE);
+  private readonly dict = inject(KanjiDictionary);
 
   protected readonly t = this.lang.t.bind(this.lang);
+
+  constructor() {
+    // Từ điển chữ Hán để ghép âm Hán Việt cho từ không ghi sẵn (xem `hanVietOf`).
+    void this.dict.load();
+  }
+
+  /**
+   * Âm Hán Việt của mục đang hỏi: có sẵn thì dùng, không thì ghép từ âm của từng chữ Hán
+   * trong từ (信用 → TÍN DỤNG) theo từ điển chữ của cả trang. Từ ghép của bài kanji không
+   * ghi âm Hán Việt. Chữ nào chưa có trong từ điển thì thôi không ghép — một âm thiếu giữa
+   * chừng còn dễ nhớ nhầm hơn không có.
+   */
+  protected hanVietOf(entry: StudyEntry): string {
+    if (entry.hanViet) return entry.hanViet;
+    const chars = [...entry.japanese].filter(isKanji);
+    if (chars.length === 0) return '';
+    // 々 lặp lại chữ đứng trước (人々 = NHÂN NHÂN), không tra như một chữ riêng.
+    const parts: string[] = [];
+    for (const char of chars) {
+      parts.push(char === '々' ? (parts.at(-1) ?? '') : (this.dict.lookup(char)?.hanViet ?? ''));
+    }
+    return parts.every(Boolean) ? parts.join(' ').toUpperCase() : '';
+  }
 
   protected readonly config = this.session.config;
   protected readonly question = this.session.current;

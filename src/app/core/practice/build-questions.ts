@@ -15,6 +15,7 @@ import {
   PracticeDirection,
   PracticeExample,
   PracticeQuestion,
+  StudyEntry,
 } from '../models/practice.model';
 import { splitAlternatives, withoutAnnotations } from '../utils/answer-check';
 import { pickRandom, shuffle } from '../utils/random';
@@ -183,6 +184,7 @@ function fromVocabulary(
       // Cách đọc là đáp án rồi thì không lặp lại nó thành một dòng "Cách đọc" nữa.
       reading: answer === 'reading' ? '' : word.reading,
       notes: word.notes,
+      entry: entryOfWord(word),
       followUps: follow ? [sentenceQuestion(follow, sentences, withChoices, true)] : [],
     };
   });
@@ -336,7 +338,28 @@ function sentenceQuestion(
     reading,
     // Đi kèm câu hỏi về từ thì phần trên đã in ghi chú rồi, không in lại lần hai.
     notes: asFollowUp ? [] : word.notes,
+    entry: asFollowUp ? undefined : entryOfWord(word),
     followUps: [],
+  };
+}
+
+/** Tóm tắt một từ vựng (xem `StudyEntry`). */
+function entryOfWord(word: VocabWord): StudyEntry {
+  return {
+    japanese: word.japanese,
+    reading: word.reading,
+    hanViet: word.hanViet,
+    meaning: word.vietnamese,
+  };
+}
+
+/** Tóm tắt một chữ Hán: âm On・Kun là "cách đọc" của chữ. */
+function entryOfKanji(entry: KanjiEntry): StudyEntry {
+  return {
+    japanese: entry.character,
+    reading: [...entry.onyomi, ...entry.kunyomi].join('・'),
+    hanViet: entry.hanViet,
+    meaning: entry.meaning,
   };
 }
 
@@ -513,6 +536,7 @@ function fromKanji(
       // còn ghi chú thì thẻ kanji không có.
       reading: '',
       notes: [],
+      entry: entryOfKanji(entry),
       followUps: [],
     };
   });
@@ -605,6 +629,7 @@ function fromKanjiReadings(
       ...main,
       id: `${entry.id}:kanji-readings`,
       followUps,
+      entry: entryOfKanji(entry),
       // Từ ghép của chữ hiện sau khi chấm xong cả thẻ, như chiều hỏi chữ khác.
       examples: entry.words.map((word) => ({
         id: word.id,

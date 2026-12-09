@@ -497,9 +497,30 @@
      hai chỗ chấm khác nhau nhưng cùng in một kiểu, và mỗi chỗ đưa vào câu hỏi của
      chính nó nên cách đọc luôn là của đúng phần vừa trả lời. -->
 <ng-template #aids let-item>
-  @if (item.reading || item.notes.length > 0) {
+  @if (item.entry || item.reading || item.notes.length > 0) {
     <div class="study-aids">
-      @if (item.reading) {
+      <!-- Tóm tắt mục vừa hỏi, dù trả lời đúng hay sai: mặt chữ, cách đọc, âm Hán Việt,
+           nghĩa. Thay cho dòng "Cách đọc" riêng, vì cách đọc đã nằm trong đây. -->
+      @if (item.entry; as entry) {
+        <p class="aid-entry">
+          <span class="jp aid-word">{{ entry.japanese }}</span>
+          @if (entry.reading && entry.reading !== entry.japanese) {
+            <span class="jp aid-reading">{{ entry.reading }}</span>
+          }
+        </p>
+        @if (hanVietOf(entry); as hanViet) {
+          <p class="aid-row">
+            <span class="muted small aid-label">{{ t('vocab.col.hanViet') }}</span>
+            <span class="aid-han">{{ hanViet }}</span>
+          </p>
+        }
+        @if (entry.meaning) {
+          <p class="aid-row">
+            <span class="muted small aid-label">{{ t('vocab.col.meaning') }}</span>
+            <span>{{ entry.meaning }}</span>
+          </p>
+        }
+      } @else if (item.reading) {
         <p class="aid-row">
           <span class="muted small aid-label">{{ t('vocab.col.reading') }}</span>
           <span class="jp aid-reading">{{ item.reading }}</span>

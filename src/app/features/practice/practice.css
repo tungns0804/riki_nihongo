@@ -276,6 +276,25 @@
   color: var(--accent);
 }
 
+/* Dòng đầu của khối tóm tắt: mặt chữ to, cách đọc ngay cạnh. */
+.aid-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-2);
+  margin: 0;
+}
+
+.aid-word {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+}
+
+.aid-han {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
 /* Nhãn 合 / 対 / 関 / 連 / 類 giữ nguyên như sách và như bảng từ của trang bài. */
 .study-aids .note-label {
   flex-shrink: 0;

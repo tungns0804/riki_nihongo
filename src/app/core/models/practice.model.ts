@@ -235,6 +235,22 @@ export interface PracticeQuestion {
    * xong mới là lúc đáng đọc.
    */
   notes: PracticeNote[];
+  /** Tóm tắt mục đang hỏi, hiện sau khi chấm. Thiếu = câu viết sẵn trong đề, câu dịch. */
+  entry?: StudyEntry;
+}
+
+/**
+ * Tóm tắt mục đang hỏi — mặt chữ, cách đọc, âm Hán Việt, nghĩa — hiện sau khi chấm, dù
+ * đúng hay sai. Trả lời đúng một chiều (chọn đúng cách đọc) chưa phải đã nắm cả từ: lúc
+ * vừa trả lời xong là lúc đáng đọc đủ cả bốn thứ.
+ */
+export interface StudyEntry {
+  japanese: string;
+  /** Cách đọc kana (từ), hoặc âm On・Kun (chữ). Rỗng = không có / từ vốn là kana. */
+  reading: string;
+  /** Rỗng = chưa có; màn luyện tập tự ghép từ âm của từng chữ nếu tra được. */
+  hanViet: string;
+  meaning: string;
 }
 
 /** Một dòng ghi chú của giáo trình, giữ nguyên nhãn như trang bài. */
