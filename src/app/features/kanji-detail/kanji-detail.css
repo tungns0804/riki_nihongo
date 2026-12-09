@@ -212,17 +212,3 @@ button.kanji-char.is-open {
 .homework-link {
   gap: var(--sp-2);
 }
-
-/* Nhãn "Từ ghép" và nút luyện riêng từ của chữ này trên cùng một hàng. */
-.kanji-words-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-/* Đích cuộn của nút "Luyện từ của chữ này": khối, và chừa chỗ cho thanh trên dính đỉnh. */
-app-practice-setup {
-  display: block;
-  scroll-margin-top: 80px;
-}

@@ -67,15 +67,14 @@ export class PracticeSetup {
    * thì vẫn chưa dùng được chữ đó. Luyện từ thì dùng nguyên các chiều của phần Từ vựng
    * (xem `kanjiWordsUnit`), kể cả câu ví dụ đi kèm để điền từ.
    */
-  readonly target = model<'kanji' | 'words'>('kanji');
+  protected readonly target = signal<'kanji' | 'words'>('kanji');
 
   /**
-   * Khi luyện từ ghép: chỉ luyện từ của chữ này (mặt chữ, ví dụ 賃); null = cả bài.
+   * Khi luyện từ ghép: chỉ luyện từ của những chữ này (mặt chữ, ví dụ 賃); rỗng = cả bài.
+   * Chọn bao nhiêu chữ cũng được — bấm là bật / tắt từng chữ.
    *
-   * Là `model` để nút "Luyện từ của chữ này" trên từng thẻ chữ của trang bài chọn sẵn
-   * được, như bảng tóm tắt của trang từ vựng chọn sẵn cụm.
    */
-  readonly kanjiChar = model<string | null>(null);
+  protected readonly kanjiChars = signal<readonly string[]>([]);
 
   /** Các chữ của bài có từ ghép — mỗi chữ một nút ở hàng "Chữ". */
   protected readonly charsWithWords = computed(() =>
@@ -84,12 +83,16 @@ export class PracticeSetup {
       : [],
   );
 
-  /** Thẻ chữ đang chọn, khi đang luyện từ ghép của một chữ. */
-  private readonly selectedEntry = computed(() => {
-    const char = this.kanjiChar();
-    if (!this.practicingWords() || char === null) return null;
-    return this.charsWithWords().find((entry) => entry.character === char) ?? null;
+  /** Các thẻ chữ đang chọn, theo thứ tự trong bài; rỗng = cả bài (hoặc đang luyện chữ). */
+  private readonly selectedEntries = computed(() => {
+    const chars = new Set(this.kanjiChars());
+    if (!this.practicingWords() || chars.size === 0) return [];
+    return this.charsWithWords().filter((entry) => chars.has(entry.character));
   });
+
+  protected isCharSelected(char: string): boolean {
+    return this.kanjiChars().includes(char);
+  }
 
   /** Bài kanji nhìn như bài từ vựng gồm các từ ghép; null với bài loại khác. */
   private readonly wordsUnit = computed(() =>
@@ -141,7 +144,7 @@ export class PracticeSetup {
    * khung này (bảng "Tóm tắt bài" của trang từ vựng), đổi từ đâu số câu cũng phải theo.
    */
   protected readonly limit = linkedSignal<number | null>(() =>
-    this.group() === null && this.selectedEntry() === null ? 20 : null,
+    this.group() === null && this.selectedEntries().length === 0 ? 20 : null,
   );
   protected readonly limits = QUESTION_LIMITS;
 
@@ -200,17 +203,18 @@ export class PracticeSetup {
 
   private config(): PracticeConfig {
     const unit = this.unit();
-    const entry = this.selectedEntry();
+    const entries = this.selectedEntries();
+    const chars = entries.map((entry) => entry.character).join('');
     return {
       moduleId: unit.moduleId,
       unitId: unit.id,
       // Tên phiên nói rõ đang luyện từ của chữ nào — nhãn trên thanh tiến độ, màn kết quả.
-      unitName: entry ? `${unit.name} · ${entry.character}` : unit.name,
+      unitName: chars ? `${unit.name} · ${chars}` : unit.name,
       answerMode: this.answerMode(),
       direction: this.direction(),
       questionLimit: this.limit(),
       group: this.group(),
-      wordIds: entry ? entry.words.map((word) => word.id) : null,
+      wordIds: entries.length > 0 ? entries.flatMap((entry) => entry.words.map((word) => word.id)) : null,
     };
   }
 
@@ -222,8 +226,15 @@ export class PracticeSetup {
     this.target.set(target);
   }
 
-  protected setKanjiChar(char: string | null): void {
-    this.kanjiChar.set(char);
+  /** Bật / tắt một chữ; null = "Tất cả" (bỏ hết). */
+  protected toggleKanjiChar(char: string | null): void {
+    if (char === null) {
+      this.kanjiChars.set([]);
+      return;
+    }
+    this.kanjiChars.update((chars) =>
+      chars.includes(char) ? chars.filter((item) => item !== char) : [...chars, char],
+    );
   }
 
   protected setMode(mode: AnswerMode): void {

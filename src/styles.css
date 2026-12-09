@@ -1832,3 +1832,10 @@ button.kanji-char:hover {
     animation: none !important;
   }
 }
+
+/* Số từ ghép cạnh chữ Hán trên nút chọn chữ của khung luyện tập (仕 2). */
+.chip .char-count {
+  margin-left: 5px;
+  font-size: 0.85em;
+  opacity: 0.7;
+}

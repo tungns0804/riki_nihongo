@@ -565,7 +565,6 @@ export const MESSAGES = {
   'practice.target.kanji': { vi: 'Chữ Hán', ja: '漢字' },
   'practice.target.words': { vi: 'Từ vựng ({count} từ)', ja: '熟語（{count}語）' },
   'practice.kanjiChar': { vi: 'Từ của chữ', ja: '漢字別' },
-  'kanji.practiceWords': { vi: 'Luyện {count} từ của chữ này', ja: 'この字の熟語{count}語を練習' },
   'practice.mode': { vi: 'Kiểu trả lời', ja: '解答方式' },
   'practice.mode.choice': { vi: 'Trắc nghiệm', ja: '選択式' },
   'practice.mode.typing': { vi: 'Gõ đáp án', ja: '入力式' },

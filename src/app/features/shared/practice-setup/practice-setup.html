@@ -49,9 +49,9 @@
           <button
             type="button"
             class="chip"
-            [class.is-active]="kanjiChar() === null"
-            [attr.aria-pressed]="kanjiChar() === null"
-            (click)="setKanjiChar(null)"
+            [class.is-active]="kanjiChars().length === 0"
+            [attr.aria-pressed]="kanjiChars().length === 0"
+            (click)="toggleKanjiChar(null)"
           >
             {{ t('common.all') }}
           </button>
@@ -59,13 +59,13 @@
             <button
               type="button"
               class="chip"
-              [class.is-active]="kanjiChar() === entry.character"
-              [attr.aria-pressed]="kanjiChar() === entry.character"
+              [class.is-active]="isCharSelected(entry.character)"
+              [attr.aria-pressed]="isCharSelected(entry.character)"
               [attr.title]="entry.hanViet"
-              (click)="setKanjiChar(entry.character)"
+              (click)="toggleKanjiChar(entry.character)"
             >
               <span class="jp">{{ entry.character }}</span>
-              <span class="muted small tnum">{{ entry.words.length }}</span>
+              <span class="char-count tnum">{{ entry.words.length }}</span>
             </button>
           }
         </div>
