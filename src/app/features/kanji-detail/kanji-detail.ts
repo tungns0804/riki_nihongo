@@ -10,6 +10,7 @@ import { ProgressStore } from '../../core/services/progress-store';
 import { loadUnit } from '../../core/services/unit-loader';
 import { PracticeSetup } from '../shared/practice-setup/practice-setup';
 import { TestStart } from '../shared/test-start/test-start';
+import { KanjiComposition } from '../shared/word-breakdown/kanji-composition';
 import { WordBreakdown } from '../shared/word-breakdown/word-breakdown';
 import { UnitPager } from '../shared/unit-pager/unit-pager';
 
@@ -26,7 +27,7 @@ import { UnitPager } from '../shared/unit-pager/unit-pager';
  */
 @Component({
   selector: 'app-kanji-detail',
-  imports: [RouterLink, T, PracticeSetup, TestStart, UnitPager, WordBreakdown],
+  imports: [RouterLink, T, PracticeSetup, TestStart, UnitPager, WordBreakdown, KanjiComposition],
   templateUrl: './kanji-detail.html',
   styleUrl: './kanji-detail.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -59,6 +60,16 @@ export class KanjiDetail {
     source: () => this.id(),
     computation: () => null,
   });
+
+  /** Thẻ đang mở phần cấu tạo chữ (id thẻ), null = không mở. Sang bài khác thì đóng. */
+  protected readonly openChar = linkedSignal<string, string | null>({
+    source: () => this.id(),
+    computation: () => null,
+  });
+
+  protected toggleChar(entryId: string): void {
+    this.openChar.update((current) => (current === entryId ? null : entryId));
+  }
 
   protected toggleWord(key: string): void {
     this.openWord.update((current) => (current === key ? null : key));

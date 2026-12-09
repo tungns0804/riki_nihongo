@@ -1,0 +1,240 @@
+# Tên bộ thủ và bộ phận chữ Hán (dùng cho "cấu tạo chữ" trên trang bài kanji)
+#
+# Mỗi dòng: BỘ PHẬN,TÊN HÁN VIỆT,NGHĨA. Bộ phận đã là một chữ có trong từ điển chữ Hán
+# (kanji-dict.json) thì không cần dòng ở đây — trang lấy âm Hán Việt và nghĩa của chữ
+# đó. Ở đây là bộ thủ, dạng biến thể của bộ (亻 của 人, 氵 của 水…) và chữ ít gặp.
+亻,NHÂN ĐỨNG,người
+⺅,NHÂN ĐỨNG,người
+𠆢,NHÂN,người (trên đầu chữ)
+儿,NHÂN ĐI,người (dạng chân)
+氵,BA CHẤM THỦY,nước
+冫,HAI CHẤM THỦY,băng/ lạnh
+扌,TÀI GẢY,tay
+忄,TÂM ĐỨNG,tim/ tình cảm
+艹,THẢO ĐẦU,cỏ
+⻌,QUAI XƯỚC,đi/ bước đi
+辶,QUAI XƯỚC,đi/ bước đi
+⻏,ẤP,thành/ làng (bên phải)
+⻖,PHỤ,đồi/ gò (bên trái)
+刂,ĐAO ĐỨNG,dao
+礻,KỲ,thần/ cúng tế
+衤,Y,áo
+飠,THỰC,ăn
+灬,HỎA,lửa (bốn chấm)
+⺌,TIỂU,nhỏ
+⺍,TIỂU,nhỏ
+⺕,KÝ,đầu con nhím
+⺤,TRẢO,móng vuốt
+⺦,CAN,lá chắn/ can
+⺨,KHUYỂN,chó (bên trái)
+⺷,DƯƠNG,con dê
+犭,KHUYỂN,chó (bên trái)
+耂,LÃO,già
+覀,Á,che đậy
+龶,SINH,mọc (dạng rút gọn)
+罒,VÕNG,lưới
+一,NHẤT,một/ nét ngang
+丨,CỔN,nét sổ
+丶,CHỦ,dấu chấm
+丿,PHIỆT,nét phẩy
+乙,ẤT,can Ất/ nét móc
+亅,QUYẾT,nét sổ móc
+亠,ĐẦU,nắp/ mái
+冂,QUYNH,vùng biên/ khung
+冖,MỊCH,trùm khăn
+几,KỶ,ghế/ bàn nhỏ
+凵,KHẢM,há miệng/ hố
+刀,ĐAO,dao
+勹,BAO,bao bọc
+匕,CHỦY,cái thìa
+匸,HỄ,che giấu
+卜,BỐC,bói
+卩,TIẾT,đốt tre/ con dấu
+厂,HÁN,sườn núi
+厶,KHƯ,riêng tư
+又,HỰU,lại/ tay phải
+囗,VI,vây quanh
+夂,TRUY,đến sau
+宀,MIÊN,mái nhà
+寸,THỐN,tấc
+尸,THI,thây/ mái che
+工,CÔNG,thợ/ công việc
+巾,CÂN,khăn
+干,CAN,can/ khô
+幺,YÊU,nhỏ bé
+广,NGHIỄM,mái nhà (một bên)
+廴,DẪN,bước dài
+廾,CỦNG,chắp tay
+弋,DẶC,cọc/ bắn
+弓,CUNG,cái cung
+彡,SAM,lông tóc/ vằn
+彳,SÁCH,bước chân trái
+戈,QUA,cây giáo
+攵,PHỘC,đánh nhẹ
+斗,ĐẨU,cái đấu
+斤,CÂN,cái rìu
+歹,ĐÃI,xấu/ chết
+殳,THÙ,binh khí dài
+毋,VÔ,chớ/ đừng
+氏,THỊ,họ
+气,KHÍ,hơi
+玉,NGỌC,ngọc
+疋,SƠ,đơn vị đo vải/ chân
+疒,NẠCH,bệnh tật
+白,BẠCH,trắng
+皿,MÃNH,bát đĩa
+矛,MÂU,cây mâu
+矢,THỈ,mũi tên
+石,THẠCH,đá
+禾,HÒA,lúa
+竹,TRÚC,tre
+糸,MỊCH,sợi tơ
+羊,DƯƠNG,con dê
+耒,LỖI,cái cày
+聿,DUẬT,cây bút
+臣,THẦN,bề tôi
+至,CHÍ,đến
+舌,THIỆT,lưỡi
+舟,CHU,thuyền
+艮,CẤN,quẻ Cấn/ dừng lại
+虍,HÔ,vằn hổ
+虫,TRÙNG,sâu bọ
+衣,Y,áo
+谷,CỐC,thung lũng
+豆,ĐẬU,hạt đậu
+豕,THỈ,con lợn
+貝,BỐI,vỏ sò/ tiền
+辛,TÂN,cay
+辰,THẦN,thìn/ thời
+酉,DẬU,dậu/ bình rượu
+釆,BIỆN,phân biệt
+里,LÝ,làng/ dặm
+隶,ĐÃI,kịp/ bắt kịp
+隹,CHUY,chim đuôi ngắn
+青,THANH,xanh
+韋,VI,da thuộc
+音,ÂM,âm thanh
+頁,HIỆT,đầu/ trang
+首,THỦ,đầu
+髟,TIÊU,tóc dài
+鬼,QUỶ,ma quỷ
+麻,MA,cây gai
+黄,HOÀNG,màu vàng
+黒,HẮC,màu đen
+丁,ĐINH,can Đinh/ cái đinh
+七,THẤT,bảy
+且,THẢ,vả lại
+丙,BÍNH,can Bính
+両,LƯỠNG,hai/ cả hai
+並,TỊNH,xếp hàng
+乃,NÃI,bèn/ là
+乍,SẠ,chợt
+乎,HỒ,ư/ chăng
+乞,KHẤT,xin
+也,DÃ,cũng
+了,LIỄU,xong
+云,VÂN,nói rằng
+井,TỈNH,cái giếng
+亜,Á,thứ/ châu Á
+亡,VONG,mất
+亥,HỢI,hợi
+亦,DIỆC,cũng
+亭,ĐÌNH,cái đình
+令,LỆNH,mệnh lệnh
+兀,NGỘT,trơ trụi
+共,CỘNG,cùng nhau
+冉,NHIỄM,từ từ
+冬,ĐÔNG,mùa đông
+凶,HUNG,hung dữ
+到,ĐÁO,đến
+則,TẮC,quy tắc
+勺,CHƯỚC,cái muôi
+勿,VẬT,chớ
+包,BAO,gói/ bao
+区,KHU,khu vực
+升,THĂNG,thăng/ đơn vị đo
+占,CHIẾM,chiếm/ bói
+取,THỦ,lấy
+受,THỤ,nhận
+句,CÚ,câu
+召,TRIỆU,gọi/ triệu tập
+可,KHẢ,có thể
+各,CÁC,mỗi
+吉,CÁT,tốt lành
+吊,ĐIẾU,treo
+呆,NGỐC,ngốc
+周,CHU,vòng quanh
+咸,HÀM,đều/ tất cả
+哥,CA,anh
+坐,TỌA,ngồi
+垂,THÙY,rủ xuống
+壬,NHÂM,can Nhâm
+夫,PHU,chồng/ đàn ông
+夬,QUYẾT,quyết
+央,ƯƠNG,ở giữa
+奇,KỲ,kỳ lạ
+契,KHẾ,khế ước
+奚,HỀ,sao/ gì
+奴,NÔ,nô lệ
+妾,THIẾP,vợ lẽ
+孚,PHU,tin
+孝,HIẾU,hiếu thảo
+完,HOÀN,hoàn thành
+官,QUAN,quan chức
+害,HẠI,có hại
+寅,DẦN,dần
+射,XẠ,bắn
+尚,THƯỢNG,còn/ chuộng
+尤,VƯU,đặc biệt
+尺,XÍCH,thước
+巴,BA,vòng xoáy
+巷,HẠNG,ngõ hẻm
+帚,TRỬU,cái chổi
+庄,TRANG,trang trại
+延,DIÊN,kéo dài
+廷,ĐÌNH,triều đình
+廿,NIỆM,hai mươi
+弔,ĐIẾU,viếng
+弗,PHẤT,không
+式,THỨC,nghi thức/ kiểu
+息,TỨC,hơi thở/ nghỉ
+憂,ƯU,lo âu
+戉,VIỆT,cái búa lớn
+戌,TUẤT,tuất
+或,HOẶC,hoặc
+戻,LỆ,quay lại
+才,TÀI,tài năng
+敬,KÍNH,tôn kính
+斉,TỀ,đều nhau
+旦,ĐÁN,buổi sáng
+旨,CHỈ,ý chỉ
+昆,CÔN,anh/ côn trùng
+昏,HÔN,hoàng hôn
+昔,TÍCH,ngày xưa
+是,THỊ,là/ đúng
+更,CANH,thay đổi/ hơn nữa
+未,VỊ,chưa
+朮,TRUẬT,cây truật
+林,LÂM,rừng
+次,THỨ,tiếp theo
+歯,XỈ,răng
+求,CẦU,tìm kiếm
+炎,VIÊM,lửa/ viêm
+為,VI,làm/ vì
+甫,PHỦ,mới/ bắt đầu
+甬,DŨNG,lối đi
+甲,GIÁP,can Giáp/ áo giáp
+皆,GIAI,tất cả
+祭,TẾ,lễ hội/ cúng
+章,CHƯƠNG,chương
+系,HỆ,hệ thống
+義,NGHĨA,chính nghĩa
+肖,TIẾU,giống
+袁,VIÊN,áo dài
+象,TƯỢNG,con voi/ hình tượng
+貫,QUÁN,xuyên qua
+軍,QUÂN,quân đội
+農,NÔNG,nông nghiệp
+需,NHU,cần
+兌,ĐOÀI,quẻ Đoài
+兄,HUYNH,anh trai

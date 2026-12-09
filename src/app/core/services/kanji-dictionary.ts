@@ -17,7 +17,15 @@ export interface KanjiDictEntry {
   mnemonic: string;
   onyomi: string[];
   kunyomi: string[];
+  /** Bộ phận ở tầng thứ nhất (仕 → 亻, 士), theo KanjiVG. Rỗng = chữ đơn, không tách. */
+  parts: string[];
   units: KanjiDictUnit[];
+}
+
+/** Tên và nghĩa của một bộ phận chữ: 亻 = NHÂN ĐỨNG, người. */
+export interface KanjiPartInfo {
+  name: string;
+  meaning: string;
 }
 
 const HAN = /\p{Script=Han}/u;
@@ -38,6 +46,7 @@ export function isKanji(char: string): boolean {
 export class KanjiDictionary {
   private readonly http = inject(HttpClient);
   private readonly chars = signal<ReadonlyMap<string, KanjiDictEntry> | null>(null);
+  private readonly components = signal<ReadonlyMap<string, KanjiPartInfo>>(new Map());
   private request: Promise<void> | null = null;
 
   /** Đã tải xong chưa (tải hỏng cũng tính là xong, với từ điển rỗng). */
@@ -52,6 +61,16 @@ export class KanjiDictionary {
     return this.chars()?.get(char) ?? null;
   }
 
+  /**
+   * Tên của một bộ phận: chữ có trong từ điển thì lấy âm Hán Việt và nghĩa của chữ đó,
+   * bộ thủ / dạng biến thể (亻, 氵) thì lấy ở bảng bộ thủ. null = chưa có tên.
+   */
+  partInfo(part: string): KanjiPartInfo | null {
+    const entry = this.lookup(part);
+    if (entry?.hanViet) return { name: entry.hanViet, meaning: entry.meaning };
+    return this.components().get(part) ?? null;
+  }
+
   private async fetch(): Promise<void> {
     try {
       const base = typeof document !== 'undefined' && document.baseURI ? document.baseURI : '/';
@@ -59,6 +78,7 @@ export class KanjiDictionary {
         this.http.get<unknown>(new URL('content/kanji-dict.json', base).href),
       );
       this.chars.set(sanitize(file));
+      this.components.set(sanitizeComponents(file));
     } catch {
       // Không tải được thì vẫn tách được chữ, chỉ thiếu âm và nghĩa: báo "chưa có" từng chữ.
       this.chars.set(new Map());
@@ -89,6 +109,7 @@ function sanitize(raw: unknown): Map<string, KanjiDictEntry> {
       mnemonic: text(item['mnemonic']),
       onyomi: texts(item['onyomi']),
       kunyomi: texts(item['kunyomi']),
+      parts: texts(item['parts']),
       units: Array.isArray(item['units'])
         ? item['units'].flatMap((unit): KanjiDictUnit[] => {
             const u = unit as Record<string, unknown> | null;
@@ -99,6 +120,18 @@ function sanitize(raw: unknown): Map<string, KanjiDictEntry> {
           })
         : [],
     });
+  }
+  return result;
+}
+
+function sanitizeComponents(raw: unknown): Map<string, KanjiPartInfo> {
+  const result = new Map<string, KanjiPartInfo>();
+  const components = (raw as { components?: unknown } | null)?.components;
+  if (!components || typeof components !== 'object') return result;
+  for (const [part, value] of Object.entries(components as Record<string, unknown>)) {
+    const item = (value ?? {}) as Record<string, unknown>;
+    const name = text(item['name']);
+    if (name) result.set(part, { name, meaning: text(item['meaning']) });
   }
   return result;
 }

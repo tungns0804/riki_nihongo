@@ -136,3 +136,9 @@ Bấm vào một từ ghép trên trang bài kanji thì trang tách từ thành 
 gom từ mọi thẻ kanji của mọi học phần, cộng âm Hán Việt tách từ bảng từ vựng. Chữ có
 trong từ ghép mà chưa thẻ nào dạy thì thêm một dòng vào
 [`kanji-bo-sung.txt`](kanji-bo-sung.txt) (định dạng như `kanji.txt`).
+
+Bấm vào chữ Hán to trên thẻ thì trang hiện **cấu tạo chữ** (仕 = 亻 + 士). Bộ phận lấy từ
+[`kanji-cau-tao.txt`](kanji-cau-tao.txt), trích từ [KanjiVG](http://kanjivg.tagaini.net)
+(© Ulrich Apel, CC BY-SA 3.0 — file phái sinh theo cùng giấy phép); tên bộ thủ tiếng Việt
+ở [`bo-thu.txt`](bo-thu.txt). Bộ phận đã là một chữ trong từ điển thì lấy âm Hán Việt của
+chữ đó, nên `bo-thu.txt` chỉ cần bộ thủ, dạng biến thể (亻, 氵, 艹…) và chữ ít gặp.

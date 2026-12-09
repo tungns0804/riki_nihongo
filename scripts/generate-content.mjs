@@ -406,7 +406,7 @@ const HAN = /\p{Script=Han}/u;
 function dictEntry(char) {
   let entry = kanjiDict.get(char);
   if (!entry) {
-    entry = { hanViet: '', meaning: '', mnemonic: '', onyomi: [], kunyomi: [], units: [] };
+    entry = { hanViet: '', meaning: '', mnemonic: '', onyomi: [], kunyomi: [], parts: [], units: [] };
     kanjiDict.set(char, entry);
   }
   return entry;
@@ -460,12 +460,44 @@ function collectKanjiSupplement() {
   }
 }
 
+/**
+ * Cấu tạo chữ (data-source/kanji-cau-tao.txt, trích từ KanjiVG) và tên bộ thủ
+ * (data-source/bo-thu.txt). Bấm vào chữ Hán to trên thẻ thì trang hiện chữ đó ghép
+ * từ những bộ phận nào: 仕 = 亻 (nhân đứng: người) + 士 (sĩ).
+ */
+const kanjiComponents = {};
+
+function collectKanjiParts() {
+  const partsPath = join(SOURCE_DIR, 'kanji-cau-tao.txt');
+  const namesPath = join(SOURCE_DIR, 'bo-thu.txt');
+  if (!existsSync(partsPath)) return;
+
+  const used = new Set();
+  for (const line of readFileSync(partsPath, 'utf8').split('\n')) {
+    if (!line.trim() || line.startsWith('#')) continue;
+    const [char, rest = ''] = line.split('\t');
+    const parts = rest.trim().split(/\s+/).filter(Boolean);
+    const entry = kanjiDict.get(char.trim());
+    if (!entry || parts.length === 0) continue;
+    entry.parts = parts;
+    for (const part of parts) used.add(part);
+  }
+
+  if (!existsSync(namesPath)) return;
+  for (const line of readFileSync(namesPath, 'utf8').split('\n')) {
+    if (!line.trim() || line.startsWith('#')) continue;
+    const [part, name = '', meaning = ''] = line.split(',').map((value) => value.trim());
+    if (!part || !used.has(part)) continue;
+    kanjiComponents[part] = { name, meaning };
+  }
+}
+
 function writeKanjiDict() {
   const chars = Object.fromEntries(
     [...kanjiDict.entries()].sort(([a], [b]) => a.localeCompare(b)),
   );
   writtenFiles.add('kanji-dict.json');
-  writeJson(join(OUTPUT_DIR, 'kanji-dict.json'), { chars });
+  writeJson(join(OUTPUT_DIR, 'kanji-dict.json'), { chars, components: kanjiComponents });
   log(`  tu dien chu Han: ${kanjiDict.size} chu`);
 }
 
@@ -526,6 +558,7 @@ for (const course of COURSES) {
 }
 
 collectKanjiSupplement();
+collectKanjiParts();
 if (!CHECK_ONLY) writeKanjiDict();
 
 // Xoá file .json không còn nguồn tương ứng. Chỉ khi được yêu cầu: thư mục public/

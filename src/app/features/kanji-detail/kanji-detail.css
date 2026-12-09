@@ -41,6 +41,28 @@
   font-weight: 600;
 }
 
+/* Chữ Hán là một nút (mở phần cấu tạo) nhưng nhìn vẫn như chữ: chỉ có viền chấm mờ
+   bên dưới báo là bấm được, và nền nhạt khi rê chuột / đang mở. */
+button.kanji-char {
+  padding: 4px 6px;
+  margin: -4px -6px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline dotted color-mix(in srgb, var(--text-muted) 60%, transparent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+  transition: background-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+
+button.kanji-char:hover,
+button.kanji-char.is-open {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
 .kanji-id {
   display: flex;
   flex-direction: column;

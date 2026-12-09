@@ -76,7 +76,17 @@
           @for (entry of entries(); track entry.id) {
             <article class="card kanji-card">
               <div class="kanji-head">
-                <span class="kanji-char jp">{{ entry.character }}</span>
+                <!-- Bấm vào chữ là mở phần cấu tạo: chữ ghép từ những bộ phận nào. -->
+                <button
+                  type="button"
+                  class="kanji-char jp"
+                  [class.is-open]="openChar() === entry.id"
+                  [attr.aria-expanded]="openChar() === entry.id"
+                  [attr.title]="t('composition.hint')"
+                  (click)="toggleChar(entry.id)"
+                >
+                  {{ entry.character }}
+                </button>
                 <div class="kanji-id">
                   @if (entry.hanViet) {
                     <span class="kanji-han">{{ entry.hanViet }}</span>
@@ -89,6 +99,14 @@
                   }
                 </div>
               </div>
+
+              @if (openChar() === entry.id) {
+                <app-kanji-composition
+                  [char]="entry.character"
+                  [hanViet]="entry.hanViet"
+                  [meaning]="entry.meaning"
+                />
+              }
 
               <dl class="kanji-readings">
                 @if (entry.onyomi.length > 0) {

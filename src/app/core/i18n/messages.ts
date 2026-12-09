@@ -378,6 +378,13 @@ export const MESSAGES = {
   'kanji.kunyomi': { vi: 'Âm Kun', ja: '訓読み' },
   'kanji.strokes': { vi: '{count} nét', ja: '{count}画' },
   'kanji.words': { vi: 'Từ ghép', ja: '熟語' },
+  'composition.title': { vi: 'Cấu tạo chữ', ja: '漢字の成り立ち' },
+  'composition.hint': { vi: 'Bấm để xem chữ này ghép từ những bộ phận nào', ja: 'タップして部品を見る' },
+  'composition.single': {
+    vi: 'Chữ đơn, không tách thành bộ phận nhỏ hơn.',
+    ja: 'これ以上分けられない単体の漢字です。',
+  },
+  'composition.credit': { vi: 'Dữ liệu cấu tạo: KanjiVG (CC BY-SA 3.0)', ja: '部品データ：KanjiVG（CC BY-SA 3.0）' },
   'breakdown.hint': { vi: 'Bấm để xem từ này ghép bởi những chữ nào', ja: 'タップして漢字ごとに分解' },
   'breakdown.loading': { vi: 'Đang tải…', ja: '読み込み中…' },
   'breakdown.unknown': { vi: 'Chữ này chưa có trong giáo trình.', ja: 'この漢字はまだ教材にありません。' },
