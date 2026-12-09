@@ -46,6 +46,7 @@ import { QuestionNote } from '../shared/question-note/question-note';
   templateUrl: './practice.html',
   styleUrl: './practice.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: { '(document:keydown)': 'onKey($event)' },
 })
 export class Practice {
   private readonly session = inject(PracticeSessionStore);
@@ -62,6 +63,21 @@ export class Practice {
   protected readonly question = this.session.current;
   protected readonly total = this.session.total;
   protected readonly isLast = this.session.isLast;
+
+  /**
+   * Số thẻ đã xong tính tới giờ, đúng và sai. Thẻ còn đang làm dở (mới chấm phần đầu)
+   * chưa tính, để con số không nhảy sai rồi nhảy đúng trong cùng một thẻ.
+   */
+  protected readonly tally = computed(() => {
+    let correct = 0;
+    let wrong = 0;
+    for (const result of this.session.results()) {
+      if (result.followUps.some((part) => part.given === '')) continue;
+      if (result.isCorrect) correct++;
+      else wrong++;
+    }
+    return { correct, wrong };
+  });
 
   /** Số thứ tự câu đang hỏi, đếm từ 1 để hiển thị. */
   protected readonly position = computed(() => this.session.index() + 1);
@@ -245,6 +261,49 @@ export class Practice {
    */
   protected parts(example: PracticeExample): { text: string; hit: boolean }[] {
     return splitAround(example.japanese, example.highlights);
+  }
+
+  /**
+   * Bốn lựa chọn đều ngắn (một từ, một nghĩa) thì xếp lưới hai cột cho gọn mắt; có lựa
+   * chọn dài (cả câu) thì giữ một cột để câu không bị bẻ vụn.
+   */
+  protected wideChoices(choices: readonly string[]): boolean {
+    return choices.every((choice) => choice.length <= 28);
+  }
+
+  /**
+   * Phím tắt: 1–4 chọn đáp án (trắc nghiệm), Enter sang câu sau khi đã chấm xong.
+   * Không bắt phím khi đang gõ trong ô nhập — số và Enter ở đó là của ô nhập.
+   */
+  protected onKey(event: KeyboardEvent): void {
+    if (event.isComposing || event.metaKey || event.ctrlKey || event.altKey) return;
+    const target = event.target as HTMLElement | null;
+    const typing = !!target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable);
+    if (typing) return;
+
+    const question = this.question();
+    if (!question) return;
+
+    if (event.key === 'Enter' && this.done() && target?.tagName !== 'BUTTON') {
+      event.preventDefault();
+      this.next();
+      return;
+    }
+
+    const digit = Number(event.key);
+    if (!Number.isInteger(digit) || digit < 1 || !this.isChoiceMode() || this.parallel()) return;
+    if (!this.checked()) {
+      const choice = question.choices[digit - 1];
+      if (choice) this.choose(choice);
+      return;
+    }
+    // Phần đi kèm đang mở (câu ví dụ): số chọn cho phần đó.
+    const step = this.shownSteps() - 1;
+    const part = this.followUps()[step];
+    if (part && !this.steps()[step]?.checked) {
+      const choice = part.choices[digit - 1];
+      if (choice) this.chooseFollowUp(step, choice);
+    }
   }
 
   /** Lớp CSS của một lựa chọn ở phần chính sau khi đã chấm. */

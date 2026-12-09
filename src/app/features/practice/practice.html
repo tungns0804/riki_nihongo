@@ -11,6 +11,12 @@
           <span class="badge badge-accent">{{ data.unitName }}</span>
         }
         <span class="spacer"></span>
+        <!-- Đếm đúng / sai ngay trên thanh tiến độ: biết mình đang làm tốt tới đâu mà
+             không phải đợi tới màn kết quả. -->
+        <span class="tally" [attr.aria-label]="t('practice.tally', { correct: tally().correct, wrong: tally().wrong })">
+          <span class="tally-item is-correct">✓ {{ tally().correct }}</span>
+          <span class="tally-item is-wrong">✗ {{ tally().wrong }}</span>
+        </span>
         <button type="button" class="btn btn-sm btn-ghost" (click)="finish()">
           {{ t('practice.quit') }}
         </button>
@@ -34,7 +40,12 @@
             </div>
           }
 
-          <div class="stack stack-sm">
+          <!-- Khung chữ (như mặt trước một thẻ học): dòng "đang hỏi gì", câu dẫn to ở giữa,
+               gợi ý bên dưới. Câu dài (câu dịch) thì căn trái trong khung cho dễ đọc. -->
+          <div class="prompt-stage" [class.is-sentence]="q.isSentence">
+            @if (q.askKey) {
+              <span class="ask">{{ t(q.askKey) }}</span>
+            }
             <!-- Viết dồn một dòng cùng lý do với câu ví dụ ở cuối thẻ: xuống dòng giữa các
                  mảnh thì thành dấu cách giữa câu tiếng Nhật. -->
             <!-- prettier-ignore -->
@@ -171,8 +182,8 @@
           }
 
           @if (isChoiceMode()) {
-            <div class="choices">
-              @for (choice of q.choices; track choice) {
+            <div class="choices" [class.is-wide]="wideChoices(q.choices)">
+              @for (choice of q.choices; track choice; let i = $index) {
                 <button
                   type="button"
                   class="option choice"
@@ -181,10 +192,14 @@
                   [disabled]="checked()"
                   (click)="choose(choice)"
                 >
-                  {{ choice }}
+                  <span class="choice-key" aria-hidden="true">{{ i + 1 }}</span>
+                  <span class="choice-text">{{ choice }}</span>
                 </button>
               }
             </div>
+            @if (!checked()) {
+              <p class="key-hint">{{ t('practice.keysHint') }}</p>
+            }
           } @else {
             <div class="field">
               <!-- Chấm xong thì khoá ô bằng readOnly chứ KHÔNG phải disabled, và đây không
@@ -246,10 +261,14 @@
                 </button>
               }
             </div>
+            @if (!checked()) {
+              <p class="key-hint">{{ t('practice.enterHint') }}</p>
+            }
           }
 
           @if (checked()) {
             <div class="feedback" [class.is-correct]="wasCorrect()">
+              <span class="feedback-icon" aria-hidden="true">{{ wasCorrect() ? '✓' : '✗' }}</span>
               <strong>
                 @if (wasCorrect()) {
                   <app-t key="practice.correct" />
@@ -414,7 +433,7 @@
               </div>
             }
 
-            <div>
+            <div class="next-row">
               <button #nextButton type="button" class="btn btn-primary btn-lg" (click)="next()">
                 @if (isLast()) {
                   {{ t('practice.finish') }}
@@ -422,6 +441,7 @@
                   {{ t('practice.next') }}
                 }
               </button>
+              <span class="key-hint is-inline">{{ t('practice.nextHint') }}</span>
             </div>
           }
 

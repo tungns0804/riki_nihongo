@@ -949,8 +949,41 @@ export function buildQuestions(unit: Unit, config: PracticeConfig): PracticeQues
     }
   })();
 
+  // Dòng "đang hỏi gì" cho câu tự dựng từ bảng dữ liệu (xem `askKey`).
+  if (unit.kind === 'vocabulary' || unit.kind === 'kanji' || unit.kind === 'grammar') {
+    const askKey = askKeyOf(unit.kind, config.direction);
+    if (askKey) for (const question of all) if (!question.stepKey) question.askKey = askKey;
+  }
+
   // Đề kiểm tra giữ nguyên thứ tự: các phần đi từ từ vựng tới nghe hiểu, trộn lên
   // thì người làm phải nhảy qua nhảy lại giữa năm kiểu câu hỏi suốt cả bài.
   const ordered = unit.kind === 'test' ? all : shuffle(all);
   return config.questionLimit === null ? ordered : ordered.slice(0, config.questionLimit);
+}
+
+/** Dòng "đang hỏi gì" theo loại bài và chiều hỏi. */
+function askKeyOf(kind: 'vocabulary' | 'kanji' | 'grammar', direction: PracticeDirection): MessageKey | null {
+  if (kind === 'grammar') {
+    return direction === 'vi-jp' ? 'practice.ask.translateJp' : 'practice.ask.translateVi';
+  }
+  switch (direction) {
+    case 'jp-vi':
+      return kind === 'kanji' ? 'practice.ask.kanjiMeaning' : 'practice.ask.meaning';
+    case 'vi-jp':
+      return kind === 'kanji' ? 'practice.ask.kanji' : 'practice.ask.japanese';
+    case 'jp-han':
+      return 'practice.ask.hanViet';
+    case 'han-jp':
+      return 'practice.ask.japanese';
+    case 'jp-reading':
+      return 'practice.ask.reading';
+    case 'jp-sentence':
+      return 'practice.ask.fill';
+    case 'translate-jp-vi':
+      return 'practice.ask.translateVi';
+    case 'translate-vi-jp':
+      return 'practice.ask.translateJp';
+    default:
+      return null;
+  }
 }

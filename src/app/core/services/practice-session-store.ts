@@ -33,6 +33,8 @@ export class PracticeSessionStore {
   private readonly configRef = signal<PracticeConfig | null>(null);
   private readonly questionsRef = signal<PracticeQuestion[]>([]);
   private readonly resultsRef = signal<QuestionResult[]>([]);
+  /** Kết quả các câu đã trả lời của phiên đang chạy (bộ đếm đúng / sai trên thanh tiến độ). */
+  readonly results = this.resultsRef.asReadonly();
   private readonly indexRef = signal(0);
   private readonly summaryRef = signal<SessionSummary | null>(null);
   private startedAt = 0;

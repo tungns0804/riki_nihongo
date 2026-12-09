@@ -123,6 +123,13 @@ export interface PracticeQuestion {
    * một câu dẫn. null = không có nhãn; với phần đi kèm thì null là "điền vào câu ví dụ".
    */
   stepKey: MessageKey | null;
+  /**
+   * Một dòng nói rõ câu này đang hỏi gì ("Nghĩa tiếng Việt là gì?"), đứng trên câu dẫn.
+   * Thiếu nó thì thẻ chỉ có một chữ to và một ô trống — người học phải tự đoán phải gõ
+   * nghĩa, cách đọc hay âm Hán Việt. Không có = câu viết sẵn trong đề (tự nói lên câu hỏi),
+   * hoặc thẻ đã có nhãn từng phần (`stepKey`).
+   */
+  askKey?: MessageKey;
   /** Dòng phụ dưới câu dẫn (âm Hán Việt, tên mẫu ngữ pháp…). Rỗng nghĩa là không có. */
   hint: string;
   /** Dòng phụ là chữ Nhật (tên mẫu ngữ pháp, từ phải dùng khi dịch sang tiếng Nhật). */

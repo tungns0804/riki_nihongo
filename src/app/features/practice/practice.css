@@ -424,3 +424,269 @@
   min-height: 46px;
   text-align: center;
 }
+
+/* ============================================================================
+   Bố cục "thẻ học" — làm lại cho bớt thô
+   Màn luyện tập là chỗ người học nhìn lâu nhất: một cột vừa mắt ở giữa màn hình, câu
+   dẫn nằm trong một khung như mặt trước của thẻ học, ô trả lời gọn ngay dưới.
+   ========================================================================= */
+
+/* Một cột giữa màn hình thay vì trải hết bề ngang: mắt không phải chạy từ mép này
+   sang mép kia giữa câu hỏi và nút trả lời. */
+.practice-page > .stack {
+  max-width: 54rem;
+  margin-inline: auto;
+}
+
+/* --- Thanh tiến độ ---------------------------------------------------------- */
+.practice-header .progress-track {
+  height: 8px;
+  border-radius: 999px;
+}
+
+.practice-header .progress-fill {
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 60%, var(--brand)));
+}
+
+.tally {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.tally-item {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.tally-item.is-correct {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.tally-item.is-wrong {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+/* --- Thẻ câu hỏi ------------------------------------------------------------ */
+.question-card {
+  box-shadow: var(--shadow);
+}
+
+.question-card > .card-body {
+  padding: clamp(var(--sp-4), 3vw, var(--sp-6) * 1.5);
+}
+
+/* Khung câu dẫn: nền nhạt có ánh màu nhấn, chữ căn giữa. */
+.prompt-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: clamp(var(--sp-5), 4vw, 40px) var(--sp-5);
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) * 1.5);
+  background:
+    radial-gradient(120% 100% at 50% 0%, var(--accent-soft), transparent 70%),
+    var(--bg-subtle);
+  text-align: center;
+}
+
+/* Câu dài (câu dịch, câu ví dụ ngữ pháp) căn trái: đọc một đoạn căn giữa rất mỏi mắt. */
+.prompt-stage.is-sentence {
+  align-items: stretch;
+  text-align: left;
+}
+
+.prompt-stage.is-sentence .ask {
+  align-self: flex-start;
+}
+
+/* Dòng "đang hỏi gì": viên thuốc nhỏ màu nhấn trên câu dẫn. */
+.ask {
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  color: var(--accent);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Một từ / một chữ: to hẳn lên, như mặt trước thẻ học. Câu dài giữ cỡ của .is-sentence. */
+.prompt-stage .prompt:not(.is-sentence):not(.is-kanji) {
+  font-size: clamp(2rem, 1.4rem + 3vw, 3.2rem);
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+}
+
+.prompt-stage .prompt.is-kanji {
+  align-self: center;
+}
+
+.prompt-stage .prompt-reading {
+  align-items: center;
+}
+
+.prompt-stage.is-sentence .prompt-reading {
+  align-items: flex-start;
+}
+
+/* --- Trả lời ----------------------------------------------------------------- */
+
+/* Ô gõ gọn giữa thẻ, chữ căn giữa như câu dẫn; ô gõ cả câu thì rộng hết và căn trái. */
+.question-card .field:has(.answer-input:not(.answer-textarea)) {
+  max-width: 36rem;
+  width: 100%;
+  margin-inline: auto;
+}
+
+.answer-input:not(.answer-textarea) {
+  min-height: 52px;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.question-card .field .btn-primary {
+  min-height: 52px;
+  padding-inline: var(--sp-5);
+}
+
+/* Bốn lựa chọn ngắn: lưới hai cột. */
+.choices.is-wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 560px) {
+  .choices.is-wide {
+    grid-template-columns: 1fr;
+  }
+}
+
+.choice {
+  gap: var(--sp-3);
+  border-radius: var(--radius);
+}
+
+/* Số 1–4 ở đầu lựa chọn: cũng là phím tắt để chọn. */
+.choice-key {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  font-family: var(--font-ui, inherit);
+}
+
+.choice.is-correct .choice-key {
+  border-color: var(--success);
+  background: var(--success);
+  color: var(--bg-elevated);
+}
+
+.choice.is-wrong .choice-key {
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--bg-elevated);
+}
+
+.choice-text {
+  min-width: 0;
+}
+
+/* Gợi ý phím tắt: chữ nhỏ mờ, căn giữa ngay dưới phần trả lời. */
+.key-hint {
+  margin: calc(var(--sp-2) * -1) 0 0;
+  color: var(--text-faint, var(--text-muted));
+  font-size: var(--fs-xs);
+  text-align: center;
+}
+
+.key-hint.is-inline {
+  margin: 0;
+}
+
+/* --- Phản hồi đúng / sai: biểu tượng tròn bên trái, chữ bên phải ------------- */
+.feedback:has(.feedback-icon) {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--sp-3);
+  align-items: center;
+}
+
+.feedback:has(.feedback-icon) > :not(.feedback-icon) {
+  grid-column: 2;
+}
+
+.feedback-icon {
+  display: inline-grid;
+  grid-row: span 3;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--danger);
+  color: var(--bg-elevated);
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.feedback.is-correct .feedback-icon {
+  background: var(--success);
+}
+
+/* --- Sang câu sau ------------------------------------------------------------ */
+.next-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+.next-row .btn-lg {
+  min-width: 14rem;
+}
+
+/* Điện thoại: thanh trên giữ một hàng — bỏ nhãn tên bài (breadcrumb đã có), thu nút
+   dừng và bộ đếm, để "Dừng luyện" không rớt xuống một dòng riêng. */
+@media (max-width: 560px) {
+  .practice-header .row {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .practice-header .badge-accent {
+    display: none;
+  }
+
+  .tally-item {
+    padding: 2px 8px;
+  }
+
+  .practice-header .btn-ghost {
+    padding-inline: 8px;
+    white-space: nowrap;
+  }
+
+  .next-row .btn-lg {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+/* Nút "Kiểm tra" của thẻ nhiều phần căn giữa, cùng trục với khung chữ và ô trả lời. */
+.parts-actions {
+  justify-content: center;
+}
