@@ -452,6 +452,21 @@ Những điểm đáng nhớ khi sửa về sau:
    phần học, `childrenOf` trả chúng về cho trang bài mẹ, và `UnitDirectory` giữ thêm
    `parent` để breadcrumb của vỏ ứng dụng chèn được cấp bài mẹ vào giữa.
 
+### Thêm một học phần
+
+Thêm một mục vào `COURSES` ở CẢ HAI chỗ — `src/app/core/course/course.config.ts` và
+`scripts/generate-content.mjs` — cùng `id`, `level` và `modules`; thêm khoá
+`course.<id>.name` / `course.<id>.desc` (và `course.<id>.short` nếu tên dài) vào
+`src/app/core/i18n/messages.ts`; rồi đặt nội dung vào `data-source/<id>/`. Route, thanh
+bên, trang gốc (đúng nhóm cấp độ) và bộ chọn học phần tự có.
+
+**Bài học N4 mới của Riki** (ví dụ Bài 28): chép mục `n4-bai-26` — `id: 'n4-bai-28'`,
+`level: 'N4'`, `icon: '28'`, `modules: LESSON_MODULES`, `moduleLabels:
+LESSON_MODULE_LABELS` để các phần học mang tên mục của Riki (Từ Vựng Cải Thiện, Kanji -
+Hiền sensei, …). Định dạng nội dung của bài học N4 nằm trong README của từng phần học
+ở `data-source/n4-bai-26/` (vocabulary, kanji, grammar, reading, listening); âm thanh bài
+nghe đặt trong `public/audio/`.
+
 ## Deploy
 
 Push lên nhánh `main` là GitHub Actions tự build và deploy lên GitHub Pages
