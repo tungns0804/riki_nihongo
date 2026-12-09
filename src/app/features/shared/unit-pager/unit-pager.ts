@@ -23,57 +23,108 @@ import { ContentStore } from '../../../core/services/content-store';
     @if (prev() || next()) {
       <nav class="pager" [attr.aria-label]="t('pager.aria')">
         @if (prev(); as item) {
-          <a class="card pager-link" [routerLink]="linkOf(item)">
-            <span class="pager-dir">← {{ t('pager.prev') }}</span>
-            <span class="pager-name">{{ item.name }}</span>
+          <a class="pager-link pager-prev" [routerLink]="linkOf(item)">
+            <span class="pager-arrow" aria-hidden="true">←</span>
+            <span class="pager-text">
+              <span class="pager-dir">{{ t('pager.prev') }}</span>
+              <span class="pager-name">{{ item.name }}</span>
+            </span>
           </a>
-        } @else {
-          <span></span>
         }
         @if (next(); as item) {
-          <a class="card pager-link pager-next" [routerLink]="linkOf(item)">
-            <span class="pager-dir">{{ t('pager.next') }} →</span>
-            <span class="pager-name">{{ item.name }}</span>
+          <a class="pager-link pager-next" [routerLink]="linkOf(item)">
+            <span class="pager-text">
+              <span class="pager-dir">{{ t('pager.next') }}</span>
+              <span class="pager-name">{{ item.name }}</span>
+            </span>
+            <span class="pager-arrow" aria-hidden="true">→</span>
           </a>
         }
       </nav>
     }
   `,
+  // Hai nút gọn ở hai đầu một dải ngăn bằng vạch đứt, không phải hai thẻ chia đôi bề
+  // ngang: tên bài chỉ vài chữ, căng thẻ ra nửa màn hình thì chữ lọt thỏm trong một
+  // khoảng trống lớn. Bài sau là bước đi thường gặp hơn nên tô nền nhấn.
   styles: `
+    :host {
+      display: block;
+    }
+
     .pager {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      justify-content: space-between;
       gap: var(--sp-3);
+      padding-top: var(--sp-5);
+      border-top: 1px dashed var(--border-strong);
     }
 
     .pager-link {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      padding: 14px 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-3);
+      min-width: min(100%, 15rem);
+      max-width: 100%;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-elevated);
       color: var(--text);
-      transition: border-color var(--dur) var(--ease);
+      transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease),
+        transform var(--dur) var(--ease);
     }
 
     .pager-link:hover {
-      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+      border-color: var(--accent);
       text-decoration: none;
+      transform: translateY(-1px);
     }
 
     .pager-next {
-      grid-column: 2;
+      margin-left: auto;
+      justify-content: flex-end;
       text-align: right;
+      border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+      background: var(--accent-soft);
+    }
+
+    .pager-arrow {
+      display: grid;
+      flex: none;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-inset);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .pager-next .pager-arrow {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .pager-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
     }
 
     .pager-dir {
-      color: var(--accent);
+      color: var(--text-muted);
       font-size: var(--fs-xs);
-      font-weight: 700;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
     }
 
     .pager-name {
       font-family: var(--font-jp);
-      font-weight: 600;
+      font-weight: 650;
       overflow-wrap: anywhere;
     }
   `,
