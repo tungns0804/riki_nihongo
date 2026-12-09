@@ -261,6 +261,16 @@ export interface AnswerRecord {
   isCorrect: boolean;
   /** Đúng là do người học tự xác nhận chứ không phải máy chấm (xem `selfGradable`). */
   selfGraded?: boolean;
+  /**
+   * Người học bấm "Không biết": tính sai và xem đáp án luôn. Khác bỏ qua (dừng sớm, chưa
+   * gặp tới): đã gặp câu này và đã nói là chưa nắm, nên nó vào danh sách câu sai để học lại.
+   */
+  dontKnow?: boolean;
+}
+
+/** Phần này đã được trả lời — chọn / gõ một đáp án, hoặc bấm "Không biết". */
+export function isAnswered(record: AnswerRecord): boolean {
+  return record.given !== '' || record.dontKnow === true;
 }
 
 export interface QuestionResult {
@@ -286,7 +296,10 @@ export interface SessionSummary {
   wrongCount: number;
   /** Thời gian làm bài, tính bằng mili giây. */
   durationMs: number;
+  /** Kết quả LƯỢT ĐẦU của từng thẻ — lượt học lại trong phiên không nằm ở đây. */
   results: QuestionResult[];
+  /** Số thẻ đã sai ở lượt đầu rồi được học lại cho đúng ngay trong phiên. */
+  relearnedCount?: number;
 }
 
 /** Điểm theo từng kỹ năng — màn hình kết quả của bài kiểm tra nhập môn cần con số này. */

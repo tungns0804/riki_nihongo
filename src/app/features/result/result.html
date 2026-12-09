@@ -36,6 +36,9 @@
               </ul>
             }
 
+            @if (data.relearnedCount) {
+              <p class="small muted">{{ t('result.relearned', { count: data.relearnedCount }) }}</p>
+            }
             @if (isRetry()) {
               <p class="small muted">{{ t('result.retryNote') }}</p>
             }
@@ -91,6 +94,8 @@
                   <p class="muted small" [class.jp]="item.question.answerIsJapanese">
                     @if (item.main.given) {
                       {{ t('result.yourAnswer', { answer: item.main.given }) }}
+                    } @else if (item.main.dontKnow) {
+                      {{ t('result.dontKnow') }}
                     } @else {
                       {{ t('result.skipped') }}
                     }
@@ -148,6 +153,8 @@
                       <p class="muted small" [class.jp]="f.answerIsJapanese">
                         @if (record.given) {
                           {{ t('result.yourAnswer', { answer: record.given }) }}
+                        } @else if (record.dontKnow) {
+                          {{ t('result.dontKnow') }}
                         } @else {
                           {{ t('result.skipped') }}
                         }

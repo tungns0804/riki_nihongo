@@ -10,6 +10,10 @@
         @if (config(); as data) {
           <span class="badge badge-accent">{{ data.unitName }}</span>
         }
+        <!-- Thẻ đã sai trước đó trong phiên, nay hỏi lại (xem PracticeSessionStore.next). -->
+        @if (isRelearn()) {
+          <span class="badge badge-warning">{{ t('practice.relearn') }}</span>
+        }
         <span class="spacer"></span>
         <!-- Đếm đúng / sai ngay trên thanh tiến độ: biết mình đang làm tốt tới đâu mà
              không phải đợi tới màn kết quả. -->
@@ -157,6 +161,9 @@
                 >
                   {{ t('practice.check') }}
                 </button>
+                <button type="button" class="btn btn-ghost btn-lg" (click)="checkParts(true)">
+                  {{ t('practice.dontKnow') }}
+                </button>
                 <span class="muted small">
                   {{ t('practice.partsHint', { picked: pickedCount(), total: cardParts().length }) }}
                 </span>
@@ -198,6 +205,11 @@
               }
             </div>
             @if (!checked()) {
+              <div class="dont-know-row">
+                <button type="button" class="btn btn-ghost" (click)="dontKnow()">
+                  {{ t('practice.dontKnow') }}
+                </button>
+              </div>
               <p class="key-hint">{{ t('practice.keysHint') }}</p>
             }
           } @else {
@@ -259,6 +271,9 @@
                 >
                   {{ t('practice.check') }}
                 </button>
+                <button type="button" class="btn btn-ghost" (click)="dontKnow()">
+                  {{ t('practice.dontKnow') }}
+                </button>
               }
             </div>
             @if (!checked()) {
@@ -275,6 +290,8 @@
                   @if (selfGraded()) {
                     <span class="self-graded">{{ t('practice.selfGraded') }}</span>
                   }
+                } @else if (gaveUp()) {
+                  <app-t key="practice.dontKnowFeedback" />
                 } @else if (q.selfGradable) {
                   <!-- Câu dịch: máy chỉ so được với một câu mẫu, nên "chưa khớp" chứ
                        chưa chắc đã sai — nút tự xác nhận nằm ngay bên dưới. -->
@@ -347,6 +364,13 @@
                       </button>
                     }
                   </div>
+                  @if (!step.checked) {
+                    <div class="dont-know-row">
+                      <button type="button" class="btn btn-ghost" (click)="checkFollowUp(i, true)">
+                        {{ t('practice.dontKnow') }}
+                      </button>
+                    </div>
+                  }
                 } @else {
                   <div class="field">
                     <!-- readOnly và preventDefault cùng lý do với ô trên. -->
@@ -373,6 +397,9 @@
                         (click)="checkFollowUp(i)"
                       >
                         {{ t('practice.check') }}
+                      </button>
+                      <button type="button" class="btn btn-ghost" (click)="checkFollowUp(i, true)">
+                        {{ t('practice.dontKnow') }}
                       </button>
                     }
                   </div>
@@ -433,6 +460,9 @@
               </div>
             }
 
+            @if (willRelearn()) {
+              <p class="small muted relearn-note">{{ t('practice.relearnNote') }}</p>
+            }
             <div class="next-row">
               <button #nextButton type="button" class="btn btn-primary btn-lg" (click)="next()">
                 @if (isLast()) {

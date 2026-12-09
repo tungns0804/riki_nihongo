@@ -590,7 +590,7 @@ export const MESSAGES = {
   'practice.ask.translateJp': { vi: 'Dịch câu sang tiếng Nhật', ja: '日本語に訳すと？' },
   'practice.tally': { vi: '{correct} câu đúng, {wrong} câu sai', ja: '正解{correct}問、不正解{wrong}問' },
   'practice.enterHint': { vi: 'Nhấn Enter để kiểm tra', ja: 'Enterで答え合わせ' },
-  'practice.keysHint': { vi: 'Bấm phím 1–4 để chọn', ja: '1〜4キーで選択' },
+  'practice.keysHint': { vi: 'Bấm phím 1–4 để chọn, 0 nếu không biết', ja: '1〜4キーで選択、0でわからない' },
   'practice.nextHint': { vi: 'Enter để sang câu tiếp', ja: 'Enterで次へ' },
   'practice.direction.kanjiReadings': { vi: 'Chữ → Hán Việt · On · Kun', ja: '漢字 → 漢越音・音・訓' },
   'practice.kanjiReadingsHint': {
@@ -612,6 +612,13 @@ export const MESSAGES = {
   'practice.moreHint': { vi: 'kiểu trả lời, số câu', ja: '解答方式・問題数' },
   'practice.start': { vi: 'Bắt đầu luyện', ja: '練習を始める' },
   'practice.progress': { vi: 'Câu {current}/{total}', ja: '{current}/{total}問' },
+  'practice.relearn': { vi: 'Học lại', ja: '復習' },
+  'practice.dontKnow': { vi: 'Không biết', ja: 'わからない' },
+  'practice.dontKnowFeedback': { vi: 'Chưa nắm được', ja: 'まだ覚えていない' },
+  'practice.relearnNote': {
+    vi: 'Câu này sẽ được hỏi lại sau vài câu nữa, tới khi bạn trả lời đúng.',
+    ja: 'この問題は数問後にもう一度出ます。正解するまで繰り返します。',
+  },
   'practice.check': { vi: 'Kiểm tra', ja: '答え合わせ' },
   'practice.next': { vi: 'Câu tiếp theo', ja: '次の問題' },
   'practice.finish': { vi: 'Xem kết quả', ja: '結果を見る' },
@@ -644,6 +651,10 @@ export const MESSAGES = {
   'result.attemptNumber': { vi: 'Lần luyện thứ {count}', ja: '{count}回目の練習' },
   'result.score': { vi: '{correct}/{total} câu đúng', ja: '{total}問中{correct}問正解' },
   'result.again': { vi: 'Luyện lại', ja: 'もう一度' },
+  'result.relearned': {
+    vi: 'Đã học lại cho đúng {count} câu sai ngay trong phiên. Điểm vẫn tính theo lần trả lời đầu.',
+    ja: '間違えた{count}問をセッション中に復習して正解しました。点数は最初の解答で計算します。',
+  },
   'result.retryWrong': { vi: 'Luyện lại {count} câu sai', ja: '間違えた{count}問をやり直す' },
   'result.retryNote': {
     vi: 'Lượt luyện lại câu sai — không tính vào tiến độ của bài.',
@@ -652,6 +663,7 @@ export const MESSAGES = {
   'result.review': { vi: 'Xem lại từng câu', ja: '問題を振り返る' },
   'result.yourAnswer': { vi: 'Bạn trả lời: {answer}', ja: 'あなたの解答：{answer}' },
   'result.skipped': { vi: 'Bỏ qua', ja: '未解答' },
+  'result.dontKnow': { vi: 'Bạn chọn "Không biết"', ja: '「わからない」を選択' },
   'result.selfGraded': {
     vi: 'Bạn tự xác nhận câu này đúng: {answer}',
     ja: '自己採点で正解にした解答：{answer}',

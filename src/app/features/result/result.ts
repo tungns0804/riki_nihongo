@@ -6,7 +6,7 @@ import { COURSE, MODULES, moduleOf } from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
 import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
-import { scoreBySkill } from '../../core/models/practice.model';
+import { isAnswered, scoreBySkill } from '../../core/models/practice.model';
 import { PracticeSessionStore } from '../../core/services/practice-session-store';
 import { shuffle } from '../../core/utils/random';
 import { ProgressStore } from '../../core/services/progress-store';
@@ -102,7 +102,7 @@ export class Result {
         ?.results.filter(
           (result) =>
             !result.isCorrect &&
-            (result.main.given !== '' || result.followUps.some((part) => part.given !== '')),
+            (isAnswered(result.main) || result.followUps.some(isAnswered)),
         )
         .map((result) => result.question) ?? [],
   );

@@ -690,3 +690,15 @@
 .parts-actions {
   justify-content: center;
 }
+
+/* Dòng báo thẻ vừa sai sẽ được hỏi lại, ngay trên nút sang câu sau. */
+.relearn-note {
+  margin: 0;
+  text-align: center;
+}
+
+/* Nút "Không biết" dưới bốn lựa chọn: phụ, căn giữa, không tranh chỗ với lựa chọn. */
+.dont-know-row {
+  display: flex;
+  justify-content: center;
+}

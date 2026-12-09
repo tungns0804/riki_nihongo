@@ -19,7 +19,7 @@ import { COURSE, moduleOf } from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
 import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
-import { PracticeExample, PracticeQuestion } from '../../core/models/practice.model';
+import { PracticeExample, PracticeQuestion, isAnswered } from '../../core/models/practice.model';
 import { FeedbackSound } from '../../core/services/feedback-sound';
 import { PracticeSessionStore } from '../../core/services/practice-session-store';
 import { ProgressStore } from '../../core/services/progress-store';
@@ -63,16 +63,25 @@ export class Practice {
   protected readonly question = this.session.current;
   protected readonly total = this.session.total;
   protected readonly isLast = this.session.isLast;
+  /** Thẻ đang hỏi là lượt học lại một thẻ vừa sai trong phiên này. */
+  protected readonly isRelearn = this.session.isRelearn;
+  /** Thẻ vừa chấm xong mà sai: sang câu sau thì nó quay lại hàng để học lại. */
+  protected readonly willRelearn = this.session.willRelearn;
 
   /**
    * Số thẻ đã xong tính tới giờ, đúng và sai. Thẻ còn đang làm dở (mới chấm phần đầu)
    * chưa tính, để con số không nhảy sai rồi nhảy đúng trong cùng một thẻ.
+   *
+   * Chỉ đếm lượt đầu của mỗi thẻ, khớp với điểm ở màn kết quả: lượt học lại đúng không
+   * xoá được lần đã sai.
    */
   protected readonly tally = computed(() => {
     let correct = 0;
     let wrong = 0;
-    for (const result of this.session.results()) {
-      if (result.followUps.some((part) => part.given === '')) continue;
+    const relearn = this.session.relearnFlags();
+    for (const [index, result] of this.session.results().entries()) {
+      if (relearn[index]) continue;
+      if (!result.followUps.every(isAnswered)) continue;
       if (result.isCorrect) correct++;
       else wrong++;
     }
@@ -155,6 +164,24 @@ export class Practice {
     this.check();
   }
 
+  /** Phần chính được trả lời bằng nút "Không biết". */
+  protected readonly gaveUp = signal(false);
+
+  /**
+   * "Không biết": tính sai rồi hiện đáp án ngay, không phải đoán bừa một lựa chọn cho
+   * xong. Thẻ vẫn vào hàng học lại như mọi thẻ sai (xem PracticeSessionStore.next).
+   */
+  protected dontKnow(): void {
+    if (this.checked()) return;
+    this.given.set('');
+    this.gaveUp.set(true);
+    this.session.answer('', true);
+    this.sound.verdict(false);
+    this.wasCorrect.set(false);
+    this.checked.set(true);
+    this.focusNext(0);
+  }
+
   protected check(): void {
     if (this.checked() || !this.given().trim()) return;
     const correct = this.session.answer(this.given());
@@ -210,14 +237,16 @@ export class Practice {
     this.checkFollowUp(step);
   }
 
-  protected checkFollowUp(step: number): void {
+  protected checkFollowUp(step: number, dontKnow = false): void {
     const state = this.steps()[step];
-    if (!this.checked() || !state || state.checked || !state.given.trim()) return;
+    if (!this.checked() || !state || state.checked) return;
+    if (!dontKnow && !state.given.trim()) return;
     // Chỉ phần đang mở mới chấm được: các phần trước nó phải xong rồi.
     if (step !== this.shownSteps() - 1) return;
-    const correct = this.session.answerFollowUp(step, state.given);
+    const given = dontKnow ? '' : state.given;
+    const correct = this.session.answerFollowUp(step, given, dontKnow);
     this.sound.verdict(correct);
-    this.updateStep(step, { checked: true, correct });
+    this.updateStep(step, { given, checked: true, correct });
     this.focusNext(step + 1);
   }
 
@@ -246,6 +275,7 @@ export class Practice {
 
     this.checked.set(false);
     this.wasCorrect.set(false);
+    this.gaveUp.set(false);
     this.given.set('');
     this.selfGraded.set(false);
     this.showPromptReading.set(false);
@@ -291,7 +321,15 @@ export class Practice {
     }
 
     const digit = Number(event.key);
-    if (!Number.isInteger(digit) || digit < 1 || !this.isChoiceMode() || this.parallel()) return;
+    if (!Number.isInteger(digit) || !this.isChoiceMode() || this.parallel()) return;
+    // 0 = "Không biết", cho phần đang hỏi.
+    if (digit === 0) {
+      if (!this.checked()) this.dontKnow();
+      else if (this.shownSteps() > 0 && !this.steps()[this.shownSteps() - 1]?.checked) {
+        this.checkFollowUp(this.shownSteps() - 1, true);
+      }
+      return;
+    }
     if (!this.checked()) {
       const choice = question.choices[digit - 1];
       if (choice) this.choose(choice);
@@ -376,15 +414,22 @@ export class Practice {
 
   protected readonly cardCorrect = computed(() => this.correctParts() === this.cardParts().length);
 
-  /** Chấm cả thẻ một lượt: phần chính trước, rồi từng phần đi kèm theo thứ tự. */
-  protected checkParts(): void {
-    if (this.checked() || !this.allPicked()) return;
-    const mainCorrect = this.session.answer(this.given());
+  /**
+   * Chấm cả thẻ một lượt: phần chính trước, rồi từng phần đi kèm theo thứ tự.
+   *
+   * `dontKnow`: nút "Không biết" của thẻ nhiều phần — phần nào đã chọn thì vẫn chấm như
+   * thường, phần còn trống tính là không biết.
+   */
+  protected checkParts(dontKnow = false): void {
+    if (this.checked() || (!dontKnow && !this.allPicked())) return;
+    const mainGiven = this.given().trim() ? this.given() : '';
+    const mainCorrect = this.session.answer(mainGiven, !mainGiven);
     this.wasCorrect.set(mainCorrect);
     this.checked.set(true);
     let allCorrect = mainCorrect;
     this.steps().forEach((state, step) => {
-      const correct = this.session.answerFollowUp(step, state.given);
+      const given = state.given.trim() ? state.given : '';
+      const correct = this.session.answerFollowUp(step, given, !given);
       this.updateStep(step, { checked: true, correct });
       allCorrect &&= correct;
     });

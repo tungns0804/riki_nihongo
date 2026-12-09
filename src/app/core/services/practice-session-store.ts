@@ -9,6 +9,15 @@ import {
   SessionSummary,
 } from '../models/practice.model';
 import { isAnswerCorrect, isSentenceCorrect } from '../utils/answer-check';
+import { shuffle } from '../utils/random';
+
+/**
+ * Thẻ sai được hỏi lại sau bấy nhiêu thẻ khác (hoặc ở cuối hàng, nếu không còn đủ).
+ *
+ * Không hỏi lại NGAY thẻ kế: đáp án vừa hiện còn nằm trên màn hình trí nhớ, trả lời
+ * đúng lúc đó chỉ là chép lại. Cách vài thẻ thì phải nhớ lại thật.
+ */
+export const RELEARN_GAP = 3;
 
 /**
  * Phiên luyện tập đang diễn ra.
@@ -37,12 +46,38 @@ export class PracticeSessionStore {
   readonly results = this.resultsRef.asReadonly();
   private readonly indexRef = signal(0);
   private readonly summaryRef = signal<SessionSummary | null>(null);
+  /**
+   * Cùng thứ tự với `questionsRef`: thẻ ở vị trí này là lượt HỌC LẠI một thẻ đã sai trong
+   * chính phiên này (xem `next`), chứ không phải lượt hỏi đầu.
+   */
+  private readonly relearnRef = signal<boolean[]>([]);
   private startedAt = 0;
 
   readonly config = this.configRef.asReadonly();
   readonly questions = this.questionsRef.asReadonly();
   readonly index = this.indexRef.asReadonly();
   readonly summary = this.summaryRef.asReadonly();
+
+  /** Thẻ đang hỏi là lượt học lại một thẻ vừa sai. */
+  readonly isRelearn = computed(() => this.relearnRef()[this.indexRef()] === true);
+
+  /** Đánh dấu học lại của từng thẻ trong hàng — màn luyện tập lọc bộ đếm đúng / sai theo nó. */
+  readonly relearnFlags = this.relearnRef.asReadonly();
+
+  /**
+   * Thẻ đang hỏi đã chấm xong mà SAI, nên bấm "tiếp" sẽ đưa nó trở lại hàng để học lại.
+   * Đọc ở kết quả cuối của thẻ (sau cả "câu của tôi cũng đúng"), nên chỉ đúng khi thẻ
+   * đã chấm xong mọi phần — màn luyện tập chỉ cho sang câu khi đó.
+   */
+  readonly willRelearn = computed(() => {
+    const results = this.resultsRef();
+    const last = results[results.length - 1];
+    return (
+      results.length === this.indexRef() + 1 &&
+      last?.question === this.current() &&
+      !last.isCorrect
+    );
+  });
 
   /** Có phiên đang làm dở không — guard của trang luyện tập hỏi cái này. */
   readonly hasSession = computed(() => this.questionsRef().length > 0);
@@ -57,12 +92,15 @@ export class PracticeSessionStore {
     () => this.resultsRef().filter((result) => result.isCorrect).length,
   );
 
-  /** Câu hiện tại là câu cuối cùng chưa. */
-  readonly isLast = computed(() => this.indexRef() >= this.questionsRef().length - 1);
+  /** Câu hiện tại là câu cuối cùng chưa. Thẻ sai sắp được hỏi lại thì chưa phải. */
+  readonly isLast = computed(
+    () => this.indexRef() >= this.questionsRef().length - 1 && !this.willRelearn(),
+  );
 
   start(config: PracticeConfig, questions: PracticeQuestion[]): void {
     this.configRef.set(config);
     this.questionsRef.set(questions);
+    this.relearnRef.set(questions.map(() => false));
     this.resultsRef.set([]);
     this.indexRef.set(0);
     this.summaryRef.set(null);
@@ -79,11 +117,11 @@ export class PracticeSessionStore {
    * sai: các phần đó ghi tạm là bỏ qua, chờ `answerFollowUp` điền nốt. Dừng luyện giữa
    * chừng thì chúng giữ nguyên là bỏ qua — đúng với việc người học chưa trả lời.
    */
-  answer(given: string): boolean {
+  answer(given: string, dontKnow = false): boolean {
     const question = this.current();
     if (!question) return false;
 
-    const main: AnswerRecord = { given, isCorrect: grade(question, given) };
+    const main = record(question, given, dontKnow);
     const followUps = question.followUps.map(blankRecord);
     this.resultsRef.update((results) => [
       ...results,
@@ -122,20 +160,20 @@ export class PracticeSessionStore {
    * Chấm phần đi kèm thứ `step` (đếm từ 0) của câu đang hỏi. Chỉ có nghĩa sau khi đã gọi
    * `answer`; màn hình hỏi các phần theo đúng thứ tự.
    */
-  answerFollowUp(step: number, given: string): boolean {
+  answerFollowUp(step: number, given: string, dontKnow = false): boolean {
     const question = this.current();
     const results = this.resultsRef();
     const last = results[results.length - 1];
     const part = question?.followUps[step];
     if (!part || last?.question !== question) return false;
 
-    const record: AnswerRecord = { given, isCorrect: grade(part, given) };
-    const followUps = last.followUps.map((item, index) => (index === step ? record : item));
+    const answer = record(part, given, dontKnow);
+    const followUps = last.followUps.map((item, index) => (index === step ? answer : item));
     const isCorrect = last.main.isCorrect && followUps.every((item) => item.isCorrect);
     this.resultsRef.set([...results.slice(0, -1), { ...last, followUps, isCorrect }]);
     // Cả thẻ là một câu: chuỗi ngày học đếm một lần, lúc chấm phần cuối.
     if (step === followUps.length - 1) this.activity.recordAnswer(isCorrect);
-    return record.isCorrect;
+    return answer.isCorrect;
   }
 
   /**
@@ -170,8 +208,23 @@ export class PracticeSessionStore {
     return this.finish();
   }
 
-  /** Sang câu tiếp theo. Trả về false khi đã hết câu. */
+  /**
+   * Sang câu tiếp theo. Trả về false khi đã hết câu.
+   *
+   * Thẻ vừa làm sai thì được chèn lại vào hàng, cách `RELEARN_GAP` thẻ: học lại ngay
+   * trong phiên, tới khi trả lời đúng mới thôi — không đợi tới màn kết quả mới có nút
+   * "Luyện lại câu sai". Bản chèn lại là một bản sao trộn lại thứ tự lựa chọn, để
+   * không nhớ đáp án theo vị trí ô.
+   */
   next(): boolean {
+    if (this.willRelearn()) {
+      const question = this.current();
+      if (question) {
+        const at = Math.min(this.indexRef() + 1 + RELEARN_GAP, this.questionsRef().length);
+        this.questionsRef.update((list) => insertAt(list, at, reshuffled(question)));
+        this.relearnRef.update((flags) => insertAt(flags, at, true));
+      }
+    }
     if (this.isLast()) return false;
     this.indexRef.update((value) => value + 1);
     return true;
@@ -187,9 +240,15 @@ export class PracticeSessionStore {
     const config = this.configRef();
     if (!config) return null;
 
-    const answered = this.resultsRef();
+    // Điểm chỉ tính LƯỢT ĐẦU của mỗi thẻ: sai rồi học lại cho đúng thì vẫn là đã sai —
+    // "10/10" sau ba lần học lại một từ là con số nói dối. Lượt học lại chỉ đếm riêng.
+    const flags = this.relearnRef();
+    const all = this.resultsRef();
+    const answered = all.filter((_, index) => !flags[index]);
+    const relearnedCount = all.filter((result, index) => flags[index] && result.isCorrect).length;
     const skipped: QuestionResult[] = this.questionsRef()
-      .slice(answered.length)
+      .slice(all.length)
+      .filter((_, offset) => !flags[all.length + offset])
       .map((question) => ({
         question,
         main: { given: '', isCorrect: false },
@@ -207,10 +266,12 @@ export class PracticeSessionStore {
       wrongCount: results.length - correctCount,
       durationMs: Date.now() - this.startedAt,
       results,
+      relearnedCount,
     };
 
     this.summaryRef.set(summary);
     this.questionsRef.set([]);
+    this.relearnRef.set([]);
     this.resultsRef.set([]);
     this.indexRef.set(0);
     return summary;
@@ -220,6 +281,7 @@ export class PracticeSessionStore {
   clear(): void {
     this.configRef.set(null);
     this.questionsRef.set([]);
+    this.relearnRef.set([]);
     this.resultsRef.set([]);
     this.indexRef.set(0);
     this.summaryRef.set(null);
@@ -237,7 +299,36 @@ function grade(question: PracticeQuestion, given: string): boolean {
   });
 }
 
+/** Ghi câu trả lời cho một phần: "Không biết" thì tính sai, không cần chấm. */
+function record(question: PracticeQuestion, given: string, dontKnow: boolean): AnswerRecord {
+  if (dontKnow) return { given: '', isCorrect: false, dontKnow: true };
+  return { given, isCorrect: grade(question, given) };
+}
+
 /** Phần chưa trả lời: ghi là bỏ qua. */
 function blankRecord(): AnswerRecord {
   return { given: '', isCorrect: false };
+}
+
+function insertAt<T>(items: readonly T[], at: number, item: T): T[] {
+  return [...items.slice(0, at), item, ...items.slice(at)];
+}
+
+/**
+ * Bản sao của một thẻ để hỏi lại: lựa chọn trộn lại (kéo theo lời giải thích của từng
+ * lựa chọn), các phần đi kèm cũng vậy. Là object MỚI chứ không dùng lại thẻ cũ: màn
+ * luyện tập làm mới trạng thái từng phần theo danh sách phần đi kèm của thẻ, cùng một
+ * object thì thẻ hỏi lại liền kề sẽ mở ra với các phần đã chấm sẵn.
+ */
+function reshuffled(question: PracticeQuestion): PracticeQuestion {
+  const order = shuffle(question.choices.map((_, index) => index));
+  return {
+    ...question,
+    choices: order.map((index) => question.choices[index]),
+    choiceNotes:
+      question.choiceNotes.length === question.choices.length
+        ? order.map((index) => question.choiceNotes[index])
+        : question.choiceNotes,
+    followUps: question.followUps.map(reshuffled),
+  };
 }
