@@ -1,5 +1,6 @@
 import {
   ApplicationConfig,
+  provideAppInitializer,
   provideBrowserGlobalErrorListeners,
   provideZoneChangeDetection,
 } from '@angular/core';
@@ -16,6 +17,7 @@ import {
 
 import { routes } from './app.routes';
 import { AppTitleStrategy } from './core/app-title';
+import { migrateRikiN4Progress } from './core/services/n4-migration';
 
 /** Trang đang được mở trực tiếp từ ổ đĩa (double-click index.html) chứ không qua web server. */
 const isFileProtocol = typeof location !== 'undefined' && location.protocol === 'file:';
@@ -36,6 +38,9 @@ const routerFeatures: RouterFeatures[] = [
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
+    // Tiến độ đã học bên riki_n4 (đã gộp vào đây) → mã học phần mới. Chạy một lần, trước
+    // khi store nào đọc localStorage.
+    provideAppInitializer(migrateRikiN4Progress),
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes, ...routerFeatures),
     provideHttpClient(withFetch()),

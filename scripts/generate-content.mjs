@@ -65,9 +65,42 @@ const COURSES = [
   {
     id: 'btvn-n4-chuyen-sau',
     name: 'BTVN N4 CHUYÊN SÂU',
-    level: 'N4',
+    level: 'N3',
     modules: ['vocabulary', 'kanji', 'grammar'],
   },
+  // ── N4 (chuyển từ riki_n4) ──
+  {
+    id: 'n4-kiem-tra-nhap-mon',
+    name: 'Bài kiểm tra nhập môn N4',
+    level: 'N4',
+    modules: ['entrance-test'],
+  },
+  {
+    id: 'n4-bai-26',
+    name: 'Bài 26 : Cách hình thành và sử dụng んです',
+    level: 'N4',
+    modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'],
+  },
+  {
+    id: 'n4-bai-27',
+    name: 'Bài 27 : Thể khả năng của động từ',
+    level: 'N4',
+    modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'],
+  },
+  {
+    id: 'n4-bai-50',
+    name: 'Bài 50 : Khiêm nhường ngữ',
+    level: 'N4',
+    modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'],
+  },
+  // ── N5 (chuyển từ riki_n4) ──
+  {
+    id: 'n5-bai-hoc',
+    name: 'Bài học N5',
+    level: 'N5',
+    modules: ['vocabulary', 'kanji', 'grammar'],
+  },
+  { id: 'combo-kanji-n5-n4', name: 'Combo Kanji N5-N4', level: 'N5', modules: ['kanji'] },
 ];
 
 /**

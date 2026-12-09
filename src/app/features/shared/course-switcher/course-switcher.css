@@ -60,6 +60,28 @@
   color: var(--text-faint);
 }
 
+.switcher-level {
+  margin: 6px 10px 2px;
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: var(--fs-2xs);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.switcher-heading + .switcher-level {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* Danh sách giờ dài (ba cấp độ): cuộn trong khung thay vì tràn khỏi màn hình. */
+.switcher-menu {
+  max-height: min(70vh, 34rem);
+  overflow-y: auto;
+}
+
 .switcher-item {
   display: flex;
   align-items: center;

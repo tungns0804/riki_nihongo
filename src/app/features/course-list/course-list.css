@@ -7,3 +7,53 @@
   line-clamp: 3;
   overflow: hidden;
 }
+
+/* --- Nhóm theo cấp độ ------------------------------------------------------- */
+.level-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.level-group + .level-group {
+  margin-top: var(--sp-4);
+}
+
+.level-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2) var(--sp-3);
+  padding-bottom: var(--sp-2);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Chữ cấp độ là "nhãn mác" của cả khúc: khối màu đặc, chữ đậm. Mỗi cấp một sắc nhẹ để
+   lướt qua là phân biệt được ba khúc. */
+.level-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 3rem;
+  padding: 4px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: var(--fs-lg);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.level-badge[data-level='N4'] {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.level-badge[data-level='N5'] {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.level-count {
+  margin-left: auto;
+  color: var(--text-muted);
+}

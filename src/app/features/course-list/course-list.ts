@@ -1,16 +1,23 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
-import { COURSES } from '../../core/course/course.config';
+import {
+  CourseDef,
+  CourseLevel,
+  LEVELS,
+  coursesOfLevel,
+  courseEntryLink,
+} from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
+import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
 import { TodayPanel } from './today-panel/today-panel';
 
 /**
- * Trang gốc — năm học phần của Riki Nihongo.
+ * Trang gốc — các học phần của Riki Nihongo, chia theo cấp độ N3 / N4 / N5.
  *
- * Trang gốc là chỗ CHỌN học phần chứ không mở thẳng vào N3 JUNBI: website có năm học
- * phần, mở ra mà chỉ thấy một khoá thì người học không biết còn bốn học phần kia.
+ * Trang gốc là chỗ CHỌN học phần chứ không mở thẳng vào N3 JUNBI: website có nhiều học
+ * phần ở ba cấp, mở ra mà chỉ thấy một khoá thì người học không biết còn những gì.
  *
  * Trên các thẻ học phần là khối "Hôm nay" (TodayPanel): chuỗi ngày học tính chung cho
  * mọi học phần, nên chỗ của nó là trang đứng trên mọi học phần.
@@ -18,6 +25,13 @@ import { TodayPanel } from './today-panel/today-panel';
  * Học phần "Sắp có" vẫn là một thẻ, chỉ mờ đi và không bấm được — cùng cách trang
  * N3 JUNBI hiện phần học chưa có bài.
  */
+/** Tên và mô tả của từng cấp độ — khoá viết sẵn để kiểm tra kiểu và verify-i18n thấy được. */
+const LEVEL_KEYS: Record<CourseLevel, { name: MessageKey; desc: MessageKey }> = {
+  N3: { name: 'level.N3', desc: 'level.N3.desc' },
+  N4: { name: 'level.N4', desc: 'level.N4.desc' },
+  N5: { name: 'level.N5', desc: 'level.N5.desc' },
+};
+
 @Component({
   selector: 'app-course-list',
   imports: [RouterLink, T, TodayPanel],
@@ -30,5 +44,17 @@ export class CourseList {
 
   protected readonly t = this.lang.t.bind(this.lang);
 
-  protected readonly courses = COURSES;
+  /** Mỗi cấp độ một nhóm, bỏ cấp chưa có học phần nào. */
+  protected readonly groups = LEVELS.map((level) => ({
+    level,
+    nameKey: LEVEL_KEYS[level].name,
+    descKey: LEVEL_KEYS[level].desc,
+    courses: coursesOfLevel(level),
+  })).filter((group) => group.courses.length > 0);
+
+  /** Học phần chỉ có một phần học thì vào thẳng phần đó (xem courseEntryLink). */
+  protected linkOf(course: CourseDef): string[] {
+    return courseEntryLink(course);
+  }
+
 }

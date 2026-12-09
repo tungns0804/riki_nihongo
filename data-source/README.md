@@ -17,12 +17,41 @@ data-source/
 │   │   └── 01-bai-1/ 02-bai-2/ …
 │   └── grammar/
 │       └── 09-bai-9/
-└── btvn-n4-chuyen-sau/           BTVN N4 CHUYÊN SÂU — mỗi bài là một đề
-    ├── vocabulary/
-    │   └── 01-danh-tu/
+├── btvn-n4-chuyen-sau/           BTVN N4 CHUYÊN SÂU — mỗi bài là một đề (thuộc lộ trình N3)
+│   ├── vocabulary/
+│   │   └── 01-danh-tu/
+│   └── kanji/
+│       └── 02-buoi-2/
+│
+│   ── N4 (chuyển từ riki_n4) ──
+├── n4-kiem-tra-nhap-mon/         Bài kiểm tra nhập môn N4 — chỉ một phần học
+│   └── entrance-test/de-1/       bài giữ chỗ, chờ test.json
+├── n4-bai-26/                    Bài 26 : Cách hình thành và sử dụng んです
+│   ├── vocabulary/  (README định dạng của bài học N4)  01-phan-1/
+│   ├── kanji/       (README)                            01-phan-1/
+│   ├── grammar/     (README)                            02-phan-2/
+│   ├── reading/     (README)                            01-doc-hieu-moi/
+│   └── listening/   (README, chưa có bài)
+├── n4-bai-27/                    Bài 27 : Thể khả năng của động từ
+│   ├── vocabulary/03-phan-3/ 04-bai-trac-nghiem/
+│   └── kanji/01-phan-1/
+├── n4-bai-50/                    Bài 50 : Khiêm nhường ngữ
+│   └── vocabulary/01-phan-1/
+│
+│   ── N5 (chuyển từ riki_n4) ──
+├── n5-bai-hoc/                   Bài học N5 — các bài theo chủ đề
+│   ├── vocabulary/  01-so-dem/ 04-bai-4-phan-1/ 25-bai-25-phan-1/
+│   ├── kanji/       04-buoi-4/ 11-buoi-11/ … 25-buoi-25/ (PDF "Khoá học Online N5 – Kanji")
+│   └── grammar/     01-so-dem/ 04-bai-4-phan-1/ 25-bai-25-phan-1/ (+ bài luyện tập con)
+└── combo-kanji-n5-n4/            Combo Kanji N5-N4 — chỉ có Kanji: thẻ kanji, đề là bài con
     └── kanji/
-        └── 02-buoi-2/
+        ├── 01-so-dem/ … 25-chu-khac/   bài thẻ (kanji.txt)
+        └── 01-chu-so/ 03-bai-3/ …      đề (test.json, "parent")
 ```
+
+Cấp độ của học phần (N3 / N4 / N5) khai ở `level` trong `COURSES` của cả
+`course.config.ts` lẫn `scripts/generate-content.mjs`. Học phần N4 / N5 đặt tiền tố cấp
+độ vào tên thư mục (`n4-bai-26`, `n5-bai-hoc`).
 
 Tên thư mục học phần là `id` trong `COURSES` (`src/app/core/course/course.config.ts`),
 và cũng là đoạn đầu địa chỉ trang: `data-source/btvn-co-ban/vocabulary/01-danh-tu/` hiện

@@ -185,6 +185,30 @@ main:focus-visible {
   text-decoration: none;
 }
 
+/* Nhãn nhóm cấp độ (N3 / N4 / N5) giữa các học phần ở trang gốc: chữ nhỏ in hoa,
+   kèm vạch mảnh kéo dài, đủ để mắt thấy danh sách chia ba khúc mà không thành tiêu đề. */
+.nav-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 12px 2px;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.nav-group::after {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+  content: '';
+}
+
+.nav-group:first-child {
+  margin-top: 0;
+}
+
 /* Mục đang mở dùng màu thương hiệu chứ không phải màu nhấn xanh lá: xanh lá dành
    cho thứ bấm được TRONG nội dung (nút bắt đầu, lựa chọn đang bật). Hai vai trò
    hai màu thì liếc qua là biết đâu là "đang ở đâu", đâu là "làm gì tiếp". */
@@ -496,6 +520,16 @@ a.icon-btn.streak-chip[data-state='done'] {
 
   .side-nav .nav-glyph {
     font-size: 1.15rem;
+  }
+
+  /* Thanh bên thu gọn: nhãn nhóm chỉ còn chữ cấp độ, căn giữa. */
+  .side-nav .nav-group {
+    margin-inline: 0;
+    justify-content: center;
+  }
+
+  .side-nav .nav-group::after {
+    display: none;
   }
 }
 

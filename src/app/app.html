@@ -18,7 +18,7 @@
       <span class="brand-name"><app-t key="app.name" /></span>
       <!-- Trang gốc đứng trên cấp học phần nên không ghi học phần nào. -->
       @if (course(); as current) {
-        <span class="brand-sub"><app-t [key]="current.nameKey" /></span>
+        <span class="brand-sub"><app-t [key]="current.shortKey ?? current.nameKey" /></span>
       }
     </span>
   </a>
@@ -184,6 +184,10 @@
      thứ duy nhất giải thích chữ Hán khi thanh bên thu gọn) và trên breadcrumb. -->
 <ng-template #navLinks>
   @for (item of navItems(); track item.id) {
+    <!-- Nhãn nhóm cấp độ ở trang gốc: menu liệt kê học phần của cả N3, N4, N5. -->
+    @if (item.group; as level) {
+      <span class="nav-group" aria-hidden="true">{{ level }}</span>
+    }
     <a
       class="nav-link"
       [routerLink]="item.link"

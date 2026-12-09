@@ -1,0 +1,92 @@
+{
+  "course": {
+    "id": "n4-bai-26",
+    "name": "Bài 26 : Cách hình thành và sử dụng んです",
+    "level": "N4"
+  },
+  "generatedAt": "2026-12-09T05:12:19.725Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": [
+        {
+          "id": "01-phan-1",
+          "name": "Phần 1",
+          "description": "29 từ: động từ (01–08), danh từ (09–19), phó từ (20–29).",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 29,
+          "order": 1,
+          "file": "vocabulary/01-phan-1.json",
+          "groups": [
+            {
+              "label": "01–08",
+              "title": "Động từ"
+            },
+            {
+              "label": "09–19",
+              "title": "Danh từ"
+            },
+            {
+              "label": "20–29",
+              "title": "Phó từ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "units": [
+        {
+          "id": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "description": "8 chữ về gia đình: 家族・兄弟・姉妹, cùng 私 (tôi) và 育 (nuôi dạy, lớn lên).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 8,
+          "order": 1,
+          "file": "kanji/01-phan-1.json"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "units": [
+        {
+          "id": "02-phan-2",
+          "name": "Phần 2 · Nên học tiếng Nhật ở đâu nhỉ?",
+          "description": "Buổi 26 — Vていただけませんか · Từ để hỏi＋Vたらいいですか · ～んですが、～んですか、～んです",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 3,
+          "order": 2,
+          "file": "grammar/02-phan-2.json"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "units": [
+        {
+          "id": "01-doc-hieu-moi",
+          "name": "Đọc hiểu mới · スペースシャトルの生活はどうですか",
+          "description": "Phỏng vấn về cuộc sống trên tàu con thoi — 16 từ mới, 4 câu ○× (問1).",
+          "kind": "reading",
+          "parent": "",
+          "group": "",
+          "itemCount": 1,
+          "order": 1,
+          "file": "reading/01-doc-hieu-moi.json"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "units": []
+    }
+  ]
+}

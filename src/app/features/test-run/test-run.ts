@@ -8,6 +8,7 @@ import {
   signal,
   viewChild,
 } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
 
 import { COURSE, MODULES, moduleOf } from '../../core/course/course.config';
@@ -26,6 +27,7 @@ import { FeedbackSound } from '../../core/services/feedback-sound';
 import { readJson, writeJson } from '../../core/services/local-storage';
 import { PracticeSessionStore } from '../../core/services/practice-session-store';
 import { ProgressStore } from '../../core/services/progress-store';
+import { type TextPart, diffAgainst } from '../../core/utils/text';
 import { QuestionNote } from '../shared/question-note/question-note';
 
 /** Công tắc "Chấm ngay khi chọn", nhớ qua các lần mở đề (xem `instantCheck`). */
@@ -37,6 +39,17 @@ const SKILL_LABEL_KEY: Record<string, MessageKey> = Object.fromEntries(
 );
 
 /** Một câu hỏi trên trang làm đề, kèm số thứ tự trong tab. */
+/** Có chữ tiếng Nhật (kana hoặc chữ Hán) không — để biết người học đang viết gì. */
+const JAPANESE = /[぀-ヿ㐀-䶿一-鿿ｦ-ﾟ]/u;
+
+/** Kết quả so câu người học tự viết với câu gốc. */
+interface Comparison {
+  /** Người học viết tiếng Nhật: so được từng chữ. Viết tiếng Việt thì không. */
+  japanese: boolean;
+  matches: boolean;
+  parts: TextPart[];
+}
+
 interface QuestionView {
   id: string;
   number: number;
@@ -102,6 +115,9 @@ interface TabView {
  *  - **Bản dịch** của câu hỏi và của cả bốn đáp án. Mỗi câu một nút hiện / ẩn riêng,
  *    và một nút trên thanh đầu hiện / ẩn tất cả. Mặc định ẩn: dịch đáp án ra là gần
  *    như đọc được đáp án, nên mở lúc nào là do người học chọn.
+ *  - **Tự viết** (không tính điểm): bấm mở một ô dưới câu để gõ lại câu tiếng Nhật
+ *    (luyện chữ Hán) hoặc tự dịch sang tiếng Việt, rồi so với bản gốc. Viết tiếng Nhật
+ *    thì tô từng chữ lệch; viết tiếng Việt thì hiện bản dịch tham khảo để tự đối chiếu.
  *  - **Ghi chú của tôi** (QuestionNote): ô viết rộng, đóng sẵn, LƯU LẠI trong trình
  *    duyệt — làm lại đề hay xem màn hình kết quả vẫn thấy.
  *
@@ -119,7 +135,7 @@ interface TabView {
  */
 @Component({
   selector: 'app-test-run',
-  imports: [QuestionNote, T],
+  imports: [FormsModule, QuestionNote, T],
   templateUrl: './test-run.html',
   styleUrl: './test-run.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -314,6 +330,63 @@ export class TestRun {
     // Vừa điền thêm một câu thì lời nhắc "còn N câu chưa trả lời" không còn đúng số.
     this.confirming.set(false);
     if (this.instantCheck()) this.check(question);
+  }
+
+  /** Chữ người học tự viết ở từng câu, và những câu đang hiện phần so với bản gốc. */
+  private readonly typed = signal<ReadonlyMap<string, string>>(new Map());
+  private readonly compared = signal<ReadonlySet<string>>(new Set());
+
+  // ── Ô tự viết (không tính điểm) ──────────────────────────────────────────
+
+  /**
+   * Câu đang mở ô tự viết. Ô đóng sẵn — đề đã có lựa chọn, nút kiểm tra và ghi chú, mở
+   * sẵn thêm một ô viết dưới MỌI câu thì đề dài gấp đôi. Đã viết gì thì ô luôn mở.
+   */
+  private readonly writing = signal<ReadonlySet<string>>(new Set());
+
+  protected isWriting(questionId: string): boolean {
+    return this.writing().has(questionId) || this.typedOf(questionId).length > 0;
+  }
+
+  protected toggleWriting(questionId: string): void {
+    this.writing.update((current) =>
+      current.has(questionId) ? remove(current, questionId) : new Set(current).add(questionId),
+    );
+  }
+
+  protected typedOf(questionId: string): string {
+    return this.typed().get(questionId) ?? '';
+  }
+
+  protected setTyped(questionId: string, value: string): void {
+    this.typed.update((current) => new Map(current).set(questionId, value));
+    // Sửa chữ thì phần so sánh đang hiện là so với chữ cũ.
+    this.compared.update((current) => remove(current, questionId));
+  }
+
+  protected isCompared(questionId: string): boolean {
+    return this.compared().has(questionId);
+  }
+
+  protected compare(questionId: string): void {
+    this.compared.update((current) => new Set(current).add(questionId));
+  }
+
+  protected closeComparison(questionId: string): void {
+    this.compared.update((current) => remove(current, questionId));
+  }
+
+  /**
+   * So chữ người học vừa viết với câu gốc.
+   *
+   * Viết tiếng Nhật thì so từng chữ và tô chỗ lệch. Viết tiếng Việt (tự dịch) thì
+   * KHÔNG chấm khớp / không khớp: một câu dịch có nhiều cách viết đúng, chỉ hiện bản
+   * dịch tham khảo để người học tự đối chiếu.
+   */
+  protected comparisonOf(question: QuestionView): Comparison {
+    const typed = this.typedOf(question.id);
+    const { parts, matches } = diffAgainst(question.promptJapanese, typed);
+    return { japanese: JAPANESE.test(typed), matches, parts };
   }
 
   // ── Kiểm tra từng câu ────────────────────────────────────────────────────

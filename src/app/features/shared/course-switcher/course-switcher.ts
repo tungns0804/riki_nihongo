@@ -9,7 +9,7 @@ import {
 } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 
-import { COURSES, CourseDef } from '../../../core/course/course.config';
+import { COURSES, CourseDef, courseEntryLink } from '../../../core/course/course.config';
 import { LanguageStore } from '../../../core/i18n/language-store';
 import { T } from '../../../core/i18n/t';
 import { Icon } from '../icon/icon';
@@ -70,6 +70,6 @@ export class CourseSwitcher {
   protected choose(course: CourseDef): void {
     if (course.status !== 'active') return;
     this.close();
-    void this.router.navigate(['/', course.id]);
+    void this.router.navigate(courseEntryLink(course));
   }
 }

@@ -1,0 +1,263 @@
+{
+  "course": {
+    "id": "n5-bai-hoc",
+    "name": "Bài học N5",
+    "level": "N5"
+  },
+  "generatedAt": "2026-12-09T05:12:19.735Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": [
+        {
+          "id": "01-so-dem",
+          "name": "Học số đếm tiếng Nhật",
+          "description": "Bảng cách đọc để luyện: 5 cụm ～つ・～枚・～台・～人・～回, mỗi cụm số 1–10 và từ để hỏi.",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 55,
+          "order": 1,
+          "file": "vocabulary/01-so-dem.json",
+          "groups": [
+            {
+              "label": "01–11",
+              "title": "Đếm đồ vật nói chung (～つ)"
+            },
+            {
+              "label": "12–22",
+              "title": "Đếm vật mỏng (～枚)"
+            },
+            {
+              "label": "23–33",
+              "title": "Đếm máy móc (～台)"
+            },
+            {
+              "label": "34–44",
+              "title": "Đếm người (～人)"
+            },
+            {
+              "label": "45–55",
+              "title": "Đếm số lần (～回)"
+            }
+          ]
+        },
+        {
+          "id": "04-bai-4-phan-1",
+          "name": "Bài 4 · Phần 1",
+          "description": "Thời gian: 47 từ — nơi chốn, động từ 起きます・寝ます・働きます…, cách nói giờ phút, các buổi và các ngày, thứ trong tuần.",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 47,
+          "order": 41,
+          "file": "vocabulary/04-bai-4-phan-1.json",
+          "groups": [
+            {
+              "label": "01–06",
+              "title": "Danh từ chỉ nơi chốn"
+            },
+            {
+              "label": "07–11",
+              "title": "Động từ"
+            },
+            {
+              "label": "12–17",
+              "title": "Cách nói giờ, phút"
+            },
+            {
+              "label": "18–43",
+              "title": "Danh từ chỉ thời gian"
+            },
+            {
+              "label": "44–47",
+              "title": "Danh từ khác"
+            }
+          ]
+        },
+        {
+          "id": "25-bai-25-phan-1",
+          "name": "Bài 25 · Phần 1",
+          "description": "Cuộc sống 3: 13 từ — 考えます・着きます・年をとります・足ります, 田舎・意味・転勤…, もし (～たら) và lời chào khi chia tay.",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 13,
+          "order": 251,
+          "file": "vocabulary/25-bai-25-phan-1.json",
+          "groups": [
+            {
+              "label": "01–04",
+              "title": "Động từ"
+            },
+            {
+              "label": "05–09",
+              "title": "Danh từ"
+            },
+            {
+              "label": "10",
+              "title": "Phó từ"
+            },
+            {
+              "label": "11–13",
+              "title": "Từ vựng hội thoại"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "units": [
+        {
+          "id": "04-buoi-4",
+          "name": "Buổi 4 · Thời gian",
+          "description": "5 chữ của các thứ trong tuần: 日 (ngày, mặt trời), 月 (trăng), 火 (lửa), 水 (nước), 木 (cây).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 4,
+          "file": "kanji/04-buoi-4.json"
+        },
+        {
+          "id": "11-buoi-11",
+          "name": "Buổi 11 · Vị trí 1",
+          "description": "5 chữ chỉ vị trí: 上⇔下 (trên, dưới), 右⇔左 (phải, trái) và 中 (trong, giữa).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 11,
+          "file": "kanji/11-buoi-11.json"
+        },
+        {
+          "id": "12-buoi-12",
+          "name": "Buổi 12 · Vị trí 2",
+          "description": "5 chữ chỉ vị trí: 後⇔前 (sau, trước), 外 (ngoài) và cặp động từ 入る⇔出る (vào, ra).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 12,
+          "file": "kanji/12-buoi-12.json"
+        },
+        {
+          "id": "13-buoi-13",
+          "name": "Buổi 13",
+          "description": "Chờ PDF Kanji Buổi 13 — bài trắc nghiệm đã có (東 西 南 北 方).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 0,
+          "order": 13,
+          "file": "kanji/13-buoi-13.json"
+        },
+        {
+          "id": "14-buoi-14",
+          "name": "Buổi 14 · Bộ phận",
+          "description": "5 chữ chỉ bộ phận cơ thể: 口 (miệng), 目 (mắt), 耳 (tai), 手 (tay), 足 (chân).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 14,
+          "file": "kanji/14-buoi-14.json"
+        },
+        {
+          "id": "25-buoi-25",
+          "name": "Buổi 25 · Các chữ khác",
+          "description": "5 chữ: 毎 (mỗi), 回 (lần), 午 (giữa trưa — 午前・午後), 同 (giống), 立 (đứng).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 25,
+          "file": "kanji/25-buoi-25.json"
+        },
+        {
+          "id": "13-buoi-13-trac-nghiem",
+          "name": "Bài trắc nghiệm",
+          "description": "20 câu ôn 東 西 南 北 方: chọn cách đọc (問題1, câu 1–10), chọn chữ Hán (問題2, câu 11–20).",
+          "kind": "test",
+          "parent": "13-buoi-13",
+          "group": "",
+          "itemCount": 20,
+          "order": 113,
+          "file": "kanji/13-buoi-13-trac-nghiem.json"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "units": [
+        {
+          "id": "01-so-dem",
+          "name": "Học số đếm tiếng Nhật",
+          "description": "Đếm đồ vật nói chung (～つ), vật mỏng (～枚), máy móc (～台), người (～人), số lần (～回) và vị trí số đếm trong câu.",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 6,
+          "order": 1,
+          "file": "grammar/01-so-dem.json"
+        },
+        {
+          "id": "04-bai-4-phan-1",
+          "name": "Bài 4 · Phần 1",
+          "description": "Thời gian: nói giờ phút (～時～分です), thứ trong tuần (～曜日), thì của động từ (ます・ました・ません・ませんでした), N thời gian に V, N1 から N2 まで.",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 41,
+          "file": "grammar/04-bai-4-phan-1.json"
+        },
+        {
+          "id": "01-so-dem-luyen-tap",
+          "name": "Luyện tập · Số đếm",
+          "description": "15 câu: chọn cách đọc (1–6), chọn đơn vị đếm (7–12), chọn từ để hỏi (13–15).",
+          "kind": "test",
+          "parent": "01-so-dem",
+          "group": "",
+          "itemCount": 15,
+          "order": 101,
+          "file": "grammar/01-so-dem-luyen-tap.json"
+        },
+        {
+          "id": "25-bai-25-phan-1",
+          "name": "Bài 25 · Phần 1",
+          "description": "Nếu ~ thì: (もし)～たら; khi / sau khi: V1たら、V2; dù ~ vẫn: (いくら)～ても.",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 3,
+          "order": 251,
+          "file": "grammar/25-bai-25-phan-1.json"
+        },
+        {
+          "id": "04-bai-4-phan-1-luyen-tap",
+          "name": "Luyện tập · Bài 4",
+          "description": "19 câu: chọn cách đọc giờ phút (1–8), thứ trong tuần (9–12), trợ từ に・から・まで và thì của động từ (13–19).",
+          "kind": "test",
+          "parent": "04-bai-4-phan-1",
+          "group": "",
+          "itemCount": 19,
+          "order": 4101,
+          "file": "grammar/04-bai-4-phan-1-luyen-tap.json"
+        },
+        {
+          "id": "25-bai-25-phan-1-luyen-tap",
+          "name": "Luyện tập · Bài 25",
+          "description": "16 câu: chọn dạng ～たら (1–6), V1たら V2 (7–9), ～ても và いくら・もし (10–16).",
+          "kind": "test",
+          "parent": "25-bai-25-phan-1",
+          "group": "",
+          "itemCount": 16,
+          "order": 25101,
+          "file": "grammar/25-bai-25-phan-1-luyen-tap.json"
+        }
+      ]
+    }
+  ]
+}

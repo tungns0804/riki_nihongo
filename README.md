@@ -1,7 +1,15 @@
 # Riki Nihongo
 
-Trang học tiếng Nhật cá nhân theo các học phần của Riki Nihongo. Ba học phần đã có nội
-dung:
+Trang học tiếng Nhật cá nhân theo các học phần của Riki Nihongo, chia theo **cấp độ N3, N4,
+N5** (`level` trong `COURSES`, `src/app/core/course/course.config.ts`). Trang gốc, thanh bên
+và nút chọn học phần đều nhóm học phần theo cấp.
+
+N4 và N5 trước đây là project riki_n4, nay đã gộp hẳn vào đây (xem phần
+[N4 và N5](#n4-và-n5) bên dưới).
+
+## N3
+
+Ba học phần đã có nội dung:
 
 **N3 JUNBI** (`/n3-junbi`) — bảy phần:
 
@@ -35,8 +43,44 @@ mỗi bài là một ĐỀ chứ không phải bảng từ hay bảng chữ:
   用法 — cho một phó từ rồi chọn câu dùng nó đúng
   ([cách chép](data-source/btvn-n4-chuyen-sau/kanji/README.md)).
 
-Khoá **Combo Kanji N5-N4** đã chuyển sang [riki_n4](https://github.com/tungns0804/riki_n4)
-(`/combo-kanji-n5-n4` bên đó).
+Hai học phần N3 TAISAKU và N3 LUYỆN ĐỀ đang "Sắp có".
+
+## N4 và N5
+
+Chuyển từ project riki_n4. Mã học phần có tiền tố cấp độ để địa chỉ và thư mục nội dung tự
+nói học phần thuộc cấp nào.
+
+**N4**
+
+| Học phần                                   | Đường dẫn                    | Nội dung |
+| ------------------------------------------ | ---------------------------- | -------- |
+| Bài kiểm tra nhập môn N4                   | `/n4-kiem-tra-nhap-mon/test` | Đề đầu vào — hiện là bài giữ chỗ `de-1`, chờ đề |
+| Bài 26 : Cách hình thành và sử dụng んです | `/n4-bai-26`                 | Từ Vựng Cải Thiện Phần 1 (29 từ), Kanji mới Phần 1 (8 chữ), Ngữ Pháp Cải Thiện Phần 2 (3 mẫu), Đọc hiểu mới (1 bài đọc, 4 câu ○×) |
+| Bài 27 : Thể khả năng của động từ          | `/n4-bai-27`                 | Từ Vựng Cải Thiện Phần 3 (23 từ) và Bài trắc nghiệm (15 câu); Kanji mới Phần 1 (8 chữ) |
+| Bài 50 : Khiêm nhường ngữ                  | `/n4-bai-50`                 | Từ Vựng Cải Thiện Phần 1 (19 từ) |
+
+Mỗi **bài học N4** của Riki là một học phần riêng; các mục của bài là các phần học, mang
+đúng tên mục trên web Riki (`moduleLabels`): Từ Vựng Cải Thiện, Kanji - Hiền sensei, Ngữ
+Pháp Cải Thiện - Tuyển Sensei, Đọc Hiểu - Mon sensei, Nghe Hiểu - Lệ sensei. Học phần chỉ có
+một phần học (bài kiểm tra nhập môn) thì bấm vào là vào thẳng phần đó (`courseEntryLink`).
+
+**N5**
+
+- **Bài học N5** (`/n5-bai-hoc`): bài theo chủ đề — Học số đếm (lý thuyết, bảng 55 cách đọc,
+  15 câu luyện tập), Bài 4 · Thời gian, Bài 25 · Cuộc sống 3 (từ vựng, ngữ pháp kèm luyện
+  tập); Kanji theo buổi (Buổi 4, 11, 12, 13, 14, 25).
+- **Combo Kanji N5-N4** (`/combo-kanji-n5-n4`): khoá kanji sơ cấp, chỉ một phần Kanji. Phạm
+  vi N5 là Bài 1–25, 125 chữ, mỗi bài 5 thẻ kanji (âm On/Kun, từ ghép, cách nhớ, câu ví
+  dụ). Đề trắc nghiệm 20 câu của bài là bài con — đang có đề Bài 2, 3, 4, 6, 7, 14, 16
+  ([cách chép](data-source/combo-kanji-n5-n4/kanji/README.md)). Tên có "N4" vì khoá đi tới
+  hết N4, nhưng nội dung đã có là N5 nên xếp ở cấp N5.
+
+**Tiến độ cũ của riki_n4** (cùng origin `tungns0804.github.io`, khoá `riki-n4:…`) tự chép
+sang mã học phần mới lần đầu mở trang (`core/services/n4-migration.ts`); khoá cũ giữ nguyên.
+
+Đề của mọi cấp có thêm ô **Tự viết** (từ riki_n4): bấm mở dưới một câu để gõ lại câu tiếng
+Nhật hoặc tự dịch sang tiếng Việt, rồi so với bản gốc — viết tiếng Nhật thì tô từng chữ
+lệch, viết tiếng Việt thì hiện bản dịch tham khảo. Không tính điểm.
 
 Địa chỉ cũ chưa có tên học phần (`/vocabulary/01-danh-tu`) tự chuyển sang N3 JUNBI.
 

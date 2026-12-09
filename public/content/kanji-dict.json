@@ -1,49 +1,163 @@
 {
   "chars": {
-    "一": {
-      "hanViet": "NHẤT",
+    "々": {
+      "hanViet": "SẮC",
       "meaning": "",
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
       "parts": [],
       "units": []
+    },
+    "一": {
+      "hanViet": "NHẤT",
+      "meaning": "số một",
+      "mnemonic": "1 que diêm, 1 ngón tay.",
+      "onyomi": [
+        "イチ",
+        "イッ"
+      ],
+      "kunyomi": [
+        "ひと"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "01-so-dem",
+          "name": "Bài 1 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "七": {
+      "hanViet": "THẤT",
+      "meaning": "số bảy",
+      "mnemonic": "Số 7 ngược.",
+      "onyomi": [
+        "シチ"
+      ],
+      "kunyomi": [
+        "なな",
+        "なの"
+      ],
+      "parts": [
+        "一",
+        "乙"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "02-so-dem",
+          "name": "Bài 2 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "万": {
       "hanViet": "VẠN",
-      "meaning": "mười nghìn/ vạn",
-      "mnemonic": "",
+      "meaning": "mười nghìn",
+      "mnemonic": "1) Hình ảnh một VẠN gồm 5 chữ số. 2) Một VẠN chữ カ cứng.",
       "onyomi": [
-        "マン",
-        "バン"
+        "マン"
       ],
       "kunyomi": [],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "03-don-vi-dem",
+          "name": "Bài 3 · Đơn vị đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "三": {
+      "hanViet": "TAM",
+      "meaning": "số ba",
+      "mnemonic": "3 que diêm, 3 ngón tay.",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "みっ"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "01-so-dem",
+          "name": "Bài 1 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "上": {
       "hanViet": "THƯỢNG",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Bên trên",
+      "mnemonic": "TÔ (ト) MỘT (一) hình TRÊN (上) giấy.",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "うえ",
+        "あ.げる"
+      ],
       "parts": [
         "卜",
         "一"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "11-buoi-11",
+          "name": "Buổi 11 · Vị trí 1",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "11-vi-tri",
+          "name": "Bài 11 · Vị trí 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "下": {
       "hanViet": "HẠ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Bên dưới",
+      "mnemonic": "MỘT (一) cái TÔ (ト) ở DƯỚI (下) mặt bàn.",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "した"
+      ],
       "parts": [
         "一",
         "卜"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "11-buoi-11",
+          "name": "Buổi 11 · Vị trí 1",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "11-vi-tri",
+          "name": "Bài 11 · Vị trí 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "不": {
       "hanViet": "BẤT",
@@ -78,15 +192,35 @@
     },
     "中": {
       "hanViet": "TRUNG",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Trong/ giữa",
+      "mnemonic": "Gậy chọc vào chính giữa hộp.",
+      "onyomi": [
+        "チュウ",
+        "ジュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ],
       "parts": [
         "口",
         "丨"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "11-buoi-11",
+          "name": "Buổi 11 · Vị trí 1",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "11-vi-tri",
+          "name": "Bài 11 · Vị trí 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "主": {
       "hanViet": "CHỦ",
@@ -104,6 +238,31 @@
         "王"
       ],
       "units": []
+    },
+    "九": {
+      "hanViet": "CỬU",
+      "meaning": "số chín",
+      "mnemonic": "Một người chống đẩy 9 cái.",
+      "onyomi": [
+        "キュウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "ここの"
+      ],
+      "parts": [
+        "丿",
+        "乙"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "02-so-dem",
+          "name": "Bài 2 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "乱": {
       "hanViet": "LOẠN",
@@ -192,6 +351,49 @@
       ],
       "units": []
     },
+    "二": {
+      "hanViet": "NHỊ",
+      "meaning": "số hai",
+      "mnemonic": "2 que diêm, 2 ngón tay.",
+      "onyomi": [
+        "ニ"
+      ],
+      "kunyomi": [
+        "ふた",
+        "ふつ"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "01-so-dem",
+          "name": "Bài 1 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "五": {
+      "hanViet": "NGŨ",
+      "meaning": "số năm",
+      "mnemonic": "Chữ T và chữ YU (ユ) đan xen với nhau tạo thành chữ NGŨ (五).",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "いつ"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "01-so-dem",
+          "name": "Bài 1 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "交": {
       "hanViet": "GIAO",
       "meaning": "giao/ qua lại",
@@ -228,12 +430,49 @@
     },
     "人": {
       "hanViet": "NHÂN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "con người",
+      "mnemonic": "Chữ Y ngược.",
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "09-du-lich",
+          "name": "Bài 9 · Du lịch 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "今": {
+      "hanViet": "KIM",
+      "meaning": "bây giờ",
+      "mnemonic": "BÂY GIỜ (今) được đi ăn Ramen (ラ) cùng NGƯỜI (人) yêu là sướng nhất.",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "いま"
+      ],
+      "parts": [
+        "人",
+        "一"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "05-thoi-gian",
+          "name": "Bài 5 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "介": {
       "hanViet": "GIỚI",
@@ -459,27 +698,51 @@
     },
     "休": {
       "hanViet": "HƯU",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "nghỉ ngơi",
+      "mnemonic": "Người đứng (NHÂN ĐỨNG - 亻) nghỉ ngơi bên cạnh cái cây (MỘC - 木).",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "やす.む"
+      ],
       "parts": [
         "亻",
         "木"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "19-dong-tu",
+          "name": "Bài 19 · Động từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "会": {
       "hanViet": "HỘI",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "gặp",
+      "mnemonic": "Hai (NHỊ - 二) người (NHÂN - 人) HỘI (会) ngộ nói chuyện tư (KHƯ - ム).",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "あ.う"
+      ],
       "parts": [
         "人",
         "云"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "24-dia-diem",
+          "name": "Bài 24 · Địa điểm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "伸": {
       "hanViet": "THÂN",
@@ -512,6 +775,18 @@
           "courseName": "BTVN CƠ BẢN (MỚI)"
         }
       ]
+    },
+    "伺": {
+      "hanViet": "TỨ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "亻",
+        "司"
+      ],
+      "units": []
     },
     "位": {
       "hanViet": "VỊ",
@@ -546,14 +821,26 @@
       "hanViet": "ĐÊ",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "ひく.い"
+      ],
       "parts": [
         "亻",
         "氏",
         "一"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
     },
     "体": {
       "hanViet": "THỂ",
@@ -574,7 +861,7 @@
     "何": {
       "hanViet": "HÀ",
       "meaning": "cái gì",
-      "mnemonic": "",
+      "mnemonic": "1) Một NGƯỜI (亻) đứng trên BỤC (丁) mở MIỆNG (口) nói CÁI GÌ (何) đó. 2) CÁI GÌ (何) đã khiến con NGƯỜI (亻) có KHẢ (可) năng làm được điều đó?",
       "onyomi": [
         "カ"
       ],
@@ -586,7 +873,15 @@
         "亻",
         "可"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "03-don-vi-dem",
+          "name": "Bài 3 · Đơn vị đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "作": {
       "hanViet": "TÁC",
@@ -1052,6 +1347,18 @@
       ],
       "units": []
     },
+    "働": {
+      "hanViet": "ĐỘNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "亻",
+        "動"
+      ],
+      "units": []
+    },
     "像": {
       "hanViet": "TƯỢNG",
       "meaning": "",
@@ -1127,14 +1434,75 @@
         }
       ]
     },
-    "先": {
-      "hanViet": "TIÊN",
+    "元": {
+      "hanViet": "NGUYÊN",
+      "meaning": "nguồn gốc",
+      "mnemonic": "Thời NGUYÊN (元) thuỷ chỉ có 2 (NHỊ - 二) người là Adam và Eva đi (NHÂN ĐI - 儿) cùng nhau.",
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "parts": [
+        "二",
+        "儿"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "20-tinh-tu",
+          "name": "Bài 20 · Tính từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "兄": {
+      "hanViet": "HUYNH",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [
+        "あに"
+      ],
+      "parts": [
+        "口",
+        "儿"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
+    },
+    "先": {
+      "hanViet": "TIÊN",
+      "meaning": "trước tiên",
+      "mnemonic": "Hình ảnh 1 người đang chạy.",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "さき"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "07-truong-hoc",
+          "name": "Bài 7 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "光": {
       "hanViet": "QUANG",
@@ -1160,6 +1528,35 @@
       ],
       "units": []
     },
+    "入": {
+      "hanViet": "NHẬP",
+      "meaning": "Vào",
+      "mnemonic": "Người lao về phía trước.",
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "はい.る",
+        "い.れる"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "12-buoi-12",
+          "name": "Buổi 12 · Vị trí 2",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "12-vi-tri",
+          "name": "Bài 12 · Vị trí 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "全": {
       "hanViet": "TOÀN",
       "meaning": "toàn bộ",
@@ -1177,6 +1574,29 @@
       ],
       "units": []
     },
+    "八": {
+      "hanViet": "BÁT",
+      "meaning": "số tám",
+      "mnemonic": "Chữ HA (ハ) trong số 8 (八) là HACHI (ハチ).",
+      "onyomi": [
+        "ハチ",
+        "ハッ"
+      ],
+      "kunyomi": [
+        "やっ",
+        "よう"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "02-so-dem",
+          "name": "Bài 2 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "公": {
       "hanViet": "CÔNG",
       "meaning": "công cộng",
@@ -1190,6 +1610,44 @@
       "parts": [
         "八",
         "厶"
+      ],
+      "units": []
+    },
+    "六": {
+      "hanViet": "LỤC",
+      "meaning": "số sáu",
+      "mnemonic": "6 mũ thần (亠) che mất ngọn núi (ハ).",
+      "onyomi": [
+        "ロク",
+        "ロッ"
+      ],
+      "kunyomi": [
+        "むっ",
+        "むい"
+      ],
+      "parts": [
+        "亠",
+        "八"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "02-so-dem",
+          "name": "Bài 2 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "具": {
+      "hanViet": "CỤ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "目",
+        "八"
       ],
       "units": []
     },
@@ -1211,8 +1669,8 @@
     },
     "円": {
       "hanViet": "VIÊN",
-      "meaning": "tròn/ yên (tiền Nhật)",
-      "mnemonic": "",
+      "meaning": "đồng yên Nhật",
+      "mnemonic": "1) Nhìn giống cái cửa có 2 cánh đang bị đóng (cánh cửa chỗ kiểm soát ra vào). 2) Kí hiệu của hình tròn.",
       "onyomi": [
         "エン"
       ],
@@ -1220,6 +1678,26 @@
         "まる.い"
       ],
       "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "03-don-vi-dem",
+          "name": "Bài 3 · Đơn vị đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "再": {
+      "hanViet": "TÁI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "一",
+        "冉"
+      ],
       "units": []
     },
     "最": {
@@ -1252,27 +1730,61 @@
     },
     "出": {
       "hanViet": "XUẤT",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Ra",
+      "mnemonic": "Cây cỏ (屮) mọc ra từ cái chậu cây (凵).",
+      "onyomi": [
+        "シュツ",
+        "シュッ"
+      ],
+      "kunyomi": [
+        "で.る",
+        "だ.す"
+      ],
       "parts": [
         "山",
         "凵"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "12-buoi-12",
+          "name": "Buổi 12 · Vị trí 2",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "12-vi-tri",
+          "name": "Bài 12 · Vị trí 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "分": {
       "hanViet": "PHÂN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "phút/ phân chia",
+      "mnemonic": "Dùng dao PHÂN (分) chia khúc gỗ.",
+      "onyomi": [
+        "フン",
+        "ブン"
+      ],
+      "kunyomi": [
+        "わ.かる"
+      ],
       "parts": [
         "八",
         "刀"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "06-thoi-gian",
+          "name": "Bài 6 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "切": {
       "hanViet": "THIẾT",
@@ -1398,16 +1910,35 @@
     },
     "前": {
       "hanViet": "TIỀN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Trước/ phía trước",
+      "mnemonic": "TRĂNG (月) kia luồn dưới CỎ (艹) xanh, chịu ĐAO (刂) kề cổ chẳng qua vì TIỀN (前).",
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まえ"
+      ],
       "parts": [
         "八",
         "月",
         "刂"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "12-buoi-12",
+          "name": "Buổi 12 · Vị trí 2",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "12-vi-tri",
+          "name": "Bài 12 · Vị trí 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "剤": {
       "hanViet": "TỄ",
@@ -1474,6 +2005,18 @@
       "kunyomi": [],
       "parts": [
         "奴",
+        "力"
+      ],
+      "units": []
+    },
+    "勉": {
+      "hanViet": "MIỄN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "免",
         "力"
       ],
       "units": []
@@ -1547,6 +2090,27 @@
       ],
       "units": []
     },
+    "北": {
+      "hanViet": "BẮC",
+      "meaning": "phía Bắc",
+      "mnemonic": "Hình ảnh 2 người ngồi áp lưng vào nhau.",
+      "onyomi": [
+        "ホク"
+      ],
+      "kunyomi": [
+        "きた"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "13-phuong-huong",
+          "name": "Bài 13 · Phương hướng",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "医": {
       "hanViet": "Y",
       "meaning": "y/ chữa bệnh",
@@ -1561,18 +2125,101 @@
       ],
       "units": []
     },
+    "十": {
+      "hanViet": "THẬP",
+      "meaning": "số mười",
+      "mnemonic": "十 là biểu tượng của hội chữ THẬP đỏ.",
+      "onyomi": [
+        "ジュウ",
+        "ジュッ"
+      ],
+      "kunyomi": [
+        "とお"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "02-so-dem",
+          "name": "Bài 2 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "千": {
+      "hanViet": "THIÊN",
+      "meaning": "một nghìn",
+      "mnemonic": "1) Đứa trẻ MƯỜI (十) tuổi NÔ (ノ) đùa trên phố nhặt được 1000 (千) đồng. 2) Giống chữ チ trong katakana.",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "丿",
+        "十"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "03-don-vi-dem",
+          "name": "Bài 3 · Đơn vị đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "午": {
+      "hanViet": "NGỌ",
+      "meaning": "Giữa trưa",
+      "mnemonic": "Người nằm (𠂉) đến 10 (十) giờ trưa (NGỌ - 午).",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "丿",
+        "干"
+      ],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "25-buoi-25",
+          "name": "Buổi 25 · Các chữ khác",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "25-chu-khac",
+          "name": "Bài 25 · Các chữ khác",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "半": {
       "hanViet": "BÁN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "một nửa",
+      "mnemonic": "Dùng dao cắt 3 sợi chỉ, chỉ 1 sợi bị đứt.",
+      "onyomi": [
+        "ハン"
+      ],
       "kunyomi": [],
       "parts": [
         "丶",
         "二",
         "十"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "06-thoi-gian",
+          "name": "Bài 6 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "協": {
       "hanViet": "HIỆP",
@@ -1585,6 +2232,31 @@
         "劦"
       ],
       "units": []
+    },
+    "南": {
+      "hanViet": "NAM",
+      "meaning": "phía Nam",
+      "mnemonic": "Ở biên giới phía NAM (南) có 10 (十) yên Nhật (¥).",
+      "onyomi": [
+        "ナン"
+      ],
+      "kunyomi": [
+        "みなみ"
+      ],
+      "parts": [
+        "十",
+        "冂",
+        "干"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "13-phuong-huong",
+          "name": "Bài 13 · Phương hướng",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "単": {
       "hanViet": "ĐƠN",
@@ -1641,15 +2313,27 @@
     },
     "友": {
       "hanViet": "HỮU",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "bạn bè",
+      "mnemonic": "BẠN BÈ (友) là khi dù chỉ quả NA (ナ) cũng phải có qua có LẠI (又).",
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [
+        "とも"
+      ],
       "parts": [
         "𠂇",
         "又"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "07-truong-hoc",
+          "name": "Bài 7 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "反": {
       "hanViet": "PHẢN",
@@ -1662,6 +2346,58 @@
         "又"
       ],
       "units": []
+    },
+    "口": {
+      "hanViet": "KHẨU",
+      "meaning": "Miệng",
+      "mnemonic": "Hình ảnh cái miệng.",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "くち"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "14-buoi-14",
+          "name": "Buổi 14 · Bộ phận",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "14-bo-phan",
+          "name": "Bài 14 · Bộ phận",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "古": {
+      "hanViet": "CỔ",
+      "meaning": "cũ",
+      "mnemonic": "Câu chuyện được truyền miệng (KHẨU - 口) 10 (THẬP - 十) lần sẽ trở nên cũ (CỔ - 古).",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "ふる.い"
+      ],
+      "parts": [
+        "十",
+        "口"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "21-tinh-tu",
+          "name": "Bài 21 · Tính từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "叩": {
       "hanViet": "KHẤU",
@@ -1686,6 +2422,47 @@
         "丩"
       ],
       "units": []
+    },
+    "台": {
+      "hanViet": "ĐÀI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "厶",
+        "口"
+      ],
+      "units": []
+    },
+    "右": {
+      "hanViet": "HỮU",
+      "meaning": "Bên phải",
+      "mnemonic": "Tay đưa lên MIỆNG (口) ăn là tay PHẢI (右).",
+      "onyomi": [],
+      "kunyomi": [
+        "みぎ"
+      ],
+      "parts": [
+        "丆",
+        "口"
+      ],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "11-buoi-11",
+          "name": "Buổi 11 · Vị trí 1",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "11-vi-tri",
+          "name": "Bài 11 · Vị trí 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "号": {
       "hanViet": "HIỆU",
@@ -1728,28 +2505,57 @@
     },
     "同": {
       "hanViet": "ĐỒNG",
-      "meaning": "",
-      "mnemonic": "",
+      "meaning": "Giống",
+      "mnemonic": "NHẤT (一) KHẨU (口) tương ĐỒNG (同).",
       "onyomi": [],
-      "kunyomi": [],
+      "kunyomi": [
+        "おな.じ"
+      ],
       "parts": [
         "冂",
         "一",
         "口"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "25-buoi-25",
+          "name": "Buổi 25 · Các chữ khác",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "25-chu-khac",
+          "name": "Bài 25 · Các chữ khác",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "名": {
       "hanViet": "DANH",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "tên",
+      "mnemonic": "Cậu bé TÊN (名) là Taro (タロ).",
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "な"
+      ],
       "parts": [
         "夕",
         "口"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "07-truong-hoc",
+          "name": "Bài 7 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "告": {
       "hanViet": "CÁO",
@@ -1842,6 +2648,13 @@
           "unit": "09-bai-9",
           "name": "Bài 9",
           "courseName": "BTVN CƠ BẢN (MỚI)"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "17-thien-nhien",
+          "name": "Bài 17 · Thiên nhiên 2",
+          "courseName": "Combo Kanji N5-N4"
         }
       ]
     },
@@ -1875,6 +2688,63 @@
         "契"
       ],
       "units": []
+    },
+    "四": {
+      "hanViet": "TỨ",
+      "meaning": "số bốn",
+      "mnemonic": "Hình ảnh cửa sổ, có rèm cửa.",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "よん",
+        "よっ",
+        "よ"
+      ],
+      "parts": [
+        "囗",
+        "儿"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "01-so-dem",
+          "name": "Bài 1 · Số đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "回": {
+      "hanViet": "HỒI",
+      "meaning": "Lần",
+      "mnemonic": "2 cái miệng (KHẨU - 口) tranh cãi 1 HỒI (回) không ngừng.",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "まわ.す"
+      ],
+      "parts": [
+        "囗",
+        "口"
+      ],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "25-buoi-25",
+          "name": "Buổi 25 · Các chữ khác",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "25-chu-khac",
+          "name": "Bài 25 · Các chữ khác",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "因": {
       "hanViet": "NHÂN",
@@ -1916,6 +2786,19 @@
       ],
       "units": []
     },
+    "図": {
+      "hanViet": "ĐỒ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "囗",
+        "⺍",
+        "乂"
+      ],
+      "units": []
+    },
     "固": {
       "hanViet": "CỐ",
       "meaning": "",
@@ -1930,15 +2813,27 @@
     },
     "国": {
       "hanViet": "QUỐC",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "đất nước",
+      "mnemonic": "ĐẤT NƯỚC (国) được bao bởi biên giới và có ấn NGỌC (玉).",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くに"
+      ],
       "parts": [
         "囗",
         "玉"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "09-du-lich",
+          "name": "Bài 9 · Du lịch 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "園": {
       "hanViet": "VIÊN",
@@ -1955,6 +2850,27 @@
         "袁"
       ],
       "units": []
+    },
+    "土": {
+      "hanViet": "THỔ",
+      "meaning": "đất",
+      "mnemonic": "1) Cây non mọc trên mặt ĐẤT (土). 2) ĐẤT (土) là nơi cắm cây THẬP (十) giá.",
+      "onyomi": [
+        "ド"
+      ],
+      "kunyomi": [
+        "つち"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "05-thoi-gian",
+          "name": "Bài 5 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "地": {
       "hanViet": "ĐỊA",
@@ -2168,26 +3084,76 @@
       ],
       "units": []
     },
+    "夕": {
+      "hanViet": "TỊCH",
+      "meaning": "chiều tối",
+      "mnemonic": "Một mình TA (タ) đi về trong buổi CHIỀU TÀ (夕).",
+      "onyomi": [],
+      "kunyomi": [
+        "ゆう"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "05-thoi-gian",
+          "name": "Bài 5 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "外": {
       "hanViet": "NGOẠI",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Bên ngoài",
+      "mnemonic": "Tato (夕卜) — xăm hình — xuất phát từ NGOẠI (外) quốc.",
+      "onyomi": [
+        "ガイ"
+      ],
+      "kunyomi": [
+        "そと"
+      ],
       "parts": [
         "夕",
         "卜"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "12-buoi-12",
+          "name": "Buổi 12 · Vị trí 2",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "12-vi-tri",
+          "name": "Bài 12 · Vị trí 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "多": {
       "hanViet": "ĐA",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "nhiều",
+      "mnemonic": "Chỉ còn một mảnh tình riêng TA (タ) với TA (タ), không còn NHIỀU người như xưa nữa.",
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "おお.い"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "21-tinh-tu",
+          "name": "Bài 21 · Tính từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "夜": {
       "hanViet": "DẠ",
@@ -2218,12 +3184,47 @@
     },
     "大": {
       "hanViet": "ĐẠI",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "to/ lớn",
+      "mnemonic": "Người dang 2 tay 2 chân thật là TO LỚN.",
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "おお.きい"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "08-truong-hoc",
+          "name": "Bài 8 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "天": {
+      "hanViet": "THIÊN",
+      "meaning": "bầu trời",
+      "mnemonic": "Trời (THIÊN - 天) là To lớn (ĐẠI - 大) NHẤT (一).",
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "一",
+        "大"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "17-thien-nhien",
+          "name": "Bài 17 · Thiên nhiên 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "太": {
       "hanViet": "THÁI",
@@ -2263,12 +3264,94 @@
     },
     "女": {
       "hanViet": "NỮ",
+      "meaning": "con gái",
+      "mnemonic": "Người phụ NỮ (女) cong chân cúi chào.",
+      "onyomi": [
+        "ジョ"
+      ],
+      "kunyomi": [
+        "おんな"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "10-gia-dinh",
+          "name": "Bài 10 · Gia đình",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "好": {
+      "hanViet": "HẢO",
+      "meaning": "thích",
+      "mnemonic": "Người phụ NỮ (女) mà nuôi con (TỬ - 子) luôn là người tốt (HẢO - 好).",
+      "onyomi": [],
+      "kunyomi": [
+        "す.き"
+      ],
+      "parts": [
+        "女",
+        "子"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "22-do-an",
+          "name": "Bài 22 · Đồ ăn",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "妹": {
+      "hanViet": "MUỘI",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
-      "parts": [],
-      "units": []
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": [
+        "いもうと"
+      ],
+      "parts": [
+        "女",
+        "未"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
+    },
+    "姉": {
+      "hanViet": "TỈ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "あね"
+      ],
+      "parts": [
+        "女",
+        "市"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
     },
     "婚": {
       "hanViet": "HÔN",
@@ -2286,12 +3369,46 @@
     },
     "子": {
       "hanViet": "TỬ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "con cái",
+      "mnemonic": "1 EM BÉ (子) đang dang hai tay ra.",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "こ"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "10-gia-dinh",
+          "name": "Bài 10 · Gia đình",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "字": {
+      "hanViet": "TỰ",
+      "meaning": "chữ",
+      "mnemonic": "Dưới mái nhà có ĐỨA TRẺ (子) học CHỮ (字).",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "宀",
+        "子"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "08-truong-hoc",
+          "name": "Bài 8 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "存": {
       "hanViet": "TỒN",
@@ -2310,16 +3427,26 @@
     },
     "学": {
       "hanViet": "HỌC",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "học/ học sinh",
+      "mnemonic": "Là TRẺ CON (子) thì phải HỌC (学).",
+      "onyomi": [
+        "ガク"
+      ],
       "kunyomi": [],
       "parts": [
         "⺍",
         "冖",
         "子"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "07-truong-hoc",
+          "name": "Bài 7 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "宅": {
       "hanViet": "TRẠCH",
@@ -2335,15 +3462,27 @@
     },
     "安": {
       "hanViet": "AN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "rẻ/ an toàn",
+      "mnemonic": "Dưới mái nhà (MIÊN - 宀) có hình bóng người phụ NỮ (女) thì bình AN (安).",
+      "onyomi": [
+        "アン"
+      ],
+      "kunyomi": [
+        "やす.い"
+      ],
       "parts": [
         "宀",
         "女"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "20-tinh-tu",
+          "name": "Bài 20 · Tính từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "宗": {
       "hanViet": "TÔN",
@@ -2378,13 +3517,26 @@
       "hanViet": "GIA",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "や",
+        "いえ"
+      ],
       "parts": [
         "宀",
         "豕"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
     },
     "容": {
       "hanViet": "DUNG",
@@ -2428,6 +3580,21 @@
       ],
       "units": []
     },
+    "寝": {
+      "hanViet": "TẨM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "宀",
+        "⺦",
+        "⺕",
+        "冖",
+        "又"
+      ],
+      "units": []
+    },
     "察": {
       "hanViet": "SÁT",
       "meaning": "",
@@ -2442,15 +3609,27 @@
     },
     "寺": {
       "hanViet": "TỰ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "chùa",
+      "mnemonic": "Đo Đất (THỔ - 土) xem được bao nhiêu tấc (THỐN - 寸) để xây chùa (TỰ - 寺).",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "てら"
+      ],
       "parts": [
         "土",
         "寸"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "23-phuong-tien",
+          "name": "Bài 23 · Phương tiện",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "対": {
       "hanViet": "ĐỐI",
@@ -2492,12 +3671,49 @@
     },
     "小": {
       "hanViet": "TIỂU",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "nhỏ/ bé",
+      "mnemonic": "Bạn gập chân tay lại, trông bạn thật NHỎ (小).",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ちい.さい"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "08-truong-hoc",
+          "name": "Bài 8 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "少": {
+      "hanViet": "THIỂU",
+      "meaning": "một ít",
+      "mnemonic": "Đã bé tí (TIỂU - 小) còn bị cắt bớt đi thì sẽ thiếu (THIỂU - 少).",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "すこ.し",
+        "すく.ない"
+      ],
+      "parts": [
+        "小",
+        "丿"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "21-tinh-tu",
+          "name": "Bài 21 · Tính từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "就": {
       "hanViet": "TỰU",
@@ -2537,6 +3753,51 @@
       ],
       "units": []
     },
+    "屋": {
+      "hanViet": "ỐC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "オク"
+      ],
+      "kunyomi": [
+        "や"
+      ],
+      "parts": [
+        "尸",
+        "至"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
+    },
+    "山": {
+      "hanViet": "SƠN",
+      "meaning": "núi",
+      "mnemonic": "Hình ảnh ngọn núi (山).",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "やま"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "16-thien-nhien",
+          "name": "Bài 16 · Thiên nhiên 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "島": {
       "hanViet": "ĐẢO",
       "meaning": "đảo",
@@ -2552,6 +3813,51 @@
         "山"
       ],
       "units": []
+    },
+    "川": {
+      "hanViet": "XUYÊN",
+      "meaning": "sông",
+      "mnemonic": "Hình ảnh dòng sông (川).",
+      "onyomi": [],
+      "kunyomi": [
+        "かわ"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "16-thien-nhien",
+          "name": "Bài 16 · Thiên nhiên 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "左": {
+      "hanViet": "TẢ",
+      "meaning": "Bên trái",
+      "mnemonic": "Tay cầm thước là tay TRÁI (左).",
+      "onyomi": [],
+      "kunyomi": [
+        "ひだり"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "11-buoi-11",
+          "name": "Buổi 11 · Vị trí 1",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "11-vi-tri",
+          "name": "Bài 11 · Vị trí 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "己": {
       "hanViet": "KỶ",
@@ -2629,15 +3935,27 @@
     },
     "帰": {
       "hanViet": "QUY",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "trở về",
+      "mnemonic": "1) Kẻ sĩ buông đao (刀) cầm CHỔI (帚) QUY (帰) y cửa phật. 2) Khi về nhà thì cầm dao nấu ăn, và chổi quét nhà.",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "かえ.る"
+      ],
       "parts": [
         "刂",
         "帚"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "09-du-lich",
+          "name": "Bài 9 · Du lịch 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "常": {
       "hanViet": "THƯỜNG",
@@ -2674,15 +3992,27 @@
     },
     "年": {
       "hanViet": "NIÊN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "năm",
+      "mnemonic": "Một NGƯỜI (𠂉) mỗi NĂM (年) vào tháng MƯỜI (十) sẽ cầm cuốc để làm ruộng.",
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": [
+        "とし"
+      ],
       "parts": [
         "丿",
         "干"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "05-thoi-gian",
+          "name": "Bài 5 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "幸": {
       "hanViet": "HẠNH",
@@ -2713,13 +4043,27 @@
       "hanViet": "QUẢNG",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "ひろ.い",
+        "ひろ.げる",
+        "ひろ.がる"
+      ],
       "parts": [
         "广",
         "厶"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
     },
     "底": {
       "hanViet": "ĐỂ",
@@ -2732,6 +4076,30 @@
         "氐"
       ],
       "units": []
+    },
+    "店": {
+      "hanViet": "ĐIẾM",
+      "meaning": "cửa hàng/ cửa tiệm",
+      "mnemonic": "QUÁN (店) thời xưa thường là nơi có Mái (NGHIỄM - 广), có người BỐC (卜) bài bói toán, Mồm (KHẨU - 口) nói lời chiêm tinh kì quái.",
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "みせ"
+      ],
+      "parts": [
+        "广",
+        "占"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "24-dia-diem",
+          "name": "Bài 24 · Địa điểm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "度": {
       "hanViet": "ĐỘ",
@@ -2825,6 +4193,32 @@
         "丨"
       ],
       "units": []
+    },
+    "弟": {
+      "hanViet": "ĐỆ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ダイ",
+        "デ"
+      ],
+      "kunyomi": [
+        "おとうと"
+      ],
+      "parts": [
+        "八",
+        "弔",
+        "丿"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
     },
     "弱": {
       "hanViet": "NHƯỢC",
@@ -2946,16 +4340,36 @@
     },
     "後": {
       "hanViet": "HẬU",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Sau/ phía sau",
+      "mnemonic": "YÊU (幺) thầm thường lặng lẽ BƯỚC (彳) theo SAU (後).",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "うし.ろ",
+        "あと"
+      ],
       "parts": [
         "彳",
         "幺",
         "夂"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "12-buoi-12",
+          "name": "Buổi 12 · Vị trí 2",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "12-vi-tri",
+          "name": "Bài 12 · Vị trí 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "徒": {
       "hanViet": "ĐỒ",
@@ -3483,12 +4897,31 @@
     },
     "手": {
       "hanViet": "THỦ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Tay",
+      "mnemonic": "Hình ảnh bàn tay.",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "て"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "14-buoi-14",
+          "name": "Buổi 14 · Bộ phận",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "14-bo-phan",
+          "name": "Bài 14 · Bộ phận",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "打": {
       "hanViet": "ĐẢ",
@@ -3667,6 +5100,19 @@
           "courseName": "BTVN CƠ BẢN (MỚI)"
         }
       ]
+    },
+    "拝": {
+      "hanViet": "BÁI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "扌",
+        "一",
+        "丰"
+      ],
+      "units": []
     },
     "拾": {
       "hanViet": "THẬP",
@@ -4007,25 +5453,49 @@
     },
     "新": {
       "hanViet": "TÂN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "mới",
+      "mnemonic": "Cây (MỘC - 木) đứng thẳng (LẬP - 立) là thu hoạch được, phải dùng rìu (CÂN - 斤) chặt đi để trồng cây mới (TÂN - 新).",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "あたら.しい"
+      ],
       "parts": [
         "立",
         "木",
         "斤"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "21-tinh-tu",
+          "name": "Bài 21 · Tính từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "方": {
       "hanViet": "PHƯƠNG",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "phương hướng/ đối phương",
+      "mnemonic": "VẠN (万) cái đầu (亠) đều hướng về một PHƯƠNG (方).",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [
+        "かた"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "13-phuong-huong",
+          "name": "Bài 13 · Phương hướng",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "旅": {
       "hanViet": "LỮ",
@@ -4044,24 +5514,141 @@
       ],
       "units": []
     },
-    "日": {
-      "hanViet": "NHẬT",
+    "族": {
+      "hanViet": "TỘC",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
+      "onyomi": [
+        "ゾク"
+      ],
       "kunyomi": [],
-      "parts": [],
-      "units": []
+      "parts": [
+        "方",
+        "𠂉",
+        "矢"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
     },
-    "時": {
-      "hanViet": "THỜI",
+    "日": {
+      "hanViet": "NHẬT",
+      "meaning": "Ngày/ mặt trời",
+      "mnemonic": "Đây là hình MẶT TRỜI (日).",
+      "onyomi": [
+        "ニチ",
+        "ニッ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "び",
+        "か"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "04-buoi-4",
+          "name": "Buổi 4 · Thời gian",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "04-thoi-gian",
+          "name": "Bài 4 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "明": {
+      "hanViet": "MINH",
+      "meaning": "sáng",
+      "mnemonic": "Mặt trời (NHẬT - 日) và mặt trăng (NGUYỆT - 月) đứng cạnh nhau thì rất sáng (MINH - 明).",
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "あか.るい"
+      ],
+      "parts": [
+        "日",
+        "月"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "21-tinh-tu",
+          "name": "Bài 21 · Tính từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "映": {
+      "hanViet": "ÁNH",
       "meaning": "",
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
       "parts": [
         "日",
+        "央"
+      ],
+      "units": []
+    },
+    "昼": {
+      "hanViet": "TRÚ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "尺",
+        "旦"
+      ],
+      "units": []
+    },
+    "時": {
+      "hanViet": "THỜI",
+      "meaning": "thời gian",
+      "mnemonic": "THỜI (時) gian mọc của MẶT TRỜI (日) ở CHÙA (寺) là rất nhanh.",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "とき"
+      ],
+      "parts": [
+        "日",
         "寺"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "06-thoi-gian",
+          "name": "Bài 6 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "晩": {
+      "hanViet": "VÃN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "日",
+        "免"
       ],
       "units": []
     },
@@ -4113,6 +5700,18 @@
       ],
       "units": []
     },
+    "曜": {
+      "hanViet": "DIỆU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "日",
+        "翟"
+      ],
+      "units": []
+    },
     "曲": {
       "hanViet": "KHÚC",
       "meaning": "",
@@ -4125,14 +5724,59 @@
       ],
       "units": []
     },
+    "書": {
+      "hanViet": "THƯ",
+      "meaning": "viết/ sách",
+      "mnemonic": "Hình ảnh tay cầm bút viết lên giấy.",
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "か.く",
+        "がき"
+      ],
+      "parts": [
+        "聿",
+        "日"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "18-dong-tu",
+          "name": "Bài 18 · Động từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "月": {
       "hanViet": "NGUYỆT",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Mặt trăng",
+      "mnemonic": "1) Hình ảnh TRĂNG lưỡi liềm. 2) Bắc thang (nhìn giống cái thang) lên MẶT TRĂNG (月).",
+      "onyomi": [
+        "ガツ",
+        "ゲツ"
+      ],
+      "kunyomi": [
+        "つき"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "04-buoi-4",
+          "name": "Buổi 4 · Thời gian",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "04-thoi-gian",
+          "name": "Bài 4 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "服": {
       "hanViet": "PHỤC",
@@ -4160,19 +5804,45 @@
       ],
       "units": []
     },
+    "朝": {
+      "hanViet": "TRIỀU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "𠦝",
+        "月"
+      ],
+      "units": []
+    },
     "木": {
       "hanViet": "MỘC",
-      "meaning": "cây/ gỗ",
-      "mnemonic": "",
+      "meaning": "Cây",
+      "mnemonic": "Hình ảnh CÂY (木) xòe tán.",
       "onyomi": [
-        "モク",
-        "ボク"
+        "モク"
       ],
       "kunyomi": [
         "き"
       ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "04-buoi-4",
+          "name": "Buổi 4 · Thời gian",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "04-thoi-gian",
+          "name": "Bài 4 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "末": {
       "hanViet": "MẠT",
@@ -4186,6 +5856,25 @@
       ],
       "parts": [],
       "units": []
+    },
+    "本": {
+      "hanViet": "BẢN",
+      "meaning": "sách",
+      "mnemonic": "CÂY (木) bị chặt MỘT (一) đường ở trên thân để lấy gỗ làm SÁCH (本) — cây bị chặt để làm sách.",
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "08-truong-hoc",
+          "name": "Bài 8 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "札": {
       "hanViet": "TRÁT",
@@ -4241,6 +5930,28 @@
       ],
       "units": []
     },
+    "来": {
+      "hanViet": "LAI",
+      "meaning": "đến",
+      "mnemonic": "LAI 10 (十) cân GẠO (米) ĐẾN (来) chợ để bán.",
+      "onyomi": [
+        "ライ"
+      ],
+      "kunyomi": [
+        "く.る",
+        "き"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "09-du-lich",
+          "name": "Bài 9 · Du lịch 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "杯": {
       "hanViet": "BÔI",
       "meaning": "",
@@ -4255,13 +5966,37 @@
     },
     "東": {
       "hanViet": "ĐÔNG",
+      "meaning": "phía Đông",
+      "mnemonic": "Mặt trời (NHẬT - 日) mọc sau những rặng cây (MỘC - 木).",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ひがし"
+      ],
+      "parts": [
+        "木",
+        "日"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "13-phuong-huong",
+          "name": "Bài 13 · Phương hướng",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "枚": {
+      "hanViet": "MAI",
       "meaning": "",
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
       "parts": [
         "木",
-        "日"
+        "攵"
       ],
       "units": []
     },
@@ -4306,6 +6041,28 @@
         "且"
       ],
       "units": []
+    },
+    "校": {
+      "hanViet": "HIỆU",
+      "meaning": "trường học",
+      "mnemonic": "Ông BỐ (父) đội nón đứng đợi đón con dựa vào CÂY (木).",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "木",
+        "交"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "08-truong-hoc",
+          "name": "Bài 8 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "格": {
       "hanViet": "CÁCH",
@@ -4403,6 +6160,18 @@
       "parts": [
         "木",
         "亟"
+      ],
+      "units": []
+    },
+    "横": {
+      "hanViet": "HOÀNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "木",
+        "黄"
       ],
       "units": []
     },
@@ -4558,6 +6327,56 @@
         }
       ]
     },
+    "母": {
+      "hanViet": "MẪU",
+      "meaning": "mẹ",
+      "mnemonic": "Người MẸ đang ôm con.",
+      "onyomi": [
+        "ボ"
+      ],
+      "kunyomi": [
+        "はは"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "10-gia-dinh",
+          "name": "Bài 10 · Gia đình",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "毎": {
+      "hanViet": "MỖI",
+      "meaning": "Mỗi/ hàng",
+      "mnemonic": "MỖI (毎) ngày MẸ (母) đều chăm sóc cho con (𠂉).",
+      "onyomi": [
+        "マイ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "𠂉",
+        "毋"
+      ],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "25-buoi-25",
+          "name": "Buổi 25 · Các chữ khác",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "25-chu-khac",
+          "name": "Bài 25 · Các chữ khác",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "民": {
       "hanViet": "DÂN",
       "meaning": "người dân",
@@ -4573,20 +6392,30 @@
     },
     "気": {
       "hanViet": "KHÍ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "không khí",
+      "mnemonic": "Không KHÍ (気) là KHÍ (气) khiến ta MÊ (メ) mệt.",
+      "onyomi": [
+        "キ"
+      ],
       "kunyomi": [],
       "parts": [
         "气",
         "乂"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "20-tinh-tu",
+          "name": "Bài 20 · Tính từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "水": {
-      "hanViet": "THỦY",
-      "meaning": "nước",
-      "mnemonic": "",
+      "hanViet": "THUỶ",
+      "meaning": "Nước",
+      "mnemonic": "Hình ảnh dòng nước với 4 giọt NƯỚC (水) bắn tung tóe.",
       "onyomi": [
         "スイ"
       ],
@@ -4594,7 +6423,22 @@
         "みず"
       ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "04-buoi-4",
+          "name": "Buổi 4 · Thời gian",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "04-thoi-gian",
+          "name": "Bài 4 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "汚": {
       "hanViet": "Ô",
@@ -4683,6 +6527,18 @@
           "courseName": "BTVN CƠ BẢN (MỚI)"
         }
       ]
+    },
+    "波": {
+      "hanViet": "BA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "氵",
+        "皮"
+      ],
+      "units": []
     },
     "注": {
       "hanViet": "CHÚ",
@@ -4814,6 +6670,30 @@
           "unit": "08-bai-8",
           "name": "Bài 8",
           "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "海": {
+      "hanViet": "HẢI",
+      "meaning": "biển",
+      "mnemonic": "Nước (THUỶ - 氵) MỖI (毎) ngày chảy ra BIỂN (HẢI - 海).",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "うみ"
+      ],
+      "parts": [
+        "氵",
+        "毎"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "16-thien-nhien",
+          "name": "Bài 16 · Thiên nhiên 1",
+          "courseName": "Combo Kanji N5-N4"
         }
       ]
     },
@@ -5179,6 +7059,35 @@
       ],
       "units": []
     },
+    "火": {
+      "hanViet": "HOẢ",
+      "meaning": "Lửa",
+      "mnemonic": "Một người giơ tay chân chạy kêu HỎA (火) hoạn.",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "び"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "04-buoi-4",
+          "name": "Buổi 4 · Thời gian",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "04-thoi-gian",
+          "name": "Bài 4 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "灰": {
       "hanViet": "HÔI",
       "meaning": "",
@@ -5266,10 +7175,64 @@
       ],
       "units": []
     },
+    "燃": {
+      "hanViet": "NHIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "火",
+        "然"
+      ],
+      "units": []
+    },
+    "父": {
+      "hanViet": "PHỤ",
+      "meaning": "cha",
+      "mnemonic": "Người đàn ông hay chau mày.",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ちち"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "10-gia-dinh",
+          "name": "Bài 10 · Gia đình",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "牛": {
+      "hanViet": "NGƯU",
+      "meaning": "con bò",
+      "mnemonic": "Hình đầu con bò bị gãy 1 sừng.",
+      "onyomi": [
+        "ギュウ"
+      ],
+      "kunyomi": [
+        "うし"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "15-dong-vat",
+          "name": "Bài 15 · Động vật",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "物": {
       "hanViet": "VẬT",
       "meaning": "đồ vật",
-      "mnemonic": "",
+      "mnemonic": "Con Bò (NGƯU - 牛) đi trước chở bao tải Đồ (VẬT - 勿) theo sau.",
       "onyomi": [
         "ブツ",
         "モツ"
@@ -5281,7 +7244,15 @@
         "牛",
         "勿"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "22-do-an",
+          "name": "Bài 22 · Đồ ăn",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "特": {
       "hanViet": "ĐẶC",
@@ -5294,6 +7265,28 @@
         "寺"
       ],
       "units": []
+    },
+    "犬": {
+      "hanViet": "KHUYỂN",
+      "meaning": "con chó",
+      "mnemonic": "NGƯỜI (人) mà đang giơ hai tay hai chân ra thật to lớn kia là chủ của con CHÓ (犬).",
+      "onyomi": [],
+      "kunyomi": [
+        "いぬ"
+      ],
+      "parts": [
+        "大",
+        "丶"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "15-dong-vat",
+          "name": "Bài 15 · Động vật",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "犯": {
       "hanViet": "PHẠM",
@@ -5344,12 +7337,24 @@
     },
     "生": {
       "hanViet": "SINH",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "sinh trưởng",
+      "mnemonic": "Con NGƯỜI (𠂉) được SINH (生) ra, sống hết một đời rồi lại trở về với ĐẤT (土) mẹ.",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "う.まれる"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "07-truong-hoc",
+          "name": "Bài 7 · Trường học",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "産": {
       "hanViet": "SẢN",
@@ -5382,6 +7387,25 @@
       "parts": [],
       "units": []
     },
+    "田": {
+      "hanViet": "ĐIỀN",
+      "meaning": "ruộng đất",
+      "mnemonic": "Hình ảnh 4 ô ruộng (田).",
+      "onyomi": [],
+      "kunyomi": [
+        "た"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "16-thien-nhien",
+          "name": "Bài 16 · Thiên nhiên 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "由": {
       "hanViet": "DO",
       "meaning": "lý do",
@@ -5399,17 +7423,66 @@
       ],
       "units": []
     },
-    "男": {
-      "hanViet": "NAM",
+    "申": {
+      "hanViet": "THÂN",
       "meaning": "",
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
       "parts": [
+        "日",
+        "丨"
+      ],
+      "units": []
+    },
+    "男": {
+      "hanViet": "NAM",
+      "meaning": "con trai",
+      "mnemonic": "Người ĐÀN ÔNG (男) là người có sức LỰC (力) làm ruộng vườn (ĐIỀN - 田).",
+      "onyomi": [
+        "ダン",
+        "ナン"
+      ],
+      "kunyomi": [
+        "おとこ"
+      ],
+      "parts": [
         "田",
         "力"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "10-gia-dinh",
+          "name": "Bài 10 · Gia đình",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "町": {
+      "hanViet": "ĐINH",
+      "meaning": "thị trấn",
+      "mnemonic": "Một Thành phố (ĐINH - 町) bằng 1 ĐINH (丁) Ruộng (ĐIỀN - 田) (1 đinh = 100 mẫu).",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "まち"
+      ],
+      "parts": [
+        "田",
+        "丁"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "23-phuong-tien",
+          "name": "Bài 23 · Phương tiện",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "画": {
       "hanViet": "HOẠCH",
@@ -5463,6 +7536,50 @@
       ],
       "units": []
     },
+    "病": {
+      "hanViet": "BỆNH",
+      "meaning": "ốm/ bệnh",
+      "mnemonic": "Trong (NỘI - 内) người mà bị Ốm (NẠCH - 疒) thì phải đi BỆNH (病) viện.",
+      "onyomi": [
+        "ビョウ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "疒",
+        "丙"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "24-dia-diem",
+          "name": "Bài 24 · Địa điểm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "百": {
+      "hanViet": "BÁCH",
+      "meaning": "một trăm",
+      "mnemonic": "Xoay số 100 một góc 90 độ về bên phải sẽ được hình giống chữ 百.",
+      "onyomi": [
+        "ヒャク"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "一",
+        "白"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "03-don-vi-dem",
+          "name": "Bài 3 · Đơn vị đếm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "的": {
       "hanViet": "ĐÍCH",
       "meaning": "mục đích/ tính chất",
@@ -5490,12 +7607,31 @@
     },
     "目": {
       "hanViet": "MỤC",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "Mắt",
+      "mnemonic": "Hình ảnh con mắt.",
+      "onyomi": [
+        "モク"
+      ],
+      "kunyomi": [
+        "め"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "14-buoi-14",
+          "name": "Buổi 14 · Bộ phận",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "14-bo-phan",
+          "name": "Bài 14 · Bộ phận",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "直": {
       "hanViet": "TRỰC",
@@ -5664,8 +7800,8 @@
     },
     "社": {
       "hanViet": "XÃ",
-      "meaning": "công ty/ xã hội",
-      "mnemonic": "",
+      "meaning": "xã hội",
+      "mnemonic": "Nhiều chuyện THỊ (礻) phi trên mặt Đất (THỔ - 土) làm nên XÃ (社) hội.",
       "onyomi": [
         "シャ"
       ],
@@ -5676,7 +7812,15 @@
         "礻",
         "土"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "24-dia-diem",
+          "name": "Bài 24 · Địa điểm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "祈": {
       "hanViet": "KỲ",
@@ -5748,6 +7892,31 @@
         "乃"
       ],
       "units": []
+    },
+    "私": {
+      "hanViet": "TƯ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "わたくし",
+        "わたし"
+      ],
+      "parts": [
+        "禾",
+        "厶"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
     },
     "科": {
       "hanViet": "KHOA",
@@ -5827,6 +7996,31 @@
       ],
       "units": []
     },
+    "空": {
+      "hanViet": "KHÔNG",
+      "meaning": "trời/ rỗng",
+      "mnemonic": "CÔNG trường (工) ở trong hang động (HUYỆT - 穴) thiếu KHÔNG khí (空).",
+      "onyomi": [
+        "クウ"
+      ],
+      "kunyomi": [
+        "そら",
+        "す.く"
+      ],
+      "parts": [
+        "穴",
+        "工"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "16-thien-nhien",
+          "name": "Bài 16 · Thiên nhiên 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "突": {
       "hanViet": "ĐỘT",
       "meaning": "",
@@ -5841,12 +8035,30 @@
     },
     "立": {
       "hanViet": "LẬP",
-      "meaning": "",
-      "mnemonic": "",
+      "meaning": "Đứng",
+      "mnemonic": "Đầu đội trời, chân đạp đất, đứng dậy làm nên sự nghiệp.",
       "onyomi": [],
-      "kunyomi": [],
+      "kunyomi": [
+        "た.つ",
+        "た.てる"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "25-buoi-25",
+          "name": "Buổi 25 · Các chữ khác",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "25-chu-khac",
+          "name": "Bài 25 · Các chữ khác",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "算": {
       "hanViet": "TOÁN",
@@ -5886,6 +8098,25 @@
         "昔"
       ],
       "units": []
+    },
+    "米": {
+      "hanViet": "MỄ",
+      "meaning": "lúa/ gạo",
+      "mnemonic": "Có 2 hạt lúa trên cây là MỄ (gạo).",
+      "onyomi": [],
+      "kunyomi": [
+        "こめ"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "22-do-an",
+          "name": "Bài 22 · Đồ ăn",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "粧": {
       "hanViet": "TRANG",
@@ -5993,6 +8224,18 @@
       ],
       "units": []
     },
+    "終": {
+      "hanViet": "CHUNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "糸",
+        "冬"
+      ],
+      "units": []
+    },
     "組": {
       "hanViet": "TỔ",
       "meaning": "",
@@ -6014,6 +8257,18 @@
       "parts": [
         "糸",
         "吉"
+      ],
+      "units": []
+    },
+    "絡": {
+      "hanViet": "LẠC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "糸",
+        "各"
       ],
       "units": []
     },
@@ -6058,6 +8313,30 @@
         "糸"
       ],
       "units": []
+    },
+    "緑": {
+      "hanViet": "LỤC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "リョク"
+      ],
+      "kunyomi": [
+        "みどり"
+      ],
+      "parts": [
+        "糸",
+        "彔"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
     },
     "繰": {
       "hanViet": "SÀO",
@@ -6127,17 +8406,91 @@
       ],
       "units": []
     },
-    "者": {
-      "hanViet": "GIẢ",
+    "考": {
+      "hanViet": "KHẢO",
       "meaning": "",
       "mnemonic": "",
       "onyomi": [],
       "kunyomi": [],
       "parts": [
         "耂",
-        "日"
+        "丂"
       ],
       "units": []
+    },
+    "者": {
+      "hanViet": "GIẢ",
+      "meaning": "học giả/ người",
+      "mnemonic": "ĐẤT (土) mà nằm trên mặt trời (NHẬT - 日) là chuyện GIẢ (者) tưởng.",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "もの"
+      ],
+      "parts": [
+        "耂",
+        "日"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "17-thien-nhien",
+          "name": "Bài 17 · Thiên nhiên 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "耳": {
+      "hanViet": "NHĨ",
+      "meaning": "Tai",
+      "mnemonic": "Hình ảnh giống cái tai.",
+      "onyomi": [],
+      "kunyomi": [
+        "みみ"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "14-buoi-14",
+          "name": "Buổi 14 · Bộ phận",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "14-bo-phan",
+          "name": "Bài 14 · Bộ phận",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "聞": {
+      "hanViet": "VĂN",
+      "meaning": "nghe",
+      "mnemonic": "Áp Tai (NHĨ - 耳) vào Cổng (MÔN - 門) để Nghe (VĂN - 聞).",
+      "onyomi": [
+        "ブン"
+      ],
+      "kunyomi": [
+        "き.く"
+      ],
+      "parts": [
+        "門",
+        "耳"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "18-dong-tu",
+          "name": "Bài 18 · Động từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "職": {
       "hanViet": "CHỨC",
@@ -6151,27 +8504,69 @@
       ],
       "units": []
     },
+    "肉": {
+      "hanViet": "NHỤC",
+      "meaning": "thịt",
+      "mnemonic": "Có 2 Người (NHÂN - 人) bán Thịt (NHỤC - 肉) đang đứng ở bên trong.",
+      "onyomi": [
+        "ニク"
+      ],
+      "kunyomi": [],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "22-do-an",
+          "name": "Bài 22 · Đồ ăn",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "育": {
       "hanViet": "DỤC",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "イク"
+      ],
+      "kunyomi": [
+        "そだ.つ",
+        "そだ.てる"
+      ],
       "parts": [
         "亠",
         "厶",
         "月"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n4-bai-26",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 26 : Cách hình thành và sử dụng んです"
+        }
+      ]
     },
     "自": {
       "hanViet": "TỰ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "bản thân",
+      "mnemonic": "Gai đâm vào mắt (目) phải TỰ (自) lấy ra.",
+      "onyomi": [
+        "ジ"
+      ],
       "kunyomi": [],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "23-phuong-tien",
+          "name": "Bài 23 · Phương tiện",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "臭": {
       "hanViet": "XÚ",
@@ -6195,6 +8590,18 @@
         "𦥑",
         "同",
         "八"
+      ],
+      "units": []
+    },
+    "舎": {
+      "hanViet": "XÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "人",
+        "吉"
       ],
       "units": []
     },
@@ -6239,6 +8646,30 @@
       ],
       "units": []
     },
+    "花": {
+      "hanViet": "HOA",
+      "meaning": "hoa",
+      "mnemonic": "Cỏ cây (THẢO - 艹) tiến HOÁ (化) một thời gian sẽ ra HOA (花).",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "はな"
+      ],
+      "parts": [
+        "艹",
+        "化"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "17-thien-nhien",
+          "name": "Bài 17 · Thiên nhiên 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "芸": {
       "hanViet": "NGHỆ",
       "meaning": "nghệ thuật",
@@ -6280,6 +8711,30 @@
         "古"
       ],
       "units": []
+    },
+    "茶": {
+      "hanViet": "TRÀ",
+      "meaning": "trà",
+      "mnemonic": "Những búp Trà (THẢO - 艹) được Người (NHÂN - 人) thợ hái ở ngọn Cây (MỘC - 木).",
+      "onyomi": [
+        "チャ",
+        "サ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "艹",
+        "人",
+        "木"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "22-do-an",
+          "name": "Bài 22 · Đồ ăn",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "荷": {
       "hanViet": "HÀ",
@@ -6354,12 +8809,25 @@
     },
     "行": {
       "hanViet": "HÀNH",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "đi",
+      "mnemonic": "HÀNH (行) trình ĐI (彳) đến BƯU ĐIỆN (亍).",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "い.く",
+        "おこな.う"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "09-du-lich",
+          "name": "Bài 9 · Du lịch 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "術": {
       "hanViet": "THUẬT",
@@ -6438,24 +8906,48 @@
     },
     "西": {
       "hanViet": "TÂY",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "phía Tây",
+      "mnemonic": "MỘT (一) trong BỐN (四) phía có phía TÂY (西).",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "にし"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "13-phuong-huong",
+          "name": "Bài 13 · Phương hướng",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "見": {
       "hanViet": "KIẾN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "nhìn",
+      "mnemonic": "1) Chân đứng (NHÂN ĐI - 儿) Mắt (MỤC - 目) Nhìn (KIẾN - 見). 2) Chân đưa (NHÂN ĐI - 儿) Mắt (MỤC - 目) đi chứng KIẾN (見) mọi việc.",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "み.る"
+      ],
       "parts": [
         "目",
         "儿"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "18-dong-tu",
+          "name": "Bài 18 · Động từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "覚": {
       "hanViet": "GIÁC",
@@ -6528,6 +9020,28 @@
       ],
       "units": []
     },
+    "言": {
+      "hanViet": "NGÔN",
+      "meaning": "nói/ ngôn ngữ",
+      "mnemonic": "Hình ảnh mồm nói ra sóng âm thanh.",
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "い.う",
+        "こと"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "19-dong-tu",
+          "name": "Bài 19 · Động từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "計": {
       "hanViet": "KẾ",
       "meaning": "",
@@ -6596,6 +9110,19 @@
       ],
       "units": []
     },
+    "診": {
+      "hanViet": "CHẨN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "言",
+        "人",
+        "彡"
+      ],
+      "units": []
+    },
     "評": {
       "hanViet": "BÌNH",
       "meaning": "bình luận/ đánh giá",
@@ -6648,15 +9175,28 @@
     },
     "話": {
       "hanViet": "THOẠI",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "nói chuyện",
+      "mnemonic": "Nói chuyện thì phải dùng ngôn ngữ (NGÔN - 言) và lưỡi (THIỆT - 舌).",
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "はな.す",
+        "はなし"
+      ],
       "parts": [
         "言",
         "舌"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "19-dong-tu",
+          "name": "Bài 19 · Động từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "詳": {
       "hanViet": "TƯỜNG",
@@ -6711,6 +9251,30 @@
         "兌"
       ],
       "units": []
+    },
+    "読": {
+      "hanViet": "ĐỘC",
+      "meaning": "đọc",
+      "mnemonic": "Để lời nói (NGÔN - 言) có giá trị và bán (MẠI - 売) ra tiền thì phải đọc (ĐỘC - 読).",
+      "onyomi": [
+        "ドク"
+      ],
+      "kunyomi": [
+        "よ.む"
+      ],
+      "parts": [
+        "言",
+        "売"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "19-dong-tu",
+          "name": "Bài 19 · Động từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "調": {
       "hanViet": "ĐIỀU",
@@ -6785,6 +9349,18 @@
       "parts": [
         "敬",
         "言"
+      ],
+      "units": []
+    },
+    "議": {
+      "hanViet": "NGHỊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "言",
+        "義"
       ],
       "units": []
     },
@@ -6955,6 +9531,28 @@
         }
       ]
     },
+    "買": {
+      "hanViet": "MÃI",
+      "meaning": "mua",
+      "mnemonic": "Khi mua hàng, mắt ngang (VÕNG - 罒) mắt dọc (MỤC - 目), 2 chân di chuyển.",
+      "onyomi": [],
+      "kunyomi": [
+        "か.う"
+      ],
+      "parts": [
+        "罒",
+        "貝"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "19-dong-tu",
+          "name": "Bài 19 · Động từ 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "貸": {
       "hanViet": "THẢI",
       "meaning": "cho mượn",
@@ -7101,6 +9699,18 @@
       ],
       "units": []
     },
+    "走": {
+      "hanViet": "TẨU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "土",
+        "龰"
+      ],
+      "units": []
+    },
     "起": {
       "hanViet": "KHỞI",
       "meaning": "",
@@ -7139,15 +9749,33 @@
     },
     "足": {
       "hanViet": "TÚC",
-      "meaning": "",
-      "mnemonic": "",
+      "meaning": "Chân",
+      "mnemonic": "NGƯỜI (人) vắt CHÂN (足) lên cổ chạy, MIỆNG (口) thở hổn hển.",
       "onyomi": [],
-      "kunyomi": [],
+      "kunyomi": [
+        "あし",
+        "た.りる"
+      ],
       "parts": [
         "口",
         "龰"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n5-bai-hoc",
+          "module": "kanji",
+          "unit": "14-buoi-14",
+          "name": "Buổi 14 · Bộ phận",
+          "courseName": "Bài học N5"
+        },
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "14-bo-phan",
+          "name": "Bài 14 · Bộ phận",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "路": {
       "hanViet": "LỘ",
@@ -7168,6 +9796,39 @@
       "onyomi": [],
       "kunyomi": [],
       "parts": [],
+      "units": []
+    },
+    "車": {
+      "hanViet": "XA",
+      "meaning": "xe",
+      "mnemonic": "Bánh xe bò nhìn từ trên xuống.",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "くるま"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "23-phuong-tien",
+          "name": "Bài 23 · Phương tiện",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "転": {
+      "hanViet": "CHUYỂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "車",
+        "云"
+      ],
       "units": []
     },
     "輩": {
@@ -7216,13 +9877,25 @@
       "hanViet": "CẬN",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "キン"
+      ],
+      "kunyomi": [
+        "ちか.い"
+      ],
       "parts": [
         "斤",
         "⻌"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
     },
     "返": {
       "hanViet": "PHẢN",
@@ -7300,6 +9973,28 @@
       ],
       "units": []
     },
+    "週": {
+      "hanViet": "CHU",
+      "meaning": "tuần/ vòng quanh",
+      "mnemonic": "Hàng TUẦN (週) đi lại (辶) ở nơi có CHU VI (周) tốt.",
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "周",
+        "⻌"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "06-thoi-gian",
+          "name": "Bài 6 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "進": {
       "hanViet": "TIẾN",
       "meaning": "",
@@ -7321,6 +10016,18 @@
       "parts": [
         "尸",
         "羊",
+        "⻌"
+      ],
+      "units": []
+    },
+    "運": {
+      "hanViet": "VẬN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "軍",
         "⻌"
       ],
       "units": []
@@ -7380,13 +10087,49 @@
       "hanViet": "VIỄN",
       "meaning": "",
       "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "とお.い"
+      ],
       "parts": [
         "袁",
         "⻌"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
+    },
+    "部": {
+      "hanViet": "BỘ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ブ"
+      ],
+      "kunyomi": [
+        "へ"
+      ],
+      "parts": [
+        "咅",
+        "⻏"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
     },
     "郵": {
       "hanViet": "BƯU",
@@ -7424,6 +10167,18 @@
       "parts": [
         "者",
         "⻏"
+      ],
+      "units": []
+    },
+    "配": {
+      "hanViet": "PHỐI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "酉",
+        "己"
       ],
       "units": []
     },
@@ -7469,12 +10224,24 @@
     },
     "金": {
       "hanViet": "KIM",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "tiền/ kim loại",
+      "mnemonic": "Vị VUA (王) giữ 2 khối VÀNG (金) trong lâu đài (人).",
+      "onyomi": [
+        "キン"
+      ],
+      "kunyomi": [
+        "かね"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "05-thoi-gian",
+          "name": "Bài 5 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "鉄": {
       "hanViet": "THIẾT",
@@ -7487,6 +10254,18 @@
       "parts": [
         "金",
         "失"
+      ],
+      "units": []
+    },
+    "銀": {
+      "hanViet": "NGÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "金",
+        "艮"
       ],
       "units": []
     },
@@ -7504,12 +10283,24 @@
     },
     "長": {
       "hanViet": "TRƯỞNG",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "dài",
+      "mnemonic": "Hình ảnh chiếc lược chải mái tóc dài.",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "なが.い"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "20-tinh-tu",
+          "name": "Bài 20 · Tính từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "門": {
       "hanViet": "MÔN",
@@ -7546,15 +10337,28 @@
     },
     "間": {
       "hanViet": "GIAN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "thời gian/ ở giữa",
+      "mnemonic": "Ngắm mặt trời (NHẬT - 日) qua cánh cổng (MÔN - 門).",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "あいだ",
+        "ま"
+      ],
       "parts": [
         "門",
         "日"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "06-thoi-gian",
+          "name": "Bài 6 · Thời gian",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "関": {
       "hanViet": "QUAN",
@@ -7571,6 +10375,28 @@
         "关"
       ],
       "units": []
+    },
+    "院": {
+      "hanViet": "VIỆN",
+      "meaning": "viện",
+      "mnemonic": "Nhà (MIÊN - 宀) trên Gò đất (PHỤ - 阝) giúp phục hồi NGUYÊN (元) khí là bệnh VIỆN (院).",
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [],
+      "parts": [
+        "⻖",
+        "完"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "24-dia-diem",
+          "name": "Bài 24 · Địa điểm",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "険": {
       "hanViet": "HIỂM",
@@ -7644,24 +10470,67 @@
     },
     "雨": {
       "hanViet": "VŨ",
-      "meaning": "",
-      "mnemonic": "",
+      "meaning": "mưa",
+      "mnemonic": "TRỜI (T) MƯA (M) 4 hạt.",
       "onyomi": [],
-      "kunyomi": [],
+      "kunyomi": [
+        "あめ",
+        "あま"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "17-thien-nhien",
+          "name": "Bài 17 · Thiên nhiên 2",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "電": {
       "hanViet": "ĐIỆN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "điện",
+      "mnemonic": "Mưa (VŨ - 雨) trên Đồng (ĐIỀN - 田) tạo ra dòng (乚) ĐIỆN (電).",
+      "onyomi": [
+        "デン"
+      ],
       "kunyomi": [],
       "parts": [
         "雨",
         "日"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "23-phuong-tien",
+          "name": "Bài 23 · Phương tiện",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "静": {
+      "hanViet": "TĨNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "しず.か"
+      ],
+      "parts": [
+        "青",
+        "争"
+      ],
+      "units": [
+        {
+          "course": "n4-bai-27",
+          "module": "kanji",
+          "unit": "01-phan-1",
+          "name": "Kanji mới · Phần 1",
+          "courseName": "Bài 27 : Thể khả năng của động từ"
+        }
+      ]
     },
     "非": {
       "hanViet": "PHI",
@@ -7732,16 +10601,45 @@
     "食": {
       "hanViet": "THỰC",
       "meaning": "ăn",
-      "mnemonic": "",
+      "mnemonic": "Người (NHÂN - 人) LƯƠNG (良) thiện thì mới được ĂN (THỰC - 食).",
       "onyomi": [
         "ショク"
       ],
       "kunyomi": [
-        "た.べる",
-        "く.う"
+        "た.べる"
       ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "18-dong-tu",
+          "name": "Bài 18 · Động từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "飲": {
+      "hanViet": "ẨM",
+      "meaning": "uống",
+      "mnemonic": "Ăn (THỰC - 食) không thể Thiếu (KHIẾM - 欠) Uống (ẨM - 飲).",
+      "onyomi": [],
+      "kunyomi": [
+        "の.む"
+      ],
+      "parts": [
+        "飠",
+        "欠"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "18-dong-tu",
+          "name": "Bài 18 · Động từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "飼": {
       "hanViet": "TỰ",
@@ -7752,6 +10650,49 @@
       "parts": [
         "飠",
         "司"
+      ],
+      "units": []
+    },
+    "館": {
+      "hanViet": "QUÁN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "飠",
+        "官"
+      ],
+      "units": []
+    },
+    "馬": {
+      "hanViet": "MÃ",
+      "meaning": "con ngựa",
+      "mnemonic": "Hình ảnh của một con NGỰA.",
+      "onyomi": [],
+      "kunyomi": [
+        "うま"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "15-dong-vat",
+          "name": "Bài 15 · Động vật",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "験": {
+      "hanViet": "NGHIỆM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": [
+        "馬",
+        "㑒"
       ],
       "units": []
     },
@@ -7770,16 +10711,28 @@
     },
     "高": {
       "hanViet": "CAO",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "cao/ đắt",
+      "mnemonic": "Hình ảnh nhà 2 tầng: tầng 1, tầng 2, mái. Ngày xưa nhà 2 tầng là CAO.",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "たか.い"
+      ],
       "parts": [
         "亠",
         "口",
         "冋"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "20-tinh-tu",
+          "name": "Bài 20 · Tính từ 1",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "髪": {
       "hanViet": "PHÁT",
@@ -7811,6 +10764,29 @@
       ],
       "units": []
     },
+    "魚": {
+      "hanViet": "NGƯ",
+      "meaning": "con cá",
+      "mnemonic": "Bộ hỏa, hình ảnh cá nướng.",
+      "onyomi": [],
+      "kunyomi": [
+        "さかな"
+      ],
+      "parts": [
+        "𠂊",
+        "田",
+        "灬"
+      ],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "15-dong-vat",
+          "name": "Bài 15 · Động vật",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
     "鮮": {
       "hanViet": "TIÊN",
       "meaning": "",
@@ -7822,6 +10798,25 @@
         "羊"
       ],
       "units": []
+    },
+    "鳥": {
+      "hanViet": "ĐIỂU",
+      "meaning": "con chim",
+      "mnemonic": "Nướng 5 con BẠCH (白) ĐIỂU (鳥) trên đống lửa.",
+      "onyomi": [],
+      "kunyomi": [
+        "とり"
+      ],
+      "parts": [],
+      "units": [
+        {
+          "course": "combo-kanji-n5-n4",
+          "module": "kanji",
+          "unit": "15-dong-vat",
+          "name": "Bài 15 · Động vật",
+          "courseName": "Combo Kanji N5-N4"
+        }
+      ]
     },
     "鳴": {
       "hanViet": "MINH",
@@ -7945,6 +10940,10 @@
     "⺤": {
       "name": "TRẢO",
       "meaning": "móng vuốt"
+    },
+    "⺦": {
+      "name": "CAN",
+      "meaning": "lá chắn/ can"
     },
     "⺨": {
       "name": "KHUYỂN",
@@ -8138,6 +11137,10 @@
       "name": "THÙ",
       "meaning": "binh khí dài"
     },
+    "毋": {
+      "name": "VÔ",
+      "meaning": "chớ/ đừng"
+    },
     "氏": {
       "name": "THỊ",
       "meaning": "họ"
@@ -8153,6 +11156,10 @@
     "疋": {
       "name": "SƠ",
       "meaning": "đơn vị đo vải/ chân"
+    },
+    "疒": {
+      "name": "NẠCH",
+      "meaning": "bệnh tật"
     },
     "白": {
       "name": "BẠCH",
@@ -8201,6 +11208,10 @@
     "臣": {
       "name": "THẦN",
       "meaning": "bề tôi"
+    },
+    "至": {
+      "name": "CHÍ",
+      "meaning": "đến"
     },
     "舌": {
       "name": "THIỆT",
@@ -8302,6 +11313,10 @@
       "name": "MA",
       "meaning": "cây gai"
     },
+    "黄": {
+      "name": "HOÀNG",
+      "meaning": "màu vàng"
+    },
     "黒": {
       "name": "HẮC",
       "meaning": "màu đen"
@@ -8317,6 +11332,10 @@
     "且": {
       "name": "THẢ",
       "meaning": "vả lại"
+    },
+    "丙": {
+      "name": "BÍNH",
+      "meaning": "can Bính"
     },
     "両": {
       "name": "LƯỠNG",
@@ -8389,6 +11408,14 @@
     "共": {
       "name": "CỘNG",
       "meaning": "cùng nhau"
+    },
+    "冉": {
+      "name": "NHIỄM",
+      "meaning": "từ từ"
+    },
+    "冬": {
+      "name": "ĐÔNG",
+      "meaning": "mùa đông"
     },
     "凶": {
       "name": "HUNG",
@@ -8490,6 +11517,10 @@
       "name": "QUYẾT",
       "meaning": "quyết"
     },
+    "央": {
+      "name": "ƯƠNG",
+      "meaning": "ở giữa"
+    },
     "奇": {
       "name": "KỲ",
       "meaning": "kỳ lạ"
@@ -8517,6 +11548,14 @@
     "孝": {
       "name": "HIẾU",
       "meaning": "hiếu thảo"
+    },
+    "完": {
+      "name": "HOÀN",
+      "meaning": "hoàn thành"
+    },
+    "官": {
+      "name": "QUAN",
+      "meaning": "quan chức"
     },
     "害": {
       "name": "HẠI",
@@ -8569,6 +11608,10 @@
     "廿": {
       "name": "NIỆM",
       "meaning": "hai mươi"
+    },
+    "弔": {
+      "name": "ĐIẾU",
+      "meaning": "viếng"
     },
     "弗": {
       "name": "PHẤT",
@@ -8721,6 +11764,10 @@
     "貫": {
       "name": "QUÁN",
       "meaning": "xuyên qua"
+    },
+    "軍": {
+      "name": "QUÂN",
+      "meaning": "quân đội"
     },
     "農": {
       "name": "NÔNG",

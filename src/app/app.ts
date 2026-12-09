@@ -14,7 +14,16 @@ import { NavigationEnd, Router, RouterLink, RouterOutlet } from '@angular/router
 import { filter, map } from 'rxjs';
 
 import { ActivityStore } from './core/activity/activity-store';
-import { COURSES, courseById, moduleByPath, modulesOf } from './core/course/course.config';
+import {
+  COURSES,
+  CourseLevel,
+  courseById,
+  courseEntryLink,
+  moduleByPath,
+  moduleIn,
+  modulesOf,
+  shortKeyOf,
+} from './core/course/course.config';
 import { LanguageStore } from './core/i18n/language-store';
 import type { MessageKey } from './core/i18n/messages';
 import { T } from './core/i18n/t';
@@ -55,6 +64,8 @@ interface NavItem {
   /** Nhãn ngắn trên menu, nơi không đủ chỗ cho tên đầy đủ. */
   shortKey: MessageKey;
   active: boolean;
+  /** Mục ĐẦU của một nhóm cấp độ (ở trang gốc): menu vẽ nhãn "N4" ngay trên mục này. */
+  group?: CourseLevel;
 }
 
 /** Một cấp breadcrumb sau nút học phần. `link` null = cấp đang mở, hoặc cấp không có trang. */
@@ -135,13 +146,16 @@ export class App {
     const course = this.course();
 
     if (!course) {
-      const courses = COURSES.filter((item) => item.status === 'active').map((item) => ({
+      // Chia nhóm theo cấp độ: mục đầu tiên của mỗi cấp mang nhãn nhóm (N3, N4, N5).
+      const active = COURSES.filter((item) => item.status === 'active');
+      const courses: NavItem[] = active.map((item, index) => ({
         id: item.id,
-        link: ['/', item.id],
+        link: courseEntryLink(item),
         icon: item.icon,
         labelKey: item.nameKey,
-        shortKey: item.nameKey,
+        shortKey: shortKeyOf(item),
         active: false,
+        group: index === 0 || active[index - 1].level !== item.level ? item.level : undefined,
       }));
       // Trang Tiến độ đứng ở gốc, ngang hàng với các học phần trên menu.
       const onProgress = this.segments()[0] === ROOT_PROGRESS;
@@ -196,7 +210,7 @@ export class App {
     if (!course || !module || !course.modules.includes(module.id)) return [];
 
     const moduleLink = ['/', course.id, module.path];
-    const trail: Crumb[] = [{ label: this.t(module.labelKey), link: moduleLink }];
+    const trail: Crumb[] = [{ label: this.t(moduleIn(course, module.id).labelKey), link: moduleLink }];
 
     if (unitId) {
       // Bài con (BTVN của một cụm) thì đi qua bài mẹ: breadcrumb phải đọc ra đúng cấp

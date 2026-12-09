@@ -8,14 +8,18 @@
   [title]="t('course.switch')"
   (click)="toggle()"
 >
-  <app-t [key]="current().nameKey" />
+  <app-t [key]="current().shortKey ?? current().nameKey" />
   <app-icon name="chevron" />
 </button>
 
 @if (open()) {
   <div id="course-menu" class="switcher-menu" role="menu" [attr.aria-label]="t('course.label')">
     <p class="switcher-heading" aria-hidden="true">{{ t('course.label') }}</p>
-    @for (course of courses; track course.id) {
+    @for (course of courses; track course.id; let i = $index) {
+      <!-- Nhãn nhóm khi sang cấp độ mới (N3 → N4 → N5). -->
+      @if (i === 0 || courses[i - 1].level !== course.level) {
+        <p class="switcher-level" aria-hidden="true">{{ course.level }}</p>
+      }
       <button
         type="button"
         role="menuitemradio"
@@ -25,7 +29,7 @@
         [attr.aria-disabled]="course.status === 'soon' ? 'true' : null"
         (click)="choose(course)"
       >
-        <app-t [key]="course.nameKey" />
+        <app-t [key]="course.shortKey ?? course.nameKey" />
         @if (course.id === current().id) {
           <span class="badge badge-accent">{{ t('course.current') }}</span>
         } @else if (course.status === 'soon') {

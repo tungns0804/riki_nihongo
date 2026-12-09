@@ -68,6 +68,7 @@ export const MESSAGES = {
   'course.switch': { vi: 'Chọn học phần', ja: 'コースを選ぶ' },
   'course.current': { vi: 'Đang học', ja: '受講中' },
   'course.soon': { vi: 'Sắp có', ja: '準備中' },
+  'course.count': { vi: '{count} học phần', ja: '{count}コース' },
   // Nhãn trên thẻ ở trang gốc. Không dùng "Đang học": có hai học phần mở thì cả hai thẻ
   // cùng ghi "Đang học", đọc như đang học hai khoá một lúc.
   'course.open': { vi: 'Đã mở', ja: '公開中' },
@@ -89,11 +90,72 @@ export const MESSAGES = {
     vi: 'Bài tập về nhà N4 chuyên sâu: mỗi bài là một đề — chọn câu cùng nghĩa và chọn câu dùng đúng từ, kèm bản dịch và lời giải từng lựa chọn.',
     ja: 'N4深掘りの宿題：1課につき1セットの問題（言い換え・用法）。訳と選択肢ごとの解説つき。',
   },
+  // ── N4 (chuyển từ riki_n4): kiểm tra nhập môn, rồi mỗi bài học của Riki một học phần;
+  //    tên chép đúng tiêu đề bài trên web Riki ──
+  'course.n4-kiem-tra-nhap-mon.name': { vi: 'Bài kiểm tra nhập môn N4', ja: 'N4入門テスト' },
+  'course.n4-kiem-tra-nhap-mon.short': { vi: 'Kiểm tra nhập môn', ja: '入門テスト' },
+  'course.n4-kiem-tra-nhap-mon.desc': {
+    vi: 'Đo trình độ trước khi vào học: từ vựng, kanji, ngữ pháp, đọc và nghe. Kết quả chấm theo từng kỹ năng.',
+    ja: '受講前の実力診断：語彙・漢字・文法・読解・聴解。技能別に採点されます。',
+  },
+  'course.n4-bai-26.name': {
+    vi: 'Bài 26 : Cách hình thành và sử dụng んです',
+    ja: '第26課：「んです」の作り方と使い方',
+  },
+  'course.n4-bai-26.short': { vi: 'Bài 26', ja: '第26課' },
+  'course.n4-bai-26.desc': {
+    vi: 'Từ vựng cải thiện, kanji, ngữ pháp cải thiện, đọc hiểu và nghe hiểu của Bài 26.',
+    ja: '第26課の語彙強化・漢字・文法強化・読解・聴解。',
+  },
+  'course.n4-bai-27.name': {
+    vi: 'Bài 27 : Thể khả năng của động từ',
+    ja: '第27課：動詞の可能形',
+  },
+  'course.n4-bai-27.short': { vi: 'Bài 27', ja: '第27課' },
+  'course.n4-bai-27.desc': {
+    vi: 'Từ vựng cải thiện, kanji, ngữ pháp cải thiện, đọc hiểu và nghe hiểu của Bài 27.',
+    ja: '第27課の語彙強化・漢字・文法強化・読解・聴解。',
+  },
+  'course.n4-bai-50.name': {
+    vi: 'Bài 50 : Khiêm nhường ngữ',
+    ja: '第50課：謙譲語',
+  },
+  'course.n4-bai-50.short': { vi: 'Bài 50', ja: '第50課' },
+  'course.n4-bai-50.desc': {
+    vi: 'Từ vựng cải thiện, kanji, ngữ pháp cải thiện, đọc hiểu và nghe hiểu của Bài 50.',
+    ja: '第50課の語彙強化・漢字・文法強化・読解・聴解。',
+  },
+  // ── N5 (chuyển từ riki_n4) ──
+  'course.n5-bai-hoc.name': { vi: 'Bài học N5', ja: 'N5のレッスン' },
+  'course.n5-bai-hoc.short': { vi: 'Bài học N5', ja: 'N5レッスン' },
+  'course.n5-bai-hoc.desc': {
+    vi: 'Các bài học N5 theo chủ đề: lý thuyết, bảng từ để luyện và bài luyện tập — bắt đầu với số đếm.',
+    ja: 'テーマ別のN5レッスン：解説・練習用の語彙表・練習問題。まずは助数詞から。',
+  },
+  'course.combo-kanji-n5-n4.name': { vi: 'Combo Kanji N5-N4', ja: 'Combo Kanji N5-N4' },
+  'course.combo-kanji-n5-n4.short': { vi: 'Kanji N5-N4', ja: '漢字 N5-N4' },
+  'course.combo-kanji-n5-n4.desc': {
+    vi: 'Kanji sơ cấp N5–N4: thẻ kanji từng bài (âm On/Kun, từ ghép, cách nhớ, câu ví dụ) kèm đề đọc chữ Hán và chọn chữ Hán có lời giải từng lựa chọn.',
+    ja: 'N5〜N4の漢字：課ごとの漢字カード（音読み・訓読み・熟語・覚え方・例文）と、選択肢ごとの解説つきの読み方・書き方の問題。',
+  },
+  // Tên Riki đặt cho các mục của một bài học N4 (xem `moduleLabels`).
+  'lesson.vocabulary.label': { vi: 'Từ Vựng Cải Thiện', ja: '語彙強化' },
+  'lesson.kanji.label': { vi: 'Kanji - Hiền sensei', ja: '漢字 - Hiền先生' },
+  'lesson.grammar.label': { vi: 'Ngữ Pháp Cải Thiện - Tuyển Sensei', ja: '文法強化 - Tuyển先生' },
+  'lesson.reading.label': { vi: 'Đọc Hiểu - Mon sensei', ja: '読解 - Mon先生' },
+  'lesson.listening.label': { vi: 'Nghe Hiểu - Lệ sensei', ja: '聴解 - Lệ先生' },
+  // Các cấp độ trên trang chọn học phần, thanh bên và bộ chọn học phần.
+  'level.N3': { vi: 'N3', ja: 'N3' },
+  'level.N4': { vi: 'N4', ja: 'N4' },
+  'level.N5': { vi: 'N5', ja: 'N5' },
+  'level.N3.desc': { vi: 'Trung cấp — lộ trình N3 của Riki', ja: '中級 — RikiのN3コース' },
+  'level.N4.desc': { vi: 'Sơ trung cấp — bài học N4', ja: '初中級 — N4レッスン' },
+  'level.N5.desc': { vi: 'Sơ cấp — nền tảng N5 và kanji cơ bản', ja: '初級 — N5の基礎と基本漢字' },
   'course.soon.desc': { vi: 'Nội dung đang được chuẩn bị.', ja: '教材を準備中です。' },
   'course.list.title': { vi: 'Các học phần của Riki Nihongo', ja: 'Riki Nihongo のコース' },
   'course.list.subtitle': {
-    vi: 'Chọn học phần để bắt đầu. Hiện đã có N3 JUNBI, BTVN CƠ BẢN (MỚI) và BTVN N4 CHUYÊN SÂU, các học phần khác đang được chuẩn bị.',
-    ja: 'コースを選んで始めましょう。現在は N3 JUNBI、BTVN CƠ BẢN (MỚI)、BTVN N4 CHUYÊN SÂU を公開中で、ほかのコースは準備中です。',
+    vi: 'Chọn học phần để bắt đầu. Chia theo cấp độ N3, N4, N5. Mỗi học phần là một khoá hoặc một bài học của Riki.',
+    ja: 'コースを選んで始めましょう。N3・N4・N5 のレベル別。各コースは Riki の講座またはレッスンです。',
   },
   // ── Khối "Hôm nay" ở trang gốc (features/course-list/today-panel) ──────
   'today.title': { vi: 'Hôm nay học gì?', ja: '今日は何を学ぶ？' },
@@ -148,7 +210,11 @@ export const MESSAGES = {
   'course.list.back': { vi: '← Tất cả học phần', ja: '← すべてのコース' },
 
   // ── Bảy phần học ───────────────────────────────────────────────────────
+  // Mô tả các phần học KHÔNG ghi cấp độ: cùng một phần học có ở học phần N3, N4 lẫn N5,
+  // và cấp độ đã nằm ở tên học phần ngay phía trên. Riêng tên bài kiểm tra nhập môn thì
+  // ghi cấp: tên mặc định là của N3 JUNBI, học phần N4 đè bằng `moduleLabels`.
   'module.entrance-test.label': { vi: 'Bài kiểm tra nhập môn N3', ja: 'N3入門テスト' },
+  'module.entrance-test.labelN4': { vi: 'Bài kiểm tra nhập môn N4', ja: 'N4入門テスト' },
   'module.entrance-test.short': { vi: 'Kiểm tra', ja: 'テスト' },
   'module.entrance-test.desc': {
     vi: 'Đo trình độ trước khi vào khoá: từ vựng, kanji, ngữ pháp, đọc và nghe.',
@@ -159,8 +225,8 @@ export const MESSAGES = {
   'module.vocabulary.label': { vi: 'Từ vựng', ja: '語彙' },
   'module.vocabulary.short': { vi: 'Từ vựng', ja: '語彙' },
   'module.vocabulary.desc': {
-    vi: 'Từ vựng N3 chia theo loại từ, kèm cách đọc, nghĩa, câu ví dụ và ghi chú cách dùng.',
-    ja: 'N3語彙を品詞別に。読み方・意味・例文・使い方つき。',
+    vi: 'Từ vựng chia theo bài và loại từ, kèm cách đọc, nghĩa, câu ví dụ và ghi chú cách dùng.',
+    ja: '課・品詞別の語彙。読み方・意味・例文・使い方つき。',
   },
   // Đơn vị của phần này là NHÓM TỪ (danh từ, động từ…) chứ không phải bài học:
   // một nhóm gom hết từ cùng loại của cả khoá.
@@ -169,16 +235,16 @@ export const MESSAGES = {
   'module.kanji.label': { vi: 'KANJI', ja: '漢字' },
   'module.kanji.short': { vi: 'Kanji', ja: '漢字' },
   'module.kanji.desc': {
-    vi: 'Chữ Hán N3: âm On, âm Kun, âm Hán Việt, số nét và từ ghép thường gặp.',
-    ja: 'N3漢字：音読み・訓読み・漢越音・画数・よく出る熟語。',
+    vi: 'Chữ Hán: âm On, âm Kun, âm Hán Việt, số nét và từ ghép thường gặp.',
+    ja: '漢字：音読み・訓読み・漢越音・画数・よく出る熟語。',
   },
   'module.kanji.unit': { vi: '{count} bài', ja: '{count}課' },
 
   'module.grammar.label': { vi: 'Ngữ pháp', ja: '文法' },
   'module.grammar.short': { vi: 'Ngữ pháp', ja: '文法' },
   'module.grammar.desc': {
-    vi: 'Mẫu ngữ pháp N3: công thức, cách dùng và ví dụ cho từng cách dùng.',
-    ja: 'N3文法：接続の形・用法・用法ごとの例文。',
+    vi: 'Mẫu ngữ pháp: công thức, cách dùng và ví dụ cho từng cách dùng.',
+    ja: '文法：接続の形・用法・用法ごとの例文。',
   },
   'module.grammar.unit': { vi: '{count} bài', ja: '{count}課' },
 
@@ -428,6 +494,20 @@ export const MESSAGES = {
   'test.start': { vi: 'Bắt đầu làm bài', ja: 'テストを始める' },
   // Bài dạng đề nằm trong phần lý thuyết: khung bắt đầu thay cho khung thiết lập luyện tập.
   'test.run': { vi: 'Làm đề', ja: '問題を解く' },
+  'test.writeLabel': { vi: 'Tự viết (không tính điểm)', ja: '自分で書く（採点なし）' },
+  'test.writePlaceholder': {
+    vi: 'Gõ lại câu tiếng Nhật để luyện chữ Hán, hoặc tự dịch sang tiếng Việt',
+    ja: '日本語で書き写すか、ベトナム語に訳してみましょう',
+  },
+  'test.compare': { vi: 'So với bản gốc', ja: '原文と比べる' },
+  'test.compareAgain': { vi: 'Sửa lại', ja: '書き直す' },
+  'test.matched': { vi: 'Khớp với bản gốc', ja: '原文と一致' },
+  'test.notMatched': {
+    vi: 'Chưa khớp — chỗ tô đậm là chữ còn thiếu hoặc viết khác.',
+    ja: '不一致 — 印の文字が不足または相違しています。',
+  },
+  'test.original': { vi: 'Bản gốc', ja: '原文' },
+  'test.referenceTranslation': { vi: 'Bản dịch tham khảo', ja: '参考訳' },
   // Cùng tên với bảng tóm tắt của bài từ vựng: hai bảng làm cùng một việc.
   'test.summary': { vi: 'Tóm tắt bài', ja: '課のまとめ' },
   'test.unitHint': {
