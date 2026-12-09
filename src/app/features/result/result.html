@@ -49,11 +49,12 @@
                   {{ t('result.retryWrong', { count: wrongQuestions().length }) }}
                 </button>
               }
-              <a
+              <button
+                type="button"
                 class="btn"
                 [class.btn-primary]="wrongQuestions().length === 0"
-                [routerLink]="retryLink()"
-              >{{ t('result.again') }}</a>
+                (click)="again()"
+              >{{ t('result.again') }}</button>
               <a class="btn" [routerLink]="courseHome">{{ t('common.backHome') }}</a>
             </div>
           </div>
@@ -77,21 +78,25 @@
           <span class="badge badge-danger">{{ data.wrongCount }}</span>
         </div>
 
-        <ul class="result-list">
-          @for (item of data.results; track item.question.id) {
-            <li class="card result-item" [class.is-wrong]="!item.isCorrect">
-              <div class="card-body stack stack-sm">
-                <p class="result-prompt" [class.jp]="item.question.promptIsJapanese">
+        <!-- Mỗi câu một DÒNG trong cùng một khung: câu dẫn · đáp án · câu đã trả lời · ghi
+             chú. Câu sai lên trước. Phần dài (giải thích từng lựa chọn, câu ví dụ đi kèm)
+             chỉ câu có mới hiện, ngay dưới dòng của nó. -->
+        <ul class="card result-list">
+          @for (item of reviewItems(); track item.question.id) {
+            <li class="result-item" [class.is-wrong]="!item.isCorrect">
+              <div class="result-row">
+                <span class="result-mark" aria-hidden="true">{{ item.isCorrect ? '✓' : '✗' }}</span>
+                <span class="result-prompt" [class.jp]="item.question.promptIsJapanese">
                   {{ item.question.prompt }}
-                </p>
-                @if (item.question.stepKey; as stepKey) {
-                  <span class="label">{{ t(stepKey) }}</span>
-                }
-                <p [class.jp]="item.question.answerIsJapanese">
-                  {{ t('practice.answerWas', { answer: item.question.answer }) }}
-                </p>
+                  @if (item.question.stepKey; as stepKey) {
+                    <span class="label">{{ t(stepKey) }}</span>
+                  }
+                </span>
+                <span class="result-answer" [class.jp]="item.question.answerIsJapanese">
+                  {{ item.question.answer }}
+                </span>
                 @if (!item.main.isCorrect) {
-                  <p class="muted small" [class.jp]="item.question.answerIsJapanese">
+                  <span class="result-given" [class.jp]="item.question.answerIsJapanese">
                     @if (item.main.given) {
                       {{ t('result.yourAnswer', { answer: item.main.given }) }}
                     } @else if (item.main.dontKnow) {
@@ -99,73 +104,15 @@
                     } @else {
                       {{ t('result.skipped') }}
                     }
-                  </p>
+                  </span>
                 } @else if (item.main.selfGraded) {
-                  <!-- Câu dịch người học tự tính là đúng: hiện lại câu họ viết, để xem lại
-                       thì so được với câu mẫu ngay phía trên. -->
-                  <p class="muted small" [class.jp]="item.question.answerIsJapanese">
+                  <!-- Câu dịch người học tự tính là đúng: hiện lại câu họ viết để so với câu mẫu. -->
+                  <span class="result-given" [class.jp]="item.question.answerIsJapanese">
                     {{ t('result.selfGraded', { answer: item.main.given }) }}
-                  </p>
+                  </span>
                 }
-
-                <!-- Vì sao TỪNG lựa chọn đúng hay sai. Chỉ câu viết sẵn trong đề mới có:
-                     ba mồi nhiễu ở đó mỗi cái nhắm vào một chỗ dễ lẫn, mà chỗ lẫn nằm ở
-                     đâu thì phải nói ra mới thấy — biết mình chọn sai chưa học được gì.
-                     Hiện sẵn, không giấu sau nút: đây đã là lúc chấm xong. -->
-                @if (item.question.choiceNotes.length > 0) {
-                  <ul class="result-choices">
-                    @for (choice of item.question.choices; track $index; let c = $index) {
-                      @let isAnswer = choice === item.question.answer;
-                      <li
-                        class="result-choice"
-                        [class.is-answer]="isAnswer"
-                        [class.is-picked]="choice === item.main.given"
-                      >
-                        <span class="result-mark" aria-hidden="true">{{ isAnswer ? '✔' : '✘' }}</span>
-                        <span class="result-choice-body">
-                          <span class="jp result-choice-text">{{ c + 1 }}. {{ choice }}</span>
-                          @if (item.question.choiceNotes[c]; as note) {
-                            <span class="result-choice-note">{{ note }}</span>
-                          }
-                        </span>
-                      </li>
-                    }
-                  </ul>
-                }
-
-                @if (item.question.explanation) {
-                  <p class="result-explanation">{{ item.question.explanation }}</p>
-                }
-
-                <!-- Các phần đi kèm, ngay trong cùng thẻ kết quả: cả câu bị tính sai có khi
-                     chỉ vì một phần, nên phải thấy được nó sai chỗ nào. -->
-                @for (f of item.question.followUps; track $index; let i = $index) {
-                  @let record = item.followUps[i];
-                  <div class="result-follow stack stack-sm">
-                    <span class="label">{{ t(f.stepKey ?? 'practice.exampleStep') }}</span>
-                    @if (!f.stepKey) {
-                      <p class="result-prompt" [class.jp]="f.promptIsJapanese">{{ f.prompt }}</p>
-                    }
-                    <p [class.jp]="f.answerIsJapanese">
-                      {{ t('practice.answerWas', { answer: f.answer }) }}
-                    </p>
-                    @if (record && !record.isCorrect) {
-                      <p class="muted small" [class.jp]="f.answerIsJapanese">
-                        @if (record.given) {
-                          {{ t('result.yourAnswer', { answer: record.given }) }}
-                        } @else if (record.dontKnow) {
-                          {{ t('result.dontKnow') }}
-                        } @else {
-                          {{ t('result.skipped') }}
-                        }
-                      </p>
-                    }
-                  </div>
-                }
-
-                <!-- Ghi chú riêng của câu, cùng kho với màn hình làm đề và màn luyện tập:
-                     viết ở đó thì ở đây đọc lại được, và ngược lại. Khoá theo `noteId` — từ,
-                     chữ Hán hay câu ví dụ đang hỏi — nên phiên sau gặp lại vẫn thấy. -->
+                <!-- Ghi chú riêng của câu, cùng kho với màn làm đề và màn luyện tập, khoá theo
+                     `noteId`. Mở ra thì ô viết xuống dòng riêng (styles.css). -->
                 <app-question-note
                   class="result-note"
                   [moduleId]="data.config.moduleId"
@@ -173,6 +120,59 @@
                   [questionId]="item.question.noteId"
                 />
               </div>
+
+              <!-- Vì sao TỪNG lựa chọn đúng hay sai: chỉ câu viết sẵn trong đề mới có. -->
+              @if (item.question.choiceNotes.length > 0) {
+                <ul class="result-choices">
+                  @for (choice of item.question.choices; track $index; let c = $index) {
+                    @let isAnswer = choice === item.question.answer;
+                    <li
+                      class="result-choice"
+                      [class.is-answer]="isAnswer"
+                      [class.is-picked]="choice === item.main.given"
+                    >
+                      <span class="result-choice-mark" aria-hidden="true">{{ isAnswer ? '✔' : '✘' }}</span>
+                      <span class="result-choice-body">
+                        <span class="jp result-choice-text">{{ c + 1 }}. {{ choice }}</span>
+                        @if (item.question.choiceNotes[c]; as note) {
+                          <span class="result-choice-note">{{ note }}</span>
+                        }
+                      </span>
+                    </li>
+                  }
+                </ul>
+              }
+
+              @if (item.question.explanation) {
+                <p class="result-explanation">{{ item.question.explanation }}</p>
+              }
+
+              <!-- Các phần đi kèm (câu ví dụ, âm On / Kun): mỗi phần một dòng phụ. -->
+              @for (f of item.question.followUps; track $index; let i = $index) {
+                @let record = item.followUps[i];
+                <div class="result-row result-follow" [class.is-wrong]="record && !record.isCorrect">
+                  <span class="result-mark" aria-hidden="true">{{ record?.isCorrect ? '✓' : '✗' }}</span>
+                  <span class="result-prompt small" [class.jp]="!f.stepKey && f.promptIsJapanese">
+                    @if (f.stepKey) {
+                      {{ t(f.stepKey) }}
+                    } @else {
+                      {{ f.prompt }}
+                    }
+                  </span>
+                  <span class="result-answer" [class.jp]="f.answerIsJapanese">{{ f.answer }}</span>
+                  @if (record && !record.isCorrect) {
+                    <span class="result-given" [class.jp]="f.answerIsJapanese">
+                      @if (record.given) {
+                        {{ t('result.yourAnswer', { answer: record.given }) }}
+                      } @else if (record.dontKnow) {
+                        {{ t('result.dontKnow') }}
+                      } @else {
+                        {{ t('result.skipped') }}
+                      }
+                    </span>
+                  }
+                </div>
+              }
             </li>
           }
         </ul>

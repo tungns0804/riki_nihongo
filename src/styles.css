@@ -1839,3 +1839,9 @@ button.kanji-char:hover {
   font-size: 0.85em;
   opacity: 0.7;
 }
+
+/* Màn kết quả: ô "Ghi chú của tôi" mở ra thì chiếm trọn dòng dưới câu, không bị ép
+   vào góc phải của dòng (xem result.css). */
+.result-note:has(.note-panel) {
+  flex-basis: 100%;
+}

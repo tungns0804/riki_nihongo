@@ -51,6 +51,13 @@ export class PracticeSessionStore {
    * chính phiên này (xem `next`), chứ không phải lượt hỏi đầu.
    */
   private readonly relearnRef = signal<boolean[]>([]);
+  /**
+   * Cách dựng lại đúng phiên này: thiết lập gốc và hàm dựng bộ câu mới (trộn lại). Nút
+   * "Luyện lại" ở màn kết quả dùng nó để bắt đầu ngay phiên y hệt — cùng chiều, cùng cụm,
+   * cùng các chữ đã chọn — thay vì đưa về khung thiết lập bắt chọn lại từ đầu. null = phiên
+   * không dựng lại được (đề kiểm tra).
+   */
+  private replayRef: SessionReplay | null = null;
   private startedAt = 0;
 
   readonly config = this.configRef.asReadonly();
@@ -97,7 +104,17 @@ export class PracticeSessionStore {
     () => this.indexRef() >= this.questionsRef().length - 1 && !this.willRelearn(),
   );
 
-  start(config: PracticeConfig, questions: PracticeQuestion[]): void {
+  /** Phiên này dựng lại được không (xem `replayRef`). */
+  get canReplay(): boolean {
+    return this.replayRef !== null;
+  }
+
+  /**
+   * @param replay Cách dựng lại phiên cho nút "Luyện lại". Bỏ trống thì giữ cái đang có —
+   *   lượt "Luyện lại câu sai" chạy trên vài câu, nhưng "Luyện lại" sau đó vẫn là cả bộ gốc.
+   */
+  start(config: PracticeConfig, questions: PracticeQuestion[], replay?: SessionReplay | null): void {
+    if (replay !== undefined) this.replayRef = replay;
     this.configRef.set(config);
     this.questionsRef.set(questions);
     this.relearnRef.set(questions.map(() => false));
@@ -277,8 +294,19 @@ export class PracticeSessionStore {
     return summary;
   }
 
+  /** Bắt đầu lại đúng phiên gốc với một bộ câu mới trộn lại. false = không dựng lại được. */
+  replay(): boolean {
+    const replay = this.replayRef;
+    if (!replay) return false;
+    const questions = replay.build();
+    if (questions.length === 0) return false;
+    this.start(replay.config, questions);
+    return true;
+  }
+
   /** Xoá sạch, kể cả bản tổng kết — dùng khi rời hẳn khu luyện tập. */
   clear(): void {
+    this.replayRef = null;
     this.configRef.set(null);
     this.questionsRef.set([]);
     this.relearnRef.set([]);
@@ -286,6 +314,12 @@ export class PracticeSessionStore {
     this.indexRef.set(0);
     this.summaryRef.set(null);
   }
+}
+
+/** Thiết lập gốc của một phiên và cách dựng lại bộ câu của nó. */
+export interface SessionReplay {
+  config: PracticeConfig;
+  build: () => PracticeQuestion[];
 }
 
 /** Chấm một chuỗi trả lời cho một câu hỏi. */

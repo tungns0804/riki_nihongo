@@ -256,10 +256,13 @@ export class PracticeSetup {
 
   protected start(): void {
     const config = this.config();
-    const questions = buildQuestions(this.practiceUnit(), config);
+    // Chụp lại bài lúc bấm: "Luyện lại" ở màn kết quả dựng lại đúng bộ này.
+    const unit = this.practiceUnit();
+    const build = () => buildQuestions(unit, config);
+    const questions = build();
     if (questions.length === 0) return;
 
-    this.session.start(config, questions);
+    this.session.start(config, questions, { config, build });
     // Địa chỉ nói rõ đang luyện phần nào, bài nào — xem các route luyện tập trong
     // app.routes.ts.
     void this.router.navigate([

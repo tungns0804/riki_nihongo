@@ -71,7 +71,7 @@ export class EntranceTest {
       const questions = buildQuestions(unit, config);
       if (questions.length === 0) return;
 
-      this.session.start(config, questions);
+      this.session.start(config, questions, null);
       // Địa chỉ nói rõ đang làm đề nào (/n3-junbi/test/de-1/test-run), cùng kiểu với các bài khác.
       await this.router.navigate(['/', this.course.id, this.module().path, unit.id, 'test-run']);
     } finally {

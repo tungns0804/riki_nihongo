@@ -107,6 +107,26 @@ export class Result {
         .map((result) => result.question) ?? [],
   );
 
+  /** Danh sách xem lại: câu sai lên trước, rồi tới câu đúng — mỗi nhóm giữ thứ tự đã hỏi. */
+  protected readonly reviewItems = computed(() => {
+    const results = this.summary()?.results ?? [];
+    return [...results.filter((item) => !item.isCorrect), ...results.filter((item) => item.isCorrect)];
+  });
+
+  /**
+   * "Luyện lại": bắt đầu ngay một phiên y hệt phiên vừa rồi (cùng chiều, cùng cụm, cùng
+   * các chữ đã chọn), câu trộn lại. Phiên không dựng lại được (đề) thì về trang bài như cũ.
+   */
+  protected again(): void {
+    const data = this.summary();
+    const module = this.module();
+    if (data && module && this.session.replay()) {
+      void this.router.navigate(['/', this.course.id, module.path, data.config.unitId, 'practice']);
+      return;
+    }
+    void this.router.navigate(this.retryLink());
+  }
+
   /** Phiên đang xem là một lượt luyện lại câu sai. */
   protected readonly isRetry = computed(() => this.summary()?.config.retryWrong === true);
 

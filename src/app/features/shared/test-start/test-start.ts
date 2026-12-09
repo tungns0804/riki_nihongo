@@ -54,7 +54,7 @@ export class TestStart {
     if (questions.length === 0) return;
 
     const config = testConfig(unit);
-    this.session.start(config, questions);
+    this.session.start(config, questions, null);
     // Đoạn cuối là `test-run` chứ không phải `practice`: cùng một bài có thể mở bằng
     // hai màn hình khác nhau, nên địa chỉ phải nói rõ đang làm đề (xem app.routes.ts).
     void this.router.navigate([
