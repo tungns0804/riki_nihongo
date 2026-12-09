@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 
 import { ActivityStore } from '../../core/activity/activity-store';
 import { COURSE, MODULES, moduleOf } from '../../core/course/course.config';
@@ -8,6 +8,7 @@ import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
 import { scoreBySkill } from '../../core/models/practice.model';
 import { PracticeSessionStore } from '../../core/services/practice-session-store';
+import { shuffle } from '../../core/utils/random';
 import { ProgressStore } from '../../core/services/progress-store';
 import { Icon } from '../shared/icon/icon';
 import { QuestionNote } from '../shared/question-note/question-note';
@@ -33,6 +34,7 @@ const SKILL_LABEL_KEY: Record<string, MessageKey> = Object.fromEntries(
 })
 export class Result {
   private readonly session = inject(PracticeSessionStore);
+  private readonly router = inject(Router);
   private readonly progress = inject(ProgressStore);
   private readonly lang = inject(LanguageStore);
 
@@ -89,6 +91,39 @@ export class Result {
    * Đường "luyện lại": về đúng bài vừa luyện, nơi có khung thiết lập. Riêng bài
    * kiểm tra nhập môn không có màn hình chi tiết nên về thẳng danh sách đề.
    */
+  /**
+   * Các câu (thẻ) đã TRẢ LỜI mà sai. Câu "bỏ qua" vì bấm Dừng sớm không tính: đó là câu
+   * chưa làm tới, chứ không phải câu làm sai — gộp vào thì dừng ở câu 3 là phải "luyện
+   * lại" cả 17 câu chưa gặp.
+   */
+  protected readonly wrongQuestions = computed(
+    () =>
+      this.summary()
+        ?.results.filter(
+          (result) =>
+            !result.isCorrect &&
+            (result.main.given !== '' || result.followUps.some((part) => part.given !== '')),
+        )
+        .map((result) => result.question) ?? [],
+  );
+
+  /** Phiên đang xem là một lượt luyện lại câu sai. */
+  protected readonly isRetry = computed(() => this.summary()?.config.retryWrong === true);
+
+  /**
+   * Học lại NGAY những câu vừa sai: một phiên mới chỉ gồm các câu đó, trộn lại thứ tự,
+   * trên đúng màn hình luyện tập. Sai tiếp thì màn kết quả lại có nút này — lặp tới khi
+   * đúng hết. Không ghi vào tiến độ của bài (xem `retryWrong`).
+   */
+  protected retryWrong(): void {
+    const data = this.summary();
+    const questions = this.wrongQuestions();
+    const module = this.module();
+    if (!data || !module || questions.length === 0) return;
+    this.session.start({ ...data.config, retryWrong: true, questionLimit: null }, shuffle(questions));
+    void this.router.navigate(['/', this.course.id, module.path, data.config.unitId, 'practice']);
+  }
+
   protected readonly retryLink = computed<string[]>(() => {
     const data = this.summary();
     const module = this.module();

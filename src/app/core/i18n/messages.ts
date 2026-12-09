@@ -552,6 +552,11 @@ export const MESSAGES = {
   'result.attemptNumber': { vi: 'Lần luyện thứ {count}', ja: '{count}回目の練習' },
   'result.score': { vi: '{correct}/{total} câu đúng', ja: '{total}問中{correct}問正解' },
   'result.again': { vi: 'Luyện lại', ja: 'もう一度' },
+  'result.retryWrong': { vi: 'Luyện lại {count} câu sai', ja: '間違えた{count}問をやり直す' },
+  'result.retryNote': {
+    vi: 'Lượt luyện lại câu sai — không tính vào tiến độ của bài.',
+    ja: '間違えた問題のやり直し — 課の進捗には記録されません。',
+  },
   'result.review': { vi: 'Xem lại từng câu', ja: '問題を振り返る' },
   'result.yourAnswer': { vi: 'Bạn trả lời: {answer}', ja: 'あなたの解答：{answer}' },
   'result.skipped': { vi: 'Bỏ qua', ja: '未解答' },

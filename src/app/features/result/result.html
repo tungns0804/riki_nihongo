@@ -36,8 +36,21 @@
               </ul>
             }
 
+            @if (isRetry()) {
+              <p class="small muted">{{ t('result.retryNote') }}</p>
+            }
             <div class="row">
-              <a class="btn btn-primary" [routerLink]="retryLink()">{{ t('result.again') }}</a>
+              <!-- Học lại ngay những câu vừa sai — nút chính khi còn câu sai. -->
+              @if (wrongQuestions().length > 0) {
+                <button type="button" class="btn btn-primary" (click)="retryWrong()">
+                  {{ t('result.retryWrong', { count: wrongQuestions().length }) }}
+                </button>
+              }
+              <a
+                class="btn"
+                [class.btn-primary]="wrongQuestions().length === 0"
+                [routerLink]="retryLink()"
+              >{{ t('result.again') }}</a>
               <a class="btn" [routerLink]="courseHome">{{ t('common.backHome') }}</a>
             </div>
           </div>

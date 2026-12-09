@@ -371,7 +371,8 @@ export class Practice {
       return;
     }
 
-    this.progress.record(summary);
+    // Lượt luyện lại câu sai không tính vào tiến độ của bài (xem `retryWrong`).
+    if (!summary.config.retryWrong) this.progress.record(summary);
     const { moduleId, unitId } = summary.config;
     // replaceUrl: bấm Back ở màn kết quả thì về thẳng trang bài, không quay lại một
     // trang luyện tập mà phiên đã xong — guard cũng sẽ đẩy về đó, nhưng chậm một nhịp.

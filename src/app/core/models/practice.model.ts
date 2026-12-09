@@ -72,6 +72,11 @@ export interface PracticeConfig {
    * cụm hôm nay là mục đích thường gặp nhất, không phải luyện cả bài.
    */
   group: string | null;
+  /**
+   * Lượt "Luyện lại câu sai" mở từ màn kết quả: chỉ gồm những câu vừa sai. Không ghi vào
+   * tiến độ của bài — làm lại 3 câu vừa sai mà đúng cả 3 thì không phải là "đạt 100% bài".
+   */
+  retryWrong?: boolean;
 }
 
 /**
