@@ -1,0 +1,588 @@
+{
+  "id": "07-the-thuong-2",
+  "name": "Tổng hợp ngữ pháp thể thường (2)",
+  "description": "問題1: 15 câu điền vào chỗ trống (câu 16–30) — 〜ようになる, sai khiến, ように／ために, 〜予定, 〜ようだ, 〜はず, hai そうだ, bị động sai khiến, 〜かもしれない, 〜でしょう.",
+  "kind": "test",
+  "parent": "",
+  "group": "",
+  "sections": [
+    {
+      "id": "the-thuong-2-mondai-1",
+      "title": "文法 問題1 — Điền vào chỗ trống (câu 16–30)",
+      "instructions": "問題１：（　　）に　何を　入れますか。1・2・3・4から　いちばん　いい　ものを　一つ　えらんで　ください。",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n4cs-tth2-16",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "納豆が　きらいでしたが、今は　毎朝（　　　）ように　なりました。",
+          "promptReading": "なっとうが　きらいでしたが、いまは　まいあさ（　　　）ように　なりました。",
+          "promptTranslation": "Trước đây tôi ghét natto, nhưng giờ thì sáng nào tôi cũng ăn.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "食べます",
+              "translation": "thể ます (食べます)",
+              "note": "ように đi sau thể thường, không đi sau thể ます."
+            },
+            {
+              "id": "c2",
+              "text": "食べた",
+              "translation": "thể た (食べた)",
+              "note": "ようになる chỉ sự thay đổi dẫn tới một thói quen / khả năng ở hiện tại — đi với thể từ điển, không đi với thể た."
+            },
+            {
+              "id": "c3",
+              "text": "食べて",
+              "translation": "thể て (食べて)",
+              "note": "Thể て không đứng trước ように."
+            },
+            {
+              "id": "c4",
+              "text": "食べる",
+              "translation": "thể từ điển (食べる)",
+              "note": "Đúng: V thể từ điển + ようになる = trở nên (làm gì) — từ ghét chuyển thành sáng nào cũng ăn."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "〜ようになる: V thể từ điển / thể khả năng + ようになる — diễn tả sự thay đổi thói quen hay khả năng theo thời gian. 毎朝 cho thấy thói quen mới nên là 食べるようになりました.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-17",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "私は　娘を　外国で（　　　）つもりです。",
+          "promptReading": "わたしは　むすめを　がいこくで（　　　）つもりです。",
+          "promptTranslation": "Tôi định cho con gái học ở nước ngoài.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "勉強される",
+              "translation": "bị học / được học (bị động)",
+              "note": "Thể bị động: người học là con gái, còn chủ ngữ 私 không phải người chịu tác động — cấu trúc 娘を…勉強される không thành câu."
+            },
+            {
+              "id": "c2",
+              "text": "勉強させる",
+              "translation": "cho / bắt học (sai khiến)",
+              "note": "Đúng: [người]を V-させる = cho / bắt ai làm gì; つもり đi sau thể từ điển → 勉強させるつもりです."
+            },
+            {
+              "id": "c3",
+              "text": "勉強している",
+              "translation": "đang học",
+              "note": "つもり (định làm) đi sau thể từ điển, không đi sau thể ている; người học cũng không phải 私."
+            },
+            {
+              "id": "c4",
+              "text": "勉強できる",
+              "translation": "có thể học",
+              "note": "Thể khả năng đi với 娘が (con gái có thể học), không đi với 娘を; người nói không phải người học."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thể sai khiến: [người ra lệnh]は [người làm]を／に V-させる. Ở đây 私 cho 娘 đi học nên 娘を勉強させる; V thể từ điển + つもりです = định làm gì.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-18",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "JLPTに　合格できる（　　　）、勉強した　単語や　文法を　復習します。",
+          "promptReading": "JLPTに　ごうかくできる（　　　）、べんきょうした　たんごや　ぶんぽうを　ふくしゅうします。",
+          "promptTranslation": "Để có thể đỗ JLPT, tôi ôn lại từ vựng và ngữ pháp đã học.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ように",
+              "translation": "để (có thể)",
+              "note": "Đúng: thể khả năng 合格できる + ように = để (đạt được trạng thái) — ように đi với động từ không ý chí, thể khả năng, thể ない."
+            },
+            {
+              "id": "c2",
+              "text": "ために",
+              "translation": "để (mục đích)",
+              "note": "ために cũng là \"để\" nhưng đi với động từ ý chí (合格する); 合格できる là thể khả năng nên không dùng ために."
+            },
+            {
+              "id": "c3",
+              "text": "予定",
+              "translation": "dự định",
+              "note": "予定 = dự định — \"dự định có thể đỗ\" không thành nghĩa."
+            },
+            {
+              "id": "c4",
+              "text": "ようになって",
+              "translation": "trở nên… rồi",
+              "note": "ようになって = trở nên rồi… — chỉ sự thay đổi, không chỉ mục đích."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "ように vs ために: ために + V ý chí (thể từ điển) / Nの; ように + V không ý chí, V thể khả năng, V thể ない. 合格できる là thể khả năng → 合格できるように.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-19",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "来週の　プレゼンテーションの（　　　）、資料を　作って　います。",
+          "promptReading": "らいしゅうの　プレゼンテーションの（　　　）、しりょうを　つくって　います。",
+          "promptTranslation": "Tôi đang làm tài liệu cho buổi thuyết trình tuần sau.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ように",
+              "translation": "giống như",
+              "note": "Nの ように = giống như N — không chỉ mục đích."
+            },
+            {
+              "id": "c2",
+              "text": "ために",
+              "translation": "vì / để cho",
+              "note": "Đúng: Nの ために = vì / để phục vụ cho N."
+            },
+            {
+              "id": "c3",
+              "text": "予定(よてい",
+              "translation": "dự định",
+              "note": "\"Lịch trình của buổi thuyết trình\" — không nối được với vế sau. (Đề in thiếu ngoặc đóng: 予定(よてい → 予定(よてい).)"
+            },
+            {
+              "id": "c4",
+              "text": "つもり",
+              "translation": "định",
+              "note": "つもり đi sau động từ, không đi sau Nの."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Nの ために: mục đích là một danh từ (buổi thuyết trình) → プレゼンテーションのために. ように chỉ đi với động từ khi diễn tả mục đích.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-20",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "飛行機は　１時間後に　東京に　着く（　　　）。",
+          "promptReading": "ひこうきは　いちじかんごに　とうきょうに　つく（　　　）。",
+          "promptTranslation": "Máy bay dự kiến sẽ đến Tokyo sau 1 tiếng nữa.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ようになった",
+              "translation": "đã trở nên",
+              "note": "ようになった chỉ sự thay đổi — không hợp với lịch bay."
+            },
+            {
+              "id": "c2",
+              "text": "ようにしている",
+              "translation": "đang cố gắng (duy trì)",
+              "note": "ようにしている = chủ động cố gắng duy trì — máy bay không \"cố gắng\"."
+            },
+            {
+              "id": "c3",
+              "text": "予定です",
+              "translation": "dự kiến",
+              "note": "Đúng: V thể từ điển + 予定です = theo kế hoạch / dự kiến sẽ."
+            },
+            {
+              "id": "c4",
+              "text": "ようにしてください",
+              "translation": "hãy cố gắng",
+              "note": "Lời yêu cầu — không hợp với chủ ngữ 飛行機."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "V thể từ điển / Nの + 予定です: việc đã lên lịch sẵn. Giờ máy bay đến là lịch trình nên dùng 着く予定です.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-21",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "カーテンが　閉まって　いるから、コウさんは　まだ（　　　）ようだ。",
+          "promptReading": "カーテンが　しまって　いるから、コウさんは　まだ（　　　）ようだ。",
+          "promptTranslation": "Rèm cửa vẫn đang đóng, nên có vẻ anh Kou vẫn còn đang ngủ.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "寝なかった",
+              "translation": "đã không ngủ",
+              "note": "まだ + quá khứ phủ định không hợp; \"vẫn chưa ngủ\" phải là まだ寝ていない."
+            },
+            {
+              "id": "c2",
+              "text": "寝た",
+              "translation": "đã ngủ",
+              "note": "まだ寝た không thành nghĩa — まだ (vẫn còn) đi với trạng thái đang tiếp diễn."
+            },
+            {
+              "id": "c3",
+              "text": "寝て",
+              "translation": "ngủ (thể て)",
+              "note": "Thể て không đứng trước ようだ."
+            },
+            {
+              "id": "c4",
+              "text": "寝ている",
+              "translation": "đang ngủ",
+              "note": "Đúng: まだ + V-ている = vẫn đang; thể thường + ようだ = có vẻ (suy đoán từ dấu hiệu: rèm đóng)."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "Thể thường + ようだ: suy đoán dựa trên điều quan sát được (カーテンが閉まっている). まだ寝ている = vẫn còn đang ngủ.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-22",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "エリー：　「先生は　明日の　入学式に　着物を　着て（　　　）はずです。」\nサム：　　「そうですか。楽しみですね。」",
+          "promptReading": "エリー：　「せんせいは　あしたの　にゅうがくしきに　きものを　きて（　　　）はずです。」\nサム：　　「そうですか。たのしみですね。」",
+          "promptTranslation": "Ellie: \"Ngày mai cô giáo chắc chắn sẽ mặc kimono đến lễ nhập học.\"\nSam: \"Vậy à. Háo hức quá nhỉ.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "くる",
+              "translation": "(mặc rồi) đến",
+              "note": "Đúng: 着てくる = mặc (rồi) đến; 着てくるはずです = chắc chắn sẽ mặc đến."
+            },
+            {
+              "id": "c2",
+              "text": "ある",
+              "translation": "(đã được mặc sẵn)",
+              "note": "〜てある dùng cho vật ở trạng thái do ai đó làm sẵn (窓が開けてある) — không dùng cho người đang mặc đồ."
+            },
+            {
+              "id": "c3",
+              "text": "いた",
+              "translation": "(đã mặc)",
+              "note": "着ていたはず là quá khứ — mâu thuẫn với 明日."
+            },
+            {
+              "id": "c4",
+              "text": "した",
+              "translation": "—",
+              "note": "着てした không phải dạng có nghĩa."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "〜てくる: làm gì rồi đến (着てくる = mặc đến). V thể từ điển + はずです = chắc chắn sẽ (người nói tin có căn cứ). Ngày mai → 着てくるはずです.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-23",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "ニュースに　よると、きのう　駅の　近くで　火事が（　　　）。",
+          "promptReading": "ニュースに　よると、きのう　えきの　ちかくで　かじが（　　　）。",
+          "promptTranslation": "Theo tin tức thì hôm qua đã xảy ra hỏa hoạn gần nhà ga.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ありそうだ",
+              "translation": "trông có vẻ sắp có",
+              "note": "V-ます + そうだ = trông có vẻ (nhìn bằng mắt) — không đi với 〜によると, và không hợp với きのう."
+            },
+            {
+              "id": "c2",
+              "text": "あったそうだ",
+              "translation": "nghe nói đã có",
+              "note": "Đúng: 〜によると + thể thường + そうだ = nghe nói (truyền đạt tin); きのう → quá khứ あった."
+            },
+            {
+              "id": "c3",
+              "text": "あるだろう",
+              "translation": "có lẽ sẽ có",
+              "note": "あるだろう = có lẽ sẽ có — thì tương lai, mâu thuẫn với きのう."
+            },
+            {
+              "id": "c4",
+              "text": "あるようだった",
+              "translation": "đã có vẻ là có",
+              "note": "ようだった = (lúc đó) có vẻ — là suy đoán của người nói, không phải truyền đạt tin tức."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Hai そうだ: V-ます / Aい bỏ い + そうだ = trông có vẻ (nhìn thấy); thể thường + そうだ = nghe nói (truyền đạt). Câu có nguồn tin ニュースによると → あったそうだ.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-24",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "子どもの　とき、宿題を　忘れて、よく　廊下に（　　　）。",
+          "promptReading": "こどもの　とき、しゅくだいを　わすれて、よく　ろうかに（　　　）。",
+          "promptTranslation": "Hồi nhỏ, tôi hay quên bài tập và thường bị bắt đứng ngoài hành lang.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "立たれました",
+              "translation": "bị (ai) đứng (gây phiền)",
+              "note": "Bị động thường (立たれる = bị người khác đứng làm phiền) — không hợp nghĩa."
+            },
+            {
+              "id": "c2",
+              "text": "立たせました",
+              "translation": "đã bắt (ai) đứng",
+              "note": "Sai khiến: \"tôi bắt (ai đó) đứng\" — nhưng người nói là người bị phạt."
+            },
+            {
+              "id": "c3",
+              "text": "立たされました",
+              "translation": "đã bị bắt đứng",
+              "note": "Đúng: bị động sai khiến 立たせられる → 立たされる = bị (giáo viên) bắt đứng."
+            },
+            {
+              "id": "c4",
+              "text": "立ってきました",
+              "translation": "đã đứng (rồi đến)",
+              "note": "立ってきました = đứng rồi đến / dần đứng lên — không hợp."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Bị động sai khiến: V-させられる (nhóm I rút gọn: 立たせられる → 立たされる) = bị bắt làm điều mình không muốn. Quên bài tập → bị bắt đứng hành lang.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-25",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "母親：　「あれ、ソーセージが　なくなって　いるけど、食べちゃったの？」\n子ども：　「お父さんが、猫に（　　　）いたよ。」",
+          "promptReading": "ははおや：　「あれ、ソーセージが　なくなって　いるけど、たべちゃったの？」\nこども：　「おとうさんが、ねこに（　　　）いたよ。」",
+          "promptTranslation": "Mẹ: \"Ơ, xúc xích hết rồi, con ăn mất rồi à?\"\nCon: \"Bố cho mèo ăn đấy ạ.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "食べられて",
+              "translation": "bị ăn (bị động)",
+              "note": "Bị động: お父さんが猫に食べられて = bố bị mèo ăn — vô nghĩa."
+            },
+            {
+              "id": "c2",
+              "text": "食べさせて",
+              "translation": "cho ăn (sai khiến)",
+              "note": "Đúng: [người]が [đối tượng]に V-させる = cho ai làm gì → お父さんが猫に食べさせていた = bố cho mèo ăn."
+            },
+            {
+              "id": "c3",
+              "text": "食べさせられて",
+              "translation": "bị bắt ăn (bị động sai khiến)",
+              "note": "Bị động sai khiến: bố bị mèo bắt ăn — không hợp."
+            },
+            {
+              "id": "c4",
+              "text": "食べられさせて",
+              "translation": "—",
+              "note": "食べられさせる không phải dạng đúng (bị động sai khiến là 食べさせられる)."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thể sai khiến V-させる còn mang nghĩa CHO / để ai làm gì. お父さんが猫に食べさせていた: bố cho mèo ăn (nên xúc xích hết).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-26",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "10時に　なっても、店が　開かないですね。今日は（　　　）。",
+          "promptReading": "じゅうじに　なっても、みせが　あかないですね。きょうは（　　　）。",
+          "promptTranslation": "Đã 10 giờ rồi mà cửa hàng vẫn chưa mở nhỉ. Hôm nay có vẻ là ngày nghỉ.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "休みそうです",
+              "translation": "trông có vẻ sắp nghỉ",
+              "note": "そうです (dáng vẻ) không đi sau danh từ 休み; hiểu theo động từ 休みそう = \"có vẻ sắp nghỉ\" — sai nghĩa."
+            },
+            {
+              "id": "c2",
+              "text": "休むんです",
+              "translation": "(là vì) nghỉ",
+              "note": "休むんです = giải thích như điều chắc chắn — không phải suy đoán từ việc cửa hàng chưa mở."
+            },
+            {
+              "id": "c3",
+              "text": "休んだでしょう",
+              "translation": "có lẽ đã nghỉ",
+              "note": "休んだでしょう là quá khứ — không hợp với \"hôm nay\" đang đóng cửa."
+            },
+            {
+              "id": "c4",
+              "text": "休みのようです",
+              "translation": "có vẻ là ngày nghỉ",
+              "note": "Đúng: Nの + ようです = có vẻ là N — suy đoán từ dấu hiệu (10 giờ vẫn chưa mở)."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "〜ようです: thể thường (danh từ thêm の) + ようです = có vẻ, suy đoán từ điều quan sát được. 休み là danh từ → 休みのようです.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-27",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "今朝の　天気予報に　よると、大きい　台風が　来る（　　　）。",
+          "promptReading": "けさの　てんきよほうに　よると、おおきい　たいふうが　くる（　　　）。",
+          "promptTranslation": "Theo dự báo thời tiết sáng nay, nghe nói sẽ có một cơn bão lớn đến.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ところだ",
+              "translation": "sắp (ngay bây giờ)",
+              "note": "来るところだ = sắp đến ngay lúc này — không đi với 〜によると."
+            },
+            {
+              "id": "c2",
+              "text": "ときだ",
+              "translation": "lúc",
+              "note": "来るときだ không thành nghĩa."
+            },
+            {
+              "id": "c3",
+              "text": "はずだ",
+              "translation": "chắc chắn",
+              "note": "はずだ = chắc chắn (người nói tự suy ra) — không dùng để thuật lại nguồn tin 〜によると."
+            },
+            {
+              "id": "c4",
+              "text": "そうだ",
+              "translation": "nghe nói",
+              "note": "Đúng: 〜によると + thể thường + そうだ = nghe nói (truyền đạt)."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "〜によると / 〜では … thể thường + そうだ: truyền đạt thông tin nghe được (dự báo thời tiết).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-28",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "雨が（　　　）かも　しれないから、かさを　持って　出かけよう。",
+          "promptReading": "あめが（　　　）かも　しれないから、かさを　もって　でかけよう。",
+          "promptTranslation": "Trời có thể sẽ mưa, nên mang ô theo rồi đi thôi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "降る",
+              "translation": "(sẽ) mưa",
+              "note": "Đúng: thể thường + かもしれない = có thể; trời có thể sẽ mưa → 降る."
+            },
+            {
+              "id": "c2",
+              "text": "降り",
+              "translation": "thể ます (降り)",
+              "note": "Thân ます (降り) không đi với かもしれない."
+            },
+            {
+              "id": "c3",
+              "text": "降った",
+              "translation": "đã mưa",
+              "note": "降ったかもしれない = có thể đã mưa — không hợp với lý do mang ô đi."
+            },
+            {
+              "id": "c4",
+              "text": "降って",
+              "translation": "thể て",
+              "note": "Thể て không đi với かもしれない."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "Thể thường + かもしれない: có thể, có lẽ (khả năng khoảng 50%). Mang ô vì có thể SẼ mưa → 降るかもしれない.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-29",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：　「田中さん、遅いですね。」\nB：　「この　映画を　ぜひ　見たいと　言って　いましたから、来る（　　　）。もう　少し　待ちましょう。」",
+          "promptReading": "A：　「たなかさん、おそいですね。」\nB：　「この　えいがを　ぜひ　みたいと　いって　いましたから、くる（　　　）。もう　すこし　まちましょう。」",
+          "promptTranslation": "A: \"Anh Tanaka muộn nhỉ.\"\nB: \"Anh ấy đã nói rất muốn xem bộ phim này, nên chắc chắn sẽ đến. Đợi thêm chút nữa đi.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "はずです",
+              "translation": "chắc chắn",
+              "note": "Đúng: V thể từ điển + はずです = chắc chắn (người nói có căn cứ: anh ấy nói rất muốn xem)."
+            },
+            {
+              "id": "c2",
+              "text": "そうです",
+              "translation": "nghe nói",
+              "note": "来るそうです = nghe nói anh ấy sẽ đến — nhưng câu là phán đoán của chính B dựa trên lời Tanaka (から), không phải thuật lại tin."
+            },
+            {
+              "id": "c3",
+              "text": "からです",
+              "translation": "là vì",
+              "note": "来るからです = là vì sẽ đến — không nối được với vế trước."
+            },
+            {
+              "id": "c4",
+              "text": "ばかりです",
+              "translation": "chỉ toàn",
+              "note": "来るばかりです không thành nghĩa ở đây."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "〜はずです: người nói tin chắc dựa trên căn cứ (〜から). Căn cứ: Tanaka đã nói rất muốn xem phim → chắc chắn sẽ đến.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "n4cs-tth2-30",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "彼は　今朝　忙しいと　言って　いたから、今夜の　飲み会に（　　　）でしょう。",
+          "promptReading": "かれは　けさ　いそがしいと　いって　いたから、こんやの　のみかいに（　　　）でしょう。",
+          "promptTranslation": "Sáng nay anh ấy nói là bận, nên có lẽ tối nay không tham gia buổi nhậu được.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "参加できる",
+              "translation": "có thể tham gia",
+              "note": "Ngược logic: bận mà lại \"có thể tham gia\"."
+            },
+            {
+              "id": "c2",
+              "text": "参加できない",
+              "translation": "không thể tham gia",
+              "note": "Đúng: bận → có lẽ không tham gia được; thể thường + でしょう = có lẽ."
+            },
+            {
+              "id": "c3",
+              "text": "参加できた",
+              "translation": "đã có thể tham gia",
+              "note": "Quá khứ — không hợp với 今夜."
+            },
+            {
+              "id": "c4",
+              "text": "参加します",
+              "translation": "tham gia",
+              "note": "Thể ます không đứng trước でしょう."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Thể thường + でしょう: có lẽ (phán đoán). Vế trước 忙しいと言っていたから là lý do → 参加できないでしょう.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}

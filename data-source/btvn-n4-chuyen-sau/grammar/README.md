@@ -38,6 +38,7 @@ xem gợi ý hay không.
 | `04-the-masu` | Tổng hợp ngữ pháp thể ます | 問題2: 4 câu ghép câu (★) — すぎる・そうだ・ながら・にくい／やすい |
 | `05-the-ta` | Tổng hợp ngữ pháp thể た | 問題2: 6 câu ghép câu (★) — たら・たばかり・たほうがいい・たあとで・たところ・たまま |
 | `06-the-thuong-1` | Tổng hợp ngữ pháp thể thường (1) | 問題1: 15 câu điền chỗ trống — んです・ので・のに・し・かどうか・ために・ように・ようになる・ようにする |
+| `07-the-thuong-2` | Tổng hợp ngữ pháp thể thường (2) | 問題1: câu 16–30 điền chỗ trống — ようになる・sai khiến・ように／ために・予定・ようだ・はず・hai そうだ・bị động sai khiến・かもしれない・でしょう |
 
 Bài "Liên từ" trên Riki mới chép được 練習2; thêm 練習 khác của cùng bài thì thêm một
 `section` nữa vào `test.json` (mỗi 練習 một section, `title` ghi đúng số 練習), rồi chạy
@@ -53,6 +54,8 @@ Lỗi gõ thấy rõ thì sửa và ghi lại ngay: lỗi trong một lựa ch�
 lựa chọn đó, lỗi trong câu hỏi ghi ở cuối `explanation`. Bài "Liên từ" có `花 が` → `花が`;
 bài "Trợ từ" có `知 っています` → `知っています`, `寒日` → `寒い日` và
 `かえさなけれな` → `かえさなければ`.
+
+Bài "thể thường (2)" có lựa chọn `予定(よてい` thiếu ngoặc đóng (câu 19, lựa chọn sai) — giữ nguyên, ghi ở `choiceNotes`.
 
 Sai chính tả nằm trong lựa chọn SAI thì GIỮ NGUYÊN, chỉ ghi chú cho rõ — sửa đi là mất
 mất chỗ đề muốn bẫy: câu 1 bài "Liên từ" để nguyên `ねむきない` và ghi chú đúng ra phải

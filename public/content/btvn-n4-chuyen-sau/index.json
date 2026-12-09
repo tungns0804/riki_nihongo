@@ -4,7 +4,7 @@
     "name": "BTVN N4 CHUYÊN SÂU",
     "level": "N3"
   },
-  "generatedAt": "2026-12-09T05:12:19.722Z",
+  "generatedAt": "2026-12-09T05:31:15.767Z",
   "modules": [
     {
       "id": "vocabulary",
@@ -117,6 +117,17 @@
           "itemCount": 15,
           "order": 6,
           "file": "grammar/06-the-thuong-1.json"
+        },
+        {
+          "id": "07-the-thuong-2",
+          "name": "Tổng hợp ngữ pháp thể thường (2)",
+          "description": "問題1: 15 câu điền vào chỗ trống (câu 16–30) — 〜ようになる, sai khiến, ように／ために, 〜予定, 〜ようだ, 〜はず, hai そうだ, bị động sai khiến, 〜かもしれない, 〜でしょう.",
+          "kind": "test",
+          "parent": "",
+          "group": "",
+          "itemCount": 15,
+          "order": 7,
+          "file": "grammar/07-the-thuong-2.json"
         }
       ]
     }
