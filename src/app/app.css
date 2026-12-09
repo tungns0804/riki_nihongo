@@ -217,6 +217,49 @@ main:focus-visible {
   color: var(--brand);
 }
 
+/* --- Thanh bên dạng cây ------------------------------------------------------
+   Học phần đang mở: chữ đậm, nền nhạt (đang ở trong nó); chỉ sáng hẳn khi đứng ở chính
+   trang học phần. Các phần học con thụt vào, nối bằng một vạch dọc bên trái — nhìn là
+   biết chúng thuộc học phần ngay phía trên. */
+.side-course.is-current:not(.is-active) {
+  background: var(--bg-subtle);
+  color: var(--text);
+}
+
+.side-module {
+  position: relative;
+  margin-left: 22px;
+  padding-block: 7px;
+  font-size: var(--fs-xs);
+}
+
+.side-module::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -10px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--border);
+  content: '';
+}
+
+.side-module.is-active::before {
+  background: var(--brand);
+}
+
+.side-module .nav-glyph {
+  font-size: 0.9rem;
+}
+
+/* Tiến độ: cách nhóm học phần một khoảng, ngăn bằng vạch mảnh. */
+.side-extra {
+  margin-top: var(--sp-2);
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 var(--radius) var(--radius);
+  padding-top: 12px;
+}
+
 /* --- Thanh trên cùng --------------------------------------------------------- */
 
 .app-header {
@@ -520,6 +563,24 @@ a.icon-btn.streak-chip[data-state='done'] {
 
   .side-nav .nav-glyph {
     font-size: 1.15rem;
+  }
+
+  /* Thanh bên thu gọn: phần học con không thụt (không đủ chỗ) — thay bằng nền lõm và
+     chữ nhỏ hơn, vẫn nối với học phần mẹ bằng vạch bên trái. */
+  .side-nav .side-module {
+    margin-left: 0;
+    width: 56px;
+    padding-block: 6px 5px;
+    background: var(--bg-inset);
+    font-size: 0.62rem;
+  }
+
+  .side-nav .side-module::before {
+    left: -4px;
+  }
+
+  .side-nav .side-module .nav-glyph {
+    font-size: 1rem;
   }
 
   /* Thanh bên thu gọn: nhãn nhóm chỉ còn chữ cấp độ, căn giữa. */

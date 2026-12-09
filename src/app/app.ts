@@ -1,5 +1,6 @@
 import {
   afterNextRender,
+  afterRenderEffect,
   ChangeDetectionStrategy,
   Component,
   computed,
@@ -67,6 +68,16 @@ interface NavItem {
   /** Mục ĐẦU của một nhóm cấp độ (ở trang gốc): menu vẽ nhãn "N4" ngay trên mục này. */
   group?: CourseLevel;
 }
+
+/**
+ * Một dòng của thanh bên dạng cây: nhãn nhóm cấp độ, một học phần, hoặc một phần học
+ * (thụt vào, chỉ có dưới học phần đang mở).
+ */
+type SideEntry =
+  | { kind: 'group'; id: string; level: CourseLevel }
+  | { kind: 'course'; id: string; item: NavItem; current: boolean }
+  | { kind: 'module'; id: string; item: NavItem }
+  | { kind: 'link'; id: string; item: NavItem };
 
 /** Một cấp breadcrumb sau nút học phần. `link` null = cấp đang mở, hoặc cấp không có trang. */
 interface Crumb {
@@ -184,6 +195,75 @@ export class App {
   });
 
   /**
+   * Thanh bên (từ 768px) là một CÂY cố định: mọi học phần, chia nhóm N3 / N4 / N5; học
+   * phần đang mở thì mở rộng tại chỗ, các phần học của nó thụt vào ngay bên dưới.
+   *
+   * Trước đây thanh bên THAY HẲN nội dung khi vào / ra một học phần (trang gốc: danh sách
+   * học phần; trong học phần: chỉ các phần học) — mỗi lần vào ra cả menu nhảy, muốn sang
+   * học phần khác phải quay về gốc. Cây giữ nguyên vị trí mọi mục; chỉ phần đang mở thay
+   * đổi. Menu đáy của điện thoại vẫn là các phần học (`navItems`): ở đó không đủ chỗ cho cây.
+   */
+  protected readonly sideEntries = computed<SideEntry[]>(() => {
+    const current = this.course();
+    const section = this.section();
+    const entries: SideEntry[] = [];
+    let level: CourseLevel | null = null;
+
+    for (const item of COURSES.filter((course) => course.status === 'active')) {
+      if (item.level !== level) {
+        level = item.level;
+        entries.push({ kind: 'group', id: `group-${level}`, level });
+      }
+      const isCurrent = current?.id === item.id;
+      entries.push({
+        kind: 'course',
+        id: item.id,
+        current: isCurrent,
+        item: {
+          id: item.id,
+          link: courseEntryLink(item),
+          icon: item.icon,
+          labelKey: item.nameKey,
+          shortKey: shortKeyOf(item),
+          // Sáng hẳn khi đang đứng ở chính trang học phần (chưa vào phần học nào).
+          active: isCurrent && section === '',
+        },
+      });
+      // Học phần một phần học (kiểm tra nhập môn) thì bấm là vào thẳng phần đó — không
+      // cần thêm một cấp con trùng tên.
+      if (!isCurrent || item.modules.length <= 1) continue;
+      for (const module of modulesOf(item)) {
+        entries.push({
+          kind: 'module',
+          id: `${item.id}/${module.id}`,
+          item: {
+            id: module.id,
+            link: ['/', item.id, module.path],
+            icon: module.icon,
+            labelKey: module.labelKey,
+            shortKey: module.shortKey,
+            active: module.path === section,
+          },
+        });
+      }
+    }
+
+    entries.push({
+      kind: 'link',
+      id: ROOT_PROGRESS,
+      item: {
+        id: ROOT_PROGRESS,
+        link: ['/', ROOT_PROGRESS],
+        icon: '進',
+        labelKey: 'route.progress' as MessageKey,
+        shortKey: 'route.progress' as MessageKey,
+        active: this.segments()[0] === ROOT_PROGRESS,
+      },
+    });
+    return entries;
+  });
+
+  /**
    * Có vẽ thanh menu đáy (điện thoại) không: chỉ trong một học phần, và không ở màn hình
    * luyện tập, làm đề, kết quả — đoạn cuối địa chỉ là một trong ACTION_KEY.
    */
@@ -252,11 +332,22 @@ export class App {
 
   /** Chính thẻ <header>, để đo chiều cao thật của nó. Xem `trackHeaderHeight`. */
   private readonly headerRef = viewChild.required<ElementRef<HTMLElement>>('appHeader');
+  private readonly sideNavRef = viewChild<ElementRef<HTMLElement>>('sideNav');
 
   constructor() {
     // Chạy sau lần vẽ đầu tiên vì lúc này <header> chưa tồn tại. Trên máy chủ thì
     // không chạy, nên không cần tự kiểm tra `window`.
     afterNextRender(() => this.trackHeaderHeight());
+
+    // Vào một học phần nằm khuất dưới đáy thanh bên (máy thấp, cây dài) thì cuộn thanh bên
+    // cho nó hiện ra — không thì không thấy các phần học vừa mở rộng. `nearest`: đã thấy
+    // thì không cuộn, tránh thanh bên nhảy mỗi lần đổi phần học.
+    afterRenderEffect(() => {
+      this.course();
+      this.sideNavRef()
+        ?.nativeElement.querySelector('.side-course.is-current')
+        ?.scrollIntoView({ block: 'nearest' });
+    });
 
     if (typeof window === 'undefined') return;
 

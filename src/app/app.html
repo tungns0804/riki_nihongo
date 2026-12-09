@@ -23,8 +23,54 @@
     </span>
   </a>
 
-  <nav class="side-nav" [attr.aria-label]="t('app.nav')">
-    <ng-container [ngTemplateOutlet]="navLinks" />
+  <!-- Cây cố định: mọi học phần theo cấp độ; học phần đang mở mở rộng các phần học ngay
+       bên dưới (xem `sideEntries`). -->
+  <nav class="side-nav" #sideNav [attr.aria-label]="t('app.nav')">
+    @for (entry of sideEntries(); track entry.id) {
+      @switch (entry.kind) {
+        @case ('group') {
+          <span class="nav-group" aria-hidden="true">{{ entry.level }}</span>
+        }
+        @case ('course') {
+          <a
+            class="nav-link side-course"
+            [routerLink]="entry.item.link"
+            [class.is-current]="entry.current"
+            [class.is-active]="entry.item.active"
+            [attr.aria-current]="entry.item.active ? 'page' : entry.current ? 'true' : null"
+            [attr.aria-expanded]="entry.current"
+            [title]="t(entry.item.labelKey)"
+          >
+            <span class="nav-glyph jp" aria-hidden="true">{{ entry.item.icon }}</span>
+            <span class="nav-label"><app-t [key]="entry.item.shortKey" /></span>
+          </a>
+        }
+        @case ('module') {
+          <a
+            class="nav-link side-module"
+            [routerLink]="entry.item.link"
+            [class.is-active]="entry.item.active"
+            [attr.aria-current]="entry.item.active ? 'true' : null"
+            [title]="t(entry.item.labelKey)"
+          >
+            <span class="nav-glyph jp" aria-hidden="true">{{ entry.item.icon }}</span>
+            <span class="nav-label"><app-t [key]="entry.item.shortKey" /></span>
+          </a>
+        }
+        @case ('link') {
+          <a
+            class="nav-link side-extra"
+            [routerLink]="entry.item.link"
+            [class.is-active]="entry.item.active"
+            [attr.aria-current]="entry.item.active ? 'page' : null"
+            [title]="t(entry.item.labelKey)"
+          >
+            <span class="nav-glyph jp" aria-hidden="true">{{ entry.item.icon }}</span>
+            <span class="nav-label"><app-t [key]="entry.item.shortKey" /></span>
+          </a>
+        }
+      }
+    }
   </nav>
 </aside>
 
