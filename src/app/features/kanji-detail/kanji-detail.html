@@ -115,12 +115,32 @@
                   <span class="label"><app-t key="kanji.words" /></span>
                   <ul>
                     @for (word of entry.words; track word.id) {
-                      <li>
-                        <span class="jp word-jp">{{ word.japanese }}</span>
-                        @if (word.reading) {
-                          <span class="jp muted small">（{{ word.reading }}）</span>
+                      @let key = entry.id + ':' + word.id;
+                      <!-- Bấm vào từ là tách nó ra từng chữ Hán (xem WordBreakdown). Cả hàng
+                           là một nút để dễ bấm trên điện thoại. -->
+                      <li [class.is-open]="openWord() === key">
+                        <button
+                          type="button"
+                          class="word-row"
+                          [attr.aria-expanded]="openWord() === key"
+                          [attr.title]="t('breakdown.hint')"
+                          (click)="toggleWord(key)"
+                        >
+                          <span class="jp word-jp">{{ word.japanese }}</span>
+                          @if (word.reading) {
+                            <span class="jp muted small">（{{ word.reading }}）</span>
+                          }
+                          <span class="muted small">{{ word.vietnamese }}</span>
+                          <span class="word-chevron" aria-hidden="true">▾</span>
+                        </button>
+                        @if (openWord() === key) {
+                          <app-word-breakdown
+                            [word]="word.japanese"
+                            [meaning]="word.vietnamese"
+                            [courseId]="course.id"
+                            [unitId]="id()"
+                          />
                         }
-                        <span class="muted small">{{ word.vietnamese }}</span>
                       </li>
                     }
                   </ul>

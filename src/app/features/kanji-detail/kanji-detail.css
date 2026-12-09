@@ -88,11 +88,46 @@
 
 .kanji-words li {
   display: flex;
-  align-items: baseline;
-  gap: 6px;
-  flex-wrap: wrap;
-  padding-top: 4px;
+  flex-direction: column;
   border-top: 1px solid var(--border);
+}
+
+/* Cả hàng từ ghép là một nút: bấm để tách từ ra từng chữ. Nhìn như một dòng chữ thường,
+   chỉ hiện nền khi rê chuột / đang mở, kèm mũi tên nhỏ bên phải báo là bấm được. */
+.word-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+  padding: 6px 8px;
+  margin-inline: -8px;
+  box-sizing: content-box;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--dur) var(--ease);
+}
+
+.word-row:hover,
+.is-open > .word-row {
+  background: var(--bg-inset);
+}
+
+.word-chevron {
+  margin-left: auto;
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  transition: transform var(--dur) var(--ease);
+}
+
+.is-open > .word-row .word-chevron {
+  transform: rotate(180deg);
+  color: var(--accent);
 }
 
 .word-jp {

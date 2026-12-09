@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input, linkedSignal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { COURSE, moduleOf } from '../../core/course/course.config';
@@ -10,6 +10,7 @@ import { ProgressStore } from '../../core/services/progress-store';
 import { loadUnit } from '../../core/services/unit-loader';
 import { PracticeSetup } from '../shared/practice-setup/practice-setup';
 import { TestStart } from '../shared/test-start/test-start';
+import { WordBreakdown } from '../shared/word-breakdown/word-breakdown';
 import { UnitPager } from '../shared/unit-pager/unit-pager';
 
 /**
@@ -25,7 +26,7 @@ import { UnitPager } from '../shared/unit-pager/unit-pager';
  */
 @Component({
   selector: 'app-kanji-detail',
-  imports: [RouterLink, T, PracticeSetup, TestStart, UnitPager],
+  imports: [RouterLink, T, PracticeSetup, TestStart, UnitPager, WordBreakdown],
   templateUrl: './kanji-detail.html',
   styleUrl: './kanji-detail.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -49,6 +50,19 @@ export class KanjiDetail {
   protected readonly notFound = this.resource.notFound;
 
   protected readonly entries = computed(() => this.unit()?.kanji ?? []);
+
+  /**
+   * Từ ghép đang mở phần tách chữ (`<id thẻ>:<id từ>`), null = không mở. Mỗi lúc một từ:
+   * mở từ khác thì từ trước tự đóng, trang không dài ra vô tận. Sang bài khác thì đóng.
+   */
+  protected readonly openWord = linkedSignal<string, string | null>({
+    source: () => this.id(),
+    computation: () => null,
+  });
+
+  protected toggleWord(key: string): void {
+    this.openWord.update((current) => (current === key ? null : key));
+  }
 
   /**
    * BTVN của bài này. Lấy từ DANH MỤC chứ không tải nội dung: trang bài chỉ cần tên và

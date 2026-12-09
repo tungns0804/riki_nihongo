@@ -388,6 +388,87 @@ const writtenFiles = new Set();
 let totalUnits = 0;
 let totalItems = 0;
 
+// ── Từ điển chữ Hán dùng chung ─────────────────────────────────────────────
+
+/**
+ * Mọi chữ Hán của trang, gom từ mọi học phần, ghi ra `content/kanji-dict.json`. Trang
+ * bài kanji dùng nó để tách một từ ghép (責任) thành từng chữ (責 + 任) khi bấm vào từ.
+ *
+ * Hai nguồn, theo thứ tự tin cậy:
+ *  1. Thẻ kanji: đủ âm Hán Việt, nghĩa, âm On / Kun, và bài nào dạy chữ đó.
+ *  2. Từ vựng có âm Hán Việt: 責任 = TRÁCH NHIỆM, đếm đủ hai chữ Hán và hai âm thì 責 =
+ *     TRÁCH. Chỉ lấy khi số chữ Hán khớp số âm, và chỉ điền âm Hán Việt cho chữ mà thẻ
+ *     kanji chưa có — không có nghĩa riêng của chữ, nhưng có âm còn hơn không có gì.
+ */
+const kanjiDict = new Map();
+const HAN = /\p{Script=Han}/u;
+
+function dictEntry(char) {
+  let entry = kanjiDict.get(char);
+  if (!entry) {
+    entry = { hanViet: '', meaning: '', mnemonic: '', onyomi: [], kunyomi: [], units: [] };
+    kanjiDict.set(char, entry);
+  }
+  return entry;
+}
+
+function collectKanjiDict(course, module, built) {
+  const { content, entry } = built;
+  if (content.kind === 'kanji') {
+    for (const item of content.kanji ?? []) {
+      if (!item.character) continue;
+      const target = dictEntry(item.character);
+      target.hanViet ||= item.hanViet ?? '';
+      target.meaning ||= item.meaning ?? '';
+      target.mnemonic ||= item.mnemonic ?? '';
+      if (target.onyomi.length === 0) target.onyomi = item.onyomi ?? [];
+      if (target.kunyomi.length === 0) target.kunyomi = item.kunyomi ?? [];
+      target.units.push({ course: course.id, module: module.id, unit: entry.id, name: entry.name, courseName: course.name });
+    }
+  }
+  if (content.kind === 'vocabulary') {
+    for (const word of content.words ?? []) {
+      if (!word.hanViet) continue;
+      const chars = [...(word.japanese ?? '')].filter((ch) => HAN.test(ch));
+      // "SỰ CỐ/ TAI NẠN" — nhiều cách đọc thì lấy cách đầu.
+      const syllables = word.hanViet.split('/')[0].trim().split(/\s+/).filter(Boolean);
+      if (chars.length === 0 || chars.length !== syllables.length) continue;
+      chars.forEach((ch, index) => {
+        const target = dictEntry(ch);
+        target.hanViet ||= syllables[index].toUpperCase();
+      });
+    }
+  }
+}
+
+/**
+ * Chữ bổ sung (data-source/kanji-bo-sung.txt): chữ có trong từ ghép mà chưa thẻ nào
+ * dạy. Chạy SAU mọi học phần, và chỉ điền chỗ còn trống: thẻ của giáo trình luôn đúng
+ * hơn bảng tra tay.
+ */
+function collectKanjiSupplement() {
+  const path = join(SOURCE_DIR, 'kanji-bo-sung.txt');
+  if (!existsSync(path)) return;
+  const { entries, warnings } = parseKanji(readFileSync(path, 'utf8'));
+  for (const message of warnings) warn(`[kanji-bo-sung.txt] ${message}`);
+  for (const item of entries) {
+    const target = dictEntry(item.character);
+    target.hanViet ||= item.hanViet;
+    target.meaning ||= item.meaning;
+    if (target.onyomi.length === 0) target.onyomi = item.onyomi;
+    if (target.kunyomi.length === 0) target.kunyomi = item.kunyomi;
+  }
+}
+
+function writeKanjiDict() {
+  const chars = Object.fromEntries(
+    [...kanjiDict.entries()].sort(([a], [b]) => a.localeCompare(b)),
+  );
+  writtenFiles.add('kanji-dict.json');
+  writeJson(join(OUTPUT_DIR, 'kanji-dict.json'), { chars });
+  log(`  tu dien chu Han: ${kanjiDict.size} chu`);
+}
+
 for (const course of COURSES) {
   log(`  ${c.cyan}${course.id}${c.reset}`);
   const indexModules = [];
@@ -408,6 +489,7 @@ for (const course of COURSES) {
       }
 
       units.push(built.entry);
+      collectKanjiDict(course, module, built);
       writtenFiles.add(`${course.id}/${built.entry.file}`);
       writeJson(join(OUTPUT_DIR, course.id, built.entry.file), built.content);
       totalItems += built.entry.itemCount;
@@ -442,6 +524,9 @@ for (const course of COURSES) {
     modules: indexModules,
   });
 }
+
+collectKanjiSupplement();
+if (!CHECK_ONLY) writeKanjiDict();
 
 // Xoá file .json không còn nguồn tương ứng. Chỉ khi được yêu cầu: thư mục public/
 // có thể chứa file người dùng tự đặt vào, xoá tự động là mất dữ liệu không hỏi.

@@ -1,0 +1,5908 @@
+{
+  "chars": {
+    "一": {
+      "hanViet": "NHẤT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "万": {
+      "hanViet": "VẠN",
+      "meaning": "mười nghìn/ vạn",
+      "mnemonic": "",
+      "onyomi": [
+        "マン",
+        "バン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "上": {
+      "hanViet": "THƯỢNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "下": {
+      "hanViet": "HẠ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "不": {
+      "hanViet": "BẤT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "与": {
+      "hanViet": "DỮ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "世": {
+      "hanViet": "THẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "中": {
+      "hanViet": "TRUNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "主": {
+      "hanViet": "CHỦ",
+      "meaning": "chủ",
+      "mnemonic": "",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "ぬし",
+        "おも"
+      ],
+      "units": []
+    },
+    "乱": {
+      "hanViet": "LOẠN",
+      "meaning": "rối loạn",
+      "mnemonic": "",
+      "onyomi": [
+        "ラン"
+      ],
+      "kunyomi": [
+        "みだ.れる",
+        "みだ.す"
+      ],
+      "units": []
+    },
+    "乳": {
+      "hanViet": "NHŨ",
+      "meaning": "sữa",
+      "mnemonic": "",
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "ちち"
+      ],
+      "units": []
+    },
+    "乾": {
+      "hanViet": "CAN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "予": {
+      "hanViet": "DỰ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "争": {
+      "hanViet": "TRANH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "事": {
+      "hanViet": "SỰ",
+      "meaning": "việc",
+      "mnemonic": "",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "こと"
+      ],
+      "units": []
+    },
+    "交": {
+      "hanViet": "GIAO",
+      "meaning": "giao/ qua lại",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "まじ.わる",
+        "ま.ぜる",
+        "か.わす"
+      ],
+      "units": []
+    },
+    "京": {
+      "hanViet": "KINH",
+      "meaning": "kinh đô",
+      "mnemonic": "",
+      "onyomi": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "人": {
+      "hanViet": "NHÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "介": {
+      "hanViet": "GIỚI",
+      "meaning": "giới thiệu/ ở giữa",
+      "mnemonic": "",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "仕": {
+      "hanViet": "SĨ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
+    "他": {
+      "hanViet": "THA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "タ"
+      ],
+      "kunyomi": [
+        "ほか"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "付": {
+      "hanViet": "PHÓ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "つ.ける"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "代": {
+      "hanViet": "ĐẠI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ダイ"
+      ],
+      "kunyomi": [
+        "か.わる",
+        "か.える"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "仲": {
+      "hanViet": "TRỌNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "件": {
+      "hanViet": "KIỆN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "任": {
+      "hanViet": "NHIỆM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ニン"
+      ],
+      "kunyomi": [
+        "まか.せる"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "休": {
+      "hanViet": "HƯU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "会": {
+      "hanViet": "HỘI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "伸": {
+      "hanViet": "THÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "の.びる",
+        "の.ばす"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "位": {
+      "hanViet": "VỊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "低": {
+      "hanViet": "ĐÊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "体": {
+      "hanViet": "THỂ",
+      "meaning": "cơ thể",
+      "mnemonic": "",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "からだ"
+      ],
+      "units": []
+    },
+    "何": {
+      "hanViet": "HÀ",
+      "meaning": "cái gì",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "なに",
+        "なん"
+      ],
+      "units": []
+    },
+    "作": {
+      "hanViet": "TÁC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "供": {
+      "hanViet": "CUNG",
+      "meaning": "cung cấp/ đi theo",
+      "mnemonic": "",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "とも"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "価": {
+      "hanViet": "GIÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "便": {
+      "hanViet": "TIỆN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ベン",
+        "ビン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "係": {
+      "hanViet": "HỆ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "かか.り"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "保": {
+      "hanViet": "BẢO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ホ"
+      ],
+      "kunyomi": [
+        "たも.つ"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "信": {
+      "hanViet": "TÍN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "修": {
+      "hanViet": "TU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "俳": {
+      "hanViet": "BÀI",
+      "meaning": "diễn viên/ thơ haiku",
+      "mnemonic": "",
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "個": {
+      "hanViet": "CÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "倍": {
+      "hanViet": "BỘI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "倒": {
+      "hanViet": "ĐẢO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "候": {
+      "hanViet": "HẬU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "借": {
+      "hanViet": "TÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シャク"
+      ],
+      "kunyomi": [
+        "か.りる"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "値": {
+      "hanViet": "TRỊ",
+      "meaning": "giá trị",
+      "mnemonic": "Con người (亻) trực tiếp (直) quyết định GIÁ TRỊ của đồ vật.",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "ね"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "停": {
+      "hanViet": "ĐÌNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "健": {
+      "hanViet": "KIỆN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "側": {
+      "hanViet": "TRẮC",
+      "meaning": "bên/ phía",
+      "mnemonic": "",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "がわ"
+      ],
+      "units": []
+    },
+    "偽": {
+      "hanViet": "NGỤY",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "備": {
+      "hanViet": "BỊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "像": {
+      "hanViet": "TƯỢNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "儀": {
+      "hanViet": "NGHI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "億": {
+      "hanViet": "ỨC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "オク"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "優": {
+      "hanViet": "ƯU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "01-bai-1",
+          "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "02-bai-2",
+          "name": "Bài 2",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "先": {
+      "hanViet": "TIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "光": {
+      "hanViet": "QUANG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "免": {
+      "hanViet": "MIỄN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "全": {
+      "hanViet": "TOÀN",
+      "meaning": "toàn bộ",
+      "mnemonic": "",
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まった.く",
+        "すべ.て"
+      ],
+      "units": []
+    },
+    "公": {
+      "hanViet": "CÔNG",
+      "meaning": "công cộng",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "おおやけ"
+      ],
+      "units": []
+    },
+    "内": {
+      "hanViet": "NỘI",
+      "meaning": "bên trong",
+      "mnemonic": "",
+      "onyomi": [
+        "ナイ"
+      ],
+      "kunyomi": [
+        "うち"
+      ],
+      "units": []
+    },
+    "円": {
+      "hanViet": "VIÊN",
+      "meaning": "tròn/ yên (tiền Nhật)",
+      "mnemonic": "",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "まる.い"
+      ],
+      "units": []
+    },
+    "最": {
+      "hanViet": "TỐI",
+      "meaning": "nhất",
+      "mnemonic": "",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "もっと.も"
+      ],
+      "units": []
+    },
+    "冗": {
+      "hanViet": "NHŨNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "出": {
+      "hanViet": "XUẤT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "分": {
+      "hanViet": "PHÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "切": {
+      "hanViet": "THIẾT",
+      "meaning": "cắt",
+      "mnemonic": "",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "き.る"
+      ],
+      "units": []
+    },
+    "列": {
+      "hanViet": "LIỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "初": {
+      "hanViet": "SƠ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "判": {
+      "hanViet": "PHÁN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "別": {
+      "hanViet": "BIỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "利": {
+      "hanViet": "LỢI",
+      "meaning": "lợi ích",
+      "mnemonic": "",
+      "onyomi": [
+        "リ"
+      ],
+      "kunyomi": [
+        "き.く"
+      ],
+      "units": []
+    },
+    "制": {
+      "hanViet": "CHẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "刺": {
+      "hanViet": "THÍCH",
+      "meaning": "đâm",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "さ.す"
+      ],
+      "units": []
+    },
+    "刻": {
+      "hanViet": "KHẮC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "前": {
+      "hanViet": "TIỀN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "剤": {
+      "hanViet": "TỄ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "割": {
+      "hanViet": "CÁT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "力": {
+      "hanViet": "LỰC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "功": {
+      "hanViet": "CÔNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "加": {
+      "hanViet": "GIA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "努": {
+      "hanViet": "NỖ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "動": {
+      "hanViet": "ĐỘNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "務": {
+      "hanViet": "VỤ",
+      "meaning": "nhiệm vụ",
+      "mnemonic": "",
+      "onyomi": [
+        "ム"
+      ],
+      "kunyomi": [
+        "つと.める"
+      ],
+      "units": []
+    },
+    "勝": {
+      "hanViet": "THẮNG",
+      "meaning": "thắng",
+      "mnemonic": "",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "か.つ"
+      ],
+      "units": []
+    },
+    "勤": {
+      "hanViet": "CẦN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "化": {
+      "hanViet": "HOÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "医": {
+      "hanViet": "Y",
+      "meaning": "y/ chữa bệnh",
+      "mnemonic": "",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "半": {
+      "hanViet": "BÁN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "協": {
+      "hanViet": "HIỆP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "単": {
+      "hanViet": "ĐƠN",
+      "meaning": "đơn",
+      "mnemonic": "",
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "原": {
+      "hanViet": "NGUYÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "去": {
+      "hanViet": "KHỨ",
+      "meaning": "qua/ rời đi",
+      "mnemonic": "",
+      "onyomi": [
+        "キョ",
+        "コ"
+      ],
+      "kunyomi": [
+        "さ.る"
+      ],
+      "units": []
+    },
+    "参": {
+      "hanViet": "THAM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "友": {
+      "hanViet": "HỮU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "反": {
+      "hanViet": "PHẢN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "叩": {
+      "hanViet": "KHẤU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "叫": {
+      "hanViet": "KHIẾU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "号": {
+      "hanViet": "HIỆU",
+      "meaning": "số hiệu/ dấu hiệu",
+      "mnemonic": "",
+      "onyomi": [
+        "ゴウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "司": {
+      "hanViet": "TY",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "合": {
+      "hanViet": "HỢP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "同": {
+      "hanViet": "ĐỒNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "名": {
+      "hanViet": "DANH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "告": {
+      "hanViet": "CÁO",
+      "meaning": "báo cáo/ thông báo",
+      "mnemonic": "",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "つ.げる"
+      ],
+      "units": []
+    },
+    "味": {
+      "hanViet": "VỊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "呼": {
+      "hanViet": "HÔ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "和": {
+      "hanViet": "HÒA",
+      "meaning": "hòa/ Nhật Bản",
+      "mnemonic": "",
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "やわ.らぐ"
+      ],
+      "units": []
+    },
+    "品": {
+      "hanViet": "PHẨM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "員": {
+      "hanViet": "VIÊN",
+      "meaning": "nhân viên",
+      "mnemonic": "NHÂN VIÊN đi làm kiếm tiền (貝) nuôi miệng (口) ăn cả nhà.",
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "問": {
+      "hanViet": "VẤN",
+      "meaning": "hỏi/ vấn đề",
+      "mnemonic": "",
+      "onyomi": [
+        "モン"
+      ],
+      "kunyomi": [
+        "と.う",
+        "とん"
+      ],
+      "units": []
+    },
+    "喫": {
+      "hanViet": "KHIẾT",
+      "meaning": "ăn/ uống/ hút",
+      "mnemonic": "",
+      "onyomi": [
+        "キツ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "因": {
+      "hanViet": "NHÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "困": {
+      "hanViet": "KHỐN",
+      "meaning": "khó khăn",
+      "mnemonic": "",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "こま.る"
+      ],
+      "units": []
+    },
+    "囲": {
+      "hanViet": "VI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "固": {
+      "hanViet": "CỐ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "国": {
+      "hanViet": "QUỐC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "園": {
+      "hanViet": "VIÊN",
+      "meaning": "vườn",
+      "mnemonic": "",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "その"
+      ],
+      "units": []
+    },
+    "地": {
+      "hanViet": "ĐỊA",
+      "meaning": "đất",
+      "mnemonic": "",
+      "onyomi": [
+        "チ",
+        "ジ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "坂": {
+      "hanViet": "BẢN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "埋": {
+      "hanViet": "MAI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "堂": {
+      "hanViet": "ĐƯỜNG",
+      "meaning": "nhà/ hội trường",
+      "mnemonic": "",
+      "onyomi": [
+        "ドウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "報": {
+      "hanViet": "BÁO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "場": {
+      "hanViet": "TRƯỜNG",
+      "meaning": "nơi/ chỗ",
+      "mnemonic": "",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "ば"
+      ],
+      "units": []
+    },
+    "塩": {
+      "hanViet": "DIÊM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [
+        "しお"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "壊": {
+      "hanViet": "HOẠI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "士": {
+      "hanViet": "SĨ",
+      "meaning": "kẻ sĩ/ người có nghề",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "声": {
+      "hanViet": "THANH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "売": {
+      "hanViet": "MẠI",
+      "meaning": "bán",
+      "mnemonic": "",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "う.る",
+        "う.れる"
+      ],
+      "units": []
+    },
+    "変": {
+      "hanViet": "BIẾN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ヘン"
+      ],
+      "kunyomi": [
+        "か.える",
+        "か.わる"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "夏": {
+      "hanViet": "HẠ",
+      "meaning": "mùa hè",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "なつ"
+      ],
+      "units": []
+    },
+    "外": {
+      "hanViet": "NGOẠI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "多": {
+      "hanViet": "ĐA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "夜": {
+      "hanViet": "DẠ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "夢": {
+      "hanViet": "MỘNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "大": {
+      "hanViet": "ĐẠI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "太": {
+      "hanViet": "THÁI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "失": {
+      "hanViet": "THẤT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "奮": {
+      "hanViet": "PHẤN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "女": {
+      "hanViet": "NỮ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "婚": {
+      "hanViet": "HÔN",
+      "meaning": "kết hôn",
+      "mnemonic": "",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "子": {
+      "hanViet": "TỬ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "存": {
+      "hanViet": "TỒN",
+      "meaning": "tồn tại",
+      "mnemonic": "",
+      "onyomi": [
+        "ソン",
+        "ゾン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "学": {
+      "hanViet": "HỌC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "宅": {
+      "hanViet": "TRẠCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "安": {
+      "hanViet": "AN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "宗": {
+      "hanViet": "TÔN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "定": {
+      "hanViet": "ĐỊNH",
+      "meaning": "quyết định/ cố định",
+      "mnemonic": "",
+      "onyomi": [
+        "テイ",
+        "ジョウ"
+      ],
+      "kunyomi": [
+        "さだ.める"
+      ],
+      "units": []
+    },
+    "家": {
+      "hanViet": "GIA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "容": {
+      "hanViet": "DUNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "寄": {
+      "hanViet": "KÝ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "富": {
+      "hanViet": "PHÚ",
+      "meaning": "giàu",
+      "mnemonic": "",
+      "onyomi": [
+        "フ",
+        "フウ"
+      ],
+      "kunyomi": [
+        "と.む",
+        "とみ"
+      ],
+      "units": []
+    },
+    "察": {
+      "hanViet": "SÁT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "寺": {
+      "hanViet": "TỰ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "対": {
+      "hanViet": "ĐỐI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "専": {
+      "hanViet": "CHUYÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "尋": {
+      "hanViet": "TẦM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "小": {
+      "hanViet": "TIỂU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "就": {
+      "hanViet": "TỰU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "局": {
+      "hanViet": "CỤC",
+      "meaning": "cục/ cơ quan",
+      "mnemonic": "",
+      "onyomi": [
+        "キョク"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "屈": {
+      "hanViet": "KHUẤT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "島": {
+      "hanViet": "ĐẢO",
+      "meaning": "đảo",
+      "mnemonic": "",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "しま"
+      ],
+      "units": []
+    },
+    "己": {
+      "hanViet": "KỶ",
+      "meaning": "bản thân",
+      "mnemonic": "",
+      "onyomi": [
+        "コ",
+        "キ"
+      ],
+      "kunyomi": [
+        "おのれ"
+      ],
+      "units": []
+    },
+    "市": {
+      "hanViet": "THỊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "布": {
+      "hanViet": "BỐ",
+      "meaning": "vải",
+      "mnemonic": "",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ぬの"
+      ],
+      "units": []
+    },
+    "希": {
+      "hanViet": "HY",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "席": {
+      "hanViet": "TỊCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "帰": {
+      "hanViet": "QUY",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "常": {
+      "hanViet": "THƯỜNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "幅": {
+      "hanViet": "PHÚC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "平": {
+      "hanViet": "BÌNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "年": {
+      "hanViet": "NIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "幸": {
+      "hanViet": "HẠNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "しあわ.せ",
+        "さいわ.い"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "広": {
+      "hanViet": "QUẢNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "底": {
+      "hanViet": "ĐỂ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "度": {
+      "hanViet": "ĐỘ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ド"
+      ],
+      "kunyomi": [
+        "たび"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "座": {
+      "hanViet": "TỌA",
+      "meaning": "ngồi/ chỗ ngồi",
+      "mnemonic": "",
+      "onyomi": [
+        "ザ"
+      ],
+      "kunyomi": [
+        "すわ.る"
+      ],
+      "units": []
+    },
+    "庭": {
+      "hanViet": "ĐÌNH",
+      "meaning": "sân/ vườn",
+      "mnemonic": "",
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "にわ"
+      ],
+      "units": []
+    },
+    "康": {
+      "hanViet": "KHANG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "建": {
+      "hanViet": "KIẾN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "引": {
+      "hanViet": "DẪN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "弱": {
+      "hanViet": "NHƯỢC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "張": {
+      "hanViet": "TRƯƠNG",
+      "meaning": "căng/ dán",
+      "mnemonic": "",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "は.る"
+      ],
+      "units": []
+    },
+    "強": {
+      "hanViet": "CƯỜNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "当": {
+      "hanViet": "ĐƯƠNG",
+      "meaning": "đúng/ trúng",
+      "mnemonic": "",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "あ.たる",
+        "あ.てる"
+      ],
+      "units": []
+    },
+    "役": {
+      "hanViet": "DỊCH",
+      "meaning": "làm",
+      "mnemonic": "Các binh sĩ LÀM (役) công việc cầm vũ khí (殳) đi lại (彳) bảo vệ cung điện.",
+      "onyomi": [
+        "ヤク"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "彼": {
+      "hanViet": "BỈ",
+      "meaning": "anh ấy",
+      "mnemonic": "",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かれ",
+        "かの"
+      ],
+      "units": []
+    },
+    "律": {
+      "hanViet": "LUẬT",
+      "meaning": "luật",
+      "mnemonic": "",
+      "onyomi": [
+        "リツ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "後": {
+      "hanViet": "HẬU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "徒": {
+      "hanViet": "ĐỒ",
+      "meaning": "học sinh",
+      "mnemonic": "Người (彳) chạy (走) đến trường là HỌC SINH.",
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "得": {
+      "hanViet": "ĐẮC",
+      "meaning": "có được",
+      "mnemonic": "Người (彳) đi đi lại lại chắp 2 tay (寸) kể cả chủ nhật (日). Mong CÓ ĐƯỢC (得) kết quả tốt.",
+      "onyomi": [
+        "トク"
+      ],
+      "kunyomi": [
+        "え.る"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "徴": {
+      "hanViet": "TRƯNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "徹": {
+      "hanViet": "TRIỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "心": {
+      "hanViet": "TÂM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "念": {
+      "hanViet": "NIỆM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "怒": {
+      "hanViet": "NỘ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ド"
+      ],
+      "kunyomi": [
+        "おこ.る"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "思": {
+      "hanViet": "TƯ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "性": {
+      "hanViet": "TÍNH",
+      "meaning": "tính chất/ giới tính",
+      "mnemonic": "",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "恋": {
+      "hanViet": "LUYẾN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "レン"
+      ],
+      "kunyomi": [
+        "こい"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "悔": {
+      "hanViet": "HỐI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "悩": {
+      "hanViet": "NÃO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ノウ"
+      ],
+      "kunyomi": [
+        "なや.む"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "悪": {
+      "hanViet": "ÁC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "アク"
+      ],
+      "kunyomi": [
+        "わる.い"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "悲": {
+      "hanViet": "BI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "かな.しい",
+        "かな.しみ"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "情": {
+      "hanViet": "TÌNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "惑": {
+      "hanViet": "HOẶC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "想": {
+      "hanViet": "TƯỞNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "意": {
+      "hanViet": "Ý",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "イ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "愛": {
+      "hanViet": "ÁI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "アイ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "05-bai-5",
+          "name": "Bài 5",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "感": {
+      "hanViet": "CẢM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "慌": {
+      "hanViet": "HOẢNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "慢": {
+      "hanViet": "MẠN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "慣": {
+      "hanViet": "QUÁN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "慮": {
+      "hanViet": "LỰ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "憩": {
+      "hanViet": "KHẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "成": {
+      "hanViet": "THÀNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "我": {
+      "hanViet": "NGÃ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "戦": {
+      "hanViet": "CHIẾN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "戸": {
+      "hanViet": "HỘ",
+      "meaning": "cửa/ hộ",
+      "mnemonic": "",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "と"
+      ],
+      "units": []
+    },
+    "房": {
+      "hanViet": "PHÒNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "所": {
+      "hanViet": "SỞ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "手": {
+      "hanViet": "THỦ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "打": {
+      "hanViet": "ĐẢ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "う.つ"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "払": {
+      "hanViet": "PHÁT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "はら.う"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "技": {
+      "hanViet": "KỸ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ギ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "投": {
+      "hanViet": "ĐẦU",
+      "meaning": "ném",
+      "mnemonic": "Tay (扌) cầm vũ khí (殳) NÉM vào giặc.",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "な.げる"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "折": {
+      "hanViet": "CHIẾT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "お.る",
+        "お.れる"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "抱": {
+      "hanViet": "BÃO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "押": {
+      "hanViet": "ÁP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "お.す"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "担": {
+      "hanViet": "ĐẢM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "拾": {
+      "hanViet": "THẬP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "ひろ.う"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "持": {
+      "hanViet": "TRÌ",
+      "meaning": "cầm/ mang",
+      "mnemonic": "",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "も.つ"
+      ],
+      "units": []
+    },
+    "指": {
+      "hanViet": "CHỈ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ゆび",
+        "さ.す"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "振": {
+      "hanViet": "CHẤN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "捨": {
+      "hanViet": "XẢ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "す.てる"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "授": {
+      "hanViet": "THỤ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ジュ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "探": {
+      "hanViet": "THÁM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [
+        "さが.す"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "接": {
+      "hanViet": "TIẾP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "04-bai-4",
+          "name": "Bài 4",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "提": {
+      "hanViet": "ĐỀ",
+      "meaning": "đưa ra",
+      "mnemonic": "",
+      "onyomi": [
+        "テイ"
+      ],
+      "kunyomi": [
+        "さ.げる"
+      ],
+      "units": []
+    },
+    "握": {
+      "hanViet": "ÁC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "揺": {
+      "hanViet": "DAO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "支": {
+      "hanViet": "CHI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "ささ.える"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "故": {
+      "hanViet": "CỐ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "敗": {
+      "hanViet": "BẠI",
+      "meaning": "thất bại",
+      "mnemonic": "Đánh (攵) vào vấn đề tài chính (貝) thì chắc chắn đối phương sẽ THẤT BẠI.",
+      "onyomi": [
+        "ハイ"
+      ],
+      "kunyomi": [
+        "やぶ.れる"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "教": {
+      "hanViet": "GIÁO",
+      "meaning": "dạy",
+      "mnemonic": "",
+      "onyomi": [
+        "キョウ"
+      ],
+      "kunyomi": [
+        "おし.える"
+      ],
+      "units": []
+    },
+    "数": {
+      "hanViet": "SỐ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "整": {
+      "hanViet": "CHỈNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "文": {
+      "hanViet": "VĂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "料": {
+      "hanViet": "LIỆU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "新": {
+      "hanViet": "TÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "方": {
+      "hanViet": "PHƯƠNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "旅": {
+      "hanViet": "LỮ",
+      "meaning": "du lịch",
+      "mnemonic": "",
+      "onyomi": [
+        "リョ"
+      ],
+      "kunyomi": [
+        "たび"
+      ],
+      "units": []
+    },
+    "日": {
+      "hanViet": "NHẬT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "時": {
+      "hanViet": "THỜI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "普": {
+      "hanViet": "PHỔ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "景": {
+      "hanViet": "CẢNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "暑": {
+      "hanViet": "THỬ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "暖": {
+      "hanViet": "NOÃN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "曲": {
+      "hanViet": "KHÚC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "月": {
+      "hanViet": "NGUYỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "服": {
+      "hanViet": "PHỤC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "望": {
+      "hanViet": "VỌNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "木": {
+      "hanViet": "MỘC",
+      "meaning": "cây/ gỗ",
+      "mnemonic": "",
+      "onyomi": [
+        "モク",
+        "ボク"
+      ],
+      "kunyomi": [
+        "き"
+      ],
+      "units": []
+    },
+    "末": {
+      "hanViet": "MẠT",
+      "meaning": "cuối",
+      "mnemonic": "",
+      "onyomi": [
+        "マツ"
+      ],
+      "kunyomi": [
+        "すえ"
+      ],
+      "units": []
+    },
+    "札": {
+      "hanViet": "TRÁT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "村": {
+      "hanViet": "THÔN",
+      "meaning": "làng",
+      "mnemonic": "",
+      "onyomi": [
+        "ソン"
+      ],
+      "kunyomi": [
+        "むら"
+      ],
+      "units": []
+    },
+    "束": {
+      "hanViet": "THÚC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "条": {
+      "hanViet": "ĐIỀU",
+      "meaning": "điều khoản",
+      "mnemonic": "",
+      "onyomi": [
+        "ジョウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "杯": {
+      "hanViet": "BÔI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "東": {
+      "hanViet": "ĐÔNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "果": {
+      "hanViet": "QUẢ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "染": {
+      "hanViet": "NHIỄM",
+      "meaning": "nhuộm/ lây nhiễm",
+      "mnemonic": "",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "そ.める",
+        "し.みる"
+      ],
+      "units": []
+    },
+    "査": {
+      "hanViet": "TRA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "格": {
+      "hanViet": "CÁCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "案": {
+      "hanViet": "ÁN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "梅": {
+      "hanViet": "MAI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "植": {
+      "hanViet": "THỰC",
+      "meaning": "trồng",
+      "mnemonic": "TRỒNG cây (木) trực tiếp (直) lên đất cây sẽ phát triển tốt hơn là trồng vào chậu.",
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "う.える"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
+    "検": {
+      "hanViet": "KIỂM",
+      "meaning": "kiểm tra",
+      "mnemonic": "",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "業": {
+      "hanViet": "NGHIỆP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "極": {
+      "hanViet": "CỰC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "欠": {
+      "hanViet": "KHUYẾT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "歌": {
+      "hanViet": "CA",
+      "meaning": "bài hát",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "うた",
+        "うた.う"
+      ],
+      "units": []
+    },
+    "止": {
+      "hanViet": "CHỈ",
+      "meaning": "dừng",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "と.まる",
+        "と.める"
+      ],
+      "units": []
+    },
+    "正": {
+      "hanViet": "CHÍNH",
+      "meaning": "đúng/ chính",
+      "mnemonic": "",
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ただ.しい"
+      ],
+      "units": []
+    },
+    "歩": {
+      "hanViet": "BỘ",
+      "meaning": "đi bộ",
+      "mnemonic": "",
+      "onyomi": [
+        "ホ",
+        "ブ"
+      ],
+      "kunyomi": [
+        "ある.く"
+      ],
+      "units": []
+    },
+    "歳": {
+      "hanViet": "TUẾ",
+      "meaning": "tuổi/ năm",
+      "mnemonic": "",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "歴": {
+      "hanViet": "LỊCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "残": {
+      "hanViet": "TÀN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "殴": {
+      "hanViet": "ẨU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "段": {
+      "hanViet": "ĐOẠN",
+      "meaning": "đoạn",
+      "mnemonic": "Lấy binh khí (殳) cắt bậc (段) đá ra thành 4 ĐOẠN.",
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "民": {
+      "hanViet": "DÂN",
+      "meaning": "người dân",
+      "mnemonic": "",
+      "onyomi": [
+        "ミン"
+      ],
+      "kunyomi": [
+        "たみ"
+      ],
+      "units": []
+    },
+    "気": {
+      "hanViet": "KHÍ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "水": {
+      "hanViet": "THỦY",
+      "meaning": "nước",
+      "mnemonic": "",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "みず"
+      ],
+      "units": []
+    },
+    "汚": {
+      "hanViet": "Ô",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "オ"
+      ],
+      "kunyomi": [
+        "よご.す",
+        "きたな.い"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "池": {
+      "hanViet": "TRÌ",
+      "meaning": "ao",
+      "mnemonic": "",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "いけ"
+      ],
+      "units": []
+    },
+    "決": {
+      "hanViet": "QUYẾT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "き.まる",
+        "き.める"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "法": {
+      "hanViet": "PHÁP",
+      "meaning": "phép/ luật",
+      "mnemonic": "",
+      "onyomi": [
+        "ホウ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "注": {
+      "hanViet": "CHÚ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "洋": {
+      "hanViet": "DƯƠNG",
+      "meaning": "đại dương/ phương Tây",
+      "mnemonic": "",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "洗": {
+      "hanViet": "TẨY",
+      "meaning": "rửa",
+      "mnemonic": "",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "あら.う"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "活": {
+      "hanViet": "HOẠT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "カツ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "派": {
+      "hanViet": "PHÁI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "流": {
+      "hanViet": "LƯU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "リュウ"
+      ],
+      "kunyomi": [
+        "なが.れる",
+        "なが.す"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "浅": {
+      "hanViet": "THIỂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "あさ.い"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "消": {
+      "hanViet": "TIÊU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "き.える",
+        "け.す"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "涙": {
+      "hanViet": "LỆ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [
+        "なみだ"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "液": {
+      "hanViet": "DỊCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "深": {
+      "hanViet": "THÂM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "ふか.い"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "07-bai-7",
+          "name": "Bài 7",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "混": {
+      "hanViet": "HỖN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "ま.ぜる",
+        "ま.ざる",
+        "こ.む"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "清": {
+      "hanViet": "THANH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "渇": {
+      "hanViet": "KHÁT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "渡": {
+      "hanViet": "ĐỘ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "ト"
+      ],
+      "kunyomi": [
+        "わた.る",
+        "わた.す"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "温": {
+      "hanViet": "ÔN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "オン"
+      ],
+      "kunyomi": [
+        "あたた.かい",
+        "あたた.める",
+        "あたた.まる"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "港": {
+      "hanViet": "CẢNG",
+      "meaning": "cảng",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "みなと"
+      ],
+      "units": []
+    },
+    "湿": {
+      "hanViet": "THẤP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "シツ"
+      ],
+      "kunyomi": [
+        "しめ.る"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "満": {
+      "hanViet": "MÃN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "マン"
+      ],
+      "kunyomi": [
+        "み.たす",
+        "み.ちる"
+      ],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "準": {
+      "hanViet": "CHUẨN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "演": {
+      "hanViet": "DIỄN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "エン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "08-bai-8",
+          "name": "Bài 8",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "漢": {
+      "hanViet": "HÁN",
+      "meaning": "Hán",
+      "mnemonic": "",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "潔": {
+      "hanViet": "KHIẾT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "濃": {
+      "hanViet": "NỒNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "濡": {
+      "hanViet": "NHU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "濯": {
+      "hanViet": "TRẠC",
+      "meaning": "giặt/ rửa",
+      "mnemonic": "",
+      "onyomi": [
+        "タク"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "灰": {
+      "hanViet": "HÔI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "点": {
+      "hanViet": "ĐIỂM",
+      "meaning": "điểm",
+      "mnemonic": "",
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "然": {
+      "hanViet": "NHIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "煙": {
+      "hanViet": "YÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "蒸": {
+      "hanViet": "CHƯNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "熱": {
+      "hanViet": "NHIỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "黙": {
+      "hanViet": "MẶC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "物": {
+      "hanViet": "VẬT",
+      "meaning": "đồ vật",
+      "mnemonic": "",
+      "onyomi": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunyomi": [
+        "もの"
+      ],
+      "units": []
+    },
+    "特": {
+      "hanViet": "ĐẶC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "犯": {
+      "hanViet": "PHẠM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "王": {
+      "hanViet": "VƯƠNG",
+      "meaning": "vua",
+      "mnemonic": "",
+      "onyomi": [
+        "オウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "球": {
+      "hanViet": "CẦU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "理": {
+      "hanViet": "LÝ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "生": {
+      "hanViet": "SINH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "産": {
+      "hanViet": "SẢN",
+      "meaning": "sản xuất/ sinh",
+      "mnemonic": "",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "う.む",
+        "う.まれる"
+      ],
+      "units": []
+    },
+    "用": {
+      "hanViet": "DỤNG",
+      "meaning": "dùng",
+      "mnemonic": "",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "もち.いる"
+      ],
+      "units": []
+    },
+    "由": {
+      "hanViet": "DO",
+      "meaning": "lý do",
+      "mnemonic": "",
+      "onyomi": [
+        "ユ",
+        "ユウ"
+      ],
+      "kunyomi": [
+        "よし"
+      ],
+      "units": []
+    },
+    "男": {
+      "hanViet": "NAM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "画": {
+      "hanViet": "HOẠCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "界": {
+      "hanViet": "GIỚI",
+      "meaning": "thế giới/ ranh giới",
+      "mnemonic": "",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "番": {
+      "hanViet": "PHIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "畳": {
+      "hanViet": "ĐIỆP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "的": {
+      "hanViet": "ĐÍCH",
+      "meaning": "mục đích/ tính chất",
+      "mnemonic": "",
+      "onyomi": [
+        "テキ"
+      ],
+      "kunyomi": [
+        "まと"
+      ],
+      "units": []
+    },
+    "皮": {
+      "hanViet": "BÌ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "目": {
+      "hanViet": "MỤC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "直": {
+      "hanViet": "TRỰC",
+      "meaning": "trực tiếp",
+      "mnemonic": "Mắt (目) nhìn TRỰC TIẾP mười (十) lần để xác nhận.",
+      "onyomi": [
+        "チョク",
+        "ジキ"
+      ],
+      "kunyomi": [
+        "なお.る",
+        "なお.す"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "相": {
+      "hanViet": "TƯƠNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "省": {
+      "hanViet": "TỈNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "眠": {
+      "hanViet": "MIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "着": {
+      "hanViet": "TRƯỚC",
+      "meaning": "mặc/ đến nơi",
+      "mnemonic": "",
+      "onyomi": [
+        "チャク"
+      ],
+      "kunyomi": [
+        "き.る",
+        "つ.く"
+      ],
+      "units": []
+    },
+    "知": {
+      "hanViet": "TRI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "研": {
+      "hanViet": "NGHIÊN",
+      "meaning": "mài/ nghiên cứu",
+      "mnemonic": "",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "と.ぐ"
+      ],
+      "units": []
+    },
+    "破": {
+      "hanViet": "PHÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "確": {
+      "hanViet": "XÁC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "示": {
+      "hanViet": "THỊ",
+      "meaning": "chỉ ra",
+      "mnemonic": "",
+      "onyomi": [
+        "ジ",
+        "シ"
+      ],
+      "kunyomi": [
+        "しめ.す"
+      ],
+      "units": []
+    },
+    "礼": {
+      "hanViet": "LỄ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "社": {
+      "hanViet": "XÃ",
+      "meaning": "công ty/ xã hội",
+      "mnemonic": "",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "やしろ"
+      ],
+      "units": []
+    },
+    "祈": {
+      "hanViet": "KỲ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "祖": {
+      "hanViet": "TỔ",
+      "meaning": "tổ tiên",
+      "mnemonic": "",
+      "onyomi": [
+        "ソ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "祝": {
+      "hanViet": "CHÚC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "神": {
+      "hanViet": "THẦN",
+      "meaning": "thần",
+      "mnemonic": "",
+      "onyomi": [
+        "シン",
+        "ジン"
+      ],
+      "kunyomi": [
+        "かみ"
+      ],
+      "units": []
+    },
+    "秀": {
+      "hanViet": "TÚ",
+      "meaning": "ưu tú",
+      "mnemonic": "",
+      "onyomi": [
+        "シュウ"
+      ],
+      "kunyomi": [
+        "ひい.でる"
+      ],
+      "units": []
+    },
+    "科": {
+      "hanViet": "KHOA",
+      "meaning": "khoa",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "移": {
+      "hanViet": "DI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "種": {
+      "hanViet": "CHỦNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "積": {
+      "hanViet": "TÍCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "穴": {
+      "hanViet": "HUYỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "究": {
+      "hanViet": "CỨU",
+      "meaning": "nghiên cứu",
+      "mnemonic": "",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "きわ.める"
+      ],
+      "units": []
+    },
+    "突": {
+      "hanViet": "ĐỘT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "立": {
+      "hanViet": "LẬP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "算": {
+      "hanViet": "TOÁN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "範": {
+      "hanViet": "PHẠM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "籍": {
+      "hanViet": "TỊCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "粧": {
+      "hanViet": "TRANG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "精": {
+      "hanViet": "TINH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "06-bai-6",
+          "name": "Bài 6",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "約": {
+      "hanViet": "ƯỚC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "紅": {
+      "hanViet": "HỒNG",
+      "meaning": "đỏ thắm",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "べに",
+        "くれない"
+      ],
+      "units": []
+    },
+    "紙": {
+      "hanViet": "CHỈ",
+      "meaning": "giấy",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "かみ"
+      ],
+      "units": []
+    },
+    "細": {
+      "hanViet": "TẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "紹": {
+      "hanViet": "THIỆU",
+      "meaning": "giới thiệu",
+      "mnemonic": "",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "組": {
+      "hanViet": "TỔ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "結": {
+      "hanViet": "KẾT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "給": {
+      "hanViet": "CẤP",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "続": {
+      "hanViet": "TỤC",
+      "meaning": "tiếp tục",
+      "mnemonic": "",
+      "onyomi": [
+        "ゾク"
+      ],
+      "kunyomi": [
+        "つづ.く",
+        "つづ.ける"
+      ],
+      "units": []
+    },
+    "緊": {
+      "hanViet": "KHẨN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "繰": {
+      "hanViet": "SÀO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "缶": {
+      "hanViet": "PHỮU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "置": {
+      "hanViet": "TRÍ",
+      "meaning": "vị trí",
+      "mnemonic": "Mắt (罒) nhìn trực tiếp (直) để tìm VỊ TRÍ đặt đồ vật.",
+      "onyomi": [
+        "チ"
+      ],
+      "kunyomi": [
+        "お.く"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "美": {
+      "hanViet": "MỸ",
+      "meaning": "đẹp",
+      "mnemonic": "",
+      "onyomi": [
+        "ビ"
+      ],
+      "kunyomi": [
+        "うつく.しい"
+      ],
+      "units": []
+    },
+    "者": {
+      "hanViet": "GIẢ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "職": {
+      "hanViet": "CHỨC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "育": {
+      "hanViet": "DỤC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "自": {
+      "hanViet": "TỰ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "臭": {
+      "hanViet": "XÚ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "興": {
+      "hanViet": "HƯNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "般": {
+      "hanViet": "BÀN",
+      "meaning": "chung",
+      "mnemonic": "Bàn đi Bàn lại cuối cùng quyết định CHUNG nhất là đóng thuyền (舟) bằng cái thù (殳).",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "色": {
+      "hanViet": "SẮC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "芸": {
+      "hanViet": "NGHỆ",
+      "meaning": "nghệ thuật",
+      "mnemonic": "",
+      "onyomi": [
+        "ゲイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "若": {
+      "hanViet": "NHƯỢC",
+      "meaning": "trẻ",
+      "mnemonic": "",
+      "onyomi": [
+        "ジャク"
+      ],
+      "kunyomi": [
+        "わか.い"
+      ],
+      "units": []
+    },
+    "苦": {
+      "hanViet": "KHỔ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "荷": {
+      "hanViet": "HÀ",
+      "meaning": "hành lý",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "に"
+      ],
+      "units": []
+    },
+    "菓": {
+      "hanViet": "QUẢ",
+      "meaning": "bánh kẹo",
+      "mnemonic": "",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "葉": {
+      "hanViet": "DIỆP",
+      "meaning": "lá",
+      "mnemonic": "",
+      "onyomi": [
+        "ヨウ"
+      ],
+      "kunyomi": [
+        "は"
+      ],
+      "units": []
+    },
+    "薄": {
+      "hanViet": "BẠC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "血": {
+      "hanViet": "HUYẾT",
+      "meaning": "máu",
+      "mnemonic": "",
+      "onyomi": [
+        "ケツ"
+      ],
+      "kunyomi": [
+        "ち"
+      ],
+      "units": []
+    },
+    "行": {
+      "hanViet": "HÀNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "術": {
+      "hanViet": "THUẬT",
+      "meaning": "nghệ thuật",
+      "mnemonic": "Hô hào (朮) mọi người (彳) đi xem (行) NGHỆ THUẬT đường phố.",
+      "onyomi": [
+        "ジュツ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "03-bai-3",
+          "name": "Bài 3",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "表": {
+      "hanViet": "BIỂU",
+      "meaning": "bề mặt/ biểu hiện",
+      "mnemonic": "",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [
+        "おもて",
+        "あらわ.す"
+      ],
+      "units": []
+    },
+    "補": {
+      "hanViet": "BỔ",
+      "meaning": "bổ sung",
+      "mnemonic": "",
+      "onyomi": [
+        "ホ"
+      ],
+      "kunyomi": [
+        "おぎな.う"
+      ],
+      "units": []
+    },
+    "製": {
+      "hanViet": "CHẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "西": {
+      "hanViet": "TÂY",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "見": {
+      "hanViet": "KIẾN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "覚": {
+      "hanViet": "GIÁC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "親": {
+      "hanViet": "THÂN",
+      "meaning": "bố mẹ/ thân thiết",
+      "mnemonic": "",
+      "onyomi": [
+        "シン"
+      ],
+      "kunyomi": [
+        "おや",
+        "した.しい"
+      ],
+      "units": []
+    },
+    "観": {
+      "hanViet": "QUAN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "角": {
+      "hanViet": "GIÁC",
+      "meaning": "góc/ sừng",
+      "mnemonic": "",
+      "onyomi": [
+        "カク"
+      ],
+      "kunyomi": [
+        "かど",
+        "つの"
+      ],
+      "units": []
+    },
+    "解": {
+      "hanViet": "GIẢI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "計": {
+      "hanViet": "KẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "記": {
+      "hanViet": "KÝ",
+      "meaning": "ghi chép",
+      "mnemonic": "",
+      "onyomi": [
+        "キ"
+      ],
+      "kunyomi": [
+        "しる.す"
+      ],
+      "units": []
+    },
+    "設": {
+      "hanViet": "THIẾT",
+      "meaning": "thiết lập",
+      "mnemonic": "",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "もう.ける"
+      ],
+      "units": []
+    },
+    "許": {
+      "hanViet": "HỨA",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "訳": {
+      "hanViet": "DỊCH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "評": {
+      "hanViet": "BÌNH",
+      "meaning": "bình luận/ đánh giá",
+      "mnemonic": "",
+      "onyomi": [
+        "ヒョウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "試": {
+      "hanViet": "THÍ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "詫": {
+      "hanViet": "SÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "詰": {
+      "hanViet": "CẬT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "話": {
+      "hanViet": "THOẠI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "詳": {
+      "hanViet": "TƯỜNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "誕": {
+      "hanViet": "ĐẢN",
+      "meaning": "ra đời",
+      "mnemonic": "",
+      "onyomi": [
+        "タン"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "誘": {
+      "hanViet": "DỤ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "説": {
+      "hanViet": "THUYẾT",
+      "meaning": "giải thích/ thuyết",
+      "mnemonic": "",
+      "onyomi": [
+        "セツ"
+      ],
+      "kunyomi": [
+        "と.く"
+      ],
+      "units": []
+    },
+    "調": {
+      "hanViet": "ĐIỀU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "談": {
+      "hanViet": "ĐÀM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "講": {
+      "hanViet": "GIẢNG",
+      "meaning": "giảng",
+      "mnemonic": "",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "謝": {
+      "hanViet": "TẠ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "識": {
+      "hanViet": "THỨC",
+      "meaning": "nhận thức/ kiến thức",
+      "mnemonic": "",
+      "onyomi": [
+        "シキ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "警": {
+      "hanViet": "CẢNH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "豊": {
+      "hanViet": "PHONG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "負": {
+      "hanViet": "PHỤ",
+      "meaning": "thua/ gánh vác",
+      "mnemonic": "",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "ま.ける",
+        "お.う"
+      ],
+      "units": []
+    },
+    "財": {
+      "hanViet": "TÀI",
+      "meaning": "tài sản",
+      "mnemonic": "Những người có tài năng (才) tạo ra nhiều tiền bạc (貝) thì có rất nhiều TÀI SẢN.",
+      "onyomi": [
+        "サイ",
+        "ザイ"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "貧": {
+      "hanViet": "BẦN",
+      "meaning": "nghèo",
+      "mnemonic": "Tiền bạc (貝) phân chia (分) ra cho con cái nên cha mẹ trở nên NGHÈO ĐÓI.",
+      "onyomi": [
+        "ヒン"
+      ],
+      "kunyomi": [
+        "まず.しい"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "販": {
+      "hanViet": "PHIẾN",
+      "meaning": "buôn bán",
+      "mnemonic": "Phản đối (反) việc BUÔN BÁN tiền giả (貝).",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "責": {
+      "hanViet": "TRÁCH",
+      "meaning": "trách nhiệm/ trách",
+      "mnemonic": "",
+      "onyomi": [
+        "セキ"
+      ],
+      "kunyomi": [
+        "せ.める"
+      ],
+      "units": []
+    },
+    "貯": {
+      "hanViet": "TRỮ",
+      "meaning": "tích trữ",
+      "mnemonic": "Tiền bạc (貝) TÍCH TRỮ ở nhà (宀) sử dụng đinh (丁) để chốt khóa cửa lại.",
+      "onyomi": [
+        "チョ"
+      ],
+      "kunyomi": [
+        "た.める",
+        "た.まる"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "貸": {
+      "hanViet": "THẢI",
+      "meaning": "cho mượn",
+      "mnemonic": "Khi đi vay tiền (貝) phải gửi lại đồ vật đại diện (代) làm thế chấp để người ta CHO MƯỢN tiền.",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "か.す"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "費": {
+      "hanViet": "PHÍ",
+      "meaning": "phí/ chi phí",
+      "mnemonic": "Người (儿) đi bán cung (弓) kiếm tiền (貝) trả HỌC PHÍ.",
+      "onyomi": [
+        "ヒ"
+      ],
+      "kunyomi": [
+        "つい.やす"
+      ],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "賃": {
+      "hanViet": "NHẪM",
+      "meaning": "thuê",
+      "mnemonic": "Dùng tiền (貝) để THUÊ người có trách nhiệm (任) về làm việc.",
+      "onyomi": [
+        "チン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "資": {
+      "hanViet": "TƯ",
+      "meaning": "vốn/ tư bản",
+      "mnemonic": "",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "賛": {
+      "hanViet": "TÁN",
+      "meaning": "tán thành",
+      "mnemonic": "Ngày xưa việc lấy 2 người chồng (夫) có nhiều tiền (貝) được TÁN THÀNH.",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [],
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "btvn-co-ban",
+          "module": "kanji",
+          "unit": "09-bai-9",
+          "name": "Bài 9",
+          "courseName": "BTVN CƠ BẢN (MỚI)"
+        }
+      ]
+    },
+    "質": {
+      "hanViet": "CHẤT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "起": {
+      "hanViet": "KHỞI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "越": {
+      "hanViet": "VIỆT",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "趣": {
+      "hanViet": "THÚ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "足": {
+      "hanViet": "TÚC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "路": {
+      "hanViet": "LỘ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "身": {
+      "hanViet": "THÂN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "輩": {
+      "hanViet": "BỐI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "輸": {
+      "hanViet": "THÂU",
+      "meaning": "vận chuyển",
+      "mnemonic": "",
+      "onyomi": [
+        "ユ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "辞": {
+      "hanViet": "TỪ",
+      "meaning": "từ/ từ chức",
+      "mnemonic": "",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "や.める"
+      ],
+      "units": []
+    },
+    "近": {
+      "hanViet": "CẬN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "返": {
+      "hanViet": "PHẢN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "迷": {
+      "hanViet": "MÊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "退": {
+      "hanViet": "THOÁI",
+      "meaning": "rút lui",
+      "mnemonic": "",
+      "onyomi": [
+        "タイ"
+      ],
+      "kunyomi": [
+        "しりぞ.く"
+      ],
+      "units": []
+    },
+    "通": {
+      "hanViet": "THÔNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "速": {
+      "hanViet": "TỐC",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "連": {
+      "hanViet": "LIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "進": {
+      "hanViet": "TIẾN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "遅": {
+      "hanViet": "TRÌ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "過": {
+      "hanViet": "QUÁ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "道": {
+      "hanViet": "ĐẠO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "達": {
+      "hanViet": "ĐẠT",
+      "meaning": "đạt/ (chỉ số nhiều)",
+      "mnemonic": "",
+      "onyomi": [
+        "タツ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "違": {
+      "hanViet": "VI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "遠": {
+      "hanViet": "VIỄN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "郵": {
+      "hanViet": "BƯU",
+      "meaning": "bưu điện",
+      "mnemonic": "",
+      "onyomi": [
+        "ユウ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "郷": {
+      "hanViet": "HƯƠNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "都": {
+      "hanViet": "ĐÔ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "酸": {
+      "hanViet": "TOAN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "重": {
+      "hanViet": "TRỌNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "量": {
+      "hanViet": "LƯỢNG",
+      "meaning": "lượng",
+      "mnemonic": "",
+      "onyomi": [
+        "リョウ"
+      ],
+      "kunyomi": [
+        "はか.る"
+      ],
+      "units": []
+    },
+    "金": {
+      "hanViet": "KIM",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "鉄": {
+      "hanViet": "THIẾT",
+      "meaning": "sắt",
+      "mnemonic": "",
+      "onyomi": [
+        "テツ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "銭": {
+      "hanViet": "TIỀN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "長": {
+      "hanViet": "TRƯỞNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "門": {
+      "hanViet": "MÔN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "閉": {
+      "hanViet": "BẾ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "開": {
+      "hanViet": "KHAI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "間": {
+      "hanViet": "GIAN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "関": {
+      "hanViet": "QUAN",
+      "meaning": "liên quan/ cửa ải",
+      "mnemonic": "",
+      "onyomi": [
+        "カン"
+      ],
+      "kunyomi": [
+        "せき"
+      ],
+      "units": []
+    },
+    "険": {
+      "hanViet": "HIỂM",
+      "meaning": "hiểm/ nguy hiểm",
+      "mnemonic": "",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "けわ.しい"
+      ],
+      "units": []
+    },
+    "陽": {
+      "hanViet": "DƯƠNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "階": {
+      "hanViet": "GIAI",
+      "meaning": "tầng/ bậc",
+      "mnemonic": "",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "際": {
+      "hanViet": "TẾ",
+      "meaning": "lúc/ quốc tế",
+      "mnemonic": "",
+      "onyomi": [
+        "サイ"
+      ],
+      "kunyomi": [
+        "きわ"
+      ],
+      "units": []
+    },
+    "障": {
+      "hanViet": "CHƯỚNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "雨": {
+      "hanViet": "VŨ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "電": {
+      "hanViet": "ĐIỆN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "非": {
+      "hanViet": "PHI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "面": {
+      "hanViet": "DIỆN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "順": {
+      "hanViet": "THUẬN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "題": {
+      "hanViet": "ĐỀ",
+      "meaning": "đề/ chủ đề",
+      "mnemonic": "",
+      "onyomi": [
+        "ダイ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "類": {
+      "hanViet": "LOẠI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "飛": {
+      "hanViet": "PHI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "食": {
+      "hanViet": "THỰC",
+      "meaning": "ăn",
+      "mnemonic": "",
+      "onyomi": [
+        "ショク"
+      ],
+      "kunyomi": [
+        "た.べる",
+        "く.う"
+      ],
+      "units": []
+    },
+    "飼": {
+      "hanViet": "TỰ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "骨": {
+      "hanViet": "CỐT",
+      "meaning": "xương",
+      "mnemonic": "",
+      "onyomi": [
+        "コツ"
+      ],
+      "kunyomi": [
+        "ほね"
+      ],
+      "units": []
+    },
+    "高": {
+      "hanViet": "CAO",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "髪": {
+      "hanViet": "PHÁT",
+      "meaning": "tóc",
+      "mnemonic": "",
+      "onyomi": [
+        "ハツ"
+      ],
+      "kunyomi": [
+        "かみ"
+      ],
+      "units": []
+    },
+    "魔": {
+      "hanViet": "MA",
+      "meaning": "ma",
+      "mnemonic": "",
+      "onyomi": [
+        "マ"
+      ],
+      "kunyomi": [],
+      "units": []
+    },
+    "鮮": {
+      "hanViet": "TIÊN",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    },
+    "鳴": {
+      "hanViet": "MINH",
+      "meaning": "kêu/ hót",
+      "mnemonic": "",
+      "onyomi": [
+        "メイ"
+      ],
+      "kunyomi": [
+        "な.く",
+        "な.る"
+      ],
+      "units": []
+    },
+    "鶏": {
+      "hanViet": "KÊ",
+      "meaning": "gà",
+      "mnemonic": "",
+      "onyomi": [
+        "ケイ"
+      ],
+      "kunyomi": [
+        "にわとり"
+      ],
+      "units": []
+    },
+    "齢": {
+      "hanViet": "LINH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "units": []
+    }
+  }
+}

@@ -128,3 +128,11 @@ hiểu thành "chưa có nội dung" thì cả bài biến mất trong im lặng
 
 Các bài `00-bai-mau` là bài mẫu để kiểm tra đường ống nội dung — xoá đi khi đã có
 nội dung thật.
+
+## Từ điển chữ Hán dùng chung
+
+Bấm vào một từ ghép trên trang bài kanji thì trang tách từ thành từng chữ Hán (責任 →
+責 TRÁCH + 任 NHIỆM). Dữ liệu là `public/content/kanji-dict.json`, script sinh nội dung
+gom từ mọi thẻ kanji của mọi học phần, cộng âm Hán Việt tách từ bảng từ vựng. Chữ có
+trong từ ghép mà chưa thẻ nào dạy thì thêm một dòng vào
+[`kanji-bo-sung.txt`](kanji-bo-sung.txt) (định dạng như `kanji.txt`).

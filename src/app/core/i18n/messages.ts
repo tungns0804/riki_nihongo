@@ -378,6 +378,11 @@ export const MESSAGES = {
   'kanji.kunyomi': { vi: 'Âm Kun', ja: '訓読み' },
   'kanji.strokes': { vi: '{count} nét', ja: '{count}画' },
   'kanji.words': { vi: 'Từ ghép', ja: '熟語' },
+  'breakdown.hint': { vi: 'Bấm để xem từ này ghép bởi những chữ nào', ja: 'タップして漢字ごとに分解' },
+  'breakdown.loading': { vi: 'Đang tải…', ja: '読み込み中…' },
+  'breakdown.unknown': { vi: 'Chữ này chưa có trong giáo trình.', ja: 'この漢字はまだ教材にありません。' },
+  'breakdown.learnIn': { vi: 'Học chữ này ở {lesson}', ja: '{lesson}で学ぶ' },
+  'breakdown.lookup': { vi: 'Tra thêm:', ja: '辞書で調べる：' },
   'kanji.mnemonic': { vi: 'Cách nhớ', ja: '覚え方' },
   'kanji.examples': { vi: 'Ví dụ', ja: '例文' },
 
