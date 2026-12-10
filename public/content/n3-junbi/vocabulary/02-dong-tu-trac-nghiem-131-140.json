@@ -1,0 +1,398 @@
+{
+  "id": "02-dong-tu-trac-nghiem-131-140",
+  "name": "Trắc nghiệm 131–140",
+  "description": "Bài tập trắc nghiệm của cụm 131–140 (Bài 7.2 · Nói năng, chăm sóc và việc nhà) — 10 câu về 尋ねる・呼ぶ・叫ぶ・黙る・飼う・数える・乾く・乾かす・畳む・誘う. Câu 1 hỏi cách nói cùng nghĩa, đề không có chỗ trống.",
+  "kind": "test",
+  "parent": "02-dong-tu",
+  "group": "131–140",
+  "sections": [
+    {
+      "id": "trac-nghiem-131-140",
+      "title": "文字語彙 — Trắc nghiệm 131–140 (10 câu)",
+      "instructions": "",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dgt-tn-131140-01",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "会社の上司に「何も言わないで」休んだの？",
+          "promptReading": "かいしゃの じょうしに「なにも いわないで」やすんだの？",
+          "promptTranslation": "Cậu nghỉ mà 「không nói gì」 với sếp ở công ty à?",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "数えて",
+              "translation": "かぞえて · Đếm",
+              "note": "数える là đếm, không liên quan tới \"không nói gì\"."
+            },
+            {
+              "id": "c2",
+              "text": "飼って",
+              "translation": "かって · Nuôi",
+              "note": "飼う là nuôi con vật; 上司に飼って休む không thành câu."
+            },
+            {
+              "id": "c3",
+              "text": "黙って",
+              "translation": "だまって · Im lặng, không nói gì",
+              "note": "Đúng: 何も言わないで ≒ 黙って = không nói gì, lặng lẽ (không báo) — như câu mẫu 授業中黙って教室を出てはいけない。"
+            },
+            {
+              "id": "c4",
+              "text": "叫んで",
+              "translation": "さけんで · Hét",
+              "note": "Bẫy: 叫ぶ là hét lên, ngược hẳn với \"không nói gì\"."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Dạng chọn cách nói gần nghĩa với phần trong 「」 (đề không có chỗ trống). 黙って＋V = làm ~ mà không nói/không xin phép: 黙って休む = nghỉ không báo. ～ないで = không ~ mà; ～の？ = hỏi lại, ngạc nhiên (văn nói).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-02",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "母を（　　　）、デパ地下へ買い物に行く。",
+          "promptReading": "ははを（　　　）、デパちかへ かいものに いく。",
+          "promptTranslation": "Tôi （　　　） mẹ rồi đi mua sắm ở tầng hầm trung tâm thương mại.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "呼んで",
+              "translation": "よんで · Gọi",
+              "note": "Bẫy: 母を呼ぶ là gọi mẹ (lại đây), không mang ý rủ cùng đi mua sắm."
+            },
+            {
+              "id": "c2",
+              "text": "誘って",
+              "translation": "さそって · Mời, rủ",
+              "note": "Đúng: 人を誘って～に行く = rủ ai cùng đi ~ — như câu mẫu 友達を誘って映画を見に行った。"
+            },
+            {
+              "id": "c3",
+              "text": "叫んで",
+              "translation": "さけんで · Hét",
+              "note": "叫ぶ không nhận 人を làm tân ngữ theo nghĩa này; 母を叫んで không thành câu."
+            },
+            {
+              "id": "c4",
+              "text": "尋ねて",
+              "translation": "たずねて · Hỏi",
+              "note": "尋ねる là hỏi (道を尋ねる), không đi với 母を để mang nghĩa rủ đi."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "誘う (さそう) = mời, rủ: 人を～に誘う / 人を誘って～に行く. デパ地下 = tầng hầm bán đồ ăn của trung tâm thương mại (デパート＋地下). V ます＋に行く = đi để ~ (買い物に行く).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-03",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "交番で道を（　　　）。",
+          "promptReading": "こうばんで みちを（　　　）。",
+          "promptTranslation": "（　　　） đường ở đồn cảnh sát.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "誘う",
+              "translation": "さそう · Mời, rủ",
+              "note": "誘う nhận người làm tân ngữ (友達を誘う), không nhận 道."
+            },
+            {
+              "id": "c2",
+              "text": "飼う",
+              "translation": "かう · Nuôi",
+              "note": "飼う nhận con vật (犬を飼う), không nhận 道."
+            },
+            {
+              "id": "c3",
+              "text": "数える",
+              "translation": "かぞえる · Đếm",
+              "note": "道を数える không có nghĩa trong tình huống ở đồn cảnh sát."
+            },
+            {
+              "id": "c4",
+              "text": "尋ねる",
+              "translation": "たずねる · Hỏi",
+              "note": "Đúng: 道を尋ねる = hỏi đường — như câu mẫu 交番で警官に市役所までの道を尋ねた。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "尋ねる (たずねる) = hỏi, cách nói trang trọng hơn 聞く: 人に～を尋ねる. 交番 (こうばん) = bốt/đồn cảnh sát nhỏ. Khiêm nhường: ちょっとお尋ねしたいのですが…",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-04",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "資料が何枚あるか（　　　）ください。",
+          "promptReading": "しりょうが なんまい あるか（　　　）ください。",
+          "promptTranslation": "Hãy （　　　） xem tài liệu có bao nhiêu tờ.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "尋ねて",
+              "translation": "たずねて · Hỏi",
+              "note": "Bẫy: 何枚あるか尋ねる (hỏi xem có mấy tờ) về ngữ pháp vẫn được, nhưng xem có bao nhiêu tờ thì tự đếm — câu không có người để hỏi (không có 人に)."
+            },
+            {
+              "id": "c2",
+              "text": "呼んで",
+              "translation": "よんで · Gọi",
+              "note": "呼ぶ là gọi; 何枚あるか呼ぶ không thành nghĩa."
+            },
+            {
+              "id": "c3",
+              "text": "畳んで",
+              "translation": "たたんで · Gấp",
+              "note": "畳む là gấp; gấp tài liệu không trả lời được câu \"có bao nhiêu tờ\"."
+            },
+            {
+              "id": "c4",
+              "text": "数えて",
+              "translation": "かぞえて · Đếm",
+              "note": "Đúng: 何枚あるか数える = đếm xem có bao nhiêu tờ — như câu mẫu 椅子がいくつか、数えてください。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "数える (かぞえる) = đếm. ～か＋V = câu hỏi lồng trong câu lớn: 何枚あるか数える = đếm xem có mấy tờ. 資料 (しりょう) = tài liệu. V てください = hãy ~.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-05",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "髪の毛を（　　　）と風邪ひくよ！？",
+          "promptReading": "かみのけを（　　　）と かぜ ひくよ！？",
+          "promptTranslation": "Không （　　　） tóc là bị cảm đấy!?",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "抱かない",
+              "translation": "だかない · Không ôm",
+              "note": "抱く là ôm (子供を抱く); không ôm tóc thì chẳng liên quan tới bị cảm."
+            },
+            {
+              "id": "c2",
+              "text": "乾かさない",
+              "translation": "かわかさない · Không làm khô",
+              "note": "Đúng: 髪を乾かさないと風邪をひく = không sấy khô tóc là bị cảm — như câu mẫu ドライヤーでぬれた髪を乾かした。"
+            },
+            {
+              "id": "c3",
+              "text": "畳まない",
+              "translation": "たたまない · Không gấp",
+              "note": "畳む dùng cho quần áo, ô (洗濯物・傘を畳む), không dùng cho tóc."
+            },
+            {
+              "id": "c4",
+              "text": "嗅がない",
+              "translation": "かがない · Không ngửi",
+              "note": "嗅ぐ là ngửi (匂いをかぐ); không ngửi tóc chẳng làm ai bị cảm."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "乾かす (かわかす, tha động từ) = làm khô: 髪を乾かす. Cặp tự động từ: 髪が乾く. ～ないと＋kết quả xấu = không ~ thì sẽ ~. 風邪(を)ひく = bị cảm — văn nói hay bỏ を. ～よ！？ = nhắc nhở, giọng thân mật.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-06",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "ベトナム料理屋が人気を（　　　）いる。",
+          "promptReading": "ベトナムりょうりやが にんきを（　　　）いる。",
+          "promptTranslation": "Quán ăn Việt Nam đang （　　　） sự yêu thích (được ưa chuộng).",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "叫んで",
+              "translation": "さけんで · Hét",
+              "note": "人気を叫ぶ không phải cách nói có thật."
+            },
+            {
+              "id": "c2",
+              "text": "尋ねて",
+              "translation": "たずねて · Hỏi",
+              "note": "人気を尋ねる không có nghĩa \"được ưa chuộng\"."
+            },
+            {
+              "id": "c3",
+              "text": "呼んで",
+              "translation": "よんで · Gọi, thu hút",
+              "note": "Đúng: 人気を呼ぶ = thu hút sự yêu thích, được ưa chuộng — như câu mẫu ここのタピオカは多くの人から人気を呼んでいる。"
+            },
+            {
+              "id": "c4",
+              "text": "叩いて",
+              "translation": "たたいて · Đánh, gõ",
+              "note": "叩く là đánh, gõ; 人気を叩く không thành nghĩa."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "呼ぶ nghĩa ② = thu hút. 連: 人気・話題・議論を呼ぶ (thu hút sự yêu thích / gây chú ý / gây tranh cãi). V ている = đang ở trạng thái ~. 料理屋 (りょうりや) = quán ăn.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-07",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "（　　　）いた犬が死んでショックだ。",
+          "promptReading": "（　　　）いた いぬが しんで ショックだ。",
+          "promptTranslation": "Con chó tôi （　　　） chết nên tôi bị sốc.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "抱いて",
+              "translation": "だいて · Ôm",
+              "note": "Bẫy: 抱いていた犬 (con chó đang ôm) đúng ngữ pháp, nhưng chó chết làm sốc là vì đã nuôi lâu ngày chứ không phải vì đang ôm."
+            },
+            {
+              "id": "c2",
+              "text": "飼って",
+              "translation": "かって · Nuôi",
+              "note": "Đúng: 飼っていた犬 = con chó mình (từng) nuôi — 飼う dùng cho vật nuôi: ペットを飼う."
+            },
+            {
+              "id": "c3",
+              "text": "誘って",
+              "translation": "さそって · Mời, rủ",
+              "note": "誘う dùng để rủ người, không dùng với chó."
+            },
+            {
+              "id": "c4",
+              "text": "黙って",
+              "translation": "だまって · Im lặng",
+              "note": "黙っていた犬 (con chó im lặng) không hợp với ý \"chết làm mình sốc\"."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "飼う (かう) = nuôi (động vật). V ていた＋N = N mà mình đã (vẫn) ~: 飼っていた犬 = con chó mình từng nuôi. ～て＋cảm xúc = vì ~ nên (死んでショックだ). Phân biệt: 飼う (かう, nuôi) khác 買う (かう, mua) — cùng cách đọc.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-08",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "洗濯ものを（　　　）おいて！",
+          "promptReading": "せんたくものを（　　　）おいて！",
+          "promptTranslation": "（　　　） sẵn quần áo đi nhé!",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "乾いて",
+              "translation": "かわいて · Khô (tự động từ)",
+              "note": "Bẫy: 乾く là tự động từ — 洗濯物が乾く, không nhận を; muốn \"làm khô\" thì phải là 乾かして."
+            },
+            {
+              "id": "c2",
+              "text": "渇いて",
+              "translation": "かわいて · Khát",
+              "note": "渇く là khát (のどが渇く), không dùng cho quần áo."
+            },
+            {
+              "id": "c3",
+              "text": "畳んで",
+              "translation": "たたんで · Gấp, xếp",
+              "note": "Đúng: 洗濯物を畳む = gấp quần áo — như câu mẫu 洗濯物を畳む。"
+            },
+            {
+              "id": "c4",
+              "text": "抱いて",
+              "translation": "だいて · Ôm",
+              "note": "抱く là ôm (người); 洗濯物を抱いておく không hợp lời nhờ làm việc nhà."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "畳む (たたむ) = gấp, xếp: 洗濯物・傘・布団を畳む. V ておいて！ = làm sẵn ~ đi (nhờ, văn nói) — ～ておく = làm trước để chuẩn bị. Phân biệt 乾く (かわく, khô) với 渇く (かわく, khát): cùng cách đọc, khác chữ.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-09",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "梅雨なので、洗濯物が（　　　）にくい。",
+          "promptReading": "つゆなので、せんたくものが（　　　）にくい。",
+          "promptTranslation": "Vì đang mùa mưa nên quần áo khó （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "乾き",
+              "translation": "かわき · Khô (tự động từ 乾く)",
+              "note": "Đúng: 洗濯物が乾きにくい = quần áo khó khô — chủ ngữ đi với が nên cần tự động từ 乾く."
+            },
+            {
+              "id": "c2",
+              "text": "数え",
+              "translation": "かぞえ · Đếm",
+              "note": "数える cần tân ngữ を và không hợp với 梅雨."
+            },
+            {
+              "id": "c3",
+              "text": "乾かし",
+              "translation": "かわかし · Làm khô (tha động từ 乾かす)",
+              "note": "Bẫy: 乾かす là tha động từ — 洗濯物を乾かす; câu dùng 洗濯物が nên không chọn được."
+            },
+            {
+              "id": "c4",
+              "text": "叩き",
+              "translation": "たたき · Đánh, gõ",
+              "note": "叩く là đánh, gõ; 洗濯物が叩きにくい không hợp nghĩa."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "Cặp tự / tha động từ: (が)乾く ↔ (を)乾かす. Trợ từ trước chỗ trống quyết định đáp án: が → 乾く. V ます＋にくい = khó ~. 梅雨 (つゆ) = mùa mưa đầu hè ở Nhật. N なので = vì là N.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-131140-10",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "ジェットコースターに乗って（　　　）ことが趣味です。",
+          "promptReading": "ジェットコースターに のって（　　　）ことが しゅみです。",
+          "promptTranslation": "Sở thích của tôi là đi tàu lượn siêu tốc rồi （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ける",
+              "translation": "ける · Đá",
+              "note": "ける là đá (ボールをける), không hợp với việc ngồi tàu lượn."
+            },
+            {
+              "id": "c2",
+              "text": "叫ぶ",
+              "translation": "さけぶ · Hét",
+              "note": "Đúng: ジェットコースターに乗って叫ぶ = ngồi tàu lượn và hét to — 叫ぶ là hét lên, la to."
+            },
+            {
+              "id": "c3",
+              "text": "黙る",
+              "translation": "だまる · Im lặng",
+              "note": "黙る (im lặng) trên tàu lượn khó thành \"sở thích\"; câu gợi việc làm lúc phấn khích."
+            },
+            {
+              "id": "c4",
+              "text": "呼ぶ",
+              "translation": "よぶ · Gọi",
+              "note": "呼ぶ cần người hoặc vật được gọi (タクシーを呼ぶ); câu không có tân ngữ."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "叫ぶ (さけぶ) = hét, la to: 「助けてー」と叫ぶ声. V る＋ことが趣味です = sở thích là ~. V て＋V = làm việc này rồi làm việc kia (乗って叫ぶ).",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}
