@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-10T05:32:50.614Z",
+  "generatedAt": "2026-12-10T05:47:07.977Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -89,11 +89,11 @@
         {
           "id": "02-dong-tu",
           "name": "Động từ",
-          "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第24課 (452–470) và 第25課 (471–491)",
+          "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第24課 (452–470) và 第25課 (471–491)",
           "kind": "vocabulary",
           "parent": "",
           "group": "",
-          "itemCount": 60,
+          "itemCount": 79,
           "order": 2,
           "file": "vocabulary/02-dong-tu.json",
           "groups": [
@@ -104,6 +104,14 @@
             {
               "label": "131–140",
               "title": "Bài 7.2 · Nói năng, chăm sóc và việc nhà"
+            },
+            {
+              "label": "141–150",
+              "title": "Bài 8.1 · Đãi, gửi giữ, quyết định, chụp chép, nhớ và đăng ký"
+            },
+            {
+              "label": "151–159",
+              "title": "Bài 8.2 · Từ chối, tìm thấy, bắt giữ; lên và xuống"
             },
             {
               "label": "452–460",

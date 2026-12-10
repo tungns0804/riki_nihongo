@@ -1,5 +1,5 @@
-# N3 JUNBI — 文字語彙 · ĐỘNG TỪ (121–140, 452–491)
-# Nguồn: 第7課, 第24課 và 第25課 (PDF người dùng gửi 2026-10-13) của tài liệu N3準備 文字語彙
+# N3 JUNBI — 文字語彙 · ĐỘNG TỪ (121–159, 452–491)
+# Nguồn: 第7課, 第8課 (gửi 2026-12-10), 第24課 và 第25課 (PDF người dùng gửi 2026-10-13) của tài liệu N3準備 文字語彙
 # Định dạng: xem data-source/n3-junbi/vocabulary/README.md
 #
 # Khác file danh từ ở hai chỗ:
@@ -194,6 +194,193 @@
 読: こんど、かのじょをしょくじにさそおうとおもう。
 文法: thể ý chí ＋と思う = định sẽ ~ — ý định vừa nảy ra lúc nói
 連: 誘いを受ける ＞＜ 誘いを断る (ことわる) = Nhận lời mời ＞＜ Từ chối lời mời
+
+# ── 第8課：141〜159 ─────────────────────────────────────────────
+
+# nguồn: bai-81-tu-vung-cai-thien-141-150.pdf (bản PDF này in trọn 第8課: 141–159;
+# chỉ tên file cho biết buổi 8.1 là 141–150, nên 151–159 là buổi 8.2)
+## 141–150 = Bài 8.1 · Đãi, gửi giữ, quyết định, chụp chép, nhớ và đăng ký
+141. (に・を)おごる = Đãi, chiêu đãi
+・今日は後輩に焼肉を[おごった]。| Hôm nay tôi đã đãi đàn em món thịt nướng.
+読: きょうはこうはいにやきにくをおごった。
+文法: 人に～をおごる = đãi ai món gì (người đi với に, món đi với を)
+・今日の飲み会は課長の[おごり]だった。| Buổi nhậu hôm nay do trưởng phòng bao.
+読: きょうののみかいはかちょうのおごりだった。
+文法: 人のおごり = do ai đó đãi — おごり là danh từ của おごる (V ます bỏ ます)
+
+142. (を)預かる (あずかる) = DỰ ; Trông, giữ, chăm sóc
+・旅行に行く友達から犬を[預かる]ことになった。| Tôi được bạn đi du lịch nhờ trông giúp con chó.
+読: りょこうにいくともだちからいぬをあずかることになった。
+文法: 人から～を預かる = nhận giữ ~ của ai (sách gạch dưới から); V る＋ことになった = (được) quyết định là sẽ ~, không phải tự mình quyết
+
+143. (を)預ける (あずける) = DỰ ; Gửi, nhờ trông
+・銀行にお金を[預ける]と、利子がつく。| Gửi tiền vào ngân hàng thì sẽ có lãi.
+読: ぎんこうにおかねをあずけると、りしがつく。
+文法: 所に～を預ける = gửi ~ vào chỗ nào (sách gạch dưới に); ～と = hễ ~ là (kết quả tất yếu)
+・保育園に子供を[預けて]働く。| Gửi con ở nhà trẻ rồi đi làm.
+読: ほいくえんにこどもをあずけてはたらく。
+文法: V て＋V = làm việc này rồi tới việc kia
+対: 預かる (あずかる) = Nhận giữ, trông hộ
+
+144. (が)決まる (きまる) = QUYẾT ; Được quyết định/ Cố định
+・帰国の日が[決まった]。| Ngày về nước đã được quyết định.
+読: きこくのひがきまった。
+・みんなで話し合って、旅行の行き先は北海道に[決まった]。| Mọi người bàn với nhau, cuối cùng điểm đến của chuyến du lịch được chốt là Hokkaido.
+読: みんなではなしあって、りょこうのいきさきはほっかいどうにきまった。
+文法: ～に決まる = được chốt là ~; みんなで = cả mọi người cùng
+# Sách tô đỏ 決まった đầu tiên; đánh dấu cả hai chỗ để chỗ kia không lộ đáp án.
+・父は毎朝[決まった]時間にうちを出て、[決まった]時間に帰ってくる。| Sáng nào bố cũng ra khỏi nhà vào giờ cố định và về nhà vào giờ cố định.
+読: ちちはまいあさきまったじかんにうちをでて、きまったじかんにかえってくる。
+文法: 決まった＋N = N cố định (決まった時間 = giờ cố định); V てくる = ~ về (hướng về phía người nói)
+・合格・優勝・転勤…が[決まった]。| Đã chắc chắn đỗ / vô địch / chuyển công tác…
+読: ごうかく・ゆうしょう・てんきん…がきまった。
+・世界最高得点を出して、優勝が[決まった]。| Lập điểm số cao nhất thế giới nên đã chắc chức vô địch.
+読: せかいさいこうとくてんをだして、ゆうしょうがきまった。
+文法: ～て = vì ~ nên (nguyên nhân); 得点を出す = ghi điểm, đạt điểm số
+
+145. (を)決める (きめる) = QUYẾT ; Quyết định/ Chọn
+・進学か就職か、早く[決めた]方がいいですよ。| Học lên hay đi làm, nên quyết sớm đấy.
+読: しんがくかしゅうしょくか、はやくきめたほうがいいですよ。
+文法: A か B か = A hay B; V た方がいい = nên ~
+・朝はパンとコーヒーに[決めて]いる。| Buổi sáng tôi luôn chọn bánh mì với cà phê.
+読: あさはパンとコーヒーにきめている。
+文法: ～に決めている = luôn chọn ~ (thói quen đã định sẵn)
+
+146. (が)写る (うつる) = TẢ ; Chụp
+・このカメラは暗いところでもよく[写る]。| Chiếc máy ảnh này chụp chỗ tối cũng rõ.
+読: このカメラはくらいところでもよくうつる。
+文法: ～でも = kể cả ~ cũng
+・「この写真、よく[写って]いるね。」（≒良い写真）| "Bức ảnh này chụp đẹp nhỉ." (≒ ảnh đẹp)
+読: 「このしゃしん、よくうつっているね。」（≒よいしゃしん）
+文法: よく写っている = (ảnh) lên đẹp, rõ — tự động từ: ảnh / người "lên hình"
+# Sách ghi nghĩa "Biết chụp"; 写真写り là người hay vật lên ảnh đẹp hay xấu.
+連: 写真写り (しゃしんうつり) = Độ ăn ảnh — 写真写りがいい = ăn ảnh
+
+147. (を)写す (うつす) = TẢ ; Chụp (ảnh)/ Chép
+・素晴らしい風景を写真に[写した]。| Tôi chụp lại phong cảnh tuyệt đẹp.
+読: すばらしいふうけいをしゃしんにうつした。
+文法: ～を写真に写す = chụp ~ vào ảnh
+・黒板の字をノートに[写した]。| Tôi chép chữ trên bảng vào vở.
+読: こくばんのじをノートにうつした。
+文法: A を B に写す = chép A vào B
+使い方: 写真を写す (△) ・ 写真を撮る (とる, ◯) — nói "chụp ảnh" thì dùng 撮る
+
+148. (を)思い出す (おもいだす) = TƯ XUẤT ; Nhớ lại/ Nhớ ra
+・毎年春になると、高校の入学式を[思い出す]。| Năm nào cứ tới mùa xuân là tôi lại nhớ tới lễ nhập học cấp ba.
+読: まいとしはるになると、こうこうのにゅうがくしきをおもいだす。
+文法: ～になると = hễ tới ~ là
+・忘れていたことを急に[思い出した]。| Tôi chợt nhớ ra chuyện đã quên.
+読: わすれていたことをきゅうにおもいだした。
+文法: V ていた＋こと = chuyện đã (đang) ~; 急に = đột nhiên
+
+149. (を)教わる (おそわる) = GIÁO ; Học từ (ai đó)
+・この料理の作り方は母{から/に}[教わりました]。| Cách nấu món này tôi học từ mẹ.
+読: このりょうりのつくりかたははは{から/に}おそわりました。
+文法: 人から/に～を教わる = học ~ từ ai — người dạy đi với から hoặc に; V ます＋方 = cách ~
+対: 教える (おしえる) = Dạy
+
+150. (を)申し込む (もうしこむ) = THÂN NHẬP ; Đăng ký/ Cầu hôn
+・パーティーの参加を[申し込む]。| Đăng ký tham gia bữa tiệc.
+読: パーティーのさんかをもうしこむ。
+・恋人に結婚を[申し込む]。| Cầu hôn người yêu.
+読: こいびとにけっこんをもうしこむ。
+文法: 人に～を申し込む = đề nghị ~ với ai (結婚を申し込む = cầu hôn)
+
+# nguồn: bai-81-tu-vung-cai-thien-141-150.pdf (cùng bản PDF với cụm trên)
+## 151–159 = Bài 8.2 · Từ chối, tìm thấy, bắt giữ; lên và xuống
+151. (を)断る (ことわる) = ĐOẠN ; Từ chối/ Xin phép
+# 意味① Từ chối: ba câu đầu. 意味② Xin phép (báo trước): câu cuối — sách ghi "Được phép".
+・頼まれた仕事を[断った]。| Tôi đã từ chối việc được nhờ.
+読: たのまれたしごとをことわった。
+文法: thể bị động 頼まれた＋N = N mà mình được nhờ
+・借金を申し込んだが[断られた]。| Tôi hỏi vay tiền nhưng bị từ chối.
+読: しゃっきんをもうしこんだがことわられた。
+文法: ～が = nhưng; thể bị động 断られる = bị từ chối
+・すみません、この仕事は[お断りさせて]いただきます。| Xin lỗi, cho phép tôi xin từ chối công việc này.
+読: すみません、このしごとはおことわりさせていただきます。
+文法: お＋V ます＋させていただく = cho phép tôi được ~ (khiêm nhường, rất lịch sự)
+# Sách in させてまらった — lỗi in của させてもらった.
+・急用ができたので、先生に[断って]早退させてもらった。| Có việc gấp nên tôi xin phép thầy rồi về sớm.
+読: きゅうようができたので、せんせいにことわってそうたいさせてもらった。
+文法: 人に断って～ = báo / xin phép ai trước rồi ~; V させてもらう = được cho phép ~
+
+152. (が)見つかる (みつかる) = KIẾN ; Tìm thấy/ Bị phát hiện
+・なくなったと思っていた指輪が、ソファーの下{で/から}[見つかった]。| Chiếc nhẫn tưởng đã mất được tìm thấy dưới ghế sofa.
+読: なくなったとおもっていたゆびわが、ソファーのした{で/から}みつかった。
+文法: ～と思っていた＋N = N mà mình (đã) tưởng là ~; 見つかる là tự động từ — vật đi với が
+・高校生の時、タバコを吸っていたら、先生に[見つかって]怒られた。| Hồi cấp ba, đang hút thuốc thì bị thầy phát hiện và mắng.
+読: こうこうせいのとき、タバコをすっていたら、せんせいにみつかっておこられた。
+文法: 人に見つかる = bị ai phát hiện; ～ていたら = đang ~ thì; thể bị động 怒られる = bị mắng
+
+153. (を)見つける (みつける) = KIẾN ; Tìm thấy
+・なくなったと思っていた指輪を、ソファーの下で[見つけた]。| Tôi đã tìm thấy chiếc nhẫn tưởng đã mất ở dưới ghế sofa.
+読: なくなったとおもっていたゆびわを、ソファーのしたでみつけた。
+文法: 見つける là tha động từ — vật đi với を (so với 指輪が見つかる)
+対: 見つかる (みつかる) = Được tìm thấy
+
+154. (が)捕まる (つかまる) = BỘ ; Bị bắt/ Tóm
+・犯人が警察に[捕まった]。| Thủ phạm đã bị cảnh sát bắt.
+読: はんにんがけいさつにつかまった。
+文法: 人に捕まる = bị ai bắt — tự động từ, không cần thể bị động
+・電車で立っているときはいつもつり革に[捕まって]いる。| Khi đứng trên tàu, tôi luôn nắm tay vịn.
+読: でんしゃでたっているときはいつもつりかわにつかまっている。
+文法: ～に捕まる = bám vào, nắm lấy ~; V ている時 = lúc đang ~
+
+# Sách in (が)捕まえる, nhưng đây là tha động từ (泥棒を捕まえる) nên ghi (を).
+155. (を)捕まえる (つかまえる) = BỘ ; Tóm/ Bắt
+# Sách in 捕また — lỗi in của 捕まえた.
+・警察が泥棒を[捕まえた]。| Cảnh sát đã bắt được tên trộm.
+読: けいさつがどろぼうをつかまえた。
+# Sách in 川で魚を(捕まる・捕まえる) và gạch bỏ 捕まる: có を thì phải là 捕まえる.
+・川で魚を[捕まえる]。| Bắt cá ở sông.
+読: かわでさかなをつかまえる。
+文法: を＋tha động từ 捕まえる; 捕まる không đi với を
+対: 捕まる (つかまる) = Bị bắt
+
+156. (が)乗る (のる) = THỪA ; Lên xe
+・毎朝、電車に[乗って]学校に通っている。| Sáng nào tôi cũng đi tàu tới trường.
+読: まいあさ、でんしゃにのってがっこうにかよっている。
+文法: 乗り物に乗る = lên / đi xe (xe đi với に); ～に通う = đi đều đặn tới ~
+
+157. (を)乗せる (のせる) = THỪA ; Đèo, chở, cho đi nhờ
+・東京まで[乗せて]くれませんか？| Cho tôi đi nhờ tới Tokyo được không?
+読: とうきょうまでのせてくれませんか？
+文法: ～てくれませんか = nhờ ai làm giúp, lịch sự
+対: 乗る (のる) = Lên xe
+
+158. (が)降りる/下りる (おりる/おりる) = GIÁNG/HẠ ; Xuống xe/ Xuống cầu thang/ Ngừng kinh doanh/ Được, cho phép
+# 意味① Xuống xe: câu 1. 意味② Xuống cầu thang: câu 2. 意味③ Ngừng kinh doanh: câu 3
+# (sách in câu này không có 下りる, đúng ra là (店の)シャッターが下りる).
+# 意味④ Được cho phép: câu cuối.
+・電車を[降りる]。| Xuống tàu.
+読: でんしゃをおりる。
+文法: 乗り物を降りる = xuống xe — điểm rời đi đi với を
+・2階から1階に[下りる]。階段を[下りる]。| Đi từ tầng 2 xuống tầng 1. Đi xuống cầu thang.
+読: にかいからいっかいにおりる。かいだんをおりる。
+文法: ～から～に = từ ~ tới ~; 階段を下りる = を chỉ quãng đường đi qua
+・景気が悪いらしく、潰れた店が多い。| Hình như kinh tế đang xấu nên nhiều cửa hàng đã đóng cửa.
+読: けいきがわるいらしく、つぶれたみせがおおい。
+文法: ～らしく = hình như ~ nên (らしい ở thể nối); 潰れる = phá sản, đóng cửa
+・何度も頼んで、やっと許可が[下りた]。| Nhờ đi nhờ lại mãi, cuối cùng giấy phép cũng được cấp.
+読: なんどもたのんで、やっときょかがおりた。
+文法: やっと = cuối cùng thì (sau bao chờ đợi); 許可が下りる = được cấp phép
+対: に乗る (のる) = Lên xe
+対: 階段を上がる (かいだんをあがる, kết quả) ・ 階段を上る (かいだんをのぼる, quá trình)
+
+159. (を)降ろす/下ろす (おろす/おろす) = GIÁNG/HẠ ; Cho xuống/ Dỡ xuống/ Hạ xuống/ Rút tiền
+・（タクシーの客が）「あの銀行の前で[降ろして]ください。」| (Khách đi taxi:) "Cho tôi xuống trước ngân hàng kia."
+読: （タクシーのきゃくが）「あのぎんこうのまえでおろしてください。」
+文法: 人を降ろす = cho ai xuống xe; V てください = hãy ~
+・棚の上から荷物を[降ろす]。| Dỡ hành lý từ trên giá xuống.
+読: たなのうえからにもつをおろす。
+・「賛成の方は手をあげてください。」「はい、[降ろして]ください。」| "Ai tán thành xin giơ tay." "Rồi, mời hạ tay xuống."
+読: 「さんせいのかたはてをあげてください。」「はい、おろしてください。」
+文法: ～の方 = vị, người (lịch sự hơn 人)
+・ATMからお金を[下ろして]くるから、ちょい待ち。| Tôi đi rút tiền ở ATM rồi quay lại, đợi chút nhé.
+読: ATMからおかねをおろしてくるから、ちょいまち。
+文法: V てくる = đi ~ rồi quay lại; ちょい待ち = đợi chút (văn nói, rút gọn của ちょっと待って)
+対: 上げる・挙げる (あげる) = Giơ lên (tay)
+対: 預ける・入れる (あずける・いれる) = Gửi, nạp (tiền)
 
 # ── 第24課：452〜470 ────────────────────────────────────────────
 

@@ -1,7 +1,7 @@
 {
   "id": "02-dong-tu",
   "name": "Động từ",
-  "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第24課 (452–470) và 第25課 (471–491)",
+  "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第24課 (452–470) và 第25課 (471–491)",
   "kind": "vocabulary",
   "parent": "",
   "group": "",
@@ -13,6 +13,14 @@
     {
       "label": "131–140",
       "title": "Bài 7.2 · Nói năng, chăm sóc và việc nhà"
+    },
+    {
+      "label": "141–150",
+      "title": "Bài 8.1 · Đãi, gửi giữ, quyết định, chụp chép, nhớ và đăng ký"
+    },
+    {
+      "label": "151–159",
+      "title": "Bài 8.2 · Từ chối, tìm thấy, bắt giữ; lên và xuống"
     },
     {
       "label": "452–460",
@@ -775,6 +783,724 @@
         {
           "label": "連",
           "text": "誘いを受ける ＞＜ 誘いを断る (ことわる) = Nhận lời mời ＞＜ Từ chối lời mời"
+        }
+      ]
+    },
+    {
+      "id": "8dc6f000370cf694",
+      "number": 141,
+      "group": "141–150",
+      "particle": "に・を",
+      "japanese": "おごる",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Đãi, chiêu đãi",
+      "examples": [
+        {
+          "id": "b68e108580c4ac01",
+          "japanese": "今日は後輩に焼肉をおごった。",
+          "vietnamese": "Hôm nay tôi đã đãi đàn em món thịt nướng.",
+          "reading": "きょうはこうはいにやきにくをおごった。",
+          "grammar": "人に～をおごる = đãi ai món gì (người đi với に, món đi với を)",
+          "targets": [
+            "おごった"
+          ]
+        },
+        {
+          "id": "a6388aec4d563c05",
+          "japanese": "今日の飲み会は課長のおごりだった。",
+          "vietnamese": "Buổi nhậu hôm nay do trưởng phòng bao.",
+          "reading": "きょうののみかいはかちょうのおごりだった。",
+          "grammar": "人のおごり = do ai đó đãi — おごり là danh từ của おごる (V ます bỏ ます)",
+          "targets": [
+            "おごり"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "1bfc1882d6547c48",
+      "number": 142,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "預かる",
+      "reading": "あずかる",
+      "hanViet": "DỰ",
+      "vietnamese": "Trông, giữ, chăm sóc",
+      "examples": [
+        {
+          "id": "1257a6307cd6122e",
+          "japanese": "旅行に行く友達から犬を預かることになった。",
+          "vietnamese": "Tôi được bạn đi du lịch nhờ trông giúp con chó.",
+          "reading": "りょこうにいくともだちからいぬをあずかることになった。",
+          "grammar": "人から～を預かる = nhận giữ ~ của ai (sách gạch dưới から); V る＋ことになった = (được) quyết định là sẽ ~, không phải tự mình quyết",
+          "targets": [
+            "預かる"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "2b096ef3d023fcec",
+      "number": 143,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "預ける",
+      "reading": "あずける",
+      "hanViet": "DỰ",
+      "vietnamese": "Gửi, nhờ trông",
+      "examples": [
+        {
+          "id": "5521206d61730032",
+          "japanese": "銀行にお金を預けると、利子がつく。",
+          "vietnamese": "Gửi tiền vào ngân hàng thì sẽ có lãi.",
+          "reading": "ぎんこうにおかねをあずけると、りしがつく。",
+          "grammar": "所に～を預ける = gửi ~ vào chỗ nào (sách gạch dưới に); ～と = hễ ~ là (kết quả tất yếu)",
+          "targets": [
+            "預ける"
+          ]
+        },
+        {
+          "id": "f9038f7e67a68fee",
+          "japanese": "保育園に子供を預けて働く。",
+          "vietnamese": "Gửi con ở nhà trẻ rồi đi làm.",
+          "reading": "ほいくえんにこどもをあずけてはたらく。",
+          "grammar": "V て＋V = làm việc này rồi tới việc kia",
+          "targets": [
+            "預けて"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "預かる (あずかる) = Nhận giữ, trông hộ"
+        }
+      ]
+    },
+    {
+      "id": "5c426ccdeb4b9886",
+      "number": 144,
+      "group": "141–150",
+      "particle": "が",
+      "japanese": "決まる",
+      "reading": "きまる",
+      "hanViet": "QUYẾT",
+      "vietnamese": "Được quyết định/ Cố định",
+      "examples": [
+        {
+          "id": "25e8c3813c8d0283",
+          "japanese": "帰国の日が決まった。",
+          "vietnamese": "Ngày về nước đã được quyết định.",
+          "reading": "きこくのひがきまった。",
+          "grammar": "",
+          "targets": [
+            "決まった"
+          ]
+        },
+        {
+          "id": "9d3f90867ab34bb4",
+          "japanese": "みんなで話し合って、旅行の行き先は北海道に決まった。",
+          "vietnamese": "Mọi người bàn với nhau, cuối cùng điểm đến của chuyến du lịch được chốt là Hokkaido.",
+          "reading": "みんなではなしあって、りょこうのいきさきはほっかいどうにきまった。",
+          "grammar": "～に決まる = được chốt là ~; みんなで = cả mọi người cùng",
+          "targets": [
+            "決まった"
+          ]
+        },
+        {
+          "id": "ac6158279ec411aa",
+          "japanese": "父は毎朝決まった時間にうちを出て、決まった時間に帰ってくる。",
+          "vietnamese": "Sáng nào bố cũng ra khỏi nhà vào giờ cố định và về nhà vào giờ cố định.",
+          "reading": "ちちはまいあさきまったじかんにうちをでて、きまったじかんにかえってくる。",
+          "grammar": "決まった＋N = N cố định (決まった時間 = giờ cố định); V てくる = ~ về (hướng về phía người nói)",
+          "targets": [
+            "決まった"
+          ]
+        },
+        {
+          "id": "42bc83d08e9cc95f",
+          "japanese": "合格・優勝・転勤…が決まった。",
+          "vietnamese": "Đã chắc chắn đỗ / vô địch / chuyển công tác…",
+          "reading": "ごうかく・ゆうしょう・てんきん…がきまった。",
+          "grammar": "",
+          "targets": [
+            "決まった"
+          ]
+        },
+        {
+          "id": "25b6aeb6ddfa5a27",
+          "japanese": "世界最高得点を出して、優勝が決まった。",
+          "vietnamese": "Lập điểm số cao nhất thế giới nên đã chắc chức vô địch.",
+          "reading": "せかいさいこうとくてんをだして、ゆうしょうがきまった。",
+          "grammar": "～て = vì ~ nên (nguyên nhân); 得点を出す = ghi điểm, đạt điểm số",
+          "targets": [
+            "決まった"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "88f9afb62f91903d",
+      "number": 145,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "決める",
+      "reading": "きめる",
+      "hanViet": "QUYẾT",
+      "vietnamese": "Quyết định/ Chọn",
+      "examples": [
+        {
+          "id": "d193dada9b28db55",
+          "japanese": "進学か就職か、早く決めた方がいいですよ。",
+          "vietnamese": "Học lên hay đi làm, nên quyết sớm đấy.",
+          "reading": "しんがくかしゅうしょくか、はやくきめたほうがいいですよ。",
+          "grammar": "A か B か = A hay B; V た方がいい = nên ~",
+          "targets": [
+            "決めた"
+          ]
+        },
+        {
+          "id": "6065099fcde4b83c",
+          "japanese": "朝はパンとコーヒーに決めている。",
+          "vietnamese": "Buổi sáng tôi luôn chọn bánh mì với cà phê.",
+          "reading": "あさはパンとコーヒーにきめている。",
+          "grammar": "～に決めている = luôn chọn ~ (thói quen đã định sẵn)",
+          "targets": [
+            "決めて"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "02db4c21f5b6486c",
+      "number": 146,
+      "group": "141–150",
+      "particle": "が",
+      "japanese": "写る",
+      "reading": "うつる",
+      "hanViet": "TẢ",
+      "vietnamese": "Chụp",
+      "examples": [
+        {
+          "id": "18f328c199ead55a",
+          "japanese": "このカメラは暗いところでもよく写る。",
+          "vietnamese": "Chiếc máy ảnh này chụp chỗ tối cũng rõ.",
+          "reading": "このカメラはくらいところでもよくうつる。",
+          "grammar": "～でも = kể cả ~ cũng",
+          "targets": [
+            "写る"
+          ]
+        },
+        {
+          "id": "1bc6034020dde4ae",
+          "japanese": "「この写真、よく写っているね。」（≒良い写真）",
+          "vietnamese": "\"Bức ảnh này chụp đẹp nhỉ.\" (≒ ảnh đẹp)",
+          "reading": "「このしゃしん、よくうつっているね。」（≒よいしゃしん）",
+          "grammar": "よく写っている = (ảnh) lên đẹp, rõ — tự động từ: ảnh / người \"lên hình\"",
+          "targets": [
+            "写って"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "連",
+          "text": "写真写り (しゃしんうつり) = Độ ăn ảnh — 写真写りがいい = ăn ảnh"
+        }
+      ]
+    },
+    {
+      "id": "c19c10952b4b5f3f",
+      "number": 147,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "写す",
+      "reading": "うつす",
+      "hanViet": "TẢ",
+      "vietnamese": "Chụp (ảnh)/ Chép",
+      "examples": [
+        {
+          "id": "1fb8c217cf735630",
+          "japanese": "素晴らしい風景を写真に写した。",
+          "vietnamese": "Tôi chụp lại phong cảnh tuyệt đẹp.",
+          "reading": "すばらしいふうけいをしゃしんにうつした。",
+          "grammar": "～を写真に写す = chụp ~ vào ảnh",
+          "targets": [
+            "写した"
+          ]
+        },
+        {
+          "id": "83dc0481efc8ed79",
+          "japanese": "黒板の字をノートに写した。",
+          "vietnamese": "Tôi chép chữ trên bảng vào vở.",
+          "reading": "こくばんのじをノートにうつした。",
+          "grammar": "A を B に写す = chép A vào B",
+          "targets": [
+            "写した"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "使い方",
+          "text": "写真を写す (△) ・ 写真を撮る (とる, ◯) — nói \"chụp ảnh\" thì dùng 撮る"
+        }
+      ]
+    },
+    {
+      "id": "dd5771a50c16f16f",
+      "number": 148,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "思い出す",
+      "reading": "おもいだす",
+      "hanViet": "TƯ XUẤT",
+      "vietnamese": "Nhớ lại/ Nhớ ra",
+      "examples": [
+        {
+          "id": "17c321ee6217b1ba",
+          "japanese": "毎年春になると、高校の入学式を思い出す。",
+          "vietnamese": "Năm nào cứ tới mùa xuân là tôi lại nhớ tới lễ nhập học cấp ba.",
+          "reading": "まいとしはるになると、こうこうのにゅうがくしきをおもいだす。",
+          "grammar": "～になると = hễ tới ~ là",
+          "targets": [
+            "思い出す"
+          ]
+        },
+        {
+          "id": "124ed4f36950aa4f",
+          "japanese": "忘れていたことを急に思い出した。",
+          "vietnamese": "Tôi chợt nhớ ra chuyện đã quên.",
+          "reading": "わすれていたことをきゅうにおもいだした。",
+          "grammar": "V ていた＋こと = chuyện đã (đang) ~; 急に = đột nhiên",
+          "targets": [
+            "思い出した"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "253bec5b732c58a9",
+      "number": 149,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "教わる",
+      "reading": "おそわる",
+      "hanViet": "GIÁO",
+      "vietnamese": "Học từ (ai đó)",
+      "examples": [
+        {
+          "id": "d2ffc0e8d0250efa",
+          "japanese": "この料理の作り方は母{から/に}教わりました。",
+          "vietnamese": "Cách nấu món này tôi học từ mẹ.",
+          "reading": "このりょうりのつくりかたははは{から/に}おそわりました。",
+          "grammar": "人から/に～を教わる = học ~ từ ai — người dạy đi với から hoặc に; V ます＋方 = cách ~",
+          "targets": [
+            "教わりました"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "教える (おしえる) = Dạy"
+        }
+      ]
+    },
+    {
+      "id": "0e507d3eee4de656",
+      "number": 150,
+      "group": "141–150",
+      "particle": "を",
+      "japanese": "申し込む",
+      "reading": "もうしこむ",
+      "hanViet": "THÂN NHẬP",
+      "vietnamese": "Đăng ký/ Cầu hôn",
+      "examples": [
+        {
+          "id": "361da2d796d39f00",
+          "japanese": "パーティーの参加を申し込む。",
+          "vietnamese": "Đăng ký tham gia bữa tiệc.",
+          "reading": "パーティーのさんかをもうしこむ。",
+          "grammar": "",
+          "targets": [
+            "申し込む"
+          ]
+        },
+        {
+          "id": "34330de96a821098",
+          "japanese": "恋人に結婚を申し込む。",
+          "vietnamese": "Cầu hôn người yêu.",
+          "reading": "こいびとにけっこんをもうしこむ。",
+          "grammar": "人に～を申し込む = đề nghị ~ với ai (結婚を申し込む = cầu hôn)",
+          "targets": [
+            "申し込む"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "bff1312f41f37f8c",
+      "number": 151,
+      "group": "151–159",
+      "particle": "を",
+      "japanese": "断る",
+      "reading": "ことわる",
+      "hanViet": "ĐOẠN",
+      "vietnamese": "Từ chối/ Xin phép",
+      "examples": [
+        {
+          "id": "b418f3f0713b20f1",
+          "japanese": "頼まれた仕事を断った。",
+          "vietnamese": "Tôi đã từ chối việc được nhờ.",
+          "reading": "たのまれたしごとをことわった。",
+          "grammar": "thể bị động 頼まれた＋N = N mà mình được nhờ",
+          "targets": [
+            "断った"
+          ]
+        },
+        {
+          "id": "52bb4491735ffee2",
+          "japanese": "借金を申し込んだが断られた。",
+          "vietnamese": "Tôi hỏi vay tiền nhưng bị từ chối.",
+          "reading": "しゃっきんをもうしこんだがことわられた。",
+          "grammar": "～が = nhưng; thể bị động 断られる = bị từ chối",
+          "targets": [
+            "断られた"
+          ]
+        },
+        {
+          "id": "1132bb57f1bd4c81",
+          "japanese": "すみません、この仕事はお断りさせていただきます。",
+          "vietnamese": "Xin lỗi, cho phép tôi xin từ chối công việc này.",
+          "reading": "すみません、このしごとはおことわりさせていただきます。",
+          "grammar": "お＋V ます＋させていただく = cho phép tôi được ~ (khiêm nhường, rất lịch sự)",
+          "targets": [
+            "お断りさせて"
+          ]
+        },
+        {
+          "id": "6052d5d527231c53",
+          "japanese": "急用ができたので、先生に断って早退させてもらった。",
+          "vietnamese": "Có việc gấp nên tôi xin phép thầy rồi về sớm.",
+          "reading": "きゅうようができたので、せんせいにことわってそうたいさせてもらった。",
+          "grammar": "人に断って～ = báo / xin phép ai trước rồi ~; V させてもらう = được cho phép ~",
+          "targets": [
+            "断って"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "b4f8bbc23127478a",
+      "number": 152,
+      "group": "151–159",
+      "particle": "が",
+      "japanese": "見つかる",
+      "reading": "みつかる",
+      "hanViet": "KIẾN",
+      "vietnamese": "Tìm thấy/ Bị phát hiện",
+      "examples": [
+        {
+          "id": "ed1e4cbdd9f53bf4",
+          "japanese": "なくなったと思っていた指輪が、ソファーの下{で/から}見つかった。",
+          "vietnamese": "Chiếc nhẫn tưởng đã mất được tìm thấy dưới ghế sofa.",
+          "reading": "なくなったとおもっていたゆびわが、ソファーのした{で/から}みつかった。",
+          "grammar": "～と思っていた＋N = N mà mình (đã) tưởng là ~; 見つかる là tự động từ — vật đi với が",
+          "targets": [
+            "見つかった"
+          ]
+        },
+        {
+          "id": "b7fc2dde62904a05",
+          "japanese": "高校生の時、タバコを吸っていたら、先生に見つかって怒られた。",
+          "vietnamese": "Hồi cấp ba, đang hút thuốc thì bị thầy phát hiện và mắng.",
+          "reading": "こうこうせいのとき、タバコをすっていたら、せんせいにみつかっておこられた。",
+          "grammar": "人に見つかる = bị ai phát hiện; ～ていたら = đang ~ thì; thể bị động 怒られる = bị mắng",
+          "targets": [
+            "見つかって"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "52940ee164c862e5",
+      "number": 153,
+      "group": "151–159",
+      "particle": "を",
+      "japanese": "見つける",
+      "reading": "みつける",
+      "hanViet": "KIẾN",
+      "vietnamese": "Tìm thấy",
+      "examples": [
+        {
+          "id": "0dc805d3c95ddfcf",
+          "japanese": "なくなったと思っていた指輪を、ソファーの下で見つけた。",
+          "vietnamese": "Tôi đã tìm thấy chiếc nhẫn tưởng đã mất ở dưới ghế sofa.",
+          "reading": "なくなったとおもっていたゆびわを、ソファーのしたでみつけた。",
+          "grammar": "見つける là tha động từ — vật đi với を (so với 指輪が見つかる)",
+          "targets": [
+            "見つけた"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "見つかる (みつかる) = Được tìm thấy"
+        }
+      ]
+    },
+    {
+      "id": "23d9cf64fc58415c",
+      "number": 154,
+      "group": "151–159",
+      "particle": "が",
+      "japanese": "捕まる",
+      "reading": "つかまる",
+      "hanViet": "BỘ",
+      "vietnamese": "Bị bắt/ Tóm",
+      "examples": [
+        {
+          "id": "208ce9326d4c8727",
+          "japanese": "犯人が警察に捕まった。",
+          "vietnamese": "Thủ phạm đã bị cảnh sát bắt.",
+          "reading": "はんにんがけいさつにつかまった。",
+          "grammar": "人に捕まる = bị ai bắt — tự động từ, không cần thể bị động",
+          "targets": [
+            "捕まった"
+          ]
+        },
+        {
+          "id": "a837056d5a040626",
+          "japanese": "電車で立っているときはいつもつり革に捕まっている。",
+          "vietnamese": "Khi đứng trên tàu, tôi luôn nắm tay vịn.",
+          "reading": "でんしゃでたっているときはいつもつりかわにつかまっている。",
+          "grammar": "～に捕まる = bám vào, nắm lấy ~; V ている時 = lúc đang ~",
+          "targets": [
+            "捕まって"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "a94fa0a5dcf96bf2",
+      "number": 155,
+      "group": "151–159",
+      "particle": "を",
+      "japanese": "捕まえる",
+      "reading": "つかまえる",
+      "hanViet": "BỘ",
+      "vietnamese": "Tóm/ Bắt",
+      "examples": [
+        {
+          "id": "64de5d27ae7ef6db",
+          "japanese": "警察が泥棒を捕まえた。",
+          "vietnamese": "Cảnh sát đã bắt được tên trộm.",
+          "reading": "けいさつがどろぼうをつかまえた。",
+          "grammar": "",
+          "targets": [
+            "捕まえた"
+          ]
+        },
+        {
+          "id": "1016fd4da3d5db36",
+          "japanese": "川で魚を捕まえる。",
+          "vietnamese": "Bắt cá ở sông.",
+          "reading": "かわでさかなをつかまえる。",
+          "grammar": "を＋tha động từ 捕まえる; 捕まる không đi với を",
+          "targets": [
+            "捕まえる"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "捕まる (つかまる) = Bị bắt"
+        }
+      ]
+    },
+    {
+      "id": "e1d8102eb5dd3327",
+      "number": 156,
+      "group": "151–159",
+      "particle": "が",
+      "japanese": "乗る",
+      "reading": "のる",
+      "hanViet": "THỪA",
+      "vietnamese": "Lên xe",
+      "examples": [
+        {
+          "id": "3ce44ddf59c96ab1",
+          "japanese": "毎朝、電車に乗って学校に通っている。",
+          "vietnamese": "Sáng nào tôi cũng đi tàu tới trường.",
+          "reading": "まいあさ、でんしゃにのってがっこうにかよっている。",
+          "grammar": "乗り物に乗る = lên / đi xe (xe đi với に); ～に通う = đi đều đặn tới ~",
+          "targets": [
+            "乗って"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "c81ae76863a9d41c",
+      "number": 157,
+      "group": "151–159",
+      "particle": "を",
+      "japanese": "乗せる",
+      "reading": "のせる",
+      "hanViet": "THỪA",
+      "vietnamese": "Đèo, chở, cho đi nhờ",
+      "examples": [
+        {
+          "id": "0a6c8560a7772099",
+          "japanese": "東京まで乗せてくれませんか？",
+          "vietnamese": "Cho tôi đi nhờ tới Tokyo được không?",
+          "reading": "とうきょうまでのせてくれませんか？",
+          "grammar": "～てくれませんか = nhờ ai làm giúp, lịch sự",
+          "targets": [
+            "乗せて"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "乗る (のる) = Lên xe"
+        }
+      ]
+    },
+    {
+      "id": "80cc863c3a467a39",
+      "number": 158,
+      "group": "151–159",
+      "particle": "が",
+      "japanese": "降りる/下りる",
+      "reading": "おりる/おりる",
+      "hanViet": "GIÁNG/HẠ",
+      "vietnamese": "Xuống xe/ Xuống cầu thang/ Ngừng kinh doanh/ Được, cho phép",
+      "examples": [
+        {
+          "id": "90ce13363f6725e2",
+          "japanese": "電車を降りる。",
+          "vietnamese": "Xuống tàu.",
+          "reading": "でんしゃをおりる。",
+          "grammar": "乗り物を降りる = xuống xe — điểm rời đi đi với を",
+          "targets": [
+            "降りる"
+          ]
+        },
+        {
+          "id": "974c276bb4a4b2e9",
+          "japanese": "2階から1階に下りる。階段を下りる。",
+          "vietnamese": "Đi từ tầng 2 xuống tầng 1. Đi xuống cầu thang.",
+          "reading": "にかいからいっかいにおりる。かいだんをおりる。",
+          "grammar": "～から～に = từ ~ tới ~; 階段を下りる = を chỉ quãng đường đi qua",
+          "targets": [
+            "下りる"
+          ]
+        },
+        {
+          "id": "bae3dcf3b0657e9c",
+          "japanese": "景気が悪いらしく、潰れた店が多い。",
+          "vietnamese": "Hình như kinh tế đang xấu nên nhiều cửa hàng đã đóng cửa.",
+          "reading": "けいきがわるいらしく、つぶれたみせがおおい。",
+          "grammar": "～らしく = hình như ~ nên (らしい ở thể nối); 潰れる = phá sản, đóng cửa",
+          "targets": []
+        },
+        {
+          "id": "ad39599d5bcede65",
+          "japanese": "何度も頼んで、やっと許可が下りた。",
+          "vietnamese": "Nhờ đi nhờ lại mãi, cuối cùng giấy phép cũng được cấp.",
+          "reading": "なんどもたのんで、やっときょかがおりた。",
+          "grammar": "やっと = cuối cùng thì (sau bao chờ đợi); 許可が下りる = được cấp phép",
+          "targets": [
+            "下りた"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "に乗る (のる) = Lên xe"
+        },
+        {
+          "label": "対",
+          "text": "階段を上がる (かいだんをあがる, kết quả) ・ 階段を上る (かいだんをのぼる, quá trình)"
+        }
+      ]
+    },
+    {
+      "id": "d784634c905a9d07",
+      "number": 159,
+      "group": "151–159",
+      "particle": "を",
+      "japanese": "降ろす/下ろす",
+      "reading": "おろす/おろす",
+      "hanViet": "GIÁNG/HẠ",
+      "vietnamese": "Cho xuống/ Dỡ xuống/ Hạ xuống/ Rút tiền",
+      "examples": [
+        {
+          "id": "d8e087bb04deb730",
+          "japanese": "（タクシーの客が）「あの銀行の前で降ろしてください。」",
+          "vietnamese": "(Khách đi taxi:) \"Cho tôi xuống trước ngân hàng kia.\"",
+          "reading": "（タクシーのきゃくが）「あのぎんこうのまえでおろしてください。」",
+          "grammar": "人を降ろす = cho ai xuống xe; V てください = hãy ~",
+          "targets": [
+            "降ろして"
+          ]
+        },
+        {
+          "id": "3c599705c9b2666e",
+          "japanese": "棚の上から荷物を降ろす。",
+          "vietnamese": "Dỡ hành lý từ trên giá xuống.",
+          "reading": "たなのうえからにもつをおろす。",
+          "grammar": "",
+          "targets": [
+            "降ろす"
+          ]
+        },
+        {
+          "id": "0fc51a14a3a89e1c",
+          "japanese": "「賛成の方は手をあげてください。」「はい、降ろしてください。」",
+          "vietnamese": "\"Ai tán thành xin giơ tay.\" \"Rồi, mời hạ tay xuống.\"",
+          "reading": "「さんせいのかたはてをあげてください。」「はい、おろしてください。」",
+          "grammar": "～の方 = vị, người (lịch sự hơn 人)",
+          "targets": [
+            "降ろして"
+          ]
+        },
+        {
+          "id": "658dfceb0f121b6e",
+          "japanese": "ATMからお金を下ろしてくるから、ちょい待ち。",
+          "vietnamese": "Tôi đi rút tiền ở ATM rồi quay lại, đợi chút nhé.",
+          "reading": "ATMからおかねをおろしてくるから、ちょいまち。",
+          "grammar": "V てくる = đi ~ rồi quay lại; ちょい待ち = đợi chút (văn nói, rút gọn của ちょっと待って)",
+          "targets": [
+            "下ろして"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "上げる・挙げる (あげる) = Giơ lên (tay)"
+        },
+        {
+          "label": "対",
+          "text": "預ける・入れる (あずける・いれる) = Gửi, nạp (tiền)"
         }
       ]
     },
