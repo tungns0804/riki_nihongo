@@ -1,0 +1,128 @@
+# N3 JUNBI — KANJI · Bài 20
+# Nguồn: PDF "N3 準備 ― 漢字 ―「漢字ハンバーガー」 · BUỔI 20" (download.pdf), thẻ 1–11.
+#
+# Cách chép như Bài 3 và Bài 9: chữ, âm Hán Việt, 音, 訓, cách nhớ (覚:) và câu ví dụ chép
+# từ PDF. NGHĨA lấy đúng chữ in HOA trong câu cách nhớ; riêng 越 câu cách nhớ chỉ in HOA
+# "VIỆT NAM" nên thêm nghĩa "vượt qua" của 越える. PDF không in số nét nên để trống. Từ
+# ghép là các từ gạch chân trong câu ví dụ. Bản dịch câu ví dụ và dòng 読: là phần thêm
+# vào — PDF chỉ chú âm vài chữ.
+#
+# Ghi chú của PDF (怖い＜恐怖, ぶ厚い＞厚い, 越える／超える) chép thành dòng 注: dưới câu
+# ví dụ đi kèm. 訓 của 圧 chép đúng PDF (お.す) dù cách viết thường gặp là 押す.
+
+布,BỐ,vải,フ,ぬの,|布マスク (ぬのマスク)=khẩu trang vải;財布 (さいふ)=ví tiền;布団 (ふとん)=chăn đệm (futon)
+覚: Bạn tôi làm cái khăn (巾) từ VẢI rất đẹp.
+・何度も洗える布マスク | Khẩu trang vải giặt được nhiều lần
+読: なんどもあらえるぬのマスク
+・財布を家に忘れてきた。| Tôi để quên ví ở nhà rồi.
+読: さいふをいえにわすれてきた。
+・冬の朝はなかなか布団から出られない。| Sáng mùa đông mãi mà không ra khỏi chăn được.
+読: ふゆのあさはなかなかふとんからでられない。
+
+怖,BỐ,sợ hãi,フ,こわ.い,|怖い (こわい)=sợ, đáng sợ;恐怖 (きょうふ)=nỗi sợ hãi
+覚: Khủng bố dùng vải (布) che mặt đe doạ người khác SỢ HÃI thót tim (忄).
+・母が怒るとおによりも怖い。| Mẹ mà nổi giận thì còn đáng sợ hơn cả quỷ.
+読: ははがおこるとおによりもこわい。
+・日本人と話す時も怖くない！| Nói chuyện với người Nhật cũng không sợ!
+読: にほんじんとはなすときもこわくない！
+・地震のゆれに恐怖を感じた。| Tôi thấy sợ hãi trước rung lắc của trận động đất.
+読: じしんのゆれにきょうふをかんじた。
+注: 怖い (dùng hằng ngày) ＜ 恐怖 (từ cứng, trang trọng)
+
+希,HI,hy vọng,キ,,|希望 (きぼう)=hy vọng, nguyện vọng
+覚: Sử dụng kéo cắt vải (布) HY VỌNG may được áo quần đẹp.
+・御社を希望した理由は給料がいいからです！| Lý do tôi chọn ứng tuyển vào quý công ty là vì lương cao!
+読: おんしゃをきぼうしたりゆうはきゅうりょうがいいからです！
+・最後まで希望を捨てない。| Không từ bỏ hy vọng đến phút cuối.
+読: さいごまできぼうをすてない。
+・一次会は、焼き肉希望～！！| Tăng một thì mình muốn đi thịt nướng～!!
+読: いちじかいは、やきにくきぼう～！！
+
+厚,HẬU,dày,コウ,あつ.い,|ぶ厚い (ぶあつい)=rất dày;厚い (あつい)=dày
+覚: Đứa trẻ (子) chạy vào sườn (厂) núi để tránh ánh nắng mặt trời (日) DÀY ĐẶC.
+・ぶ厚いステーキが食べたい！| Muốn ăn miếng bít tết thật dày!
+読: ぶあついステーキがたべたい！
+注: ぶ厚い ＞ 厚い (ぶ = rất)
+・厚い本 | Quyển sách dày
+読: あついほん
+・お湯が熱い　暑い日　厚いメガネ | Nước nóng · Ngày nóng nực · Kính dày
+読: おゆがあつい　あついひ　あついメガネ
+注: Ba chữ cùng đọc あつい: 熱い (vật nóng) · 暑い (trời nóng) · 厚い (dày). Âm On コウ là N2.
+
+原,NGUYÊN,thảo nguyên,ゲン,はら,|野原 (のはら)=cánh đồng;原因 (げんいん)=nguyên nhân;原作 (げんさく)=nguyên tác
+覚: Dòng nước nhỏ (小) trắng (白) chảy từ sườn (厂) đồi xuống THẢO NGUYÊN.
+・野原でピクニックがしたい。| Muốn đi dã ngoại ở cánh đồng.
+読: のはらでピクニックがしたい。
+・事故の原因を調べる。| Điều tra nguyên nhân vụ tai nạn.
+読: じこのげんいんをしらべる。
+・大ヒット映画の原作漫画を読んだ。| Tôi đã đọc bộ truyện tranh nguyên tác của bộ phim bom tấn.
+読: だいヒットえいがのげんさくまんがをよんだ。
+
+圧,ÁP,áp lực,アツ,お.す,|圧力 (あつりょく)=áp lực;圧倒的 (あっとうてき)=áp đảo;血圧 (けつあつ)=huyết áp
+覚: Dùng ÁP LỰC nén đất (土) xuống dưới sườn núi (厂).
+・「頑張って！期待しているから！」と部下に圧力をかける。| Gây áp lực cho cấp dưới: "Cố lên! Tôi kỳ vọng ở cậu đấy!"
+読: 「がんばって！きたいしているから！」とぶかにあつりょくをかける。
+・圧倒的な差で負けてしまった。| Thua với cách biệt áp đảo.
+読: あっとうてきなさでまけてしまった。
+・病院で血圧を測る。| Đo huyết áp ở bệnh viện.
+読: びょういんでけつあつをはかる。
+
+成,THÀNH,thành công,セイ,な.る・な.す,|成功 (せいこう)=thành công;完成 (かんせい)=hoàn thành;成長 (せいちょう)=trưởng thành, lớn lên;成績 (せいせき)=thành tích, điểm số;作成 (さくせい)=soạn, lập (tài liệu)
+覚: Người vượt qua (戈) muôn ngàn (万) khó khăn thì sẽ THÀNH CÔNG.
+・成功するためにがんばる。| Cố gắng để thành công.
+読: せいこうするためにがんばる。
+・ビルが完成する。| Toà nhà được hoàn thành.
+読: ビルがかんせいする。
+・子どもの成長はあっという間だ。| Trẻ con lớn nhanh như chớp mắt.
+読: こどものせいちょうはあっというまだ。
+・成績が急に上がった。| Điểm số tăng vọt.
+読: せいせきがきゅうにあがった。
+・上司に資料作成を頼まれた。| Tôi được sếp nhờ soạn tài liệu.
+読: じょうしにしりょうさくせいをたのまれた。
+
+感,CẢM,cảm giác,カン,,|感じる (かんじる)=cảm thấy;感情 (かんじょう)=cảm xúc;感想 (かんそう)=cảm tưởng;感謝 (かんしゃ)=cảm tạ, biết ơn;責任感 (せきにんかん)=tinh thần trách nhiệm
+覚: Trái tim (心) CẢM GIÁC sợ khi nhìn thấy người (口) có vũ khí (戈).
+・彼の優しさを感じた。| Tôi cảm nhận được sự dịu dàng của anh ấy.
+読: かれのやさしさをかんじた。
+・感情を表に出す事が苦手だ。| Tôi không giỏi bộc lộ cảm xúc ra ngoài.
+読: かんじょうをおもてにだすことがにがてだ。
+・（優勝後）感想をお願いします。| (Sau khi vô địch) Xin hãy chia sẻ cảm tưởng.
+読: （ゆうしょうご）かんそうをおねがいします。
+・ファンの皆さんに感謝ですね。| Phải cảm ơn các bạn người hâm mộ nhỉ.
+読: ファンのみなさんにかんしゃですね。
+・責任感をもって仕事をしている。| Tôi làm việc với tinh thần trách nhiệm.
+読: せきにんかんをもってしごとをしている。
+
+減,GIẢM,giảm,ゲン,へ.る・へ.らす,|減る (へる)=giảm;減給 (げんきゅう)=giảm lương;減少 (げんしょう)=sự giảm sút
+覚: Nước (氵) chảy khắp cả (咸) mọi nơi làm nước bị GIẢM.
+・コロナで給料が減った。| Vì Covid mà lương bị giảm.
+読: コロナできゅうりょうがへった。
+・トホホ…。＝減給になった。| Huhu… ＝ Bị giảm lương rồi.
+読: トホホ…。＝げんきゅうになった。
+・やった！体重が減った！| Yeah! Cân nặng giảm rồi!
+読: やった！たいじゅうがへった！
+・日本は人口が減少している。| Dân số Nhật Bản đang giảm.
+読: にほんはじんこうがげんしょうしている。
+
+越,VIỆT,vượt qua/ Việt Nam,エツ,こ.す・こ.える,|越す (こす)=vượt qua (năm);越える (こえる)=vượt qua;引っ越す (ひっこす)=chuyển nhà;越南 (えつなん)=Việt Nam
+覚: Bạn có biết người VIỆT NAM chạy (走) bộ 4500km thành công (成) là ai không.
+・年を越す。| Đón năm mới (qua năm).
+読: としをこす。
+・山を越える。| Vượt núi.
+読: やまをこえる。
+・隣に引っ越してきた「山田」と申します。つまらないものですが…。| Tôi là Yamada, mới chuyển đến nhà bên cạnh. Chút quà mọn…
+読: となりにひっこしてきた「やまだ」ともうします。つまらないものですが…。
+・ベトナムは漢字で「越南」と書く。| Việt Nam viết bằng chữ Hán là "越南".
+読: ベトナムはかんじで「えつなん」とかく。
+
+超,SIÊU,vượt quá,チョウ,こ.える・こ.す,|超える (こえる)=vượt quá;超過料金 (ちょうかりょうきん)=phí vượt mức;超 (ちょう)=siêu, cực kỳ
+覚: Sau khi đi ăn nhậu say, chạy (走) VƯỢT QUÁ tốc độ cho phép bị công an triệu tập (召).
+・機内持ち込みの荷物が7キロを超えてしまった。| Hành lý xách tay đã vượt quá 7 cân.
+読: きないもちこみのにもつがななキロをこえてしまった。
+・基本料金／超過料金 | Phí cơ bản / Phí vượt mức
+読: きほんりょうきん／ちょうかりょうきん
+・30度を超える暑さ | Cái nóng trên 30 độ
+読: さんじゅうどをこえるあつさ
+注: 越える = vượt qua thời gian, địa điểm, sang phía bên kia (山を越える) ・ 超える = vượt quá con số, mức (7キロを超える)
+・ぜんぶ食べ切ったの！？超すごい！！| Ăn hết sạch luôn á!? Siêu đỉnh!!
+読: ぜんぶたべきったの！？ちょうすごい！！

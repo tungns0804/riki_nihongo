@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-10T05:47:07.977Z",
+  "generatedAt": "2026-12-11T05:55:55.795Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -546,6 +546,17 @@
           "itemCount": 10,
           "order": 9,
           "file": "kanji/09-bai-9.json"
+        },
+        {
+          "id": "20-bai-20",
+          "name": "Bài 20",
+          "description": "11 chữ: nhóm có 布 (布 怖 希), nhóm có sườn núi 厂 (厚 原 圧), nhóm có 戈 (成 減 感) và bộ Tẩu 走 (越 超)",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 11,
+          "order": 20,
+          "file": "kanji/20-bai-20.json"
         },
         {
           "id": "01-bai-1-btvn",

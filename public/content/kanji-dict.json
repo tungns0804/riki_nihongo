@@ -2290,14 +2290,47 @@
       ],
       "units": []
     },
+    "厚": {
+      "hanViet": "HẬU",
+      "meaning": "dày",
+      "mnemonic": "Đứa trẻ (子) chạy vào sườn (厂) núi để tránh ánh nắng mặt trời (日) DÀY ĐẶC.",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "あつ.い"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
     "原": {
       "hanViet": "NGUYÊN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "thảo nguyên",
+      "mnemonic": "Dòng nước nhỏ (小) trắng (白) chảy từ sườn (厂) đồi xuống THẢO NGUYÊN.",
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "はら"
+      ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "去": {
       "hanViet": "KHỨ",
@@ -2887,6 +2920,27 @@
           "unit": "05-thoi-gian",
           "name": "Bài 5 · Thời gian",
           "courseName": "Combo Kanji N5-N4"
+        }
+      ]
+    },
+    "圧": {
+      "hanViet": "ÁP",
+      "meaning": "áp lực",
+      "mnemonic": "Dùng ÁP LỰC nén đất (土) xuống dưới sườn núi (厂).",
+      "onyomi": [
+        "アツ"
+      ],
+      "kunyomi": [
+        "お.す"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
         }
       ]
     },
@@ -3906,7 +3960,7 @@
     "布": {
       "hanViet": "BỐ",
       "meaning": "vải",
-      "mnemonic": "",
+      "mnemonic": "Bạn tôi làm cái khăn (巾) từ VẢI rất đẹp.",
       "onyomi": [
         "フ"
       ],
@@ -3914,19 +3968,37 @@
         "ぬの"
       ],
       "parts": [],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "希": {
       "hanViet": "HY",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "hy vọng",
+      "mnemonic": "Sử dụng kéo cắt vải (布) HY VỌNG may được áo quần đẹp.",
+      "onyomi": [
+        "キ"
+      ],
       "kunyomi": [],
       "parts": [
         "乂",
         "布"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "席": {
       "hanViet": "TỊCH",
@@ -4531,6 +4603,27 @@
         }
       ]
     },
+    "怖": {
+      "hanViet": "BỐ",
+      "meaning": "sợ hãi",
+      "mnemonic": "Khủng bố dùng vải (布) che mặt đe doạ người khác SỢ HÃI thót tim (忄).",
+      "onyomi": [
+        "フ"
+      ],
+      "kunyomi": [
+        "こわ.い"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
     "思": {
       "hanViet": "TƯ",
       "meaning": "",
@@ -4769,15 +4862,25 @@
     },
     "感": {
       "hanViet": "CẢM",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "cảm giác",
+      "mnemonic": "Trái tim (心) CẢM GIÁC sợ khi nhìn thấy người (口) có vũ khí (戈).",
+      "onyomi": [
+        "カン"
+      ],
       "kunyomi": [],
       "parts": [
         "咸",
         "心"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "慌": {
       "hanViet": "HOẢNG",
@@ -4841,15 +4944,28 @@
     },
     "成": {
       "hanViet": "THÀNH",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "thành công",
+      "mnemonic": "Người vượt qua (戈) muôn ngàn (万) khó khăn thì sẽ THÀNH CÔNG.",
+      "onyomi": [
+        "セイ"
+      ],
+      "kunyomi": [
+        "な.る",
+        "な.す"
+      ],
       "parts": [
         "𠂊",
         "戈"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "我": {
       "hanViet": "NGÃ",
@@ -6876,6 +6992,28 @@
         "曷"
       ],
       "units": []
+    },
+    "減": {
+      "hanViet": "GIẢM",
+      "meaning": "giảm",
+      "mnemonic": "Nước (氵) chảy khắp cả (咸) mọi nơi làm nước bị GIẢM.",
+      "onyomi": [
+        "ゲン"
+      ],
+      "kunyomi": [
+        "へ.る",
+        "へ.らす"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "渡": {
       "hanViet": "ĐỘ",
@@ -9759,17 +9897,52 @@
       ],
       "units": []
     },
+    "超": {
+      "hanViet": "SIÊU",
+      "meaning": "vượt quá",
+      "mnemonic": "Sau khi đi ăn nhậu say, chạy (走) VƯỢT QUÁ tốc độ cho phép bị công an triệu tập (召).",
+      "onyomi": [
+        "チョウ"
+      ],
+      "kunyomi": [
+        "こ.える",
+        "こ.す"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
     "越": {
       "hanViet": "VIỆT",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "vượt qua/ Việt Nam",
+      "mnemonic": "Bạn có biết người VIỆT NAM chạy (走) bộ 4500km thành công (成) là ai không.",
+      "onyomi": [
+        "エツ"
+      ],
+      "kunyomi": [
+        "こ.す",
+        "こ.える"
+      ],
       "parts": [
         "走",
         "戉"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "20-bai-20",
+          "name": "Bài 20",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "趣": {
       "hanViet": "THÚ",

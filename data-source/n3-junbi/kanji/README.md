@@ -61,6 +61,7 @@ của đúng những chữ đó bên `btvn-co-ban/kanji/` — cùng một websit
 | `03-bai-3`       | Bài 3      | 11 chữ bộ 彳, 殳 và nhóm 直, chép từ PDF 漢字ハンバーガー BUỔI 03, có cách nhớ và câu ví dụ |
 | `09-bai-9`       | Bài 9      | 10 chữ bộ Bối 貝, chép từ PDF 漢字ハンバーガー BUỔI 09, có cách nhớ và câu ví dụ |
 | `09-bai-9-btvn`  | BTVN Bài 9 | Đề 20 câu (10 viết chữ Hán, 10 cách đọc), bài CON của `09-bai-9` |
+| `20-bai-20`      | Bài 20     | 11 chữ nhóm 布, sườn núi 厂, 戈 và bộ Tẩu 走, chép từ PDF 漢字ハンバーガー BUỔI 20, có cách nhớ và câu ví dụ |
 
 `meta.json` của mỗi bài ghi `description` là một dòng **tóm tắt bài học gì** — trang bài
 hiện nó ngay dưới tên bài, nên đọc một dòng đó là biết bài gồm những chữ nào và chúng
