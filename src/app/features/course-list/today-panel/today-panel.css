@@ -1,22 +1,233 @@
-/* Khối "Hôm nay" ở trang gốc — chép theo trang Hôm nay của minano_nihongo. */
+/* Khối "Hôm nay" ở trang gốc — chép theo trang Hôm nay của minano_nihongo.
 
-/* --- Chuỗi ngày + kế hoạch: hai cột trên máy tính, xếp dọc trên điện thoại ----- */
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: var(--sp-4);
-  align-items: stretch;
+   Bố cục (làm lại ngày 2026-12-11): một khối lớn "việc nên làm ngay" trên cùng, rồi hai
+   cột — bên trái bài đang học dở, bên phải những thứ chỉ để xem (chuỗi 7 ngày, mục tiêu).
+   Trước đó khối mở bằng hai thẻ ngang hàng cùng một sức nặng, mắt không biết bắt đầu từ đâu. */
+
+/* --- Khối đầu trang ------------------------------------------------------------
+   Nền màu nhấn, chữ màu "trên nút nhấn" (--accent-text): cặp này đã đo tương phản cho
+   mọi tông (sáng, tối, đèn đêm), nên khối này không phải tự viết bảng màu riêng. */
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
 }
 
-@media (max-width: 860px) {
-  .hero-grid {
+.today-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-6) var(--sp-8);
+  padding: var(--sp-7) var(--sp-8);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--brand) 55%, transparent), transparent 60%),
+    var(--accent);
+  color: var(--accent-text);
+  box-shadow: var(--shadow);
+}
+
+.hero-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-ui);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  opacity: 0.85;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 1.1rem + 1.4vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.hero-detail,
+.hero-hint {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.hero-hint {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-4);
+  margin-top: var(--sp-3);
+}
+
+/* Nút đảo màu: nền là màu chữ của khối, chữ là màu nhấn — nổi nhất trong khối. */
+.hero-cta {
+  gap: var(--sp-2);
+  border: 0;
+  background: var(--accent-text);
+  color: var(--accent);
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+}
+
+.hero-cta:hover {
+  background: var(--accent-text);
+  color: var(--accent-hover);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+}
+
+/* Vòng mục tiêu hôm nay: tô theo số câu đã trả lời / mục tiêu. */
+.goal-ring {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+}
+
+.goal-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.goal-ring circle {
+  fill: none;
+  stroke-width: 10;
+}
+
+.ring-track {
+  stroke: color-mix(in srgb, var(--accent-text) 22%, transparent);
+}
+
+.ring-fill {
+  stroke: var(--accent-text);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s var(--ease);
+}
+
+.ring-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.ring-num {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ring-num strong {
+  font-size: 2.1rem;
+}
+
+.ring-cap {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.hero-streak {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 190px;
+}
+
+.hero-streak-figure {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-streak-figure app-icon {
+  font-size: 1.6rem;
+}
+
+.hero-streak-figure strong {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-streak[data-state='none'] .hero-streak-figure {
+  opacity: 0.7;
+}
+
+.hero-streak-unit {
+  font-weight: 700;
+}
+
+.hero-streak-hint {
+  font-size: var(--fs-xs);
+  opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+  .today-hero {
     grid-template-columns: minmax(0, 1fr);
+    padding: var(--sp-6);
   }
 }
 
-.hero-grid .card-body {
-  height: 100%;
-  gap: var(--sp-3);
+@media (max-width: 520px) {
+  .today-hero {
+    padding: var(--sp-5);
+  }
+
+  .hero-cta {
+    width: 100%;
+  }
+
+  .goal-ring {
+    width: 108px;
+    height: 108px;
+  }
+
+  .ring-num strong {
+    font-size: 1.7rem;
+  }
+
+  .hero-stats {
+    gap: var(--sp-4);
+  }
+}
+
+/* --- Hai cột: học tiếp | chuỗi 7 ngày + mục tiêu ------------------------------- */
+.today-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+  gap: var(--sp-5);
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .today-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .today-card-title {
@@ -54,28 +265,8 @@
   color: var(--flame);
 }
 
-.streak-figure {
-  display: flex;
-  align-items: baseline;
-  gap: var(--sp-2);
-}
-
-.streak-figure strong {
-  font-family: var(--font-display);
-  font-size: clamp(2.6rem, 2rem + 2vw, 3.4rem);
-  line-height: 1;
-  color: var(--flame);
-  font-variant-numeric: tabular-nums;
-}
-
-.streak-figure span {
-  color: var(--text-muted);
-  font-weight: 600;
-}
-
-.streak-hint {
-  margin: 0;
-  font-weight: 600;
+.streak-link {
+  width: fit-content;
 }
 
 .streak-week {
@@ -124,93 +315,7 @@
   color: var(--text);
 }
 
-.streak-foot {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--sp-2);
-  margin-top: auto;
-}
-
-/* --- Kế hoạch hôm nay ---------------------------------------------------------- */
-.plan-item {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  padding: 10px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-}
-
-.plan-item.is-done {
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
-  background: var(--accent-soft);
-}
-
-.plan-check {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--bg-subtle);
-  color: var(--text-muted);
-  font-weight: 800;
-}
-
-.plan-item.is-done .plan-check {
-  background: var(--accent);
-  color: var(--accent-text);
-}
-
-.plan-main {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-}
-
-.plan-title {
-  font-weight: 600;
-}
-
-.plan-detail {
-  color: var(--text-muted);
-  font-size: var(--fs-xs);
-  font-variant-numeric: tabular-nums;
-}
-
-.plan-bar {
-  display: block;
-  height: 6px;
-  border-radius: var(--radius-pill);
-  background: var(--bg-subtle);
-  overflow: hidden;
-}
-
-.plan-bar span {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--accent);
-  transition: width var(--dur) var(--ease);
-}
-
-.plan-item .btn {
-  flex-shrink: 0;
-}
-
 /* --- Học tiếp ------------------------------------------------------------------ */
-.recent-block {
-  gap: var(--sp-2);
-}
-
-.recent-block p {
-  margin: 0;
-}
-
 .recent-list {
   display: flex;
   flex-direction: column;
@@ -263,7 +368,6 @@
   align-items: center;
   flex-wrap: wrap;
   gap: var(--sp-2) var(--sp-3);
-  margin-top: auto;
   padding-top: var(--sp-2);
 }
 

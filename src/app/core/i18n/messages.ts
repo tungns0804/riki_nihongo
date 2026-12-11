@@ -470,7 +470,6 @@ export const MESSAGES = {
   // ── Ngữ pháp (dùng chung cho cả Mimikara) ──────────────────────────────
   // "Ý nghĩa" / "Cấu trúc": đúng hai nhãn trên slide bài giảng của Riki.
   'grammar.structure': { vi: 'Cấu trúc', ja: '接続' },
-  'grammar.meaning': { vi: 'Ý nghĩa', ja: '意味' },
   'grammar.notes': { vi: 'Lưu ý', ja: '注意' },
   // Đề con của bài: các 問題 "Luyện tập" in trong PDF và BTVN dán từ web Riki.
   'grammar.exercises': { vi: 'Bài tập của bài', ja: '練習問題・宿題' },
