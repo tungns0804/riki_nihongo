@@ -1,0 +1,609 @@
+{
+  "id": "21-bai-21",
+  "name": "Bài 21",
+  "description": "10 chữ có khung vây quanh 囗 / 冂: 内 向 困 因 回 団 固 個 図 歯",
+  "kind": "kanji",
+  "parent": "",
+  "group": "",
+  "kanji": [
+    {
+      "id": "c15a180b6a22877d",
+      "character": "内",
+      "hanViet": "NỘI",
+      "meaning": "trong",
+      "onyomi": [
+        "ナイ"
+      ],
+      "kunyomi": [
+        "うち"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "933d30ed8f9e68e5",
+          "japanese": "案内",
+          "reading": "あんない",
+          "vietnamese": "hướng dẫn"
+        },
+        {
+          "id": "d2cd58797cef6be9",
+          "japanese": "内容",
+          "reading": "ないよう",
+          "vietnamese": "nội dung"
+        },
+        {
+          "id": "782863d7dbe66de3",
+          "japanese": "以内",
+          "reading": "いない",
+          "vietnamese": "trong vòng"
+        },
+        {
+          "id": "b19d7781a19eab10",
+          "japanese": "内側",
+          "reading": "うちがわ",
+          "vietnamese": "phía trong"
+        }
+      ],
+      "mnemonic": "Người (人) bị nhốt TRONG nhà (冂).",
+      "examples": [
+        {
+          "id": "4c48b0bc7bfecec6",
+          "japanese": "（母に向かって）東京の案内は私に任せて！",
+          "reading": "（ははにむかって）とうきょうのあんないはわたしにまかせて！",
+          "vietnamese": "(Nói với mẹ) Việc dẫn đường ở Tokyo cứ để con lo!",
+          "note": ""
+        },
+        {
+          "id": "19bd97de08f51854",
+          "japanese": "会議の内容を確認しておいてください。",
+          "reading": "かいぎのないようをかくにんしておいてください。",
+          "vietnamese": "Hãy xác nhận trước nội dung cuộc họp nhé.",
+          "note": ""
+        },
+        {
+          "id": "8e10b4d4c761238d",
+          "japanese": "駅徒歩５分以内のところに住みたい。",
+          "reading": "えきとほごふんいないのところにすみたい。",
+          "vietnamese": "Tôi muốn sống ở chỗ cách ga trong vòng 5 phút đi bộ.",
+          "note": ""
+        },
+        {
+          "id": "6b09254df8eba8fe",
+          "japanese": "まもなく電車がまいります。黄色い線の内側に下がってお待ちください。",
+          "reading": "まもなくでんしゃがまいります。きいろいせんのうちがわにさがっておまちください。",
+          "vietnamese": "Tàu sắp đến. Xin hãy lùi vào phía trong vạch vàng và chờ.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "227bafb6bfa5b5ea",
+      "character": "向",
+      "hanViet": "HƯỚNG",
+      "meaning": "phương hướng",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "む.く"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "3e52514e3348a04c",
+          "japanese": "向く",
+          "reading": "むく",
+          "vietnamese": "hướng về"
+        },
+        {
+          "id": "4f64adcf85a5e0f7",
+          "japanese": "振り向く",
+          "reading": "ふりむく",
+          "vietnamese": "ngoảnh lại"
+        },
+        {
+          "id": "334a47c9ca673e27",
+          "japanese": "方向音痴",
+          "reading": "ほうこうおんち",
+          "vietnamese": "người hay lạc đường, mù phương hướng"
+        },
+        {
+          "id": "7af8eb35c3d4a8f0",
+          "japanese": "向上心",
+          "reading": "こうじょうしん",
+          "vietnamese": "chí cầu tiến"
+        }
+      ],
+      "mnemonic": "Ăng ten (丿) của tivi (冋) chĩa về mọi PHƯƠNG HƯỚNG để bắt sóng.",
+      "examples": [
+        {
+          "id": "76da98888aec12a6",
+          "japanese": "ひまわりは太陽の方を向いて咲く。",
+          "reading": "ひまわりはたいようのほうをむいてさく。",
+          "vietnamese": "Hoa hướng dương nở hướng về phía mặt trời.",
+          "note": ""
+        },
+        {
+          "id": "a3824a5e489c6b0a",
+          "japanese": "振り向くと鈴木さんが立っていた。",
+          "reading": "ふりむくとすずきさんがたっていた。",
+          "vietnamese": "Ngoảnh lại thì thấy anh Suzuki đang đứng đó.",
+          "note": ""
+        },
+        {
+          "id": "1894b50021185082",
+          "japanese": "方向音痴なので、グーグルマップが必要だ。",
+          "reading": "ほうこうおんちなので、グーグルマップがひつようだ。",
+          "vietnamese": "Vì tôi mù đường nên cần Google Maps.",
+          "note": ""
+        },
+        {
+          "id": "6706c7eaebf1ca24",
+          "japanese": "彼は勉強熱心で、向上心が高い人だ。",
+          "reading": "かれはべんきょうねっしんで、こうじょうしんがたかいひとだ。",
+          "vietnamese": "Anh ấy chăm học và là người rất có chí cầu tiến.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "9ac9637d928d584f",
+      "character": "困",
+      "hanViet": "KHỐN",
+      "meaning": "khó khăn",
+      "onyomi": [
+        "コン"
+      ],
+      "kunyomi": [
+        "こま.る"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "6a693bba5816d6a7",
+          "japanese": "困る",
+          "reading": "こまる",
+          "vietnamese": "gặp khó, bối rối"
+        },
+        {
+          "id": "26340db45b02a21e",
+          "japanese": "困難",
+          "reading": "こんなん",
+          "vietnamese": "khó khăn"
+        }
+      ],
+      "mnemonic": "Cái cây (木) bị vây quanh (口) rất KHÓ KHĂN để phát triển.",
+      "examples": [
+        {
+          "id": "7242a643ce3c8f61",
+          "japanese": "店員：「何かお困りでしょうか。」",
+          "reading": "てんいん：「なにかおこまりでしょうか。」",
+          "vietnamese": "Nhân viên: \"Quý khách có đang gặp khó khăn gì không ạ?\"",
+          "note": ""
+        },
+        {
+          "id": "37563bbd4b3108ec",
+          "japanese": "告白の返事に困る。",
+          "reading": "こくはくのへんじにこまる。",
+          "vietnamese": "Bối rối không biết trả lời lời tỏ tình thế nào.",
+          "note": ""
+        },
+        {
+          "id": "33ff9ac2bc812cbe",
+          "japanese": "困難に立ち向かう。",
+          "reading": "こんなんにたちむかう。",
+          "vietnamese": "Đối mặt với khó khăn.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "6fcfd1abef9968a5",
+      "character": "因",
+      "hanViet": "NHÂN",
+      "meaning": "nguyên nhân",
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "b49545c8de0f9b5d",
+          "japanese": "原因",
+          "reading": "げんいん",
+          "vietnamese": "nguyên nhân"
+        }
+      ],
+      "mnemonic": "Miệng (口) quát mắng, hét lớn (大) để hỏi NGUYÊN NHÂN.",
+      "examples": [
+        {
+          "id": "03a4706d945dc5a8",
+          "japanese": "事故の原因を発見した。",
+          "reading": "じこのげんいんをはっけんした。",
+          "vietnamese": "Đã tìm ra nguyên nhân vụ tai nạn.",
+          "note": ""
+        },
+        {
+          "id": "12091d82e0d2657e",
+          "japanese": "ダイエットする理由はモテたいから。",
+          "reading": "ダイエットするりゆうはモテたいから。",
+          "vietnamese": "Lý do ăn kiêng là vì muốn được nhiều người thích.",
+          "note": "原因 = nguyên nhân của kết quả xấu (ー) ・ 理由 = lý do cho cả kết quả tốt (＋) lẫn xấu (ー), và lý do của hành động"
+        }
+      ]
+    },
+    {
+      "id": "47d4a7a05d02c60c",
+      "character": "回",
+      "hanViet": "HỒI",
+      "meaning": "vòng quanh",
+      "onyomi": [
+        "カイ"
+      ],
+      "kunyomi": [
+        "まわ.る"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "4dbe7dd4fb12cc91",
+          "japanese": "回転寿司",
+          "reading": "かいてんずし",
+          "vietnamese": "sushi băng chuyền"
+        },
+        {
+          "id": "bbba7d9c1550a1c2",
+          "japanese": "回す",
+          "reading": "まわす",
+          "vietnamese": "xoay, quay"
+        },
+        {
+          "id": "5c9c0c1990934ec9",
+          "japanese": "回",
+          "reading": "かい",
+          "vietnamese": "lần"
+        },
+        {
+          "id": "dfe5e15ebc1bef49",
+          "japanese": "回答",
+          "reading": "かいとう",
+          "vietnamese": "câu trả lời (khảo sát)"
+        }
+      ],
+      "mnemonic": "Hai vòng tròn VÒNG QUANH nhau.",
+      "examples": [
+        {
+          "id": "9bafc410f15c09f7",
+          "japanese": "回転寿司は、安くてうまい！！",
+          "reading": "かいてんずしは、やすくてうまい！！",
+          "vietnamese": "Sushi băng chuyền vừa rẻ vừa ngon!!",
+          "note": ""
+        },
+        {
+          "id": "6d51271e4038b977",
+          "japanese": "疲れてきたので、首を回してストレッチをする。",
+          "reading": "つかれてきたので、くびをまわしてストレッチをする。",
+          "vietnamese": "Thấy mỏi nên xoay cổ giãn cơ.",
+          "note": ""
+        },
+        {
+          "id": "ad3545fba125889a",
+          "japanese": "人は１日10〜20回おならをしています。",
+          "reading": "ひとはいちにちじゅうからにじゅっかいおならをしています。",
+          "vietnamese": "Con người xì hơi 10 đến 20 lần mỗi ngày.",
+          "note": ""
+        },
+        {
+          "id": "66fadedca17ab8e9",
+          "japanese": "複数回答してもいい項目。",
+          "reading": "ふくすうかいとうしてもいいこうもく。",
+          "vietnamese": "Mục được chọn nhiều câu trả lời.",
+          "note": "回答 = trả lời câu hỏi, khảo sát (アンケート、調査) ・ 解答 = giải ra đáp án (試験、クイズ)"
+        }
+      ]
+    },
+    {
+      "id": "ffa04338abf20e1b",
+      "character": "団",
+      "hanViet": "ĐOÀN",
+      "meaning": "tập thể",
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "d30876f4ea335ac3",
+          "japanese": "団体旅行",
+          "reading": "だんたいりょこう",
+          "vietnamese": "du lịch theo đoàn"
+        },
+        {
+          "id": "05e6404a2050a9ed",
+          "japanese": "団地",
+          "reading": "だんち",
+          "vietnamese": "khu nhà tập thể"
+        },
+        {
+          "id": "cae447beff8089f2",
+          "japanese": "団結",
+          "reading": "だんけつ",
+          "vietnamese": "đoàn kết"
+        }
+      ],
+      "mnemonic": "Từng cá nhân bé (寸) xếp trong vòng vây quanh (口) chính là sự đoàn kết trong một TẬP THỂ, ĐOÀN THỂ.",
+      "examples": [
+        {
+          "id": "59890f2c930b6401",
+          "japanese": "団体旅行 ⇔ 個人旅行",
+          "reading": "だんたいりょこう ⇔ こじんりょこう",
+          "vietnamese": "Du lịch theo đoàn ⇔ Du lịch cá nhân",
+          "note": ""
+        },
+        {
+          "id": "bc0c1f8fa6a39609",
+          "japanese": "団地に住む。",
+          "reading": "だんちにすむ。",
+          "vietnamese": "Sống ở khu nhà tập thể.",
+          "note": ""
+        },
+        {
+          "id": "1df1a8eecc1c619f",
+          "japanese": "会社の業績を上げるために、チームのみんなで団結する。",
+          "reading": "かいしゃのぎょうせきをあげるために、チームのみんなでだんけつする。",
+          "vietnamese": "Cả đội đoàn kết lại để nâng thành tích của công ty.",
+          "note": "団結 = 共通の目的のために一つにまとまること (gắn kết thành một vì mục đích chung)"
+        }
+      ]
+    },
+    {
+      "id": "8830925a88bcb233",
+      "character": "固",
+      "hanViet": "CỐ",
+      "meaning": "ngoan cố",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "かた.める",
+        "かた.まる",
+        "かた.い"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "1f05546c6a4ebfa2",
+          "japanese": "固める",
+          "reading": "かためる",
+          "vietnamese": "làm cứng, củng cố"
+        },
+        {
+          "id": "ac3e7d5f5a251372",
+          "japanese": "固い",
+          "reading": "かたい",
+          "vietnamese": "cứng, cứng nhắc"
+        },
+        {
+          "id": "a61bf6dbd664f701",
+          "japanese": "頑固",
+          "reading": "がんこ",
+          "vietnamese": "ngoan cố, cứng đầu"
+        },
+        {
+          "id": "dd0156440e66cf0d",
+          "japanese": "固定",
+          "reading": "こてい",
+          "vietnamese": "cố định"
+        }
+      ],
+      "mnemonic": "Người bị vây quanh (口) bởi suy nghĩ cổ hủ (古) thì rất NGOAN CỐ.",
+      "examples": [
+        {
+          "id": "419381db90eb7775",
+          "japanese": "決意を固める。",
+          "reading": "けついをかためる。",
+          "vietnamese": "Hạ quyết tâm.",
+          "note": ""
+        },
+        {
+          "id": "a225e082ec2ba5a4",
+          "japanese": "新しい上司は頭が固くて、困る。",
+          "reading": "あたらしいじょうしはあたまがかたくて、こまる。",
+          "vietnamese": "Sếp mới đầu óc cứng nhắc, thật khổ.",
+          "note": "頭が固い ＝ 頑固な人. Trợ từ: (を)固める ・ (が)固まる ・ (が)固い"
+        },
+        {
+          "id": "8eb4d28df1891cf8",
+          "japanese": "カメラを固定する。",
+          "reading": "カメラをこていする。",
+          "vietnamese": "Cố định máy ảnh.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "cd86915548f25c77",
+      "character": "個",
+      "hanViet": "CÁ",
+      "meaning": "cá tính",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "afb57cb51857be79",
+          "japanese": "個",
+          "reading": "こ",
+          "vietnamese": "cái, chiếc (đếm vật nhỏ)"
+        },
+        {
+          "id": "2d31e4f46d191496",
+          "japanese": "個性",
+          "reading": "こせい",
+          "vietnamese": "cá tính"
+        },
+        {
+          "id": "c841795fc62495b3",
+          "japanese": "個室",
+          "reading": "こしつ",
+          "vietnamese": "phòng riêng"
+        },
+        {
+          "id": "61fd2867e650b3dd",
+          "japanese": "個人的",
+          "reading": "こじんてき",
+          "vietnamese": "mang tính cá nhân"
+        },
+        {
+          "id": "8ec694b12d421dfb",
+          "japanese": "個別",
+          "reading": "こべつ",
+          "vietnamese": "riêng từng người"
+        }
+      ],
+      "mnemonic": "Cứng nhắc (固) không nghe ý kiến người (亻) khác là người có CÁ TÍNH.",
+      "examples": [
+        {
+          "id": "98548028e37e1712",
+          "japanese": "桜餅を３個ください♪",
+          "reading": "さくらもちをさんこください♪",
+          "vietnamese": "Cho tôi 3 cái bánh sakura mochi♪",
+          "note": ""
+        },
+        {
+          "id": "4e8aa2a0530c21ac",
+          "japanese": "個性的なファッションだとよく言われます。",
+          "reading": "こせいてきなファッションだとよくいわれます。",
+          "vietnamese": "Tôi hay được khen là ăn mặc cá tính.",
+          "note": ""
+        },
+        {
+          "id": "c2ceb63282132671",
+          "japanese": "個室居酒屋で忘年会をする。",
+          "reading": "こしついざかやでぼうねんかいをする。",
+          "vietnamese": "Tổ chức tiệc tất niên ở quán nhậu có phòng riêng.",
+          "note": ""
+        },
+        {
+          "id": "1ad750e825a2debf",
+          "japanese": "個人的にはＡ案よりＢ案がいいと思います。",
+          "reading": "こじんてきにはエーあんよりビーあんがいいとおもいます。",
+          "vietnamese": "Cá nhân tôi thấy phương án B tốt hơn phương án A.",
+          "note": ""
+        },
+        {
+          "id": "5c81663e1af72602",
+          "japanese": "上司から、個別に話を聞かれた。",
+          "reading": "じょうしから、こべつにはなしをきかれた。",
+          "vietnamese": "Tôi bị sếp gọi riêng ra hỏi chuyện.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "4a523fb35f71f739",
+      "character": "図",
+      "hanViet": "ĐỒ",
+      "meaning": "bản đồ",
+      "onyomi": [
+        "ズ",
+        "ト"
+      ],
+      "kunyomi": [
+        "はか.る"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "97931ccc0da19138",
+          "japanese": "地図",
+          "reading": "ちず",
+          "vietnamese": "bản đồ"
+        },
+        {
+          "id": "8cb8057fadc72ae0",
+          "japanese": "路線図",
+          "reading": "ろせんず",
+          "vietnamese": "sơ đồ tuyến"
+        },
+        {
+          "id": "2147bc158e46cb74",
+          "japanese": "意図",
+          "reading": "いと",
+          "vietnamese": "ý đồ"
+        }
+      ],
+      "mnemonic": "Người (囗) dùng kiếm (乂) đi chinh phạt các vùng đất để vẽ BẢN ĐỒ.",
+      "examples": [
+        {
+          "id": "904075de958dc444",
+          "japanese": "駅構内の地図を見たが、複雑すぎる…。",
+          "reading": "えきこうないのちずをみたが、ふくざつすぎる…。",
+          "vietnamese": "Xem bản đồ trong ga rồi mà rắc rối quá…",
+          "note": ""
+        },
+        {
+          "id": "0474e0207be2d835",
+          "japanese": "地下鉄路線図を見てもさっぱりだ。東京怖い…",
+          "reading": "ちかてつろせんずをみてもさっぱりだ。とうきょうこわい…",
+          "vietnamese": "Xem sơ đồ tuyến tàu điện ngầm mà chẳng hiểu gì. Tokyo đáng sợ thật…",
+          "note": ""
+        },
+        {
+          "id": "4a67d16f1ab5e80a",
+          "japanese": "質問の意図がわからない。",
+          "reading": "しつもんのいとがわからない。",
+          "vietnamese": "Không hiểu ý đồ của câu hỏi.",
+          "note": "訓 (を)はか.る là cấp N2."
+        }
+      ]
+    },
+    {
+      "id": "dac5fffdc62d15be",
+      "character": "歯",
+      "hanViet": "XỈ",
+      "meaning": "răng",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "は"
+      ],
+      "strokes": 0,
+      "words": [
+        {
+          "id": "4267917e1f9b28e4",
+          "japanese": "奥歯",
+          "reading": "おくば",
+          "vietnamese": "răng hàm"
+        },
+        {
+          "id": "4316b8e077e7f104",
+          "japanese": "歯医者",
+          "reading": "はいしゃ",
+          "vietnamese": "nha sĩ"
+        },
+        {
+          "id": "0e87b3a75053231c",
+          "japanese": "虫歯",
+          "reading": "むしば",
+          "vietnamese": "răng sâu"
+        }
+      ],
+      "mnemonic": "Miệng (口) há ra cho cơm (米) vào rồi dùng RĂNG nhai kỹ sau đó dừng (止) lại.",
+      "examples": [
+        {
+          "id": "f72e18f1d2b20c8c",
+          "japanese": "昨日から奥歯が痛いので歯医者に行ったら「虫歯」だと言われた。",
+          "reading": "きのうからおくばがいたいのではいしゃにいったら「むしば」だといわれた。",
+          "vietnamese": "Từ hôm qua răng hàm bị đau nên tôi đi nha sĩ thì được bảo là \"răng sâu\".",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

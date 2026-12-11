@@ -1113,8 +1113,8 @@
     },
     "個": {
       "hanViet": "CÁ",
-      "meaning": "",
-      "mnemonic": "",
+      "meaning": "cá tính",
+      "mnemonic": "Cứng nhắc (固) không nghe ý kiến người (亻) khác là người có CÁ TÍNH.",
       "onyomi": [
         "コ"
       ],
@@ -1129,6 +1129,13 @@
           "module": "kanji",
           "unit": "01-bai-1",
           "name": "Bài 1",
+          "courseName": "N3 JUNBI"
+        },
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
           "courseName": "N3 JUNBI"
         },
         {
@@ -1662,8 +1669,8 @@
     },
     "内": {
       "hanViet": "NỘI",
-      "meaning": "bên trong",
-      "mnemonic": "",
+      "meaning": "trong",
+      "mnemonic": "Người (人) bị nhốt TRONG nhà (冂).",
       "onyomi": [
         "ナイ"
       ],
@@ -1674,7 +1681,15 @@
         "冂",
         "人"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "円": {
       "hanViet": "VIÊN",
@@ -2608,6 +2623,27 @@
         }
       ]
     },
+    "向": {
+      "hanViet": "HƯỚNG",
+      "meaning": "phương hướng",
+      "mnemonic": "Ăng ten (丿) của tivi (冋) chĩa về mọi PHƯƠNG HƯỚNG để bắt sóng.",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [
+        "む.く"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
     "告": {
       "hanViet": "CÁO",
       "meaning": "báo cáo/ thông báo",
@@ -2768,19 +2804,26 @@
     },
     "回": {
       "hanViet": "HỒI",
-      "meaning": "Lần",
-      "mnemonic": "2 cái miệng (KHẨU - 口) tranh cãi 1 HỒI (回) không ngừng.",
+      "meaning": "vòng quanh",
+      "mnemonic": "Hai vòng tròn VÒNG QUANH nhau.",
       "onyomi": [
         "カイ"
       ],
       "kunyomi": [
-        "まわ.す"
+        "まわ.る"
       ],
       "parts": [
         "囗",
         "口"
       ],
       "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        },
         {
           "course": "n5-bai-hoc",
           "module": "kanji",
@@ -2799,20 +2842,49 @@
     },
     "因": {
       "hanViet": "NHÂN",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
+      "meaning": "nguyên nhân",
+      "mnemonic": "Miệng (口) quát mắng, hét lớn (大) để hỏi NGUYÊN NHÂN.",
+      "onyomi": [
+        "イン"
+      ],
       "kunyomi": [],
       "parts": [
         "囗",
         "大"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
+    },
+    "団": {
+      "hanViet": "ĐOÀN",
+      "meaning": "tập thể",
+      "mnemonic": "Từng cá nhân bé (寸) xếp trong vòng vây quanh (口) chính là sự đoàn kết trong một TẬP THỂ, ĐOÀN THỂ.",
+      "onyomi": [
+        "ダン"
+      ],
+      "kunyomi": [],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "困": {
       "hanViet": "KHỐN",
       "meaning": "khó khăn",
-      "mnemonic": "",
+      "mnemonic": "Cái cây (木) bị vây quanh (口) rất KHÓ KHĂN để phát triển.",
       "onyomi": [
         "コン"
       ],
@@ -2823,7 +2895,15 @@
         "囗",
         "木"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "囲": {
       "hanViet": "VI",
@@ -2839,28 +2919,55 @@
     },
     "図": {
       "hanViet": "ĐỒ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "bản đồ",
+      "mnemonic": "Người (囗) dùng kiếm (乂) đi chinh phạt các vùng đất để vẽ BẢN ĐỒ.",
+      "onyomi": [
+        "ズ",
+        "ト"
+      ],
+      "kunyomi": [
+        "はか.る"
+      ],
       "parts": [
         "囗",
         "⺍",
         "乂"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "固": {
       "hanViet": "CỐ",
-      "meaning": "",
-      "mnemonic": "",
-      "onyomi": [],
-      "kunyomi": [],
+      "meaning": "ngoan cố",
+      "mnemonic": "Người bị vây quanh (口) bởi suy nghĩ cổ hủ (古) thì rất NGOAN CỐ.",
+      "onyomi": [
+        "コ"
+      ],
+      "kunyomi": [
+        "かた.める",
+        "かた.まる",
+        "かた.い"
+      ],
       "parts": [
         "囗",
         "古"
       ],
-      "units": []
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "国": {
       "hanViet": "QUỐC",
@@ -6400,6 +6507,27 @@
         "少"
       ],
       "units": []
+    },
+    "歯": {
+      "hanViet": "XỈ",
+      "meaning": "răng",
+      "mnemonic": "Miệng (口) há ra cho cơm (米) vào rồi dùng RĂNG nhai kỹ sau đó dừng (止) lại.",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "は"
+      ],
+      "parts": null,
+      "units": [
+        {
+          "course": "n3-junbi",
+          "module": "kanji",
+          "unit": "21-bai-21",
+          "name": "Bài 21",
+          "courseName": "N3 JUNBI"
+        }
+      ]
     },
     "歳": {
       "hanViet": "TUẾ",

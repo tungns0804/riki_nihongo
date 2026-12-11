@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-11T12:18:15.285Z",
+  "generatedAt": "2026-12-11T14:07:55.766Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -568,6 +568,17 @@
           "itemCount": 11,
           "order": 20,
           "file": "kanji/20-bai-20.json"
+        },
+        {
+          "id": "21-bai-21",
+          "name": "Bài 21",
+          "description": "10 chữ có khung vây quanh 囗 / 冂: 内 向 困 因 回 団 固 個 図 歯",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 10,
+          "order": 21,
+          "file": "kanji/21-bai-21.json"
         },
         {
           "id": "01-bai-1-btvn",

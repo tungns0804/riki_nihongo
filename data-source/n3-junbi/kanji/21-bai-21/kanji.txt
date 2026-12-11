@@ -1,0 +1,109 @@
+# N3 JUNBI — KANJI · Bài 21
+# Nguồn: PDF "N3 準備 ― 漢字 ―「漢字ハンバーガー」 · BUỔI 21" (download.pdf), thẻ 1–10.
+#
+# Cách chép như Bài 20: chữ, âm Hán Việt, 音, 訓, cách nhớ (覚:) và câu ví dụ chép từ PDF.
+# NGHĨA lấy đúng chữ in HOA trong câu cách nhớ, riêng 歯 thêm "răng". PDF không in số nét
+# nên để trống. Từ ghép là các từ gạch chân trong câu ví dụ. Bản dịch câu ví dụ và dòng 読:
+# là phần thêm vào, vì PDF chỉ chú âm vài chữ.
+#
+# Ghi chú của PDF (原因／理由, 回答／解答, 団結, 頭が固い＝頑固) chép thành dòng 注: dưới câu
+# ví dụ đi kèm. 訓 はか.る của 図 là N2, giữ như PDF.
+
+内,NỘI,trong,ナイ,うち,|案内 (あんない)=hướng dẫn;内容 (ないよう)=nội dung;以内 (いない)=trong vòng;内側 (うちがわ)=phía trong
+覚: Người (人) bị nhốt TRONG nhà (冂).
+・（母に向かって）東京の案内は私に任せて！| (Nói với mẹ) Việc dẫn đường ở Tokyo cứ để con lo!
+読: （ははにむかって）とうきょうのあんないはわたしにまかせて！
+・会議の内容を確認しておいてください。| Hãy xác nhận trước nội dung cuộc họp nhé.
+読: かいぎのないようをかくにんしておいてください。
+・駅徒歩５分以内のところに住みたい。| Tôi muốn sống ở chỗ cách ga trong vòng 5 phút đi bộ.
+読: えきとほごふんいないのところにすみたい。
+・まもなく電車がまいります。黄色い線の内側に下がってお待ちください。| Tàu sắp đến. Xin hãy lùi vào phía trong vạch vàng và chờ.
+読: まもなくでんしゃがまいります。きいろいせんのうちがわにさがっておまちください。
+
+向,HƯỚNG,phương hướng,コウ,む.く,|向く (むく)=hướng về;振り向く (ふりむく)=ngoảnh lại;方向音痴 (ほうこうおんち)=người hay lạc đường, mù phương hướng;向上心 (こうじょうしん)=chí cầu tiến
+覚: Ăng ten (丿) của tivi (冋) chĩa về mọi PHƯƠNG HƯỚNG để bắt sóng.
+・ひまわりは太陽の方を向いて咲く。| Hoa hướng dương nở hướng về phía mặt trời.
+読: ひまわりはたいようのほうをむいてさく。
+・振り向くと鈴木さんが立っていた。| Ngoảnh lại thì thấy anh Suzuki đang đứng đó.
+読: ふりむくとすずきさんがたっていた。
+・方向音痴なので、グーグルマップが必要だ。| Vì tôi mù đường nên cần Google Maps.
+読: ほうこうおんちなので、グーグルマップがひつようだ。
+・彼は勉強熱心で、向上心が高い人だ。| Anh ấy chăm học và là người rất có chí cầu tiến.
+読: かれはべんきょうねっしんで、こうじょうしんがたかいひとだ。
+
+困,KHỐN,khó khăn,コン,こま.る,|困る (こまる)=gặp khó, bối rối;困難 (こんなん)=khó khăn
+覚: Cái cây (木) bị vây quanh (口) rất KHÓ KHĂN để phát triển.
+・店員：「何かお困りでしょうか。」| Nhân viên: "Quý khách có đang gặp khó khăn gì không ạ?"
+読: てんいん：「なにかおこまりでしょうか。」
+・告白の返事に困る。| Bối rối không biết trả lời lời tỏ tình thế nào.
+読: こくはくのへんじにこまる。
+・困難に立ち向かう。| Đối mặt với khó khăn.
+読: こんなんにたちむかう。
+
+因,NHÂN,nguyên nhân,イン,,|原因 (げんいん)=nguyên nhân
+覚: Miệng (口) quát mắng, hét lớn (大) để hỏi NGUYÊN NHÂN.
+・事故の原因を発見した。| Đã tìm ra nguyên nhân vụ tai nạn.
+読: じこのげんいんをはっけんした。
+・ダイエットする理由はモテたいから。| Lý do ăn kiêng là vì muốn được nhiều người thích.
+読: ダイエットするりゆうはモテたいから。
+注: 原因 = nguyên nhân của kết quả xấu (ー) ・ 理由 = lý do cho cả kết quả tốt (＋) lẫn xấu (ー), và lý do của hành động
+
+回,HỒI,vòng quanh,カイ,まわ.る,|回転寿司 (かいてんずし)=sushi băng chuyền;回す (まわす)=xoay, quay;回 (かい)=lần;回答 (かいとう)=câu trả lời (khảo sát)
+覚: Hai vòng tròn VÒNG QUANH nhau.
+・回転寿司は、安くてうまい！！| Sushi băng chuyền vừa rẻ vừa ngon!!
+読: かいてんずしは、やすくてうまい！！
+・疲れてきたので、首を回してストレッチをする。| Thấy mỏi nên xoay cổ giãn cơ.
+読: つかれてきたので、くびをまわしてストレッチをする。
+・人は１日10〜20回おならをしています。| Con người xì hơi 10 đến 20 lần mỗi ngày.
+読: ひとはいちにちじゅうからにじゅっかいおならをしています。
+・複数回答してもいい項目。| Mục được chọn nhiều câu trả lời.
+読: ふくすうかいとうしてもいいこうもく。
+注: 回答 = trả lời câu hỏi, khảo sát (アンケート、調査) ・ 解答 = giải ra đáp án (試験、クイズ)
+
+団,ĐOÀN,tập thể,ダン,,|団体旅行 (だんたいりょこう)=du lịch theo đoàn;団地 (だんち)=khu nhà tập thể;団結 (だんけつ)=đoàn kết
+覚: Từng cá nhân bé (寸) xếp trong vòng vây quanh (口) chính là sự đoàn kết trong một TẬP THỂ, ĐOÀN THỂ.
+・団体旅行 ⇔ 個人旅行 | Du lịch theo đoàn ⇔ Du lịch cá nhân
+読: だんたいりょこう ⇔ こじんりょこう
+・団地に住む。| Sống ở khu nhà tập thể.
+読: だんちにすむ。
+・会社の業績を上げるために、チームのみんなで団結する。| Cả đội đoàn kết lại để nâng thành tích của công ty.
+読: かいしゃのぎょうせきをあげるために、チームのみんなでだんけつする。
+注: 団結 = 共通の目的のために一つにまとまること (gắn kết thành một vì mục đích chung)
+
+固,CỐ,ngoan cố,コ,かた.める・かた.まる・かた.い,|固める (かためる)=làm cứng, củng cố;固い (かたい)=cứng, cứng nhắc;頑固 (がんこ)=ngoan cố, cứng đầu;固定 (こてい)=cố định
+覚: Người bị vây quanh (口) bởi suy nghĩ cổ hủ (古) thì rất NGOAN CỐ.
+・決意を固める。| Hạ quyết tâm.
+読: けついをかためる。
+・新しい上司は頭が固くて、困る。| Sếp mới đầu óc cứng nhắc, thật khổ.
+読: あたらしいじょうしはあたまがかたくて、こまる。
+注: 頭が固い ＝ 頑固な人. Trợ từ: (を)固める ・ (が)固まる ・ (が)固い
+・カメラを固定する。| Cố định máy ảnh.
+読: カメラをこていする。
+
+個,CÁ,cá tính,コ,,|個 (こ)=cái, chiếc (đếm vật nhỏ);個性 (こせい)=cá tính;個室 (こしつ)=phòng riêng;個人的 (こじんてき)=mang tính cá nhân;個別 (こべつ)=riêng từng người
+覚: Cứng nhắc (固) không nghe ý kiến người (亻) khác là người có CÁ TÍNH.
+・桜餅を３個ください♪ | Cho tôi 3 cái bánh sakura mochi♪
+読: さくらもちをさんこください♪
+・個性的なファッションだとよく言われます。| Tôi hay được khen là ăn mặc cá tính.
+読: こせいてきなファッションだとよくいわれます。
+・個室居酒屋で忘年会をする。| Tổ chức tiệc tất niên ở quán nhậu có phòng riêng.
+読: こしついざかやでぼうねんかいをする。
+・個人的にはＡ案よりＢ案がいいと思います。| Cá nhân tôi thấy phương án B tốt hơn phương án A.
+読: こじんてきにはエーあんよりビーあんがいいとおもいます。
+・上司から、個別に話を聞かれた。| Tôi bị sếp gọi riêng ra hỏi chuyện.
+読: じょうしから、こべつにはなしをきかれた。
+
+図,ĐỒ,bản đồ,ズ・ト,はか.る,|地図 (ちず)=bản đồ;路線図 (ろせんず)=sơ đồ tuyến;意図 (いと)=ý đồ
+覚: Người (囗) dùng kiếm (乂) đi chinh phạt các vùng đất để vẽ BẢN ĐỒ.
+・駅構内の地図を見たが、複雑すぎる…。| Xem bản đồ trong ga rồi mà rắc rối quá…
+読: えきこうないのちずをみたが、ふくざつすぎる…。
+・地下鉄路線図を見てもさっぱりだ。東京怖い…| Xem sơ đồ tuyến tàu điện ngầm mà chẳng hiểu gì. Tokyo đáng sợ thật…
+読: ちかてつろせんずをみてもさっぱりだ。とうきょうこわい…
+・質問の意図がわからない。| Không hiểu ý đồ của câu hỏi.
+読: しつもんのいとがわからない。
+注: 訓 (を)はか.る là cấp N2.
+
+歯,XỈ,răng,シ,は,|奥歯 (おくば)=răng hàm;歯医者 (はいしゃ)=nha sĩ;虫歯 (むしば)=răng sâu
+覚: Miệng (口) há ra cho cơm (米) vào rồi dùng RĂNG nhai kỹ sau đó dừng (止) lại.
+・昨日から奥歯が痛いので歯医者に行ったら「虫歯」だと言われた。| Từ hôm qua răng hàm bị đau nên tôi đi nha sĩ thì được bảo là "răng sâu".
+読: きのうからおくばがいたいのではいしゃにいったら「むしば」だといわれた。
