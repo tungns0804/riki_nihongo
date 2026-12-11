@@ -286,7 +286,7 @@
 読: こいびとにけっこんをもうしこむ。
 文法: 人に～を申し込む = đề nghị ~ với ai (結婚を申し込む = cầu hôn)
 
-# nguồn: bai-81-tu-vung-cai-thien-141-150.pdf (cùng bản PDF với cụm trên)
+# nguồn: bai-82-tu-vung-cai-thien-151-159.pdf (cùng nội dung với bản PDF 8.1 ở cụm trên)
 ## 151–159 = Bài 8.2 · Từ chối, tìm thấy, bắt giữ; lên và xuống
 151. (を)断る (ことわる) = ĐOẠN ; Từ chối/ Xin phép
 # 意味① Từ chối: ba câu đầu. 意味② Xin phép (báo trước): câu cuối — sách ghi "Được phép".
@@ -326,7 +326,7 @@
 読: でんしゃでたっているときはいつもつりかわにつかまっている。
 文法: ～に捕まる = bám vào, nắm lấy ~; V ている時 = lúc đang ~
 
-# Sách in (が)捕まえる, nhưng đây là tha động từ (泥棒を捕まえる) nên ghi (を).
+# Bản 8.1 in (が)捕まえる; bản 8.2 đã sửa thành (を) — tha động từ (泥棒を捕まえる).
 155. (を)捕まえる (つかまえる) = BỘ ; Tóm/ Bắt
 # Sách in 捕また — lỗi in của 捕まえた.
 ・警察が泥棒を[捕まえた]。| Cảnh sát đã bắt được tên trộm.
