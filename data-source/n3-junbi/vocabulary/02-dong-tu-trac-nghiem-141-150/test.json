@@ -1,0 +1,221 @@
+{
+  "sections": [
+    {
+      "id": "trac-nghiem-141-150",
+      "title": "文字語彙 — Trắc nghiệm 141–150 (10 câu)",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dgt-tn-141150-01",
+          "promptJapanese": "今日は社長が「お金を出す」らしいよ。だから、みんなもっと食べよう！",
+          "promptReading": "きょうは しゃちょうが「おかねを だす」らしいよ。だから、みんな もっと たべよう！",
+          "promptVietnamese": "Nghe nói hôm nay giám đốc 「bỏ tiền ra trả」 đấy. Nên mọi người ăn thêm đi!",
+          "choices": ["かわく", "たたむ", "さそう", "おごる"],
+          "choicesVietnamese": [
+            "渇く · Khát",
+            "畳む · Gấp, xếp",
+            "誘う · Mời, rủ",
+            "おごる · Đãi, chiêu đãi"
+          ],
+          "choiceNotes": [
+            "かわく (渇く / 乾く) là khát hoặc khô, không liên quan tới việc trả tiền.",
+            "たたむ là gấp quần áo, ô; không có nghĩa bỏ tiền ra.",
+            "Bẫy: さそう là rủ đi ăn, nhưng người rủ chưa chắc là người trả tiền.",
+            "Đúng: お金を出す (trả tiền cho mọi người) ≒ おごる — như câu mẫu 今日の飲み会は課長のおごりだった。"
+          ],
+          "answer": 4,
+          "explanation": "Dạng chọn từ gần nghĩa với phần trong 「」 (đề không có chỗ trống). おごる = trả tiền đãi người khác: 人に～をおごる; danh từ おごり (課長のおごり = trưởng phòng bao). ～らしい = nghe nói ~; V よう = rủ cùng làm (食べよう = ăn đi)."
+        },
+        {
+          "id": "dgt-tn-141150-02",
+          "promptJapanese": "帰国の日はいつ（　　　）ますか？",
+          "promptReading": "きこくの ひは いつ（　　　）ますか？",
+          "promptVietnamese": "Ngày về nước bao giờ thì （　　　）?",
+          "choices": ["写り", "思い出し", "預け", "決まり"],
+          "choicesVietnamese": [
+            "うつり · Chụp, lên ảnh (写る)",
+            "おもいだし · Nhớ ra (思い出す)",
+            "あずけ · Gửi (預ける)",
+            "きまり · Được quyết định (決まる)"
+          ],
+          "choiceNotes": [
+            "写る là lên ảnh; 帰国の日が写る không có nghĩa.",
+            "思い出す là tha động từ cần を và người nhớ; 帰国の日は思い出しますか không hợp ý hỏi lịch.",
+            "預ける là gửi đồ, cần を; không đi với 日.",
+            "Đúng: 帰国の日が決まる = ngày về nước được quyết định — như câu mẫu 帰国の日が決まった。"
+          ],
+          "answer": 4,
+          "explanation": "(が)決まる (tự động từ) = được quyết định: 帰国の日が決まる. Cặp tha động từ: (を)決める — 帰国の日を決める. いつ～ますか = bao giờ thì ~?"
+        },
+        {
+          "id": "dgt-tn-141150-03",
+          "promptJapanese": "受付に荷物を（　　　）。",
+          "promptReading": "うけつけに にもつを（　　　）。",
+          "promptVietnamese": "（　　　） hành lý ở quầy lễ tân.",
+          "choices": ["申し込む", "預かる", "預ける", "おごる"],
+          "choicesVietnamese": [
+            "もうしこむ · Đăng ký",
+            "あずかる · Nhận giữ, trông hộ",
+            "あずける · Gửi, nhờ giữ",
+            "おごる · Đãi"
+          ],
+          "choiceNotes": [
+            "荷物を申し込む không thành nghĩa; 申し込む đi với 参加・結婚….",
+            "Bẫy: 預かる là phía NHẬN giữ đồ, người gửi đi với から (友達から犬を預かる); câu dùng 受付に nên là phía gửi.",
+            "Đúng: 所に～を預ける = gửi ~ ở chỗ nào — như câu mẫu 銀行にお金を預ける。",
+            "荷物をおごる không có nghĩa; おごる là đãi đồ ăn, đồ uống."
+          ],
+          "answer": 3,
+          "explanation": "預ける (người gửi) ↔ 預かる (người nhận giữ). Trợ từ phân biệt: 受付に預ける (gửi VÀO chỗ) ↔ 客から預かる (nhận TỪ người). 受付 (うけつけ) = quầy lễ tân."
+        },
+        {
+          "id": "dgt-tn-141150-04",
+          "promptJapanese": "忘れていた人の名前を（　　　）。",
+          "promptReading": "わすれていた ひとの なまえを（　　　）。",
+          "promptVietnamese": "（　　　） tên của người mà tôi đã quên.",
+          "choices": ["決める", "思い出す", "写す", "尋ねる"],
+          "choicesVietnamese": [
+            "きめる · Quyết định",
+            "おもいだす · Nhớ ra",
+            "うつす · Chụp, chép",
+            "たずねる · Hỏi"
+          ],
+          "choiceNotes": [
+            "名前を決める là đặt tên, không hợp với 忘れていた (đã quên).",
+            "Đúng: 忘れていた～を思い出す = nhớ ra điều đã quên — như câu mẫu 忘れていたことを急に思い出した。",
+            "名前を写す là chép tên lại, không liên quan tới việc quên.",
+            "Bẫy: 名前を尋ねる (hỏi tên) về ngữ pháp vẫn được, nhưng 忘れていた gợi ý chính mình nhớ lại, không có người để hỏi."
+          ],
+          "answer": 2,
+          "explanation": "思い出す (おもいだす) = nhớ lại / nhớ ra. 忘れる (quên) ↔ 思い出す (nhớ ra). V ていた＋N = N mà mình đã (từng) ~: 忘れていた人 = người mình đã quên."
+        },
+        {
+          "id": "dgt-tn-141150-05",
+          "promptJapanese": "彼女を写真に（　　　）。",
+          "promptReading": "かのじょを しゃしんに（　　　）。",
+          "promptVietnamese": "（　　　） cô ấy vào ảnh.",
+          "choices": ["写す", "数える", "写る", "決める"],
+          "choicesVietnamese": [
+            "うつす · Chụp lại, ghi vào ảnh",
+            "かぞえる · Đếm",
+            "うつる · Lên ảnh (tự động từ)",
+            "きめる · Quyết định"
+          ],
+          "choiceNotes": [
+            "Đúng: A を写真に写す = chụp A vào ảnh — như câu mẫu 素晴らしい風景を写真に写した。",
+            "彼女を数える không hợp với 写真に.",
+            "Bẫy: 写る là tự động từ — 彼女が写真に写る; câu dùng 彼女を nên phải là tha động từ 写す.",
+            "彼女を写真に決める không có nghĩa."
+          ],
+          "answer": 1,
+          "explanation": "Cặp tự / tha động từ: (が)写る ↔ (を)写す. Trợ từ trước đó quyết định: を → 写す. Lưu ý: \"chụp ảnh\" thì nói 写真を撮る (とる); 写真を写す ít dùng (sách đánh △), nhưng ～を写真に写す (chụp cái gì vào ảnh) thì được."
+        },
+        {
+          "id": "dgt-tn-141150-06",
+          "promptJapanese": "私はアイン先生に日本語を（　　　）。",
+          "promptReading": "わたしは アインせんせいに にほんごを（　　　）。",
+          "promptVietnamese": "Tôi （　　　） tiếng Nhật với cô Ain.",
+          "choices": ["預けました", "飼われました", "呼ばれました", "教わりました"],
+          "choicesVietnamese": [
+            "あずけました · Đã gửi",
+            "かわれました · Đã bị nuôi",
+            "よばれました · Đã được gọi",
+            "おそわりました · Đã học (từ ai)"
+          ],
+          "choiceNotes": [
+            "先生に日本語を預ける (gửi tiếng Nhật cho thầy) không có nghĩa.",
+            "飼われる là bị động của 飼う (nuôi) — dùng cho con vật, không hợp.",
+            "呼ばれる (được gọi) không đi với 日本語を.",
+            "Đúng: 人に/から～を教わる = học ~ từ ai — như câu mẫu この料理の作り方は母{から/に}教わりました。"
+          ],
+          "answer": 4,
+          "explanation": "教わる (おそわる) = được dạy, học từ ai — đứng ở phía người học. Đối: 教える (おしえる) = dạy. 先生が私に日本語を教える ≒ 私は先生に日本語を教わる. Người dạy đi với に hoặc から."
+        },
+        {
+          "id": "dgt-tn-141150-07",
+          "promptJapanese": "A大学かB大学か、どちらに行くか早く（　　　）方がいい。",
+          "promptReading": "Aだいがくか Bだいがくか、どちらに いくか はやく（　　　）ほうが いい。",
+          "promptVietnamese": "Trường A hay trường B, nên sớm （　　　） xem đi trường nào.",
+          "choices": ["決めた", "決まった", "申し込んだ", "数えた"],
+          "choicesVietnamese": [
+            "きめた · Đã quyết định (tha động từ)",
+            "きまった · Đã được quyết định (tự động từ)",
+            "もうしこんだ · Đã đăng ký",
+            "かぞえた · Đã đếm"
+          ],
+          "choiceNotes": [
+            "Đúng: どちらに行くか決める = quyết định xem đi đâu — như câu mẫu 進学か就職か、早く決めた方がいいですよ。",
+            "Bẫy: 決まる là tự động từ (việc tự được quyết), không dùng với lời khuyên \"bạn nên sớm ~\" — người quyết là chính người nghe.",
+            "申し込む là đăng ký; ～か申し込む không đi với câu hỏi lồng どちらに行くか.",
+            "数える là đếm, không hợp nghĩa."
+          ],
+          "answer": 1,
+          "explanation": "(を)決める (tha động từ) = quyết định, chọn; (が)決まる = được quyết định. V た方がいい = nên ~ (lời khuyên). A か B か = A hay B; ～か＋V = câu hỏi lồng trong câu lớn."
+        },
+        {
+          "id": "dgt-tn-141150-08",
+          "promptJapanese": "イベントの参加を（　　　）。",
+          "promptReading": "イベントの さんかを（　　　）。",
+          "promptVietnamese": "（　　　） tham gia sự kiện.",
+          "choices": ["呼ぶ", "決まる", "申し込む", "誘う"],
+          "choicesVietnamese": [
+            "よぶ · Gọi",
+            "きまる · Được quyết định",
+            "もうしこむ · Đăng ký",
+            "さそう · Mời, rủ"
+          ],
+          "choiceNotes": [
+            "参加を呼ぶ không phải cách nói có thật.",
+            "決まる là tự động từ, không nhận を.",
+            "Đúng: ～の参加を申し込む = đăng ký tham gia ~ — như câu mẫu パーティーの参加を申し込む。",
+            "Bẫy: 誘う nhận NGƯỜI làm tân ngữ (友達をイベントに誘う), không nhận 参加を."
+          ],
+          "answer": 3,
+          "explanation": "申し込む (もうしこむ) = đăng ký / đề nghị: 参加を申し込む (đăng ký tham gia), 結婚を申し込む (cầu hôn). Danh từ: 申し込み (đơn đăng ký)."
+        },
+        {
+          "id": "dgt-tn-141150-09",
+          "promptJapanese": "課長から大事な書類を（　　　）。",
+          "promptReading": "かちょうから だいじな しょるいを（　　　）。",
+          "promptVietnamese": "Tôi đã （　　　） tài liệu quan trọng của trưởng phòng.",
+          "choices": ["思い出した", "写した", "おごった", "預かった"],
+          "choicesVietnamese": [
+            "おもいだした · Đã nhớ ra",
+            "うつした · Đã chép, chụp lại",
+            "おごった · Đã đãi",
+            "あずかった · Đã nhận giữ"
+          ],
+          "choiceNotes": [
+            "課長から思い出した không hợp: 思い出す không đi với から chỉ người đưa.",
+            "Bẫy: 書類を写す (chép tài liệu) về nghĩa có thể có, nhưng 課長から gợi ý nhận vật từ tay người khác.",
+            "書類をおごる không có nghĩa; おごる dùng cho đồ ăn uống.",
+            "Đúng: 人から～を預かる = nhận giữ ~ của ai — như câu mẫu 旅行に行く友達から犬を預かることになった。"
+          ],
+          "answer": 4,
+          "explanation": "預かる (あずかる) = nhận giữ, trông hộ: 人から～を預かる. Đối: 預ける = gửi: 課長が私に書類を預ける ≒ 私は課長から書類を預かる. 大事な (だいじな) = quan trọng."
+        },
+        {
+          "id": "dgt-tn-141150-10",
+          "promptJapanese": "集合写真に（　　　）。",
+          "promptReading": "しゅうごうしゃしんに（　　　）。",
+          "promptVietnamese": "（　　　） trong ảnh tập thể.",
+          "choices": ["決める", "写る", "申し込む", "写す"],
+          "choicesVietnamese": [
+            "きめる · Quyết định",
+            "うつる · Lên ảnh, có mặt trong ảnh",
+            "もうしこむ · Đăng ký",
+            "うつす · Chụp lại, chép"
+          ],
+          "choiceNotes": [
+            "写真に決める không có nghĩa.",
+            "Đúng: 写真に写る = có mặt trong ảnh — tự động từ, không cần を.",
+            "写真に申し込む không có nghĩa.",
+            "Bẫy: 写す là tha động từ, cần tân ngữ を (～を写真に写す); câu không có を nên phải là 写る."
+          ],
+          "answer": 2,
+          "explanation": "(が)写る = (người, vật) lên ảnh: 私が集合写真に写る. (を)写す = chụp ai/cái gì vào ảnh. 集合写真 (しゅうごうしゃしん) = ảnh tập thể. 連: 写真写りがいい = ăn ảnh."
+        }
+      ]
+    }
+  ]
+}

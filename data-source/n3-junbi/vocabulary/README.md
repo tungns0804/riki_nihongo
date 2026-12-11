@@ -157,7 +157,7 @@ một loại từ đã học, nên phần này có cả "Danh từ" (01–120) l
 | Thư mục        | Tên hiển thị | Trạng thái |
 | -------------- | ------------ | ---------- |
 | `01-danh-tu`   | Danh từ      | 120 từ · 第1課–第6課 (01–120), chia 12 cụm 10 từ, có chủ đề |
-| `02-dong-tu`   | Động từ      | 79 từ · 第7課 (121–140) chia 2 cụm 10 từ, 第8課 (141–159) chia 2 cụm 141–150 (bài 8.1), 151–159 (bài 8.2), 第24課 (452–470) chia 2 cụm 452–460 (bài 24.1), 461–470 (bài 24.2), và 第25課 (471–491) chia 2 cụm 471–481 (bài 25.1), 482–491 (bài 25.2), có chủ đề; có đề `Trắc nghiệm 131–140` (10 câu) |
+| `02-dong-tu`   | Động từ      | 79 từ · 第7課 (121–140) chia 2 cụm 10 từ, 第8課 (141–159) chia 2 cụm 141–150 (bài 8.1), 151–159 (bài 8.2), 第24課 (452–470) chia 2 cụm 452–460 (bài 24.1), 461–470 (bài 24.2), và 第25課 (471–491) chia 2 cụm 471–481 (bài 25.1), 482–491 (bài 25.2), có chủ đề; có đề `Trắc nghiệm 131–140` và `Trắc nghiệm 141–150` (mỗi đề 10 câu) |
 | `03-tinh-tu`   | Tính từ      | 34 từ · 第14課 (259–280) chia 3 cụm 259–265 (bài 14.1), 266–273 (bài 14.2), 274–280 (bài 14.3); thêm cụm 299–310 (sáu cặp tự/tha động từ sinh ra từ tính từ), có chủ đề |
 | `04-katakana`  | Katakana     | chờ nội dung |
 | `05-pho-tu`    | Phó từ       | 40 từ · 第31課 (591–612) chia 2 cụm 591–596 (bài 31.1), 597–612 (phần còn lại của 第31課), và 第32課 (613–630) chia 2 cụm 613–620 (bài 32.1), 621–630 (phần còn lại của 第32課); hai cụm "phần còn lại" chờ tên file PDF buổi sau để chia, có chủ đề |
