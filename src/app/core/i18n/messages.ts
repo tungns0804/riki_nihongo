@@ -158,10 +158,8 @@ export const MESSAGES = {
   },
   // ── Khối "Hôm nay" ở trang gốc (features/course-list/today-panel) ──────
   'today.title': { vi: 'Hôm nay học gì?', ja: '今日は何を学ぶ？' },
-  'today.subtitle': {
-    vi: 'Giữ chuỗi ngày học, học tiếp bài đang dở, hoặc chọn một học phần bên dưới.',
-    ja: '連続記録をキープして、続きから学ぶか、下のコースを選びましょう。',
-  },
+  'today.hero.start': { vi: 'Chọn một học phần bên dưới để bắt đầu', ja: '下のコースから始めましょう' },
+  'today.hero.more': { vi: 'Học thêm', ja: 'もっと学ぶ' },
   'today.continue.title': { vi: 'Học tiếp', ja: '続きから' },
   'today.continue.empty': {
     vi: 'Chưa mở bài nào. Chọn một học phần bên dưới để bắt đầu.',
@@ -201,8 +199,6 @@ export const MESSAGES = {
     vi: 'Chuỗi {count} ngày · hôm nay {answered}/{goal} câu',
     ja: '{count}日連続・今日 {answered}/{goal}問',
   },
-  'plan.title': { vi: 'Kế hoạch hôm nay', ja: '今日のプラン' },
-  'plan.goal': { vi: 'Trả lời {goal} câu', ja: '{goal}問に答える' },
   'plan.go.learn': { vi: 'Học tiếp', ja: '続きを学ぶ' },
 
   'course.list.all': { vi: 'Tất cả học phần', ja: 'すべてのコース' },
@@ -436,6 +432,18 @@ export const MESSAGES = {
   'vocab.col.reading': { vi: 'Cách đọc', ja: '読み方' },
   'vocab.col.meaning': { vi: 'Nghĩa', ja: '意味' },
   'vocab.col.example': { vi: 'Ví dụ', ja: '例文' },
+  // Tự kiểm tra trên bảng từ (VocabularyDetail.cover): che một phía rồi bấm để lật.
+  'vocab.cover.label': { vi: 'Tự kiểm tra', ja: 'セルフチェック' },
+  'vocab.cover.none': { vi: 'Hiện hết', ja: 'すべて表示' },
+  'vocab.cover.meaning': { vi: 'Che nghĩa', ja: '意味を隠す' },
+  'vocab.cover.japanese': { vi: 'Che tiếng Nhật', ja: '日本語を隠す' },
+  'vocab.cover.progress': { vi: 'Đã lật {shown}/{total}', ja: '{total}語中{shown}語めくった' },
+  'vocab.cover.again': { vi: 'Che lại từ đầu', ja: 'もう一度隠す' },
+  'vocab.cover.hint': {
+    vi: 'Nhớ lại trong đầu trước, rồi bấm vào hàng để xem đáp án. Âm Hán Việt vẫn hiện làm gợi ý.',
+    ja: 'まず思い出してから、行を押して答えを確認しましょう。漢越音はヒントとして表示されたままです。',
+  },
+  'vocab.cover.reveal': { vi: 'Lật để xem đáp án', ja: 'めくって答えを見る' },
 
   // ── Kanji ──────────────────────────────────────────────────────────────
   'kanji.hanViet': { vi: 'Âm Hán Việt', ja: '漢越音' },
@@ -466,7 +474,37 @@ export const MESSAGES = {
   'grammar.notes': { vi: 'Lưu ý', ja: '注意' },
   // Đề con của bài: các 問題 "Luyện tập" in trong PDF và BTVN dán từ web Riki.
   'grammar.exercises': { vi: 'Bài tập của bài', ja: '練習問題・宿題' },
-  'grammar.overview': { vi: 'Tóm tắt ngữ pháp', ja: '文法のまとめ' },
+  // Bảng tóm tắt đầu bài — "Tóm tắt 30 giây" như minano_nihongo: đọc bảng này trước.
+  'grammar.overview': { vi: 'Tóm tắt 30 giây', ja: '30秒まとめ' },
+  'grammar.quick.desc': {
+    vi: 'Đọc bảng này trước: mỗi mẫu một công thức và một câu ví dụ. Chỗ nào chưa hiểu thì bấm vào mẫu để xem giải thích đầy đủ.',
+    ja: 'まずこの表を読みましょう。文型ごとに接続と例文が一つずつあります。分からないところは文型を押すと詳しい解説へ移動します。',
+  },
+  'grammar.quick.open': { vi: 'Xem chi tiết ↓', ja: '詳しく ↓' },
+  'grammar.quick.warn': { vi: 'Dễ sai', ja: '注意' },
+  'grammar.legend.title': { vi: 'Cách đọc màu', ja: '色の見方' },
+  'grammar.legend.noun': { vi: 'N danh từ', ja: 'N 名詞' },
+  'grammar.legend.verb': { vi: 'V động từ', ja: 'V 動詞' },
+  'grammar.legend.adj': { vi: 'A tính từ', ja: 'A 形容詞' },
+  'grammar.legend.jp': {
+    vi: 'Chữ xanh đậm: phần của mẫu cần nhớ — cũng là phần tô trong câu ví dụ',
+    ja: '緑の太字：覚えるべき文型の部分（例文でも同じ色で表示）',
+  },
+  'grammar.legend.toggle': { vi: 'Tô mẫu trong câu ví dụ', ja: '例文の文型を色付け' },
+  'grammar.reading.toggle': { vi: 'Cách đọc câu ví dụ', ja: '例文の読み方' },
+  'grammar.reading.hint': {
+    vi: 'Hiện cách đọc bằng kana dưới mỗi câu ví dụ. Tắt đi để tự đọc chữ Hán.',
+    ja: '例文の下にかなの読み方を表示します。オフにすると漢字を自分で読む練習になります。',
+  },
+  'grammar.contents': { vi: 'Mục lục', ja: '目次' },
+  'grammar.check.title': { vi: 'Kiểm tra nhanh', ja: 'ミニテスト' },
+  'grammar.check.desc': { vi: 'Chọn phần còn thiếu cho đúng mẫu vừa học.', ja: '空欄に入る文型を選びましょう。' },
+  'grammar.check.question': { vi: 'Câu {n}/{total}', ja: '{n}/{total}問' },
+  'grammar.check.right': { vi: 'Đúng rồi!', ja: '正解！' },
+  'grammar.check.wrong': { vi: 'Chưa đúng — đáp án là: {answer}', ja: '不正解 — 正解：{answer}' },
+  'grammar.check.next': { vi: 'Câu tiếp →', ja: '次へ →' },
+  'grammar.check.again': { vi: 'Làm lại', ja: 'もう一度' },
+  'grammar.check.score': { vi: 'Đúng {right}/{total} câu', ja: '{total}問中 {right}問正解' },
 
   // ── Đọc hiểu ───────────────────────────────────────────────────────────
   'reading.passage': { vi: 'Bài đọc', ja: '本文' },

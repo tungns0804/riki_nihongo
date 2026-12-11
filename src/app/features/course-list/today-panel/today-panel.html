@@ -1,17 +1,92 @@
-<div class="hero-grid">
-  <!-- ── Chuỗi ngày học ───────────────────────────────────────────────────── -->
+<!-- ── Việc nên làm NGAY (theo trang Hôm nay của minano_nihongo, 2026-12-11) ────
+     Một khối lớn, một nút: mở app là biết bấm vào đâu. Trước đây trang mở bằng hai thẻ
+     ngang hàng (chuỗi ngày | kế hoạch) và việc cần làm chỉ là một nút nhỏ trong thẻ —
+     mắt không có chỗ bắt đầu. Việc ở đây: chưa đủ mục tiêu thì học tiếp bài đang dở. -->
+<section class="today-hero" [class.is-done]="activity.today().met">
+  <div class="hero-main">
+    <h1 class="hero-eyebrow">{{ t('today.title') }}</h1>
+    @if (focus(); as item) {
+      <p class="hero-title jp">{{ item.title }}</p>
+      @if (item.detail) {
+        <p class="hero-detail">{{ item.detail }}</p>
+      }
+    }
+    <p class="hero-hint">{{ streakHint() }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-lg hero-cta" [routerLink]="continuePath()">
+        {{ t(activity.today().met ? 'today.hero.more' : 'plan.go.learn') }}
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Vòng mục tiêu hôm nay + chuỗi ngày: hai con số người học muốn thấy mỗi sáng. -->
+  <div class="hero-stats">
+    <div
+      class="goal-ring"
+      role="img"
+      [attr.aria-label]="t('streak.todayCount', { answered: answered(), goal: goal() })"
+    >
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="ring-track" cx="60" cy="60" r="52" />
+        <circle
+          class="ring-fill"
+          cx="60"
+          cy="60"
+          r="52"
+          [attr.stroke-dasharray]="ringLength"
+          [attr.stroke-dashoffset]="ringOffset()"
+        />
+      </svg>
+      <span class="ring-label">
+        <span class="ring-num"><strong>{{ answered() }}</strong>/{{ goal() }}</span>
+        <span class="ring-cap">{{ t('streak.today') }}</span>
+      </span>
+    </div>
+    <div class="hero-streak" [attr.data-state]="streak().state">
+      <span class="hero-streak-figure">
+        <app-icon name="flame" />
+        <strong>{{ streak().current }}</strong>
+      </span>
+      <span class="hero-streak-unit">{{ t('streak.unit') }}</span>
+      <span class="hero-streak-hint">{{ t('streak.best', { count: streak().best }) }}</span>
+    </div>
+  </div>
+</section>
+
+<div class="today-grid">
+  <!-- ── Học tiếp: các bài mở gần đây, vào thẳng không qua học phần → phần học ── -->
+  <section class="card">
+    <div class="card-body stack">
+      <h2 class="today-card-title">
+        <app-icon name="calendar" />
+        {{ t('today.continue.title') }}
+      </h2>
+      @if (recent().length > 0) {
+        <ul class="recent-list">
+          @for (entry of recent(); track entry.path) {
+            <li>
+              <a class="recent-item" [routerLink]="entry.path">
+                <span class="recent-name">{{ entry.name }}</span>
+                <span class="recent-meta">{{ t(entry.courseKey) }} · {{ t(entry.moduleKey) }}</span>
+                <span class="card-go" aria-hidden="true">→</span>
+              </a>
+            </li>
+          }
+        </ul>
+      } @else {
+        <p class="small muted">{{ t('today.continue.empty') }}</p>
+      }
+    </div>
+  </section>
+
+  <!-- ── Bảy ngày gần nhất + mục tiêu: những thứ chỉ để xem, đứng cột phụ ─────── -->
   <section class="card streak-card" [attr.data-state]="streak().state">
     <div class="card-body stack">
       <h2 class="today-card-title">
         <app-icon name="flame" />
         {{ t('streak.title') }}
       </h2>
-
-      <div class="streak-figure">
-        <strong>{{ streak().current }}</strong>
-        <span>{{ t('streak.unit') }}</span>
-      </div>
-      <p class="streak-hint">{{ streakHint() }}</p>
 
       <!-- Bảy ngày gần nhất: chấm đặc là ngày đạt mục tiêu. -->
       <ol class="streak-week" [attr.aria-label]="t('streak.weekAria')">
@@ -27,65 +102,6 @@
           </li>
         }
       </ol>
-
-      <div class="streak-foot">
-        <span class="small muted">{{ t('streak.best', { count: streak().best }) }}</span>
-        <a class="small" routerLink="/progress">{{ t('overview.open') }}</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Kế hoạch hôm nay ─────────────────────────────────────────────────── -->
-  <section class="card plan-card">
-    <div class="card-body stack">
-      <h2 class="today-card-title">
-        <app-icon name="calendar" />
-        {{ t('plan.title') }}
-      </h2>
-
-      <div class="plan-item" [class.is-done]="activity.today().met">
-        <span class="plan-check" aria-hidden="true">
-          @if (activity.today().met) {
-            ✓
-          } @else {
-            <app-icon name="target" />
-          }
-        </span>
-        <div class="plan-main">
-          <span class="plan-title">{{ t('plan.goal', { goal: goal() }) }}</span>
-          <span class="plan-detail">
-            {{ t('streak.todayCount', { answered: answered(), goal: goal() }) }}
-          </span>
-          <span class="plan-bar" aria-hidden="true">
-            <span [style.width.%]="goalPercent()"></span>
-          </span>
-        </div>
-        @if (!activity.today().met) {
-          <a class="btn btn-sm btn-primary" [routerLink]="continuePath()">
-            {{ t('plan.go.learn') }}
-          </a>
-        }
-      </div>
-
-      <!-- Học tiếp: các bài mở gần đây, vào thẳng không qua học phần → phần học. -->
-      <div class="stack recent-block">
-        <span class="label">{{ t('today.continue.title') }}</span>
-        @if (recent().length > 0) {
-          <ul class="recent-list">
-            @for (entry of recent(); track entry.path) {
-              <li>
-                <a class="recent-item" [routerLink]="entry.path">
-                  <span class="recent-name">{{ entry.name }}</span>
-                  <span class="recent-meta">{{ t(entry.courseKey) }} · {{ t(entry.moduleKey) }}</span>
-                  <span class="card-go" aria-hidden="true">→</span>
-                </a>
-              </li>
-            }
-          </ul>
-        } @else {
-          <p class="small muted">{{ t('today.continue.empty') }}</p>
-        }
-      </div>
 
       <!-- Mục tiêu số câu mỗi ngày + cách tính chuỗi. -->
       <div class="goal-row">
@@ -108,6 +124,7 @@
         <summary>{{ t('streak.how.title') }}</summary>
         <p class="small muted">{{ t('streak.how.body', { goal: goal() }) }}</p>
       </details>
+      <a class="small streak-link" routerLink="/progress">{{ t('overview.open') }}</a>
     </div>
   </section>
 </div>

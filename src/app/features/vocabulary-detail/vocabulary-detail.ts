@@ -16,6 +16,7 @@ import { RouterLink } from '@angular/router';
 
 import { COURSE, moduleOf } from '../../core/course/course.config';
 import { LanguageStore } from '../../core/i18n/language-store';
+import type { MessageKey } from '../../core/i18n/messages';
 import { T } from '../../core/i18n/t';
 import { ModuleId, VocabExample, groupsOf } from '../../core/models/content.model';
 import { ContentStore } from '../../core/services/content-store';
@@ -40,6 +41,9 @@ import { UnitPager } from '../shared/unit-pager/unit-pager';
  * học mở bài để học cụm hôm nay, không phải để cuộn qua 120 từ. Cụm đang xem được nhớ lại
  * cho lần mở sau.
  */
+/** Bảng từ đang che phần nào để tự kiểm tra, xem `VocabularyDetail.cover`. */
+type VocabCover = 'none' | 'meaning' | 'japanese';
+
 @Component({
   selector: 'app-vocabulary-detail',
   imports: [RouterLink, T, PracticeSetup, TestStart, UnitPager],
@@ -174,14 +178,62 @@ export class VocabularyDetail {
       .filter((section) => section.words.length > 0);
   });
 
-  /** Cột Hán Việt và Cách đọc chỉ có khi bài có dữ liệu cho chúng, như bảng của minano. */
+  /**
+   * Cột Hán Việt chỉ có khi bài có dữ liệu cho nó, như bảng của minano. Cách đọc không còn
+   * cột riêng: nó đứng trên mặt chữ như furigana (xem template).
+   */
   protected readonly hasHanViet = computed(() => this.allWords().some((word) => word.hanViet));
-  protected readonly hasReadings = computed(() => this.allWords().some((word) => word.reading));
 
   /** Số cột của bảng — hàng tiêu đề cụm trải hết bề ngang. */
-  protected readonly columnCount = computed(
-    () => 4 + (this.hasHanViet() ? 1 : 0) + (this.hasReadings() ? 1 : 0),
+  protected readonly columnCount = computed(() => 4 + (this.hasHanViet() ? 1 : 0));
+
+  /**
+   * Tự kiểm tra ngay trên bảng (theo minano_nihongo): che nghĩa (nhìn từ, nhớ nghĩa) hoặc
+   * che tiếng Nhật (nhìn nghĩa + âm Hán Việt, nhớ ra từ). Bấm vào hàng để lật.
+   *
+   * Vì sao có: đọc lướt bảng từ cảm giác "nhớ rồi" nhưng chỉ là nhận ra — tự nhớ lại
+   * trước khi nhìn đáp án mới là thứ làm từ ở lại lâu. Trước đây muốn thế phải mở hẳn một
+   * phiên luyện tập; giờ làm được ngay trong lúc đọc bài.
+   *
+   * Đổi bài thì về "Hiện hết": vào một bài mới mà bảng đã mờ sẵn thì khó hiểu.
+   */
+  protected readonly cover = linkedSignal<string, VocabCover>({
+    source: () => `${this.moduleId()}/${this.id()}`,
+    computation: () => 'none',
+  });
+  protected readonly coverModes: readonly { value: VocabCover; labelKey: MessageKey }[] = [
+    { value: 'none', labelKey: 'vocab.cover.none' },
+    { value: 'meaning', labelKey: 'vocab.cover.meaning' },
+    { value: 'japanese', labelKey: 'vocab.cover.japanese' },
+  ];
+
+  /** Id các từ đã lật trong lượt che hiện tại. */
+  private readonly revealed = linkedSignal<VocabCover, ReadonlySet<string>>({
+    source: this.cover,
+    computation: () => new Set(),
+  });
+  protected readonly revealedCount = computed(
+    () => this.words().filter((word) => this.revealed().has(word.id)).length,
   );
+
+  protected setCover(mode: VocabCover): void {
+    this.cover.set(mode);
+    this.revealed.set(new Set());
+  }
+
+  /** Che lại mọi hàng đã lật, giữ nguyên chế độ — làm lại một lượt từ đầu. */
+  protected recover(): void {
+    this.revealed.set(new Set());
+  }
+
+  protected isCovered(id: string): boolean {
+    return this.cover() !== 'none' && !this.revealed().has(id);
+  }
+
+  protected reveal(id: string): void {
+    if (!this.isCovered(id)) return;
+    this.revealed.update((ids) => new Set(ids).add(id));
+  }
 
   /**
    * Bảng "Tóm tắt bài": mỗi cụm MỘT dòng — nút cụm, chủ đề, các mặt chữ.

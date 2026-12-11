@@ -11,10 +11,13 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <!-- Montserrat (chữ thường) + Quicksand (tiêu đề), cùng cặp font với minano_nihongo
        và ByeTOEIC. Cả hai có bộ ký tự tiếng Việt. Không tải được (mạng chặn) thì
-       --font-ui trong styles.css rơi về Segoe UI, trang vẫn đọc bình thường. -->
+       --font-ui trong styles.css rơi về Segoe UI, trang vẫn đọc bình thường.
+
+       Noto Sans JP cho chữ Nhật: Google chia font thành từng lát theo unicode-range nên
+       trình duyệt chỉ tải những lát có chữ đang hiện. Xem lý do ở --font-jp (styles.css). -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..700&family=Quicksand:wght@500..700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..700&family=Quicksand:wght@500..700&family=Noto+Sans+JP:wght@400..700&display=swap">
   <script>
     // Áp dụng tông màu đã lưu NGAY trước khi Angular khởi động, nếu không trang sẽ
     // chớp màu hệ thống một nhịp rồi mới đổi. Giữ đoạn này đồng bộ với ThemeStore —

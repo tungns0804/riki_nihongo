@@ -123,7 +123,7 @@
 
   /* Font Latin đứng TRƯỚC font Nhật là có chủ ý, không phải nhầm thứ tự.
 
-     Trình duyệt chọn font theo TỪNG ký tự, nên chữ kana/kanji vẫn rơi xuống Yu Gothic
+     Trình duyệt chọn font theo TỪNG ký tự, nên chữ kana/kanji vẫn rơi xuống font Nhật
      như thường — nhưng chữ Latin thì được lấy từ font giao diện.
 
      Vì sao cần: font Nhật không có các ký tự tiếng Việt hai dấu (ồ ấ ể ộ ữ ợ…, khối
@@ -134,9 +134,21 @@
      ("つけます — bật"). Đặt font Latin lên trước là sửa một chỗ, hết ở mọi chỗ.
 
      Không dùng system-ui ở đây: trên máy đặt ngôn ngữ Nhật nó trỏ về Yu Gothic UI,
-     tức là quay lại đúng lỗi vừa tránh. */
-  --font-jp: 'Montserrat', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Yu Gothic',
-    'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'MS Gothic', Meiryo, var(--font-ui);
+     tức là quay lại đúng lỗi vừa tránh.
+
+     Thứ tự font Nhật (theo minano_nihongo, 2026-12-11): Hiragino (máy Mac, có sẵn, đẹp
+     nhất) → Noto Sans JP (tải từ Google Fonts, index.html) → Yu Gothic. Trước đây Yu
+     Gothic đứng đầu: trên Windows nó vẽ nét rất mảnh và mờ ở cỡ chữ thường, chữ nhiều nét
+     như 曇 驚 thành một vệt xám. Noto đứng trước nó nên Windows/Android/Linux đều ra cùng
+     một nét chữ rõ.
+
+     Lý do thứ hai, quan trọng với người học: trang khai lang="vi", nên máy không có font
+     Nhật nào trong danh sách sẽ để hệ điều hành tự chọn — và nó có thể chọn font Trung
+     Quốc, vẽ 直 骨 角 theo nét Trung chứ không phải nét Nhật. Nêu tên một font Nhật tải
+     được là chặn chuyện đó. */
+  --font-jp: 'Montserrat', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial,
+    'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo,
+    'MS Gothic', var(--font-ui);
   --font-mono: 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace;
 
   /* Bề rộng tối đa của mọi khung nội dung. 1080px là đủ cho chữ, nhưng KHÔNG đủ
@@ -847,6 +859,81 @@ a:hover {
    cũ ở đây dính chùm sang nút bên cạnh. */
 .setup .option.is-active {
   box-shadow: none;
+}
+
+/* --- Công tắc dạng viên thuốc (.switch-chip) ------------------------------
+   Một ô tích trông như công tắc gạt, gói trong viên thuốc có nhãn — chép từ
+   minano_nihongo. Dùng cho công tắc hiển thị đứng riêng (cách đọc, tô mẫu ở trang ngữ
+   pháp): gọn hơn ô tích kèm đoạn giải thích; phần giải thích đưa vào title. Markup:
+   <label class="switch-chip"><input type="checkbox"><span class="switch-track"></span><span>Nhãn</span></label> */
+
+.switch-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 6px 12px 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--bg-elevated);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color var(--dur) var(--ease);
+}
+
+.switch-chip:hover {
+  border-color: var(--border-strong);
+}
+
+/* Ô tích thật vẫn nằm đó (bàn phím, trình đọc màn hình), chỉ phủ trong suốt lên cả viên. */
+.switch-chip input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.switch-track {
+  position: relative;
+  width: 32px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background: var(--bg-inset);
+  transition: background-color var(--dur) var(--ease);
+}
+
+.switch-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 25%);
+  transition: transform var(--dur) var(--ease);
+}
+
+.switch-chip:has(input:checked) {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.switch-chip:has(input:checked) .switch-track {
+  background: var(--accent);
+}
+
+.switch-chip:has(input:checked) .switch-track::after {
+  transform: translateX(14px);
+}
+
+.switch-chip:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 /* --- Badge ---------------------------------------------------------------- */

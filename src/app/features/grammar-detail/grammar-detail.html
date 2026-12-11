@@ -1,6 +1,6 @@
 <div class="container page">
   <div class="stack stack-xl">
-    <section class="page-head">
+    <section class="page-head grammar-head">
       <!-- Đề luyện tập thuộc về một bài, nên "quay lại" của nó là bài mẹ — đúng cấp mà
            breadcrumb đang chỉ. -->
       <a class="back-link small" [routerLink]="backLink()">
@@ -15,10 +15,33 @@
         <div class="skeleton sk-title"></div>
         <div class="skeleton sk-text"></div>
       } @else if (unit(); as data) {
-        <h1>{{ data.name }}</h1>
-        @if (data.description) {
-          <p>{{ data.description }}</p>
-        }
+        <!-- Đầu trang theo minano_nihongo: ô số bài to (bài tên "Bài 6"), tên và mô tả bên
+             phải, hai công tắc hiển thị ở cuối hàng. Bài lý thuyết mới có công tắc. -->
+        <div class="grammar-head-row">
+          @if (lessonNumber(); as number) {
+            <span class="grammar-num" aria-hidden="true">{{ number }}</span>
+          }
+          <div class="grammar-head-text">
+            <h1>{{ data.name }}</h1>
+            @if (data.description) {
+              <p>{{ data.description }}</p>
+            }
+          </div>
+          @if (points().length > 0) {
+            <div class="display-toggles">
+              <label class="switch-chip" [title]="t('grammar.reading.hint')">
+                <input type="checkbox" [checked]="showReading()" (change)="toggleReading($event)" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span>{{ t('grammar.reading.toggle') }}</span>
+              </label>
+              <label class="switch-chip" [title]="t('grammar.legend.jp')">
+                <input type="checkbox" [checked]="showPattern()" (change)="togglePattern($event)" />
+                <span class="switch-track" aria-hidden="true"></span>
+                <span>{{ t('grammar.legend.toggle') }}</span>
+              </label>
+            </div>
+          }
+        </div>
       }
     </section>
 
@@ -46,122 +69,188 @@
       @if (data.kind === 'test') {
         <app-test-start [unit]="data" />
       } @else if (points().length > 0) {
-        <!-- Tóm tắt đứng TRƯỚC khung luyện tập: nắm cả bài trong một màn hình rồi mới
-             chọn luyện hay đọc chi tiết, giống slide tổng hợp cuối bài giảng. -->
-        @if (showOverview()) {
-          <section class="card overview" [attr.aria-label]="t('grammar.overview')">
-            <div class="card-body stack stack-sm">
-              <h2>{{ t('grammar.overview') }}</h2>
-              <ol class="overview-list">
-                @for (point of points(); track point.id; let i = $index) {
-                  <li class="overview-item">
-                    <button type="button" class="overview-title" (click)="scrollToPoint(point.id)">
-                      <span class="overview-index tnum">{{ i + 1 }}</span>
-                      <span class="jp">{{ point.title }}</span>
-                    </button>
-                    <div class="overview-cell">
-                      <span class="overview-label">{{ t('grammar.meaning') }}</span>
-                      <span>{{ point.summary }}</span>
-                    </div>
-                    <div class="overview-cell">
-                      <span class="overview-label">{{ t('grammar.structure') }}</span>
-                      @for (structure of point.structures; track structure) {
-                        <span class="jp overview-formula">{{ structure }}</span>
+        <div class="grammar-layout">
+          <!-- ── Thanh mục lục dính (theo minano_nihongo): tóm tắt, luyện tập, từng mẫu ──
+               Trang dài cả chục màn hình; mục lục đi theo suốt, mục đang đọc sáng lên
+               (onScroll). Thứ tự đúng thứ tự trên trang. Nút cuộn chứ không phải
+               <a href="#…">: bản chạy bằng file:// định tuyến bằng dấu #. -->
+          <nav class="grammar-rail" [attr.aria-label]="t('grammar.contents')">
+            <span class="rail-label">{{ t('grammar.contents') }}</span>
+            <ol class="rail-list">
+              @for (section of railSections(); track section.key) {
+                <li>
+                  <button
+                    type="button"
+                    class="rail-link"
+                    [class.rail-practice]="section.key === 'practice'"
+                    [class.is-active]="activeSection() === section.key"
+                    [attr.aria-current]="activeSection() === section.key ? 'true' : null"
+                    (click)="scrollToSection(section.key)"
+                  >
+                    <span class="rail-index" aria-hidden="true">{{ section.index }}</span>
+                    <span class="rail-text" [class.jp]="section.jp">{{ section.label }}</span>
+                  </button>
+                </li>
+              }
+            </ol>
+          </nav>
+
+          <div class="grammar-main stack stack-xl">
+            <!-- ── Tóm tắt 30 giây: đọc trước, chưa hiểu mẫu nào mới cuộn xuống mẫu đó ──
+                 Đứng TRƯỚC khung luyện tập: nắm cả bài trong một màn hình rồi mới chọn
+                 luyện hay đọc chi tiết, giống slide tổng hợp cuối bài giảng. -->
+            <section class="card quick-card" id="grammar-quick" [attr.aria-label]="t('grammar.overview')">
+              <div class="card-body stack">
+                <div class="stack stack-xs">
+                  <h2 class="quick-title">⚡ {{ t('grammar.overview') }}</h2>
+                  <p class="muted small">{{ t('grammar.quick.desc') }}</p>
+                </div>
+
+                @if (showLegend()) {
+                  <div class="legend" [attr.aria-label]="t('grammar.legend.title')">
+                    <span class="legend-chip st-noun">{{ t('grammar.legend.noun') }}</span>
+                    <span class="legend-chip st-verb">{{ t('grammar.legend.verb') }}</span>
+                    <span class="legend-chip st-adj">{{ t('grammar.legend.adj') }}</span>
+                    <span class="legend-text"><mark class="jp">そうもない</mark> {{ t('grammar.legend.jp') }}</span>
+                  </div>
+                }
+
+                <ol class="quick-list">
+                  @for (point of points(); track point.id; let i = $index) {
+                    <li class="quick-item">
+                      <button type="button" class="quick-head" (click)="scrollToSection(point.id)">
+                        <span class="point-index" aria-hidden="true">{{ i + 1 }}</span>
+                        <span class="jp quick-name">{{ point.title }}</span>
+                        <span class="quick-open">{{ t('grammar.quick.open') }}</span>
+                      </button>
+                      <div class="quick-body">
+                        @for (structure of point.structures.slice(0, 2); track $index) {
+                          <div class="quick-structure jp"><app-grammar-structure [text]="structure" /></div>
+                        }
+                        @if (point.summary) {
+                          <p class="quick-summary">{{ point.summary }}</p>
+                        }
+                        @if (firstExample(point); as example) {
+                          <p class="quick-example">
+                            <!-- prettier-ignore -->
+                            <span class="jp">@for (part of marked(example.japanese, point); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</span>
+                            <span class="muted"> — {{ example.vietnamese }}</span>
+                          </p>
+                        }
+                        @if (point.notes.length > 0) {
+                          <p class="quick-warn">
+                            <strong>⚠ {{ t('grammar.quick.warn') }}:</strong>
+                            <span>{{ point.notes[0] }}</span>
+                          </p>
+                        }
+                      </div>
+                    </li>
+                  }
+                </ol>
+              </div>
+            </section>
+
+            <!-- Đề luyện tập đứng ngay sau bảng tóm tắt, như khối BTVN của trang kanji: mở
+                 bài ra là thấy việc phải làm, không phải cuộn hết phần lý thuyết. -->
+            <div class="stack stack-xl practice-anchor" id="grammar-practice">
+              @if (exercises().length > 0) {
+                <section class="card" [attr.aria-label]="t('grammar.exercises')">
+                  <div class="card-body stack stack-sm">
+                    <h2>{{ t('grammar.exercises') }}</h2>
+                    <div class="exercise-row">
+                      @for (item of exercises(); track item.id) {
+                        <a class="btn btn-sm exercise-link" [routerLink]="['/', course.id, module().path, item.id]">
+                          {{ item.name }}
+                          <span class="badge">{{ t('test.questionCount', { count: item.itemCount }) }}</span>
+                        </a>
                       }
                     </div>
-                  </li>
-                }
-              </ol>
-            </div>
-          </section>
-        }
-
-        <!-- Đề luyện tập đứng ngay sau bảng tóm tắt, như khối BTVN của trang kanji: mở
-             bài ra là thấy việc phải làm, không phải cuộn hết phần lý thuyết. -->
-        @if (exercises().length > 0) {
-          <section class="card" [attr.aria-label]="t('grammar.exercises')">
-            <div class="card-body stack stack-sm">
-              <h2>{{ t('grammar.exercises') }}</h2>
-              <div class="exercise-row">
-                @for (item of exercises(); track item.id) {
-                  <a class="btn btn-sm exercise-link" [routerLink]="['/', course.id, module().path, item.id]">
-                    {{ item.name }}
-                    <span class="badge">{{ t('test.questionCount', { count: item.itemCount }) }}</span>
-                  </a>
-                }
-              </div>
-            </div>
-          </section>
-        }
-
-        <app-practice-setup [unit]="data" />
-
-        @for (point of points(); track point.id) {
-          <article class="card point-card" [id]="'point-' + point.id">
-            <div class="card-body stack stack-lg">
-              <header class="stack stack-sm">
-                <h2 class="jp">{{ point.title }}</h2>
-                @if (point.summary) {
-                  <p class="muted">{{ point.summary }}</p>
-                }
-              </header>
-
-              @if (point.structures.length > 0) {
-                <div class="field">
-                  <span class="label">{{ t('grammar.structure') }}</span>
-                  <ul class="structure-list">
-                    @for (structure of point.structures; track structure) {
-                      <li class="jp">{{ structure }}</li>
-                    }
-                  </ul>
-                </div>
-              }
-
-              @if (point.explanation.length > 0) {
-                <div class="stack stack-sm">
-                  @for (line of point.explanation; track line) {
-                    <p>{{ line }}</p>
-                  }
-                </div>
-              }
-
-              @for (usage of point.usages; track usage.id) {
-                <section class="usage">
-                  <h3>{{ usage.title }}</h3>
-                  @if (usage.detail) {
-                    <p class="muted small">{{ usage.detail }}</p>
-                  }
-
-                  <ul class="example-list">
-                    @for (example of usage.examples; track example.id) {
-                      <li>
-                        <p class="jp example-jp">{{ example.japanese }}</p>
-                        @if (example.reading) {
-                          <p class="jp muted small">{{ example.reading }}</p>
-                        }
-                        <p class="muted">{{ example.vietnamese }}</p>
-                        @if (example.note) {
-                          <p class="faint small">{{ example.note }}</p>
-                        }
-                      </li>
-                    }
-                  </ul>
+                  </div>
                 </section>
               }
 
-              @if (point.notes.length > 0) {
-                <div class="notice notice-warning">
-                  <div class="stack stack-sm">
-                    <strong>{{ t('grammar.notes') }}</strong>
-                    @for (note of point.notes; track note) {
-                      <span>{{ note }}</span>
-                    }
-                  </div>
-                </div>
-              }
+              <app-practice-setup [unit]="data" />
             </div>
-          </article>
-        }
+
+            <!-- ── Lý thuyết: từng mẫu ngữ pháp một ─────────────────────────────── -->
+            @for (point of points(); track point.id; let i = $index) {
+              <article class="card point-card" [id]="'point-' + point.id">
+                <div class="card-body stack stack-lg">
+                  <!-- Dải đầu mẫu: số to đặc màu nhấn, tên mẫu lớn — cuộn nhanh qua trang
+                       vẫn thấy rõ chỗ một mẫu mới bắt đầu. -->
+                  <header class="point-head">
+                    <span class="point-index" aria-hidden="true">{{ i + 1 }}</span>
+                    <div class="stack stack-xs">
+                      <h2 class="jp point-title">{{ point.title }}</h2>
+                      @if (point.summary) {
+                        <p class="muted">{{ point.summary }}</p>
+                      }
+                    </div>
+                  </header>
+
+                  @if (point.structures.length > 0) {
+                    <div class="field">
+                      <span class="label">{{ t('grammar.structure') }}</span>
+                      <ul class="structure-list">
+                        @for (structure of point.structures; track $index) {
+                          <li class="jp"><app-grammar-structure [text]="structure" /></li>
+                        }
+                      </ul>
+                    </div>
+                  }
+
+                  @if (point.explanation.length > 0) {
+                    <div class="stack stack-sm">
+                      @for (line of point.explanation; track $index) {
+                        <p>{{ line }}</p>
+                      }
+                    </div>
+                  }
+
+                  @if (point.notes.length > 0) {
+                    <div class="notice notice-warning">
+                      <div class="stack stack-sm">
+                        <strong>{{ t('grammar.notes') }}</strong>
+                        @for (note of point.notes; track $index) {
+                          <span>{{ note }}</span>
+                        }
+                      </div>
+                    </div>
+                  }
+
+                  @for (usage of point.usages; track usage.id) {
+                    <section class="usage">
+                      <h3 class="usage-title">{{ usage.title }}</h3>
+                      @if (usage.detail) {
+                        <p class="muted small">{{ usage.detail }}</p>
+                      }
+
+                      <!-- Ví dụ là danh sách đọc liền một mạch, mỗi câu một hàng ngăn bằng
+                           đường mảnh; phần mẫu tô trong câu (core/grammar/grammar-marks.ts). -->
+                      <ul class="example-list">
+                        @for (example of usage.examples; track example.id) {
+                          <li class="example">
+                            <!-- prettier-ignore -->
+                            <p class="jp example-jp">@for (part of marked(example.japanese, point); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</p>
+                            @if (example.reading && showReading()) {
+                              <p class="jp muted small">{{ example.reading }}</p>
+                            }
+                            <p class="example-vi muted">{{ example.vietnamese }}</p>
+                            @if (example.note) {
+                              <p class="faint small">{{ example.note }}</p>
+                            }
+                          </li>
+                        }
+                      </ul>
+                    </section>
+                  }
+
+                  <app-grammar-check [point]="point" [lessonPoints]="points()" />
+                </div>
+              </article>
+            }
+          </div>
+        </div>
       } @else if (!loading()) {
         <div class="empty-state">
           <span class="empty-state-icon" aria-hidden="true">📄</span>

@@ -202,6 +202,19 @@
   color: var(--success);
 }
 
+/* Đáp án là thứ phải nhìn kỹ nhất sau khi sai — to hơn hẳn chữ chung quanh. */
+.answer-was {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text);
+  white-space: pre-line;
+}
+
+.answer-was.jp {
+  font-size: 1.45rem;
+  line-height: 1.6;
+}
+
 @media (max-width: 640px) {
   .choice {
     min-height: 48px;
@@ -538,11 +551,26 @@
   box-shadow: var(--shadow-sm);
 }
 
-/* Một từ / một chữ: to hẳn lên, như mặt trước thẻ học. Câu dài giữ cỡ của .is-sentence. */
+/* Một từ / một chữ: to hẳn lên, như mặt trước thẻ học. Câu dài giữ cỡ của .is-sentence.
+
+   Chữ Hán cần to hơn chữ Latin cùng cỡ mới thấy rõ từng nét: 遠/違, 待/持 chỉ khác nhau
+   một bộ nhỏ. Trần cũ là 3.2rem (≈51px) — đủ đọc, nhưng nét trong của chữ nhiều nét
+   (曇, 試験) dính vào nhau. 4.25rem ≈ 68px vẫn vừa 8 chữ trên một dòng (theo
+   minano_nihongo). Câu hỏi tiếng Việt giữ trần cũ: chữ Latin không cần to tới vậy. */
 .prompt-stage .prompt:not(.is-sentence):not(.is-kanji) {
   font-size: clamp(2rem, 1.4rem + 3vw, 3.2rem);
   line-height: 1.25;
   letter-spacing: 0.02em;
+}
+
+.prompt-stage .prompt.jp:not(.is-sentence):not(.is-kanji) {
+  font-size: clamp(2.4rem, 8vw, 4.25rem);
+}
+
+/* Cụm dài (お帰りなさい, 引っ越しする) ở cỡ trên sẽ gãy thành ba dòng — lùi về cỡ cũ.
+   Ngưỡng do practice.ts đặt (isLongPrompt). */
+.prompt-stage .prompt.jp.is-long:not(.is-sentence):not(.is-kanji) {
+  font-size: clamp(2rem, 6.5vw, 3rem);
 }
 
 .prompt-stage .prompt.is-kanji {
@@ -676,6 +704,29 @@
 
 .next-row .btn-lg {
   min-width: 14rem;
+}
+
+/* Nút "Câu tiếp theo" dính đáy màn hình khi phần dưới câu hỏi (câu ví dụ, cách đọc,
+   ghi chú của sách…) dài hơn màn hình. Trước đây nó nằm dưới cùng thẻ, nên ai không
+   biết phím Space phải cuộn xuống tìm nút sau MỖI câu. Phần ngắn thì nó đứng yên ở chỗ
+   cũ — sticky chỉ có tác dụng khi đáy thẻ nằm ngoài màn hình. Theo minano_nihongo.
+
+   Mang nền của thẻ và một vạch mảnh phía trên, để chữ cuộn bên dưới không lộ qua. */
+.next-row {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  padding-block: var(--sp-3) calc(var(--sp-3) + env(safe-area-inset-bottom));
+  border-top: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  background: var(--bg-elevated);
+}
+
+/* Điện thoại không có phím Space: dòng nhắc chỉ làm thanh dính cao gấp đôi, che mất
+   phần giải thích đang đọc. */
+@media (max-width: 600px), (pointer: coarse) {
+  .next-row .key-hint {
+    display: none;
+  }
 }
 
 /* Điện thoại: thanh trên giữ một hàng — bỏ nhãn tên bài (breadcrumb đã có), thu nút

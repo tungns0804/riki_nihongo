@@ -1,3 +1,9 @@
+/* Trang một bài ngữ pháp (cả Ngữ pháp lẫn Mimikara).
+
+   Bố cục theo minano_nihongo (làm lại ngày 2026-12-11): đầu trang có ô số bài và hai công
+   tắc hiển thị; bên dưới là thanh mục lục dính bên trái, nội dung bên phải — bảng "Tóm tắt
+   30 giây", bài tập + thiết lập luyện tập, rồi từng mẫu ngữ pháp. */
+
 .back-link {
   color: var(--text-muted);
   width: fit-content;
@@ -7,93 +13,418 @@
   color: var(--accent);
 }
 
-/* --- Tóm tắt ngữ pháp -----------------------------------------------------
-   Mỗi mẫu một hàng ba cột: tên mẫu, Ý nghĩa, Cấu trúc — như thẻ trên slide tổng
-   hợp của bài giảng, gom lại để liếc một lần là nắm cả bài.
+.stack-xs {
+  gap: 4px;
+}
 
-   KHÔNG dính theo khi cuộn như mục lục trước đây: có thêm cột cấu trúc thì năm mẫu
-   cao gần nửa màn hình, dính lại sẽ che mất phần đang đọc. */
+/* --- Đầu trang -------------------------------------------------------------- */
 
-.overview-list {
+.grammar-head-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-4);
+}
+
+/* Ô số bài: to, đặc màu nhấn — nhận ra ngay đang ở bài mấy. */
+.grammar-num {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  border-radius: var(--radius-lg);
+  background: var(--accent);
+  color: var(--accent-text);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: var(--shadow-sm);
+}
+
+.grammar-head-text {
+  flex: 1;
+  min-width: min(100%, 16rem);
   display: flex;
   flex-direction: column;
+  gap: 4px;
+}
+
+.grammar-head-text p {
+  color: var(--text-muted);
+}
+
+.display-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+}
+
+/* --- Bố cục: thanh mục lục bên trái, nội dung bên phải ---------------------- */
+
+.grammar-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: start;
+}
+
+.grammar-rail {
+  position: sticky;
+  top: calc(var(--header-h) + var(--sp-4));
+  max-height: calc(100dvh - var(--header-h) - var(--sp-7));
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-4) var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+}
+
+.rail-label {
+  padding: 0 var(--sp-2);
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.rail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.overview-item {
-  display: grid;
-  /* 17rem: vừa một tên gộp ba dạng như "～ような／ように／ようだ" trên một dòng. */
-  grid-template-columns: minmax(11rem, 17rem) minmax(0, 1fr) minmax(0, 1fr);
-  gap: var(--sp-1) var(--sp-5);
-  align-items: start;
-  padding-block: var(--sp-3);
-  border-top: 1px solid var(--border);
-}
-
-.overview-item:first-child {
-  border-top: none;
-}
-
-/* Cả tên mẫu là nút cuộn tới thẻ chi tiết của mẫu đó. */
-.overview-title {
+.rail-link {
   display: flex;
-  align-items: baseline;
+  align-items: flex-start;
   gap: var(--sp-2);
-  justify-self: start;
-  padding: 0;
-  border: none;
+  width: 100%;
+  padding: 7px var(--sp-2);
+  border: 0;
+  border-radius: var(--radius-sm);
   background: transparent;
-  color: var(--accent);
-  font-size: var(--fs-md);
-  font-weight: 650;
-  text-align: left;
-}
-
-.overview-title:hover {
-  text-decoration: underline;
-}
-
-.overview-index {
-  color: var(--text-faint);
+  color: var(--text-muted);
   font-size: var(--fs-sm);
+  text-align: left;
+  line-height: 1.4;
+  cursor: pointer;
+  transition:
+    background-color var(--dur) var(--ease),
+    color var(--dur) var(--ease);
 }
 
-.overview-cell {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
+.rail-link:hover {
+  background: var(--bg-subtle);
+  color: var(--text);
+}
+
+.rail-index {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--bg-inset);
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+}
+
+.rail-text {
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.rail-link.is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.rail-link.is-active .rail-index {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+/* "Luyện tập" là việc phải làm của cả trang — dáng nút, tách khỏi các mẫu. */
+.rail-practice {
+  margin-bottom: var(--sp-2);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--border));
+  color: var(--accent);
+  font-weight: 650;
+}
+
+.grammar-main {
   min-width: 0;
 }
 
-.overview-label {
-  font-size: var(--fs-2xs);
-  font-weight: 620;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--text-faint);
-}
-
-.overview-formula {
-  font-weight: 600;
-}
-
-/* Hẹp thì ba cột xếp dọc: tên mẫu, rồi ý nghĩa, rồi cấu trúc. */
-@media (max-width: 760px) {
-  .overview-item {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-/* --- Một mẫu ngữ pháp ----------------------------------------------------- */
-
-/* Neo cuộn chừa chỗ cho header dính, nếu không bấm tên mẫu trong bảng tóm tắt xong
-   thì tiêu đề mẫu nằm khuất sau header. */
+/* Chừa chỗ cho header dính khi cuộn tới bằng mục lục. */
+.quick-card,
+.practice-anchor,
 .point-card {
   scroll-margin-top: calc(var(--header-h) + var(--sp-4));
 }
 
+/* Màn hình hẹp: mục lục thành một dải ngang dính dưới header, cuộn ngang được. Chỉ số
+   mẫu và tên ngắn — đủ để nhảy, không chiếm nửa màn hình điện thoại. */
+@media (max-width: 1100px) {
+  .grammar-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-4);
+  }
+
+  .grammar-rail {
+    top: var(--header-h);
+    z-index: 5;
+    max-height: none;
+    overflow: visible;
+    margin: 0 calc(-1 * var(--sp-2));
+    padding: var(--sp-2);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .rail-label {
+    display: none;
+  }
+
+  .rail-list {
+    flex-direction: row;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .rail-list li {
+    flex-shrink: 0;
+  }
+
+  .rail-link {
+    align-items: center;
+    width: auto;
+    max-width: 220px;
+    white-space: nowrap;
+  }
+
+  .rail-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding-top: 0;
+  }
+
+  .rail-practice {
+    margin-bottom: 0;
+  }
+
+  .quick-card,
+  .practice-anchor,
+  .point-card {
+    scroll-margin-top: calc(var(--header-h) + 76px);
+  }
+}
+
+/* --- Tóm tắt 30 giây ------------------------------------------------------- */
+
+.quick-card {
+  border-color: var(--accent);
+}
+
+.quick-title {
+  font-size: var(--fs-xl);
+}
+
+/* Cùng màu với `GrammarStructure` — chú giải phải khớp đúng màu trong công thức. */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: var(--fs-sm);
+}
+
+.legend-chip {
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.legend-chip.st-noun {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.legend-chip.st-verb {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.legend-chip.st-adj {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.legend-text {
+  color: var(--text-muted);
+}
+
+/* Lưới hai cột chứ không chồng dọc: sáu mẫu thành ba hàng, cả bài nằm gọn trong một hai
+   màn hình — đúng tinh thần "30 giây". */
+.quick-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: var(--sp-3);
+}
+
+.quick-item {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-subtle);
+  overflow: hidden;
+  transition: border-color var(--dur) var(--ease);
+}
+
+.quick-item:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.quick-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+}
+
+.quick-head:hover .quick-open {
+  color: var(--accent);
+}
+
+.quick-name {
+  flex: 1;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.quick-open {
+  flex-shrink: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-faint);
+}
+
+.quick-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 14px 14px;
+}
+
+.quick-structure {
+  font-size: 1.05rem;
+}
+
+.quick-summary,
+.quick-example,
+.quick-warn {
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* Câu hội thoại giữ xuống dòng như PDF in. */
+.quick-example {
+  white-space: pre-line;
+}
+
+.quick-example .jp {
+  font-size: 1.05rem;
+}
+
+.quick-warn {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: var(--fs-sm);
+  color: var(--warning);
+}
+
+/* Phần mẫu tô trong câu — cùng kiểu chữ tô của bảng từ vựng và màn luyện tập. Không dùng
+   nền vàng mặc định của <mark> vì nó chọi với cả bảng màu. */
+mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* --- Một mẫu ngữ pháp ----------------------------------------------------- */
+
+/* Dải đầu mẫu tràn sát mép thẻ (lề âm = lề .card-body): số to đặc màu nhấn, tên mẫu lớn. */
+.point-head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-4);
+  margin: calc(-1 * var(--sp-5)) calc(-1 * var(--sp-5)) 0;
+  padding: var(--sp-5);
+  border-bottom: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: linear-gradient(180deg, var(--accent-soft), transparent);
+}
+
+/* Khối chữ chiếm hết phần còn lại: không có dòng này, tên mẫu co về bề rộng tối thiểu và
+   gãy thành ba dòng hẹp trên điện thoại. */
+.point-head > .stack {
+  flex: 1;
+  min-width: 0;
+}
+
+.point-index {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.point-head .point-index {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+}
+
+.point-title {
+  font-size: 1.55rem;
+  letter-spacing: 0.01em;
+  /* Không cân dòng: tên mẫu là chữ Nhật, cân dòng sẽ cắt giữa một từ. */
+  text-wrap: wrap;
+}
+
+/* Công thức to — đây là thứ phải nhớ của cả mẫu. */
 .structure-list {
   display: flex;
   flex-direction: column;
@@ -104,43 +435,72 @@
 }
 
 .structure-list li {
-  padding: 8px 12px;
+  padding: 10px 16px;
   border-left: 3px solid var(--accent);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  background: var(--accent-soft);
+  background: var(--bg-subtle);
+  font-size: 1.2rem;
   font-weight: 600;
 }
 
-.usage h3 {
-  margin-bottom: 4px;
-}
-
-.example-list {
+/* Mỗi "cách dùng" là một nhánh con của mẫu: vạch cùng tông với ô số thứ tự. Pha với
+   --border: --accent-soft trên nền sáng gần như không nhìn thấy. */
+.usage {
   display: flex;
   flex-direction: column;
-  gap: var(--sp-3);
-  margin: var(--sp-3) 0 0;
-  padding: 0;
+  gap: var(--sp-1);
+  padding-left: 14px;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+}
+
+.usage-title {
+  font-size: var(--fs-md);
+  font-weight: 640;
+}
+
+/* Ví dụ là danh sách đọc liền một mạch: mỗi câu một hàng, ngăn nhau bằng đường mảnh. */
+.example-list {
   list-style: none;
+  margin: var(--sp-1) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
 }
 
-/* Vạch dọc bên trái gom ba dòng của một ví dụ (câu Nhật, cách đọc, nghĩa) thành
-   một khối, thay cho việc phải thụt lề hay kẻ khung cho từng ví dụ. */
-.example-list li {
-  padding-left: var(--sp-3);
-  border-left: 2px solid var(--border);
+.example {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 10px;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--dur) var(--ease);
 }
 
-/* Ví dụ hội thoại xuống dòng bằng 
-, mỗi người nói một dòng như PDF in; ba dòng
-   (câu Nhật, cách đọc, nghĩa) xuống dòng ở cùng chỗ để đọc song song được. */
-.example-list li p {
+.example + .example {
+  border-top: 1px dashed var(--border);
+  border-radius: 0;
+}
+
+@media (hover: hover) {
+  .example:hover {
+    background: var(--bg-subtle);
+  }
+}
+
+/* Ví dụ hội thoại xuống dòng bằng \n, mỗi người nói một dòng như PDF in; ba dòng (câu
+   Nhật, cách đọc, nghĩa) xuống dòng ở cùng chỗ để đọc song song được. */
+.example p {
+  margin: 0;
   white-space: pre-line;
 }
 
 .example-jp {
-  font-size: var(--fs-lg);
-  font-weight: 550;
+  font-size: 1.28rem;
+  line-height: 1.7;
+}
+
+.example-vi {
+  font-size: 0.95rem;
 }
 
 /* --- Đề luyện tập đi kèm bài — chép khối BTVN của trang kanji ------------- */
@@ -153,4 +513,36 @@
 
 .exercise-link {
   gap: var(--sp-2);
+}
+
+@media (max-width: 640px) {
+  /* .card-body còn lề --sp-4 ở khổ này (styles.css): dải đầu mẫu tràn theo đúng lề đó. */
+  .point-head {
+    margin: calc(-1 * var(--sp-4)) calc(-1 * var(--sp-4)) 0;
+    padding: var(--sp-4);
+  }
+
+  .grammar-num {
+    width: 54px;
+    height: 54px;
+    font-size: 1.6rem;
+  }
+
+  .point-title {
+    font-size: 1.25rem;
+  }
+
+  .point-head .point-index {
+    width: 38px;
+    height: 38px;
+    font-size: var(--fs-lg);
+  }
+
+  .example-jp {
+    font-size: 1.15rem;
+  }
+
+  .usage {
+    padding-left: 10px;
+  }
 }

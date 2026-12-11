@@ -53,7 +53,7 @@
             <!-- Viết dồn một dòng cùng lý do với câu ví dụ ở cuối thẻ: xuống dòng giữa các
                  mảnh thì thành dấu cách giữa câu tiếng Nhật. -->
             <!-- prettier-ignore -->
-            <p class="prompt" [class.jp]="q.promptIsJapanese" [class.is-kanji]="parallel()" [class.is-sentence]="q.isSentence">@for (part of promptParts(q); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</p>
+            <p class="prompt" [class.jp]="q.promptIsJapanese" [class.is-kanji]="parallel()" [class.is-sentence]="q.isSentence" [class.is-long]="isLongPrompt()">@for (part of promptParts(q); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</p>
             @if (q.hint) {
               <p class="muted small" [class.jp]="q.hintIsJapanese">{{ q.hint }}</p>
             }
@@ -303,7 +303,7 @@
               <!-- Tự xác nhận xong vẫn giữ câu mẫu: lúc này người học đang so câu của mình
                    với nó, không có lý do gì để nó biến mất. -->
               @if (!wasCorrect() || selfGraded()) {
-                <span [class.jp]="q.answerIsJapanese">
+                <span class="answer-was" [class.jp]="q.answerIsJapanese">
                   {{ t('practice.answerWas', { answer: q.answer }) }}
                 </span>
               }
@@ -415,7 +415,7 @@
                       }
                     </strong>
                     @if (!step.correct) {
-                      <span [class.jp]="f.answerIsJapanese">
+                      <span class="answer-was" [class.jp]="f.answerIsJapanese">
                         {{ t('practice.answerWas', { answer: f.answer }) }}
                       </span>
                     }

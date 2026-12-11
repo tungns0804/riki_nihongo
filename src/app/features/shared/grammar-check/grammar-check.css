@@ -1,0 +1,102 @@
+/* "Kiểm tra nhanh" dưới mỗi mẫu ngữ pháp — chép từ minano_nihongo. */
+:host {
+  display: block;
+}
+
+.check {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-subtle);
+}
+
+.check summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  font-weight: 650;
+}
+
+.check summary .muted {
+  font-weight: 450;
+  font-size: var(--fs-sm);
+}
+
+.check-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 14px 14px;
+}
+
+.check-count {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+/* Câu hội thoại xuống dòng bằng \n, mỗi người nói một dòng như PDF in. */
+.check-prompt,
+.check-vi {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.check-prompt {
+  font-size: 1.15rem;
+  line-height: 1.9;
+}
+
+.check-prompt mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.check-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.check-choice {
+  min-width: 72px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.check-choice:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.check-choice:disabled {
+  cursor: default;
+}
+
+.check-choice.is-right {
+  border-color: var(--success-border);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.check-choice.is-wrong {
+  border-color: var(--danger-border);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.check-feedback {
+  margin: 0;
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.check-feedback.is-right {
+  color: var(--success);
+}

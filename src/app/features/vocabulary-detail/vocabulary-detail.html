@@ -185,8 +185,40 @@
         @if (noMatch()) {
           <p class="muted">{{ t('vocab.noMatch', { term: search() }) }}</p>
         } @else {
+          <!-- Tự kiểm tra ngay trên bảng: che một phía, nhớ lại, bấm để lật. Xem
+               VocabularyDetail.cover. -->
+          <div class="cover-bar">
+            <span class="cover-bar-label">{{ t('vocab.cover.label') }}</span>
+            <div class="chip-options" role="group" [attr.aria-label]="t('vocab.cover.label')">
+              @for (mode of coverModes; track mode.value) {
+                <button
+                  type="button"
+                  class="chip"
+                  [class.is-active]="cover() === mode.value"
+                  [attr.aria-pressed]="cover() === mode.value"
+                  (click)="setCover(mode.value)"
+                >
+                  {{ t(mode.labelKey) }}
+                </button>
+              }
+            </div>
+            @if (cover() !== 'none') {
+              <span class="cover-bar-status tnum" role="status">
+                {{ t('vocab.cover.progress', { shown: revealedCount(), total: words().length }) }}
+              </span>
+              @if (revealedCount() > 0) {
+                <button type="button" class="btn btn-sm btn-ghost" (click)="recover()">
+                  {{ t('vocab.cover.again') }}
+                </button>
+              }
+            }
+          </div>
+          @if (cover() !== 'none') {
+            <p class="cover-hint small muted">{{ t('vocab.cover.hint') }}</p>
+          }
+
           <div class="scroll-x list-anchor" #listTop>
-            <table class="word-table">
+            <table class="word-table" [attr.data-cover]="cover()">
               <thead>
                 <tr>
                   <th class="col-num"><span class="sr-only">{{ t('vocab.col.number') }}</span>#</th>
@@ -194,9 +226,6 @@
                     <th class="col-han">{{ t('vocab.col.hanViet') }}</th>
                   }
                   <th class="col-jp">{{ t('vocab.col.japanese') }}</th>
-                  @if (hasReadings()) {
-                    <th class="col-reading">{{ t('vocab.col.reading') }}</th>
-                  }
                   <th class="col-meaning">{{ t('vocab.col.meaning') }}</th>
                   <th class="col-example">{{ t('vocab.col.example') }}</th>
                 </tr>
@@ -219,7 +248,8 @@
                   }
 
                   @for (word of section.words; track word.id) {
-                    <tr>
+                    @let covered = isCovered(word.id);
+                    <tr [class.is-covered]="covered">
                       <td class="col-num">
                         @if (word.number > 0) {
                           <span class="word-number tnum">{{ word.number }}</span>
@@ -228,24 +258,48 @@
                       @if (hasHanViet()) {
                         <td class="col-han">{{ word.hanViet }}</td>
                       }
-                      <!-- prettier-ignore -->
-                      <td class="col-jp jp">@if (word.particle) {<span class="word-particle">({{ word.particle }})</span>}{{ word.japanese }}</td>
-                      @if (hasReadings()) {
-                        <td class="col-reading jp">{{ word.reading }}</td>
-                      }
-                      <td class="col-meaning">{{ word.vietnamese }}</td>
-                      <td class="col-example">
+                      <!-- Cách đọc đứng TRÊN từ như furigana, thay cho một cột riêng (theo
+                           minano_nihongo): ô câu ví dụ đã nhiều dòng nên hàng không cao thêm,
+                           bảng bớt một cột, từ đang học to ra được, và mắt đọc cách đọc với
+                           chữ Hán trong một lần nhìn. -->
+                      <td
+                        class="col-jp jp"
+                        [attr.role]="covered && cover() === 'japanese' ? 'button' : null"
+                        [attr.tabindex]="covered && cover() === 'japanese' ? 0 : null"
+                        [attr.aria-label]="covered && cover() === 'japanese' ? t('vocab.cover.reveal') : null"
+                        (click)="reveal(word.id)"
+                        (keydown.enter)="reveal(word.id)"
+                        (keydown.space)="$event.preventDefault(); reveal(word.id)"
+                      >
+                        @if (word.reading) {
+                          <span class="jp-reading cover-jp">{{ word.reading }}</span>
+                        }
+                        <!-- prettier-ignore -->
+                        <span class="jp-word cover-jp">@if (word.particle) {<span class="word-particle">({{ word.particle }})</span>}{{ word.japanese }}</span>
+                      </td>
+                      <td
+                        class="col-meaning"
+                        [attr.role]="covered && cover() === 'meaning' ? 'button' : null"
+                        [attr.tabindex]="covered && cover() === 'meaning' ? 0 : null"
+                        [attr.aria-label]="covered && cover() === 'meaning' ? t('vocab.cover.reveal') : null"
+                        (click)="reveal(word.id)"
+                        (keydown.enter)="reveal(word.id)"
+                        (keydown.space)="$event.preventDefault(); reveal(word.id)"
+                      >
+                        <span class="cover-meaning">{{ word.vietnamese }}</span>
+                      </td>
+                      <td class="col-example" (click)="reveal(word.id)">
                         @for (example of word.examples; track example.id) {
                           <p class="example">
                             <!-- Viết dồn một dòng là CỐ Ý: xuống dòng giữa các mảnh thì thành dấu
                                  cách lọt vào giữa câu tiếng Nhật (xem practice.html). -->
                             <!-- prettier-ignore -->
-                            <span class="jp">@for (part of parts(example); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</span>
+                            <span class="jp cover-jp">@for (part of parts(example); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</span>
                             @if (example.reading) {
-                              <span class="jp small example-reading">{{ example.reading }}</span>
+                              <span class="jp small example-reading cover-jp">{{ example.reading }}</span>
                             }
                             @if (example.vietnamese) {
-                              <span class="muted small example-vi">{{ example.vietnamese }}</span>
+                              <span class="muted small example-vi cover-meaning">{{ example.vietnamese }}</span>
                             }
                             @if (example.grammar) {
                               <span class="small example-grammar">{{ example.grammar }}</span>

@@ -1,0 +1,46 @@
+@if (available()) {
+  <details class="check" (toggle)="toggle($event)">
+    <summary>✍️ {{ t('grammar.check.title') }} <span class="muted">· {{ t('grammar.check.desc') }}</span></summary>
+
+    @if (current(); as q) {
+      <div class="check-body">
+        <span class="check-count">{{ t('grammar.check.question', { n: index() + 1, total: questions().length }) }}</span>
+        <!-- Viết dồn một dòng là CỐ Ý: xuống dòng giữa các mảnh thành dấu cách lọt vào câu Nhật. -->
+        <!-- prettier-ignore -->
+        <p class="check-prompt jp">@if (picked() === null) {{{ q.prompt }}} @else {{{ q.before }}<mark>{{ q.answer }}</mark>{{ q.after }}}</p>
+        <div class="check-choices">
+          @for (choice of q.choices; track choice) {
+            <button
+              type="button"
+              class="check-choice jp"
+              [class.is-right]="picked() !== null && choice === q.answer"
+              [class.is-wrong]="picked() === choice && choice !== q.answer"
+              [disabled]="picked() !== null"
+              (click)="choose(choice)"
+            >
+              {{ choice }}
+            </button>
+          }
+        </div>
+        @if (picked() !== null) {
+          <p class="check-feedback" [class.is-right]="picked() === q.answer" role="status">
+            {{ picked() === q.answer ? t('grammar.check.right') : t('grammar.check.wrong', { answer: q.answer }) }}
+          </p>
+          <p class="muted small check-vi">{{ q.example.vietnamese }}</p>
+          <div>
+            <button type="button" class="btn btn-sm" (click)="next()">{{ t('grammar.check.next') }}</button>
+          </div>
+        }
+      </div>
+    } @else if (done()) {
+      <div class="check-body">
+        <p class="check-feedback" [class.is-right]="right() === questions().length">
+          {{ t('grammar.check.score', { right: right(), total: questions().length }) }}
+        </p>
+        <div>
+          <button type="button" class="btn btn-sm" (click)="restart()">{{ t('grammar.check.again') }}</button>
+        </div>
+      </div>
+    }
+  </details>
+}

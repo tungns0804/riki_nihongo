@@ -394,6 +394,12 @@ export class Practice {
    * là các phần cùng hỏi về một câu dẫn — chữ Hán in to ở đầu thẻ. Thẻ từ vựng (từ rồi
    * câu ví dụ) vẫn hỏi lần lượt: câu ví dụ hiện sớm thì đọc ra luôn đáp án của từ.
    */
+  /**
+   * Từ hỏi dài hơn 7 ký tự thì in nhỏ lại một cỡ (xem `.prompt.is-long`): cỡ chữ to dành
+   * cho từ đơn — một cụm dài mà in cỡ đó thì gãy thành ba dòng. Theo minano_nihongo.
+   */
+  protected readonly isLongPrompt = computed(() => [...(this.question()?.prompt ?? '')].length > 7);
+
   protected readonly parallel = computed(() => (this.question()?.stepKey ?? null) !== null);
 
   /** Mọi phần của thẻ: phần chính rồi các phần đi kèm. */

@@ -246,16 +246,14 @@
   width: 13%;
 }
 
+/* Cột Cách đọc riêng đã gộp vào cột Từ (cách đọc đứng trên mặt chữ), nên cột Từ rộng
+   thêm một ít cho chữ to, phần còn lại dồn sang cột Ví dụ. */
 .word-table th.col-jp {
-  width: 16%;
-}
-
-.word-table th.col-reading {
-  width: 15%;
+  width: 20%;
 }
 
 .word-table th.col-meaning {
-  width: 20%;
+  width: 22%;
 }
 
 .word-table .col-num {
@@ -308,18 +306,31 @@ td.col-han {
   color: var(--accent);
 }
 
+/* Từ đang học là thứ to nhất trong hàng (theo minano_nihongo) — trước đây nó cỡ 1.12rem,
+   ngang ngửa chữ nghĩa và chữ ví dụ, nên bảng đọc như một khối chữ đều không có điểm tựa. */
 td.col-jp {
-  font-size: 1.12rem;
-  font-weight: 650;
-  line-height: 1.4;
+  font-size: 1.38rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
 
-/* Cùng kiểu chữ với cột tiếng Nhật nhưng nhạt hơn — thông tin phụ trợ, không nên hút mắt
-   hơn chính từ đang học. */
-td.col-reading {
+.jp-word {
+  display: block;
+}
+
+/* Cách đọc ngay TRÊN từ, nhỏ và nhạt như furigana: đọc là biết, nhưng không giành mắt.
+   Đứng trên chứ không dưới vì sách và từ điển Nhật đều đặt furigana trên chữ Hán. */
+.jp-reading {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.04em;
   color: var(--text-muted);
 }
 
+/* Nghĩa đậm hơn chữ thường một bậc: mắt đi từ chữ Nhật sang nghĩa, hai điểm neo của mỗi
+   hàng; âm Hán Việt và câu ví dụ là phần phụ, nhạt hơn. */
 td.col-meaning {
   font-weight: 600;
 }
@@ -377,6 +388,84 @@ td.col-meaning {
 
 .note-text {
   color: var(--text-muted);
+}
+
+/* --- Tự kiểm tra trên bảng (VocabularyDetail.cover), theo minano_nihongo ------ */
+
+.cover-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-3);
+}
+
+.cover-bar-label {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.chip-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cover-bar-status {
+  margin-left: auto;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.cover-hint {
+  margin-top: calc(-1 * var(--sp-3));
+}
+
+/* Phần bị che: mờ hẳn chứ không biến mất, để hàng giữ nguyên chiều cao và vị trí — lật
+   ra thì chữ hiện đúng chỗ mắt đang nhìn, bảng không nhảy. Không cho bôi đen: bôi đen
+   chữ mờ là đọc được. Bấm xuyên qua (pointer-events) để cú bấm rơi vào ô, ô lật. */
+.cover-jp,
+.cover-meaning {
+  transition:
+    filter var(--dur) var(--ease),
+    opacity var(--dur) var(--ease);
+}
+
+.word-table[data-cover='meaning'] tr.is-covered .cover-meaning,
+.word-table[data-cover='japanese'] tr.is-covered .cover-jp {
+  filter: blur(7px);
+  opacity: 0.5;
+  user-select: none;
+  pointer-events: none;
+}
+
+.word-table[data-cover='meaning'] tr.is-covered .col-meaning,
+.word-table[data-cover='japanese'] tr.is-covered .col-jp,
+.word-table:not([data-cover='none']) tr.is-covered .col-example {
+  cursor: pointer;
+}
+
+/* Ô chính đang che có nền lõm nhẹ: nhìn là biết "chỗ này bấm được, có gì bên dưới". */
+.word-table[data-cover='meaning'] tr.is-covered .col-meaning,
+.word-table[data-cover='japanese'] tr.is-covered .col-jp {
+  background: color-mix(in srgb, var(--bg-inset) 70%, transparent);
+  background-clip: padding-box;
+}
+
+@media (hover: hover) {
+  .word-table[data-cover='meaning'] tr.is-covered:hover .col-meaning,
+  .word-table[data-cover='japanese'] tr.is-covered:hover .col-jp {
+    background: var(--accent-soft);
+  }
+}
+
+.word-table[data-cover='meaning'] tr.is-covered .col-meaning:focus-visible,
+.word-table[data-cover='japanese'] tr.is-covered .col-jp:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
 }
 
 .list-foot {
@@ -456,12 +545,24 @@ td.col-meaning {
 
   .word-table td.col-num {
     grid-column: 1;
-    grid-row: 1 / span 3;
+    grid-row: 1 / span 2;
     text-align: left;
   }
 
   .word-table td.col-jp {
-    font-size: 1.3rem;
+    font-size: 1.4rem;
+  }
+
+  .word-table .jp-reading {
+    font-size: 0.9rem;
+  }
+
+  /* Thẻ điện thoại: nền "đang che" bo góc và chừa lề, không thì nó dính sát mép chữ. */
+  .word-table[data-cover='meaning'] tr.is-covered .col-meaning,
+  .word-table[data-cover='japanese'] tr.is-covered .col-jp {
+    margin: 2px -6px;
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
   }
 
   .word-table td.col-example {
