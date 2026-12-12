@@ -145,8 +145,53 @@ main:focus-visible {
 
 .side-nav {
   display: flex;
+  flex: 1;
   flex-direction: column;
   gap: 2px;
+}
+
+/* Thanh bên: chữ Hán của mục nằm trong một ô vuông bo góc, cùng dáng với logo 力.
+   Ô cố định cho mọi mục nên chữ Hán một ký tự và số bài hai chữ số (26, 27, 50)
+   đứng thẳng một cột, nhãn bên cạnh bắt đầu cùng một chỗ. */
+.side-nav .nav-glyph {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  transition: inherit;
+}
+
+/* Số bài: chữ số Latin to hơn chữ Hán cùng cỡ, hai chữ số thì tràn ô. */
+.side-nav .nav-glyph.is-wide {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.side-nav .nav-link:hover .nav-glyph {
+  background: var(--bg-inset);
+  color: var(--text);
+}
+
+.side-nav .side-course.is-current .nav-glyph {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.side-nav .nav-link.is-active .nav-glyph {
+  background: var(--brand);
+  color: var(--bg-elevated);
+}
+
+/* Nhãn dài (BTVN N4 CHUYÊN SÂU) cắt bằng dấu ba chấm, không đẩy thanh bên cuộn
+   ngang; tên đầy đủ vẫn ở `title`. */
+.side-nav .nav-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .nav-link {
@@ -191,9 +236,9 @@ main:focus-visible {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin: 10px 12px 2px;
-  color: var(--text-muted);
-  font-size: 0.7rem;
+  margin: 14px 12px 4px;
+  color: var(--text-faint);
+  font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.08em;
 }
@@ -228,16 +273,17 @@ main:focus-visible {
 
 .side-module {
   position: relative;
-  margin-left: 22px;
-  padding-block: 7px;
+  margin-left: 26px;
+  padding-block: 5px;
   font-size: var(--fs-xs);
 }
 
+/* Vạch cây phủ cả khe 2px giữa hai mục: một đường liền, không đứt từng khúc. */
 .side-module::before {
   position: absolute;
-  top: 0;
-  bottom: 0;
-  left: -10px;
+  top: -1px;
+  bottom: -1px;
+  left: -12px;
   width: 2px;
   border-radius: 2px;
   background: var(--border);
@@ -248,16 +294,44 @@ main:focus-visible {
   background: var(--brand);
 }
 
-.side-module .nav-glyph {
-  font-size: 0.9rem;
+/* Phần học con: ô biểu tượng nhỏ hơn và không nền — cấp con nhẹ hơn cấp học phần. */
+.side-nav .side-module .nav-glyph {
+  width: 24px;
+  height: 24px;
+  font-size: 0.85rem;
 }
 
-/* Tiến độ: cách nhóm học phần một khoảng, ngăn bằng vạch mảnh. */
+.side-nav .side-module .nav-glyph,
+.side-nav .side-module:hover .nav-glyph {
+  background: none;
+}
+
+.side-nav .side-module.is-active .nav-glyph {
+  background: none;
+  color: var(--brand);
+}
+
+/* Tiến độ: neo ở đáy thanh bên, ngăn với danh sách học phần bằng vạch mảnh. Vạch nằm
+   trên một lớp giả chứ không phải border, để nền khi rê chuột vẫn bo đủ bốn góc. */
 .side-extra {
-  margin-top: var(--sp-2);
-  border-top: 1px solid var(--border);
-  border-radius: 0 0 var(--radius) var(--radius);
-  padding-top: 12px;
+  position: relative;
+  margin-top: auto;
+}
+
+/* margin-top: auto không có mức tối thiểu: khi thanh bên chật, khoảng cách tối thiểu
+   tới vạch ngăn do mục ngay trên giữ. */
+.side-nav > :nth-last-child(2) {
+  margin-bottom: var(--sp-4);
+}
+
+.side-extra::before {
+  position: absolute;
+  top: calc(-1 * var(--sp-2));
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--border);
+  content: '';
 }
 
 /* --- Thanh trên cùng --------------------------------------------------------- */

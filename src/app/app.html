@@ -41,7 +41,9 @@
             [attr.aria-expanded]="entry.current"
             [title]="t(entry.item.labelKey)"
           >
-            <span class="nav-glyph jp" aria-hidden="true">{{ entry.item.icon }}</span>
+            <span class="nav-glyph jp" [class.is-wide]="entry.item.icon.length > 1" aria-hidden="true">{{
+              entry.item.icon
+            }}</span>
             <span class="nav-label"><app-t [key]="entry.item.shortKey" /></span>
           </a>
         }
@@ -53,7 +55,9 @@
             [attr.aria-current]="entry.item.active ? 'true' : null"
             [title]="t(entry.item.labelKey)"
           >
-            <span class="nav-glyph jp" aria-hidden="true">{{ entry.item.icon }}</span>
+            <span class="nav-glyph jp" [class.is-wide]="entry.item.icon.length > 1" aria-hidden="true">{{
+              entry.item.icon
+            }}</span>
             <span class="nav-label"><app-t [key]="entry.item.shortKey" /></span>
           </a>
         }
@@ -65,7 +69,9 @@
             [attr.aria-current]="entry.item.active ? 'page' : null"
             [title]="t(entry.item.labelKey)"
           >
-            <span class="nav-glyph jp" aria-hidden="true">{{ entry.item.icon }}</span>
+            <span class="nav-glyph jp" [class.is-wide]="entry.item.icon.length > 1" aria-hidden="true">{{
+              entry.item.icon
+            }}</span>
             <span class="nav-label"><app-t [key]="entry.item.shortKey" /></span>
           </a>
         }
