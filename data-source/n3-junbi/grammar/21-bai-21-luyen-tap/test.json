@@ -1,0 +1,229 @@
+{
+  "sections": [
+    {
+      "id": "b21-bia",
+      "title": "Trang bìa — Đố bạn làm đúng!",
+      "instructions": "Đố bạn làm đúng!",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b21-01",
+          "promptJapanese": "足が速い（　　　）。彼は元陸上選手だったのだそうだ。",
+          "promptReading": "あしがはやい（　　　）。かれはもとりくじょうせんしゅだったのだそうだ。",
+          "promptVietnamese": "Thảo nào chạy nhanh thế. Nghe nói anh ấy từng là vận động viên điền kinh.",
+          "choices": ["わけではない", "わけがない", "わけだ"],
+          "choicesVietnamese": ["không hẳn là…", "không thể nào…", "thảo nào…"],
+          "choiceNotes": [
+            "足が速いわけではない = không hẳn là chạy nhanh — câu sau lại đưa ra lý do anh ấy chạy nhanh, nên không hợp.",
+            "足が速いわけがない = không thể nào chạy nhanh — ngược với câu sau (từng là vận động viên điền kinh).",
+            "Đúng: biết lý do (từng là vận động viên điền kinh) → hiểu ra: thảo nào chạy nhanh — ～わけだ nghĩa \"thảo nào, bảo sao\"."
+          ],
+          "answer": 3,
+          "explanation": "Trang cuối PDF khoanh đáp án 3. わけだ. Ở đây lý do đứng sau: nghe lý do → hiểu ra vấn đề. 元～ = cựu ~, nguyên là ~."
+        }
+      ]
+    },
+    {
+      "id": "b21-wakeda",
+      "title": "1. ～わけだ · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b21-02",
+          "promptJapanese": "あ、顔にご飯粒がついてたんだ。みんなに（　　　）いたわけだ。",
+          "promptReading": "あ、かおにごはんつぶがついてたんだ。みんなに（　　　）いたわけだ。",
+          "promptVietnamese": "À, thì ra mặt mình dính hạt cơm. Thảo nào mọi người cứ cười mình.",
+          "choices": ["笑われて", "笑って", "泣かれて"],
+          "choicesVietnamese": ["bị cười", "cười", "bị khóc (bị động phiền toái của 泣く)"],
+          "choiceNotes": [
+            "Đúng: みんなに＋bị động — mình bị mọi người cười: 笑われていた. Mặt dính hạt cơm → thảo nào bị cười.",
+            "みんなに笑っていた = (mình) cười với mọi người — chủ ngữ là \"mình\", không hợp với lý do mặt dính hạt cơm.",
+            "泣かれていた = bị mọi người khóc (làm phiền) — dính hạt cơm không phải lý do để mọi người khóc."
+          ],
+          "answer": 1,
+          "explanation": "～わけだ (thảo nào): phát hiện ra lý do (mặt dính hạt cơm) → hiểu ra chuyện vừa xảy ra. Người làm hành động đánh dấu bằng に nên động từ phải ở thể bị động. ご飯粒 đọc là ごはんつぶ (PDF chỉ ghi めしつぶ trên chữ 飯粒)."
+        },
+        {
+          "id": "n3j-b21-03",
+          "promptJapanese": "A：彼女はダイエットをしているらしいですよ。\nB：だから最近やせたと見える（　　　）だ。",
+          "promptReading": "A：かのじょはだいえっとをしているらしいですよ。\nB：だからさいきんやせたとみえる（　　　）だ。",
+          "promptVietnamese": "A: Nghe nói cô ấy đang ăn kiêng đấy.\nB: Thảo nào dạo này trông gầy đi.",
+          "choices": ["というわけ", "ということ", "わけ"],
+          "choicesVietnamese": ["tức là (kết luận)", "nghĩa là (A ＝ B)", "thảo nào"],
+          "choiceNotes": [
+            "というわけだ dùng để rút ra KẾT LUẬN từ một sự việc (nghĩa \"có nghĩa là\"); ở đây B không kết luận mà đang hiểu ra lý do.",
+            "ということだ giải thích A ＝ B (A nghĩa là B) — không hợp với だから (thảo nào).",
+            "Đúng: だから～わけだ = thảo nào ~ — nghe lý do (đang ăn kiêng) rồi hiểu ra vấn đề (trông gầy đi)."
+          ],
+          "answer": 3,
+          "explanation": "Nghĩa \"thảo nào, bảo sao\": Vる／普通形＋わけだ, thường đi với だから・なるほど・どうりで. Theo bài, dạng nhấn mạnh というわけだ thuộc nghĩa \"có nghĩa là\" (kết luận)."
+        },
+        {
+          "id": "n3j-b21-04",
+          "promptJapanese": "A：出席者は女性が4人、男性が3人です。\nB：つまり、全部で7人（　　　）ですね。",
+          "promptReading": "A：しゅっせきしゃはじょせいがよにん、だんせいがさんにんです。\nB：つまり、ぜんぶでしちにん（　　　）ですね。",
+          "promptVietnamese": "A: Người tham dự có 4 nữ và 3 nam.\nB: Tức là tổng cộng 7 người nhỉ.",
+          "choices": ["というわけ", "ということ", "わけ"],
+          "choicesVietnamese": ["tức là (kết luận)", "nghĩa là (A ＝ B)", "(thiếu の／な)"],
+          "choiceNotes": [
+            "Đúng: từ sự việc (4 nữ, 3 nam) rút ra kết luận (tổng 7 người), đi với つまり → というわけだ, theo bảng プラス: A。B というわけだ = A ⇒ B.",
+            "ということだ theo bảng プラス là A ＝ B (giải thích nghĩa của A). Trong tiếng Nhật thường ngày 全部で7人ということですね vẫn nghe được, nhưng theo bài thì đây là phép rút kết luận nên chọn というわけ.",
+            "Danh từ nối với わけだ phải qua の／な／である: 7人なわけですね. 7人わけ sai ngữ pháp."
+          ],
+          "answer": 1,
+          "explanation": "つまり＋普通形＋というわけだ: tức là ~ (kết luận rút ra từ thông tin trước). Danh từ đứng trực tiếp trước というわけだ được, nhưng trước わけだ thì cần の／な."
+        }
+      ]
+    },
+    {
+      "id": "b21-wakeganai",
+      "title": "2. ～わけがない · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b21-05",
+          "promptJapanese": "A：あれ、西本さんはまだ？\nB：大事なやくそくなんだから、（　　　）。",
+          "promptReading": "A：あれ、にしもとさんはまだ？\nB：だいじなやくそくなんだから、（　　　）。",
+          "promptVietnamese": "A: Ơ, anh Nishimoto vẫn chưa tới à?\nB: Hẹn quan trọng thế mà, làm gì có chuyện anh ấy không đến.",
+          "choices": ["こないわけだ", "こないわけがない", "くるわけがない"],
+          "choicesVietnamese": ["thảo nào không đến", "không thể nào không đến", "không thể nào đến"],
+          "choiceNotes": [
+            "こないわけだ = thảo nào không đến — hẹn quan trọng không phải lý do để không đến.",
+            "Đúng: hẹn quan trọng → làm gì có chuyện không đến: こないわけがない (phủ định của phủ định = chắc chắn sẽ đến).",
+            "くるわけがない = không thể nào đến — ngược với lý do \"hẹn quan trọng\"."
+          ],
+          "answer": 2,
+          "explanation": "V普通形＋わけがない = không thể nào ~ (phủ định mạnh, vì có lý do). ～ないわけがない = chắc chắn sẽ ~."
+        }
+      ]
+    },
+    {
+      "id": "b21-wakedewanai",
+      "title": "3. ～わけではない · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b21-06",
+          "promptJapanese": "眠っていた（　　　）が、ほかのことを考えていた。",
+          "promptReading": "ねむっていた（　　　）が、ほかのことをかんがえていた。",
+          "promptVietnamese": "Không phải là tôi ngủ, mà tôi đang nghĩ chuyện khác.",
+          "choices": ["わけだ", "わけではない"],
+          "choicesVietnamese": ["thảo nào / tức là", "không hẳn là"],
+          "choiceNotes": [
+            "眠っていたわけだが = tức là đã ngủ, nhưng… — vế sau (đang nghĩ chuyện khác) lại phủ nhận việc ngủ, câu mâu thuẫn.",
+            "Đúng: 眠っていたわけではないが、～ = không phải là ngủ, mà là ~ — phủ định điều người khác có thể nghĩ."
+          ],
+          "answer": 2,
+          "explanation": "～わけではない = không hẳn là ~ (phủ định một phần / phủ định suy đoán của người nghe), thường nối tiếp bằng が để nói sự thật."
+        },
+        {
+          "id": "n3j-b21-07",
+          "promptJapanese": "忙しくて行けないが、楽しそうな同窓会に（　　　）。",
+          "promptReading": "いそがしくていけないが、たのしそうなどうそうかいに（　　　）。",
+          "promptVietnamese": "Bận nên không đi được, nhưng không phải là tôi không muốn đi buổi họp lớp trông vui như thế.",
+          "choices": ["行けるわけがない", "行きたいわけがない", "行きたくないわけではない"],
+          "choicesVietnamese": ["không thể nào đi được", "không thể nào muốn đi", "không phải là không muốn đi"],
+          "choiceNotes": [
+            "行けるわけがない chỉ lặp lại vế đầu (行けない) và không nối được với が (nhưng).",
+            "行きたいわけがない = không thể nào muốn đi — ngược với 楽しそうな (trông vui).",
+            "Đúng: 行きたくないわけではない = không phải là không muốn đi — bận nên không đi được, nhưng vẫn muốn đi."
+          ],
+          "answer": 3,
+          "explanation": "～ないわけではない = không phải là không ~ (vẫn có ~ một phần). が nối hai vế trái chiều: không đi được ↔ vẫn muốn đi."
+        },
+        {
+          "id": "n3j-b21-08",
+          "promptJapanese": "休みが3日しかないのにヨーロッパ一週旅行なんて（　　　）。",
+          "promptReading": "やすみがみっかしかないのによーろっぱいっしゅうりょこうなんて（　　　）。",
+          "promptVietnamese": "Chỉ được nghỉ có 3 ngày mà đi du lịch châu Âu một tuần thì làm sao đi được.",
+          "choices": ["行けるわけがない", "行きたいわけがない", "行きたくないわけではない"],
+          "choicesVietnamese": ["không thể nào đi được", "không thể nào muốn đi", "không phải là không muốn đi"],
+          "choiceNotes": [
+            "Đúng: nghỉ 3 ngày mà đi 1 tuần → tuyệt đối không thể đi: 行けるわけがない.",
+            "Lý do (chỉ nghỉ 3 ngày) là chuyện thời gian, không liên quan tới việc muốn hay không muốn.",
+            "行きたくないわけではない là \"không phải không muốn đi\" — không đi với なんて (… thì làm sao) và không trả lời được vấn đề thời gian."
+          ],
+          "answer": 1,
+          "explanation": "～のに～なんて～わけがない: căn cứ rõ ràng → phủ định mạnh. 3日しかない (chỉ có 3 ngày) mâu thuẫn với chuyến đi 1 tuần."
+        }
+      ]
+    },
+    {
+      "id": "b21-wakeniwaikanai",
+      "title": "4. ～わけにはいかない · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b21-09",
+          "promptJapanese": "英語が苦手で、話す（　　　）。",
+          "promptReading": "えいごがにがてで、はなす（　　　）。",
+          "promptVietnamese": "Tôi kém tiếng Anh nên không nói được.",
+          "choices": ["ことができません", "わけにはいかない"],
+          "choicesVietnamese": ["không thể (năng lực)", "không thể (vì hoàn cảnh)"],
+          "choiceNotes": [
+            "Đúng: kém tiếng Anh là chuyện NĂNG LỰC của bản thân → ことができません.",
+            "わけにはいかない là muốn / có thể làm nhưng vì lý do xã hội, đạo lý nên không làm được — không dùng cho năng lực, tình trạng của bản thân."
+          ],
+          "answer": 1,
+          "explanation": "Câu ở mục ⚠ của PDF: わけにはいかない không chỉ năng lực, tình trạng của bản thân. Năng lực thì dùng ことができない hoặc thể khả năng."
+        },
+        {
+          "id": "n3j-b21-10",
+          "promptJapanese": "最近、忙しいけど、親友の結婚式なので、（　　　）わけにはいかない。",
+          "promptReading": "さいきん、いそがしいけど、しんゆうのけっこんしきなので、（　　　）わけにはいかない。",
+          "promptVietnamese": "Dạo này bận nhưng vì là đám cưới của bạn thân nên không thể không đi.",
+          "choices": ["いかない", "いける", "行く"],
+          "choicesVietnamese": ["không đi", "đi được", "đi"],
+          "choiceNotes": [
+            "Đúng: いかないわけにはいかない = không thể không đi → phải đi (Vない＋わけにはいかない).",
+            "わけにはいかない không gắn với thể khả năng; いけるわけにはいかない sai.",
+            "行くわけにはいかない = không thể đi — ngược với lý do \"đám cưới bạn thân\"."
+          ],
+          "answer": 1,
+          "explanation": "Vない＋わけにはいかない = vì lý do ~ nên phải V. Đám cưới bạn thân → dù bận cũng phải đi."
+        },
+        {
+          "id": "n3j-b21-11",
+          "promptJapanese": "熱があるけど、今日は重要な会議があるから、会社を休む（　　　）んだ。",
+          "promptReading": "ねつがあるけど、きょうはじゅうようなかいぎがあるから、かいしゃをやすむ（　　　）んだ。",
+          "promptVietnamese": "Tôi bị sốt nhưng hôm nay có cuộc họp quan trọng nên không thể nghỉ làm được.",
+          "choices": ["わけがない", "わけにはいかない"],
+          "choicesVietnamese": ["không thể nào (phán đoán)", "không thể (vì hoàn cảnh)"],
+          "choiceNotes": [
+            "わけがない là phán đoán một việc không thể xảy ra; ở đây người nói đang nói về việc mình muốn nghỉ nhưng không được nghỉ.",
+            "Đúng: bị sốt (muốn nghỉ) nhưng có họp quan trọng → không thể nghỉ: 休むわけにはいかない."
+          ],
+          "answer": 2,
+          "explanation": "Vる＋わけにはいかない = muốn làm nhưng vì lý do ~ nên không thể làm."
+        }
+      ]
+    },
+    {
+      "id": "b21-kakeru",
+      "title": "5. ～かける · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b21-12",
+          "promptJapanese": "かれはなにか言い（　　　）、やめてしまった。",
+          "promptReading": "かれはなにかいい（　　　）、やめてしまった。",
+          "promptVietnamese": "Anh ấy định nói gì đó được nửa chừng thì thôi không nói nữa.",
+          "choices": ["かけて", "かけの", "かけだ"],
+          "choicesVietnamese": ["đang… dở (nối câu)", "đang… dở (bổ nghĩa cho N)", "đang… dở (kết câu)"],
+          "choiceNotes": [
+            "Đúng: 言いかけて、やめてしまった — thể て của かける nối sang vế sau.",
+            "かけの phải đi với danh từ phía sau (vd. 食べかけのアイス); ở đây sau chỗ trống là dấu phẩy và động từ.",
+            "かけだ kết thúc câu, không nối tiếp vế やめてしまった được."
+          ],
+          "answer": 1,
+          "explanation": "Vます＋かける = đang ~ dở; かけて dùng để nối câu, かけの＋N bổ nghĩa cho danh từ, かけだ đứng cuối câu."
+        }
+      ]
+    }
+  ]
+}

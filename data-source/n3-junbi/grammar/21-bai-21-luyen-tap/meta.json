@@ -1,0 +1,7 @@
+{
+  "name": "Luyện tập Bài 21",
+  "description": "Các câu chọn đáp án của Bài 21 — 12 câu, kể cả câu đố ở trang bìa.",
+  "kind": "test",
+  "parent": "21-bai-21",
+  "order": 21001
+}

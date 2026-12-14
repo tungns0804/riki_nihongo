@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-11T14:07:55.766Z",
+  "generatedAt": "2026-12-14T03:30:12.745Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -707,6 +707,17 @@
           "file": "grammar/12-bai-12.json"
         },
         {
+          "id": "21-bai-21",
+          "name": "Bài 21",
+          "description": "元気がないわけだ — ～わけだ · ～わけがない · ～わけではない · ～わけにはいかない · ～かける",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 210,
+          "file": "grammar/21-bai-21.json"
+        },
+        {
           "id": "04-bai-4-luyen-tap",
           "name": "Luyện tập Bài 4",
           "description": "Các câu chọn đáp án của Bài 4 — 12 câu, kể cả câu đố ở trang bìa.",
@@ -804,6 +815,17 @@
           "itemCount": 11,
           "order": 12002,
           "file": "grammar/12-bai-12-btvn.json"
+        },
+        {
+          "id": "21-bai-21-luyen-tap",
+          "name": "Luyện tập Bài 21",
+          "description": "Các câu chọn đáp án của Bài 21 — 12 câu, kể cả câu đố ở trang bìa.",
+          "kind": "test",
+          "parent": "21-bai-21",
+          "group": "",
+          "itemCount": 12,
+          "order": 21001,
+          "file": "grammar/21-bai-21-luyen-tap.json"
         }
       ]
     },

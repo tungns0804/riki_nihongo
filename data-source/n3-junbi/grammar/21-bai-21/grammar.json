@@ -1,0 +1,295 @@
+{
+  "points": [
+    {
+      "title": "～わけだ",
+      "summary": "Có nghĩa là… / Thảo nào, bảo sao…",
+      "structures": [
+        "V／Aい 普通形 ＋ わけだ",
+        "Aな／である ＋ わけだ",
+        "Nの／な／である ＋ わけだ",
+        "普通形 ＋ というわけだ"
+      ],
+      "notes": [
+        "Phân biệt「～ということだ」và「～というわけだ」: A は B ということだ — A ＝ B (A nghĩa là B); A。B というわけだ — A ⇒ B (từ A đưa ra kết luận B).",
+        "例：立ち入り禁止は入るなということだ。／ 終電は11時なので、11時のあとで、乗れないというわけだ。"
+      ],
+      "usages": [
+        {
+          "title": "Có nghĩa là…",
+          "detail": "Từ một sự việc, lời giải thích nào đó → kết luận như vậy. Nhấn mạnh:「～というわけだ」. Thường đi với つまり、じゃ、それで…",
+          "examples": [
+            {
+              "japanese": "A：私は毎日8時間寝ている。\nB：つまり、人生の3分の1をベッドで過ごすわけだね。",
+              "reading": "A：わたしはまいにちはちじかんねている。\nB：つまり、じんせいのさんぶんのいちをべっどですごすわけだね。",
+              "vietnamese": "A: Ngày nào tôi cũng ngủ 8 tiếng.\nB: Tức là cậu dành một phần ba cuộc đời trên giường nhỉ.",
+              "note": "PDF in ベット — chép lại thành ベッド (giường)."
+            },
+            {
+              "japanese": "A：来年度から始業時間が15分早くなるって。\nB：じゃあ、今8時だから、7時45分になるというわけだね。",
+              "reading": "A：らいねんどからしぎょうじかんがじゅうごふんはやくなるって。\nB：じゃあ、いまはちじだから、しちじよんじゅうごふんになるというわけだね。",
+              "vietnamese": "A: Nghe nói từ năm sau giờ vào làm sẽ sớm hơn 15 phút.\nB: Vậy bây giờ là 8 giờ, tức là sẽ thành 7 giờ 45 nhỉ."
+            },
+            {
+              "japanese": "A：昨日、夜もずっと勉強してたんだ。\nB：つまり、寝ていないわけだね。",
+              "reading": "A：きのう、よるもずっとべんきょうしてたんだ。\nB：つまり、ねていないわけだね。",
+              "vietnamese": "A: Hôm qua tớ học suốt cả đêm.\nB: Tức là cậu chưa ngủ chút nào nhỉ."
+            },
+            {
+              "japanese": "終電は11時なので、11時のあとで、乗れないというわけだ。",
+              "reading": "しゅうでんはじゅういちじなので、じゅういちじのあとで、のれないというわけだ。",
+              "vietnamese": "Chuyến tàu cuối là 11 giờ, tức là sau 11 giờ thì không đi được nữa.",
+              "note": "プラス · Phân biệt「～ということだ」và「～というわけだ」— từ A (chuyến cuối lúc 11 giờ) đưa ra kết luận B."
+            },
+            {
+              "japanese": "4月30日と5月1日の祝日が週末と重なった。つまり、4日連続で休めるというわけだ。",
+              "reading": "しがつさんじゅうにちとごがつついたちのしゅくじつがしゅうまつとかさなった。つまり、よっかれんぞくでやすめるというわけだ。",
+              "vietnamese": "Ngày lễ 30/4 – 1/5 trùng vào cuối tuần. Có nghĩa là sẽ nghỉ liền 4 ngày.",
+              "note": "チャレンジ 1 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        },
+        {
+          "title": "Thảo nào, bảo sao…",
+          "detail": "Nghe lý do, tình huống nào đó → hiểu ra vấn đề. Thường đi với だから、なるほど、どうりで.",
+          "examples": [
+            {
+              "japanese": "A：今からセールで50％offらしいよ！\nB：だから人が多いわけなんだね。",
+              "reading": "A：いまからせーるでごじゅっぱーせんとおふらしいよ！\nB：だからひとがおおいわけなんだね。",
+              "vietnamese": "A: Nghe nói từ giờ có đợt giảm giá 50% đấy!\nB: Thảo nào đông người thế."
+            },
+            {
+              "japanese": "A：彼は宿題をわすれたんだって。\nB：なるほど、だから先生に怒られているわけですね。",
+              "reading": "A：かれはしゅくだいをわすれたんだって。\nB：なるほど、だからせんせいにおこられているわけですね。",
+              "vietnamese": "A: Nghe nói cậu ấy quên làm bài tập.\nB: À ra thế, thảo nào bị thầy mắng."
+            },
+            {
+              "japanese": "A：今年は台風の被害が多かったそうよ。\nB：野菜の値段が上がるわけだね。",
+              "reading": "A：ことしはたいふうのひがいがおおかったそうよ。\nB：やさいのねだんがあがるわけだね。",
+              "vietnamese": "A: Nghe nói năm nay thiệt hại do bão nhiều lắm.\nB: Bảo sao giá rau tăng."
+            },
+            {
+              "japanese": "足が速いわけだ。彼は元陸上選手だったのだそうだ。",
+              "reading": "あしがはやいわけだ。かれはもとりくじょうせんしゅだったのだそうだ。",
+              "vietnamese": "Thảo nào chạy nhanh thế. Nghe nói anh ấy từng là vận động viên điền kinh.",
+              "note": "Câu đố trang bìa — trang cuối PDF khoanh đáp án 3. わけだ."
+            },
+            {
+              "japanese": "そんなにたくさん食べるんだから、太るわけだ。",
+              "reading": "そんなにたくさんたべるんだから、ふとるわけだ。",
+              "vietnamese": "Ăn nhiều như thế bảo sao béo.",
+              "note": "チャレンジ 2 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "～わけがない",
+      "summary": "Sao có thể…/ Không thể nào…",
+      "structures": [
+        "V／Aい 普通形 ＋ わけがない",
+        "Aな／である ＋ わけがない",
+        "Nの／である ＋ わけがない"
+      ],
+      "explanation": [
+        "Phủ định mạnh mẽ (vì một lý do nào đó nên tuyệt đối không thể).",
+        "Văn nói：わけない",
+        "Tương tự như はずがない."
+      ],
+      "examples": [
+        {
+          "japanese": "A：あれ？あの人ご主人？\nB：え？違うよ。夫のわけがないよ。彼は昨日から日本出張したから。",
+          "reading": "A：あれ？あのひとごしゅじん？\nB：え？ちがうよ。おっとのわけがないよ。かれはきのうからにほんしゅっちょうしたから。",
+          "vietnamese": "A: Ơ? Người kia là chồng cậu à?\nB: Hả? Không phải đâu. Không thể nào là chồng tớ được. Anh ấy đi công tác Nhật từ hôm qua rồi."
+        },
+        {
+          "japanese": "A：ミミさんはこのBun dau mam tomおいしくないと言った。\nB：おいしくないわけがないよ、有名な料理人がつくったんだから。",
+          "reading": "A：みみさんはこのBun dau mam tomおいしくないといった。\nB：おいしくないわけがないよ、ゆうめいなりょうりにんがつくったんだから。",
+          "vietnamese": "A: Mimi bảo món bún đậu mắm tôm này không ngon.\nB: Làm sao mà không ngon được, đầu bếp nổi tiếng nấu mà."
+        },
+        {
+          "japanese": "A：映画見に行かない？\nB：そんなに暇なわけないでしょう。試験が近いんだから。",
+          "reading": "A：えいがみにいかない？\nB：そんなにひまなわけないでしょう。しけんがちかいんだから。",
+          "vietnamese": "A: Đi xem phim không?\nB: Làm gì mà rảnh thế được. Sắp thi rồi mà."
+        },
+        {
+          "japanese": "お金がないから、こんなに高い車が買えるわけがない。",
+          "reading": "おかねがないから、こんなにたかいくるまがかえるわけがない。",
+          "vietnamese": "Không có tiền thì làm sao mua nổi chiếc xe đắt thế này.",
+          "note": "Luyện tập 問題2 ① · Đuổi hình bắt chữ (tranh một cô gái gục xuống bàn cạnh chữ「お金がない…でも！車が欲しい！」, bên cạnh là ảnh chiếc xe SUV trắng giá 160.000$) — PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        },
+        {
+          "japanese": "A：うちで犬を飼いたいなぁ。\nB：ダメだよ。お母さんが許すわけがないよ。",
+          "reading": "A：うちでいぬをかいたいなぁ。\nB：だめだよ。おかあさんがゆるすわけがないよ。",
+          "vietnamese": "A: Muốn nuôi chó ở nhà quá.\nB: Không được đâu. Mẹ làm sao mà cho phép được.",
+          "note": "Luyện tập 問題2 ② · Đuổi hình bắt chữ (tranh hai đứa trẻ, đứa em mơ được ôm chó con, đứa anh nghĩ tới cảnh mẹ đang nổi giận) — vế sau của B là đáp án gợi ý, PDF không in đáp án."
+        },
+        {
+          "japanese": "勉強しないで合格できるわけがない。",
+          "reading": "べんきょうしないでごうかくできるわけがない。",
+          "vietnamese": "Làm gì có chuyện không học mà có thể đỗ.",
+          "note": "チャレンジ 3 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    },
+    {
+      "title": "～わけではない",
+      "summary": "Không hẳn là, không nhất thiết là…",
+      "structures": [
+        "V／Aい 普通形 ＋ わけではない",
+        "Aな／である ＋ わけではない",
+        "Nの／である ＋ わけではない"
+      ],
+      "explanation": [
+        "Phủ định một phần.",
+        "Văn nói：わけじゃない"
+      ],
+      "examples": [
+        {
+          "japanese": "A：えっ！日本人なのに、さしみが嫌いなの？\nB：日本人は皆好きなわけじゃないよ。",
+          "reading": "A：えっ！にほんじんなのに、さしみがきらいなの？\nB：にほんじんはみなすきなわけじゃないよ。",
+          "vietnamese": "A: Hả! Là người Nhật mà lại ghét sashimi à?\nB: Không phải người Nhật nào cũng thích đâu.",
+          "note": "PDF in えつ — chép lại thành えっ."
+        },
+        {
+          "japanese": "A：よく外食しているね。料理がつくれないの？\nB：料理がつくれないわけじゃないが、いそがしいから、あまり作らない。",
+          "reading": "A：よくがいしょくしているね。りょうりがつくれないの？\nB：りょうりがつくれないわけじゃないが、いそがしいから、あまりつくらない。",
+          "vietnamese": "A: Cậu hay ăn ngoài nhỉ. Không biết nấu ăn à?\nB: Không phải là không biết nấu, nhưng vì bận nên ít khi nấu."
+        },
+        {
+          "japanese": "眠くないわけではないが寝られない。",
+          "reading": "ねむくないわけではないがねられない。",
+          "vietnamese": "Không phải là không buồn ngủ, nhưng không ngủ được."
+        },
+        {
+          "japanese": "農家は結婚できないわけではない。",
+          "reading": "のうかはけっこんできないわけではない。",
+          "vietnamese": "Nông dân không phải là không lấy được vợ.",
+          "note": "Luyện tập 問題2 ① · Đuổi hình bắt chữ (tiêu đề「農家は結婚■■」, dòng nhỏ「結婚するためにやるべきことまとめ」, bên cạnh là ảnh một đôi nam nữ trên đồng và một đám rước dâu đi trên bờ ruộng) — vế sau là đáp án gợi ý, PDF không in đáp án."
+        },
+        {
+          "japanese": "大半の親は子どもが欲しかったから産んだわけではない。",
+          "reading": "たいはんのおやはこどもがほしかったからうんだわけではない。",
+          "vietnamese": "Phần lớn cha mẹ không hẳn là sinh con vì muốn có con.",
+          "note": "Luyện tập 問題2 ② · Đuổi hình bắt chữ (tiêu đề「大半の親は■■から産んだわけではない」cạnh ảnh phim truyền hình, bà mẹ hỏi con gái「Bao giờ tôi có cháu bế?」) — phần giữa là đáp án gợi ý, PDF không in đáp án."
+        },
+        {
+          "japanese": "明日は休みだが、暇なわけではない。",
+          "reading": "あしたはやすみだが、ひまなわけではない。",
+          "vietnamese": "Mai là ngày nghỉ nhưng không có nghĩa là tôi rảnh.",
+          "note": "チャレンジ 4 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    },
+    {
+      "title": "～わけにはいかない",
+      "summary": "Không thể… / Phải V",
+      "structures": [
+        "Vる ＋ わけにはいかない（không thể）",
+        "Vない ＋ わけにはいかない（phải）"
+      ],
+      "notes": [
+        "⚠ Không dùng cho năng lực, tình trạng của bản thân. 例：英語が苦手で、話す（ことができません）。✕ 話すわけにはいかない."
+      ],
+      "usages": [
+        {
+          "title": "Không thể…",
+          "detail": "Muốn làm nhưng vì lí do… nên không thể… (Vる ＋ わけにはいかない)",
+          "examples": [
+            {
+              "japanese": "せっかく誘ってくれたけど、荷物が届く予定なので、留守にするわけにはいかないんです。",
+              "reading": "せっかくさそってくれたけど、にもつがとどくよていなので、るすにするわけにはいかないんです。",
+              "vietnamese": "Cậu đã mất công rủ, nhưng vì sắp có hàng giao tới nên tôi không thể đi vắng được."
+            },
+            {
+              "japanese": "A：お金を払いましょうか。\nB：いいえ、今日私がさそうんだから、あなたに払わせるわけにはいかない。",
+              "reading": "A：おかねをはらいましょうか。\nB：いいえ、きょうわたしがさそうんだから、あなたにはらわせるわけにはいかない。",
+              "vietnamese": "A: Để tôi trả tiền nhé?\nB: Không, hôm nay tôi rủ mà, không thể để bạn trả được."
+            },
+            {
+              "japanese": "このレッスンが終わるまで寝るわけにはいきません。",
+              "reading": "このれっすんがおわるまでねるわけにはいきません。",
+              "vietnamese": "Chưa học xong bài này thì không thể đi ngủ được."
+            },
+            {
+              "japanese": "上司に頼まれたので、断るわけにはいかない。",
+              "reading": "じょうしにたのまれたので、ことわるわけにはいかない。",
+              "vietnamese": "Vì là sếp đã nhờ nên không thể từ chối được.",
+              "note": "チャレンジ 5 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        },
+        {
+          "title": "Phải V",
+          "detail": "Vì lí do… nên phải V (Vない ＋ わけにはいかない)",
+          "examples": [
+            {
+              "japanese": "仕事が終わっていないから残業しないわけにはいかない。",
+              "reading": "しごとがおわっていないからざんぎょうしないわけにはいかない。",
+              "vietnamese": "Việc chưa xong nên không thể không tăng ca."
+            },
+            {
+              "japanese": "食欲がないけど、食べないわけに（は）いかないな。",
+              "reading": "しょくよくがないけど、たべないわけに（は）いかないな。",
+              "vietnamese": "Không thấy ngon miệng, nhưng không ăn thì không được.",
+              "note": "は trong わけにはいかない có thể lược trong văn nói."
+            },
+            {
+              "japanese": "A：今朝、50万ドン札をひろったの！\nB：え！それ、どうした？\nA：自分のではないから、返さないわけにはいかないと思って警察に届けたよ！",
+              "reading": "A：けさ、ごじゅうまんどんさつをひろったの！\nB：え！それ、どうした？\nA：じぶんのではないから、かえさないわけにはいかないとおもってけいさつにとどけたよ！",
+              "vietnamese": "A: Sáng nay tớ nhặt được tờ 500 nghìn đồng!\nB: Hả! Rồi cậu làm gì?\nA: Không phải của mình nên phải trả lại, thế là tớ mang nộp cho cảnh sát!"
+            },
+            {
+              "japanese": "魚料理が苦手だけど、彼女が作ってくれたので、食べないわけにはいかない。",
+              "reading": "さかなりょうりがにがてだけど、かのじょがつくってくれたので、たべないわけにはいかない。",
+              "vietnamese": "Tôi không ăn được món cá, nhưng bạn gái đã nấu cho nên không thể không ăn.",
+              "note": "Luyện tập 問題2 · Đuổi hình bắt chữ (tranh cô gái bưng đĩa cá nướng, chàng trai chắp tay vẻ khó xử, bên cạnh là ảnh đĩa cá nướng) — vế sau là đáp án gợi ý, PDF không in đáp án."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "～かける／～かけだ／～かけのN",
+      "summary": "Đang…dở",
+      "structures": [
+        "Vます ＋ かける",
+        "Vます ＋ かけだ",
+        "Vます ＋ かけの N"
+      ],
+      "explanation": [
+        "Hành động còn chưa kết thúc."
+      ],
+      "examples": [
+        {
+          "japanese": "悪いビデオを見かけて、突然母に見かけられた。",
+          "reading": "わるいびでおをみかけて、とつぜんははにみかけられた。",
+          "vietnamese": "Đang xem dở video xấu thì đột nhiên bị mẹ bắt gặp.",
+          "note": "Chơi chữ: 見かけて là 見る＋かける (đang xem dở), còn 見かけられた là bị động của động từ 見かける (bắt gặp)."
+        },
+        {
+          "japanese": "あれ？このミルクティーはだれかの飲みかけだ。",
+          "reading": "あれ？このみるくてぃーはだれかののみかけだ。",
+          "vietnamese": "Ơ? Cốc trà sữa này ai đó đang uống dở."
+        },
+        {
+          "japanese": "A：冷蔵庫にあった食べかけのアイスクリーム、知らない？\nB：食べちゃったよ。",
+          "reading": "A：れいぞうこにあったたべかけのあいすくりーむ、しらない？\nB：たべちゃったよ。",
+          "vietnamese": "A: Có biết hộp kem đang ăn dở trong tủ lạnh đâu không?\nB: Tớ ăn mất rồi."
+        },
+        {
+          "japanese": "料理を作りかけていたら、電話がかかってきた。",
+          "reading": "りょうりをつくりかけていたら、でんわがかかってきた。",
+          "vietnamese": "Đang nấu ăn dở thì có điện thoại gọi đến.",
+          "note": "Luyện tập 問題3 · Đuổi hình bắt chữ (tranh một người phụ nữ đang thái rau, xào nấu thì chiếc điện thoại bàn đổ chuông, mũi tên sang cảnh cô cầm máy nghe) — PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        },
+        {
+          "japanese": "この料理はまだ作りかけだから、まだ食べないで。",
+          "reading": "このりょうりはまだつくりかけだから、まだたべないで。",
+          "vietnamese": "Vì món này đang nấu dở chưa xong nên đừng ăn vội.",
+          "note": "チャレンジ 6 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    }
+  ]
+}
