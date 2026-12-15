@@ -385,7 +385,7 @@
 # ── 第9課：160〜180 ─────────────────────────────────────────────
 
 # nguồn: bai-91-tu-vung-cai-thien-160-167.pdf (bản PDF này in trọn 第9課: 160–180;
-# chỉ tên file cho biết buổi 9.1 là 160–167, nên 168–180 là buổi 9.2)
+# tên file cho biết buổi 9.1 là 160–167, buổi 9.2 là 168–173; 174–180 là phần còn lại của 第9課)
 ## 160–167 = Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra
 160. (が)直る (なおる) = TRỰC ; Được sửa/ Cải thiện
 ・1万円をあげたら、妻の機嫌が[直った]。| Đưa cho vợ 1 vạn yên thì vợ hết dỗi.
@@ -465,8 +465,8 @@
 使い分け: 生む (うむ) = ＋新しく作り出す (あたらしくつくりだす, tạo ra cái mới): 新しいアイディアが生まれる・私の彼氏は1月1日生まれだ
 使い分け: 出産 (しゅっさん) = 子供を出産 (trang trọng hơn 産む): 出産の準備をする
 
-# nguồn: bai-91-tu-vung-cai-thien-160-167.pdf (cùng bản PDF với cụm trên)
-## 168–180 = Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thời gian, kịp; đi lại, đông, tốn
+# nguồn: bai-92-tu-vung-cai-thien-168-173.pdf (cùng nội dung với bản PDF 9.1 ở cụm trên)
+## 168–173 = Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thịnh hành, thời gian trôi
 168. (が)出会う (であう) = XUẤT HỘI ; Gặp gỡ
 # Câu đầu: gặp tình cờ. Câu thứ ba: gặp định mệnh. Câu cuối dùng danh từ 出会い ở dòng 名.
 ・駅で偶然大学時代の友人{に/と}[出会った]。| Tôi tình cờ gặp người bạn thời đại học ở nhà ga.
@@ -539,6 +539,9 @@
 読: こどもがいつまでたってもかえってこなくてしんぱいだ。
 文法: いつまで経っても＋V ない = mãi mà vẫn không ~; ～なくて = vì không ~ nên
 
+# Chưa có PDF buổi sau: hai bản 9.1 và 9.2 đều in trọn 第9課, tên file dừng ở 173, nên 174–180
+# tạm gọi là Bài 9.3.
+## 174–180 = Bài 9.3 · Kịp giờ; đi lại, đông, lướt qua nhau; tốn, rưới, phủ
 174. (が・に)間に合う (まにあう) = GIAN HỢP ; Kịp
 ・電車が遅れたが、駅から走って、なんとか授業に[間に合った]。| Tàu bị trễ nhưng tôi chạy từ ga nên cuối cùng cũng kịp giờ học.
 読: でんしゃがおくれたが、えきからはしって、なんとかじゅぎょうにまにあった。

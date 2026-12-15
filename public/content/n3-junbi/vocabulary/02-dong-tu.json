@@ -27,8 +27,12 @@
       "title": "Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra"
     },
     {
-      "label": "168–180",
-      "title": "Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thời gian, kịp; đi lại, đông, tốn"
+      "label": "168–173",
+      "title": "Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thịnh hành, thời gian trôi"
+    },
+    {
+      "label": "174–180",
+      "title": "Bài 9.3 · Kịp giờ; đi lại, đông, lướt qua nhau; tốn, rưới, phủ"
     },
     {
       "label": "452–460",
@@ -1843,7 +1847,7 @@
     {
       "id": "a3b26b386c2f4c3a",
       "number": 168,
-      "group": "168–180",
+      "group": "168–173",
       "particle": "が",
       "japanese": "出会う",
       "reading": "であう",
@@ -1901,7 +1905,7 @@
     {
       "id": "ddb6274a8273ffb6",
       "number": 169,
-      "group": "168–180",
+      "group": "168–173",
       "particle": "を",
       "japanese": "訪ねる",
       "reading": "たずねる",
@@ -1939,7 +1943,7 @@
     {
       "id": "7daa0c0e550c559e",
       "number": 170,
-      "group": "168–180",
+      "group": "168–173",
       "particle": "が",
       "japanese": "付き合う",
       "reading": "つきあう",
@@ -2007,7 +2011,7 @@
     {
       "id": "3e80dfd7e14d9952",
       "number": 171,
-      "group": "168–180",
+      "group": "168–173",
       "particle": "が",
       "japanese": "効く",
       "reading": "きく",
@@ -2045,7 +2049,7 @@
     {
       "id": "46f3721964dd6963",
       "number": 172,
-      "group": "168–180",
+      "group": "168–173",
       "particle": "が",
       "japanese": "はやる",
       "reading": "",
@@ -2078,7 +2082,7 @@
     {
       "id": "5fc2eac189c7f5b4",
       "number": 173,
-      "group": "168–180",
+      "group": "168–173",
       "particle": "が",
       "japanese": "経つ",
       "reading": "たつ",
@@ -2111,7 +2115,7 @@
     {
       "id": "d8029c5196116fa5",
       "number": 174,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "が・に",
       "japanese": "間に合う",
       "reading": "まにあう",
@@ -2134,7 +2138,7 @@
     {
       "id": "b8904d16d131003c",
       "number": 175,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "を・に",
       "japanese": "間に合わせる",
       "reading": "まにあわせる",
@@ -2157,7 +2161,7 @@
     {
       "id": "b3e8d65055480cec",
       "number": 176,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "が",
       "japanese": "通う",
       "reading": "かよう",
@@ -2231,7 +2235,7 @@
     {
       "id": "7783b693c4b5a1cd",
       "number": 177,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "が",
       "japanese": "混む",
       "reading": "こむ",
@@ -2267,7 +2271,7 @@
     {
       "id": "a3363dafc9fecbd1",
       "number": 178,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "が",
       "japanese": "すれ違う",
       "reading": "すれちがう",
@@ -2320,7 +2324,7 @@
     {
       "id": "3afdf4866b9bd516",
       "number": 179,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "が",
       "japanese": "掛かる",
       "reading": "かかる",
@@ -2403,7 +2407,7 @@
     {
       "id": "87bf728610826b0b",
       "number": 180,
-      "group": "168–180",
+      "group": "174–180",
       "particle": "を",
       "japanese": "掛ける",
       "reading": "かける",
