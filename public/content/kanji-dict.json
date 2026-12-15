@@ -403,6 +403,15 @@
         }
       ]
     },
+    "亡": {
+      "hanViet": "VONG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": null,
+      "units": []
+    },
     "交": {
       "hanViet": "GIAO",
       "meaning": "giao/ qua lại",
@@ -2040,6 +2049,15 @@
         "奴",
         "力"
       ],
+      "units": []
+    },
+    "効": {
+      "hanViet": "HIỆU",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": null,
       "units": []
     },
     "勉": {
@@ -5483,6 +5501,15 @@
         }
       ]
     },
+    "掛": {
+      "hanViet": "QUẢI",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": null,
+      "units": []
+    },
     "探": {
       "hanViet": "THÁM",
       "meaning": "",
@@ -6785,6 +6812,15 @@
           "courseName": "BTVN CƠ BẢN (MỚI)"
         }
       ]
+    },
+    "治": {
+      "hanViet": "TRỊ",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": null,
+      "units": []
     },
     "法": {
       "hanViet": "PHÁP",
@@ -8550,6 +8586,15 @@
       ],
       "units": []
     },
+    "経": {
+      "hanViet": "KINH",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": null,
+      "units": []
+    },
     "結": {
       "hanViet": "KẾT",
       "meaning": "",
@@ -9370,6 +9415,15 @@
         "言",
         "己"
       ],
+      "units": []
+    },
+    "訪": {
+      "hanViet": "PHỎNG",
+      "meaning": "",
+      "mnemonic": "",
+      "onyomi": [],
+      "kunyomi": [],
+      "parts": null,
       "units": []
     },
     "設": {

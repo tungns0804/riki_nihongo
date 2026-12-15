@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-14T03:30:12.745Z",
+  "generatedAt": "2026-12-15T13:31:41.644Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -89,11 +89,11 @@
         {
           "id": "02-dong-tu",
           "name": "Động từ",
-          "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第24課 (452–470) và 第25課 (471–491)",
+          "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第9課 (160–180), 第24課 (452–470) và 第25課 (471–491)",
           "kind": "vocabulary",
           "parent": "",
           "group": "",
-          "itemCount": 79,
+          "itemCount": 100,
           "order": 2,
           "file": "vocabulary/02-dong-tu.json",
           "groups": [
@@ -112,6 +112,14 @@
             {
               "label": "151–159",
               "title": "Bài 8.2 · Từ chối, tìm thấy, bắt giữ; lên và xuống"
+            },
+            {
+              "label": "160–167",
+              "title": "Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra"
+            },
+            {
+              "label": "168–180",
+              "title": "Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thời gian, kịp; đi lại, đông, tốn"
             },
             {
               "label": "452–460",

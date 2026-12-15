@@ -1,5 +1,5 @@
-# N3 JUNBI — 文字語彙 · ĐỘNG TỪ (121–159, 452–491)
-# Nguồn: 第7課, 第8課 (gửi 2026-12-10), 第24課 và 第25課 (PDF người dùng gửi 2026-10-13) của tài liệu N3準備 文字語彙
+# N3 JUNBI — 文字語彙 · ĐỘNG TỪ (121–180, 452–491)
+# Nguồn: 第7課, 第8課 (gửi 2026-12-10), 第9課 (gửi 2026-12-15), 第24課 và 第25課 (PDF người dùng gửi 2026-10-13) của tài liệu N3準備 文字語彙
 # Định dạng: xem data-source/n3-junbi/vocabulary/README.md
 #
 # Khác file danh từ ở hai chỗ:
@@ -381,6 +381,254 @@
 文法: V てくる = đi ~ rồi quay lại; ちょい待ち = đợi chút (văn nói, rút gọn của ちょっと待って)
 対: 上げる・挙げる (あげる) = Giơ lên (tay)
 対: 預ける・入れる (あずける・いれる) = Gửi, nạp (tiền)
+
+# ── 第9課：160〜180 ─────────────────────────────────────────────
+
+# nguồn: bai-91-tu-vung-cai-thien-160-167.pdf (bản PDF này in trọn 第9課: 160–180;
+# chỉ tên file cho biết buổi 9.1 là 160–167, nên 168–180 là buổi 9.2)
+## 160–167 = Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra
+160. (が)直る (なおる) = TRỰC ; Được sửa/ Cải thiện
+・1万円をあげたら、妻の機嫌が[直った]。| Đưa cho vợ 1 vạn yên thì vợ hết dỗi.
+読: いちまんえんをあげたら、つまのきげんがなおった。
+文法: ～たら = (làm) ~ thì (kết quả); 機嫌が直る = hết giận, vui trở lại
+・発音のくせがなかなか[直らない]。| Tật phát âm mãi không sửa được.
+読: はつおんのくせがなかなかなおらない。
+文法: なかなか＋V ない = mãi mà không ~
+関: くせ (癖) = Tật — あまりよくない習慣 (あまりよくないしゅうかん, thói quen không tốt lắm)
+
+161. (を)直す (なおす) = TRỰC ; Sửa/ Chỉnh/ Dịch
+# 意味① Sửa: ba câu đầu. 意味② Chỉnh: câu thứ tư. 意味③ Dịch: câu cuối.
+・こわれた時計を[直す]。| Sửa chiếc đồng hồ bị hỏng.
+読: こわれたとけいをなおす。
+文法: V た＋N = N đã ~ (こわれた時計 = đồng hồ đã hỏng)
+・底に穴が空いたくつを[直す]。| Sửa đôi giày bị thủng đế.
+読: そこにあながあいたくつをなおす。
+文法: 穴が空く = bị thủng; cả cụm 底に穴が空いた bổ nghĩa cho くつ
+・先生が作文を[直して]くれた。| Thầy đã sửa bài văn cho tôi.
+読: せんせいがさくぶんをなおしてくれた。
+文法: V てくれる = (ai đó) làm ~ cho mình
+・ネクタイが曲がっていますよ。[直した]ほうがいいですよ。| Cà vạt bị lệch kìa. Anh nên chỉnh lại đi.
+読: ネクタイがまがっていますよ。なおしたほうがいいですよ。
+文法: V ている = trạng thái (đang bị lệch); V た方がいい = nên ~
+・日本語を英語に[直す]。| Dịch tiếng Nhật sang tiếng Anh.
+読: にほんごをえいごになおす。
+文法: A を B に直す = đổi / dịch A sang B
+
+162. (が)治る (なおる) = TRỊ ; Khỏi (bệnh)
+・なかなか頭痛が[治らない]。| Mãi mà không khỏi đau đầu.
+読: なかなかずつうがなおらない。
+文法: なかなか＋V ない = mãi mà không ~
+・5年間、入院していた患者の病気が[治る]。| Bệnh của bệnh nhân nằm viện suốt 5 năm đã khỏi.
+読: ごねんかん、にゅういんしていたかんじゃのびょうきがなおる。
+文法: V ていた＋N = N đã ~ (suốt khoảng thời gian đó)
+
+163. (を)治す (なおす) = TRỊ ; Chữa khỏi/ Hồi phục
+# Sách chỉ ghi nghĩa "Hồi phục"; 治す là tha động từ — làm cho khỏi bệnh, nên thêm "Chữa khỏi".
+・「よく休んで早くかぜを[治して]ください。」| "Nghỉ ngơi cho tốt rồi mau khỏi cảm nhé."
+読: 「よくやすんではやくかぜをなおしてください。」
+文法: V て＋V = ~ rồi ~; V てください = hãy ~
+使い分け: 直す (なおす) = 病気以外、何でも〇 (びょうきいがい、なんでも — gì cũng được, trừ bệnh): 車を直す・文章を直す
+使い分け: 修理 (しゅうり) = 機械 (きかい, máy móc): 車を修理する
+使い分け: 治す (なおす) = 病気 (びょうき, bệnh): けがを治す
+
+164. (が)亡くなる (なくなる) = VONG ; Chết/ Qua đời
+・社長が90歳で[亡くなった]。| Giám đốc đã qua đời ở tuổi 90.
+読: しゃちょうがきゅうじゅっさいでなくなった。
+文法: ～歳で = ở tuổi ~
+
+165. (を)亡くす (なくす) = VONG ; Mất (ai đó)
+・彼は子どものとき、父親を[亡くした]。| Anh ấy mất bố từ khi còn nhỏ.
+読: かれはこどものとき、ちちおやをなくした。
+文法: ～とき = khi ~
+
+166. (が)生まれる (うまれる) = SINH ; Được sinh ra/ Ra đời
+・先月、兄の子どもが[生まれた]。| Tháng trước, con của anh trai tôi chào đời.
+読: せんげつ、あにのこどもがうまれた。
+・1990年代、多くのアニメの名作が[生まれた]。| Những năm 1990, nhiều tác phẩm anime nổi tiếng đã ra đời.
+読: せんきゅうひゃくきゅうじゅうねんだい、おおくのアニメのめいさくがうまれた。
+文法: ～年代 = thập niên ~
+・[生まれ]は北海道ですが、3歳のときから大阪に住んでいます。| Tôi sinh ra ở Hokkaido, nhưng sống ở Osaka từ năm 3 tuổi.
+読: うまれはほっかいどうですが、さんさいのときからおおさかにすんでいます。
+文法: (mốc)から V ている = đã ~ từ (mốc) tới giờ
+名: 生まれ (うまれ) = Sinh ra — ○年生まれ・○月生まれ (sinh năm ○, sinh tháng ○)
+使い分け: 誕生 (たんじょう) = 硬い (かたい, trang trọng): 新政権が誕生した (しんせいけんがたんじょうした, chính quyền mới ra đời)
+使い分け: 生まれる (うまれる) = 日常でよく使われる (dùng hằng ngày): 子供が生まれる
+
+167. (を)産む/生む (うむ/うむ) = SẢN/SINH ; Sinh/ Đẻ ra/ Tạo ra
+・妻が先日元気な女の子を[産んだ]。| Mấy hôm trước vợ tôi đã sinh một bé gái khỏe mạnh.
+読: つまがせんじつげんきなおんなのこをうんだ。
+・にわとりが卵を[産む]。| Gà đẻ trứng.
+読: にわとりがたまごをうむ。
+・彼の努力がこの新記録を[生んだ]。| Nỗ lực của anh ấy đã làm nên kỷ lục mới này.
+読: かれのどりょくがこのしんきろくをうんだ。
+使い分け: 産む (うむ) = 子、卵を産む (sinh con, đẻ trứng): カメが卵を産む ＝ 産卵 (さんらん, trang trọng)
+使い分け: 生む (うむ) = ＋新しく作り出す (あたらしくつくりだす, tạo ra cái mới): 新しいアイディアが生まれる・私の彼氏は1月1日生まれだ
+使い分け: 出産 (しゅっさん) = 子供を出産 (trang trọng hơn 産む): 出産の準備をする
+
+# nguồn: bai-91-tu-vung-cai-thien-160-167.pdf (cùng bản PDF với cụm trên)
+## 168–180 = Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thời gian, kịp; đi lại, đông, tốn
+168. (が)出会う (であう) = XUẤT HỘI ; Gặp gỡ
+# Câu đầu: gặp tình cờ. Câu thứ ba: gặp định mệnh. Câu cuối dùng danh từ 出会い ở dòng 名.
+・駅で偶然大学時代の友人{に/と}[出会った]。| Tôi tình cờ gặp người bạn thời đại học ở nhà ga.
+読: えきでぐうぜんだいがくじだいのゆうじん{に/と}であった。
+文法: 人に/と出会う = gặp ai (に hoặc と đều được); 偶然 = tình cờ
+・ここは両親が初めて[出会った]場所だそうだ。| Nghe nói đây là nơi bố mẹ tôi gặp nhau lần đầu.
+読: ここはりょうしんがはじめてであったばしょだそうだ。
+文法: V た＋N = N (nơi) đã ~; 普通形＋そうだ = nghe nói ~
+・ナカソネ先生に[出会った]おかげで私の人生観が完全に変わった。| Nhờ gặp thầy Nakasone mà nhân sinh quan của tôi đã thay đổi hoàn toàn.
+読: ナカソネせんせいにであったおかげでわたしのじんせいかんがかんぜんにかわった。
+文法: V た＋おかげで = nhờ ~ mà (kết quả tốt)
+・全ての[出会い]を大切にしよう、2度と戻れないから。| Hãy trân trọng mọi cuộc gặp gỡ, vì sẽ không bao giờ quay lại được.
+読: すべてのであいをたいせつにしよう、にどともどれないから。
+文法: V よう = hãy ~ (thể ý chí, tự nhủ / rủ rê); 2度と＋V ない = không bao giờ ~ nữa
+名: 出会い (であい) = Cuộc gặp gỡ
+
+# Sách in tiêu đề (を)尋ねる (hỏi), nhưng nghĩa ghi "Ghé thăm" và cả hai câu đều viết 訪ねる —
+# chép lại thành 訪ねる.
+169. (を)訪ねる (たずねる) = PHỎNG ; Ghé thăm
+・いなかの祖母の家を[訪ねた]。| Tôi về thăm nhà bà ở quê.
+読: いなかのそぼのいえをたずねた。
+・「さっきあなたを[訪ねた]お客さんがいらっしゃいましたよ。」| "Lúc nãy có vị khách đến tìm anh đấy."
+読: 「さっきあなたをたずねたおきゃくさんがいらっしゃいましたよ。」
+文法: いらっしゃる = kính ngữ của 来る (くる)
+関: 尋ねる (たずねる) = Hỏi — cùng cách đọc, khác chữ
+
+170. (が)付き合う (つきあう) = PHÓ HỢP ; Giao du/ Chơi với/ Cùng làm/ Có hẹn với/ Hẹn hò
+# 意味① Giao du (quan hệ tốt): câu đầu. 意味② Cùng làm (hai người cùng hành động): hai câu
+# tiếp. 意味③ Hẹn hò (quan hệ nam nữ): hai câu cuối.
+・隣の家の人と親しく[付き合って]いる。| Tôi qua lại thân thiết với nhà hàng xóm.
+読: となりのいえのひととしたしくつきあっている。
+文法: 人と付き合う = qua lại với ai; 親しく = một cách thân thiết (A い → く bổ nghĩa cho động từ)
+・「仕事終わった？」「じゃ、食事に[付き合って]よ。」| "Xong việc chưa?" "Vậy đi ăn cùng tớ đi."
+読: 「しごとおわった？」「じゃ、しょくじにつきあってよ。」
+文法: ～に付き合う = đi cùng (ai) làm ~; V てよ = ~ đi (nhờ vả thân mật)
+・先週の土曜日は上司のゴルフに[付き合わされた]。| Thứ bảy tuần trước tôi bị bắt đi đánh golf cùng sếp.
+読: せんしゅうのどようびはじょうしのゴルフにつきあわされた。
+文法: thể bị động sai khiến 付き合わされる = bị bắt phải đi cùng (không muốn)
+・彼らは[付き合って]5年目に結婚した。| Họ cưới nhau vào năm thứ 5 hẹn hò.
+読: かれらはつきあってごねんめにけっこんした。
+文法: ～年目 = năm thứ ~
+・「日本で告白する時なんと言いますか？」「好きです。[付き合って]ください。」| "Ở Nhật, khi tỏ tình thì nói thế nào?" "Anh thích em. Hãy hẹn hò với anh nhé."
+読: 「にほんでこくはくするときなんといいますか？」「すきです。つきあってください。」
+文法: なんと言いますか = nói như thế nào
+関: 交際する (こうさいする) = Giao thiệp, hẹn hò (N2)
+
+171. (が)効く (きく) = HIỆU ; Có hiệu quả/ Đang chạy
+・この薬は頭痛によく[効く]。| Thuốc này rất hiệu quả với đau đầu.
+読: このくすりはずつうによくきく。
+文法: ～に効く = có tác dụng với ~
+・クーラーが[効いて]いないのか、この部屋はとても暑い。| Chắc điều hoà không chạy hay sao mà phòng này nóng quá.
+読: クーラーがきいていないのか、このへやはとてもあつい。
+文法: ～のか、～ = có lẽ vì ~ hay sao mà ~ (đoán nguyên nhân)
+合: 効き目 (ききめ) = Độ hiệu quả
+
+# Chữ Hán là 流行る; sách viết bằng kana.
+172. (が)はやる = Lây/ Bùng phát/ Thịnh hành
+・今、インフルエンザが[はやって]いる。| Bây giờ dịch cúm đang lan rộng.
+読: いま、インフルエンザがはやっている。
+文法: V ている = đang ~ (tình trạng hiện tại)
+# Sách in この冬は(赤い色・赤色) và gạch bỏ 赤い色: nói tên màu đang thịnh hành thì dùng 赤色.
+・この冬は赤色が[はやって]いる。| Mùa đông năm nay màu đỏ đang thịnh hành.
+読: このふゆはあかいろがはやっている。
+
+173. (が)経つ (たつ) = KINH ; Trôi qua
+・日本へ来てから10年が[経った]。| Đã 10 năm trôi qua kể từ khi tôi đến Nhật.
+読: にほんへきてからじゅうねんがたった。
+文法: V てから = kể từ khi ~
+・子どもがいつまで[経って]も帰って来なくて心配だ。| Mãi mà con vẫn chưa về, tôi lo quá.
+読: こどもがいつまでたってもかえってこなくてしんぱいだ。
+文法: いつまで経っても＋V ない = mãi mà vẫn không ~; ～なくて = vì không ~ nên
+
+174. (が・に)間に合う (まにあう) = GIAN HỢP ; Kịp
+・電車が遅れたが、駅から走って、なんとか授業に[間に合った]。| Tàu bị trễ nhưng tôi chạy từ ga nên cuối cùng cũng kịp giờ học.
+読: でんしゃがおくれたが、えきからはしって、なんとかじゅぎょうにまにあった。
+文法: ～に間に合う = kịp ~; なんとか = xoay xở bằng cách nào đó cũng được
+
+175. (を・に)間に合わせる (まにあわせる) = GIAN HỢP ; Làm cho kịp
+・レポートを締め切りに[間に合わせる]。| Làm cho kịp báo cáo trước hạn chót.
+読: レポートをしめきりにまにあわせる。
+文法: A を B に間に合わせる = làm A cho kịp B
+
+176. (が)通う (かよう) = THÔNG ; Đi/ Đi học, đi làm/ Hiểu
+# 意味① Đi (đều đặn): ba câu đầu và ba dòng 関. 意味② Hiểu (thông cảm nhau): câu cuối và dòng 連.
+・学校・会社・病院…に[通う]。| Đi học / đi làm / đi viện (đều đặn)…
+読: がっこう・かいしゃ・びょういん…にかよう。
+文法: 所に通う = đi tới đâu đều đặn
+・毎週ピアノのレッスンに[通って]いる。| Tuần nào tôi cũng đi học piano.
+読: まいしゅうピアノのレッスンにかよっている。
+文法: V ている = việc lặp lại thành thói quen
+・うちには小学校に[通って]いる子どもが二人いる。| Nhà tôi có hai đứa con đang học tiểu học.
+読: うちにはしょうがっこうにかよっているこどもがふたりいる。
+# Sách tô đỏ cả 通い合う; chỉ đánh dấu phần 通い của từ 通う, để gõ cách đọc かよい vào chỗ trống cũng được chấm đúng.
+・いっしょに働くうちに、彼女と心が[通い]合うようになった。| Làm việc cùng nhau, dần dần tôi và cô ấy hiểu lòng nhau.
+読: いっしょにはたらくうちに、かのじょとこころがかよいあうようになった。
+文法: V る＋うちに = trong lúc ~ thì (dần dần); V る＋ようになった = đã trở nên ~
+関: 通学する (つうがくする) = 学校に通うこと (đi học)
+関: 通勤する (つうきんする) = 会社に通うこと (đi làm)
+関: 通院する (つういんする) = 病院に通うこと (đi viện)
+# Sách in nhãn 蓮 — lỗi in của 連.
+連: 気持ちが通い合う (きもちがかよいあう) = Thấu hiểu tâm trạng nhau
+連: 心が通い合う (こころがかよいあう) = Thấu hiểu cảm xúc nhau
+
+177. (が)混む (こむ) = HỖN ; Đông
+・電車・店・道…が[混む]。| Tàu / quán / đường… đông.
+読: でんしゃ・みせ・みち…がこむ。
+合: 人混み (ひとごみ) = Đám đông
+対: 空く (あく) = Vắng, trống
+連: ≒ 混雑する (こんざつする) = Đông đúc — xem 347
+
+178. (が)すれ違う (すれちがう) = VI ; Tránh nhau, đi lướt qua/ Không hiểu nhau/ Lệch (giờ, địa điểm)
+# 意味① Tránh nhau, lướt qua: hai câu đầu. Câu thứ ba: hai người lệch giờ, chẳng mấy khi gặp
+# nhau (sách không ghi câu này thuộc 意味② hay ③). 意味③ Lệch địa điểm: câu cuối.
+・この道はせまいので、車が[すれ違う]のは大変だ。| Đường này hẹp nên hai xe tránh nhau rất khó.
+読: このみちはせまいので、くるまがすれちがうのはたいへんだ。
+文法: V る＋のは～だ = việc ~ thì ~ (danh từ hoá động từ)
+・電車と電車が[すれ違った]。| Hai đoàn tàu lướt qua nhau.
+読: でんしゃとでんしゃがすれちがった。
+・彼とは[すれ違って]ばかりの生活なので、結婚なんて考えられない。| Tôi với anh ấy lúc nào cũng lệch nhau, nên chuyện kết hôn thì không nghĩ tới được.
+読: かれとはすれちがってばかりのせいかつなので、けっこんなんてかんがえられない。
+文法: V て＋ばかり = toàn ~, chỉ toàn ~; ～なんて = (cái chuyện) ~ thì (coi là viển vông)
+・子どもを学校まで迎えに行ったが、[すれ違って]、会えなかった。| Tôi đi đón con ở trường nhưng bị lệch nhau nên không gặp được.
+読: こどもをがっこうまでむかえにいったが、すれちがって、あえなかった。
+文法: V ます＋に行く = đi để ~
+
+179. (が)掛かる (かかる) = QUẢI ; Phủ, rưới/ Bọc/ Tốn, mất/ Mắc (bệnh)/ Làm phiền/ Bắc qua
+・このサラダには何も[掛かって]いないようだ。| Món salad này hình như chưa rưới gì cả.
+読: このサラダにはなにもかかっていないようだ。
+文法: 何も＋V ない = không ~ gì cả; ～ようだ = hình như ~
+・いすにきれいなカバーが[掛かって]いる。| Ghế được bọc một tấm áo phủ đẹp.
+読: いすにきれいなカバーがかかっている。
+文法: tự động từ＋ている = trạng thái còn lại sau hành động
+・この調査には時間・費用・人手が[掛かる]。| Cuộc điều tra này tốn thời gian / chi phí / nhân lực.
+読: このちょうさにはじかん・ひよう・ひとでがかかる。
+・病気に[掛かる]。| Mắc bệnh.
+読: びょうきにかかる。
+・迷惑・エンジン・ブレーキ・音楽・橋…が[掛かる]。| Bị làm phiền / máy nổ / phanh ăn / nhạc được bật / cầu được bắc…
+読: めいわく・エンジン・ブレーキ・おんがく・はし…がかかる。
+・借金をしたので親に迷惑が[掛かる]。| Vì vay nợ nên gây phiền cho bố mẹ.
+読: しゃっきんをしたのでおやにめいわくがかかる。
+文法: 人に迷惑が掛かる = gây phiền cho ai
+・もうすぐあそこに大きな橋が[かかる]。| Sắp tới, chỗ kia sẽ có một cây cầu lớn được bắc qua.
+読: もうすぐあそこにおおきなはしがかかる。
+
+180. (を)掛ける (かける) = QUẢI ; Rưới/ Đắp, bọc/ Tốn, mất/ Làm cho/ Nhân
+・料理にしょうゆを[掛けて]食べる。| Rưới xì dầu lên món ăn rồi ăn.
+読: りょうりにしょうゆをかけてたべる。
+文法: A に B を掛ける = rưới B lên A
+・ふとんを[かけて]寝る。| Đắp chăn đi ngủ.
+読: ふとんをかけてねる。
+・（本屋の店員が）「カバーを[お掛け]しますか。」| (Nhân viên hiệu sách:) "Tôi bọc bìa sách cho quý khách nhé?"
+読: （ほんやのてんいんが）「カバーをおかけしますか。」
+文法: お＋V ます＋する = khiêm nhường ngữ (tôi làm ~ cho quý khách)
+・このスープは時間を[掛けて]ゆっくり煮たほうがおいしい。| Món súp này nên bỏ thời gian ninh từ từ thì ngon hơn.
+読: このスープはじかんをかけてゆっくりにたほうがおいしい。
+文法: 時間を掛ける = bỏ thời gian; V た方が＋A = ~ thì ~ hơn
+・迷惑・心配・世話・保険・音楽・橋・声・エンジン・ブレーキ・アイロン・パーマを[掛ける]。| Gây phiền / làm lo lắng / làm phiền người khác chăm lo / mua bảo hiểm / bật nhạc / bắc cầu / bắt chuyện / nổ máy / đạp phanh / là ủi / uốn tóc.
+読: めいわく・しんぱい・せわ・ほけん・おんがく・はし・こえ・エンジン・ブレーキ・アイロン・パーマをかける。
+・3に3を[掛ける]と9になる。| 3 nhân 3 bằng 9.
+読: さんにさんをかけるときゅうになる。
+文法: A に B を掛ける = A nhân B; ～と = hễ ~ thì
+合: 掛け算 (かけざん) = Phép nhân
 
 # ── 第24課：452〜470 ────────────────────────────────────────────
 

@@ -1,7 +1,7 @@
 {
   "id": "02-dong-tu",
   "name": "Động từ",
-  "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第24課 (452–470) và 第25課 (471–491)",
+  "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第9課 (160–180), 第24課 (452–470) và 第25課 (471–491)",
   "kind": "vocabulary",
   "parent": "",
   "group": "",
@@ -21,6 +21,14 @@
     {
       "label": "151–159",
       "title": "Bài 8.2 · Từ chối, tìm thấy, bắt giữ; lên và xuống"
+    },
+    {
+      "label": "160–167",
+      "title": "Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra"
+    },
+    {
+      "label": "168–180",
+      "title": "Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thời gian, kịp; đi lại, đông, tốn"
     },
     {
       "label": "452–460",
@@ -1501,6 +1509,972 @@
         {
           "label": "対",
           "text": "預ける・入れる (あずける・いれる) = Gửi, nạp (tiền)"
+        }
+      ]
+    },
+    {
+      "id": "72e0018d5bef6a63",
+      "number": 160,
+      "group": "160–167",
+      "particle": "が",
+      "japanese": "直る",
+      "reading": "なおる",
+      "hanViet": "TRỰC",
+      "vietnamese": "Được sửa/ Cải thiện",
+      "examples": [
+        {
+          "id": "3e71ac0637b83f72",
+          "japanese": "1万円をあげたら、妻の機嫌が直った。",
+          "vietnamese": "Đưa cho vợ 1 vạn yên thì vợ hết dỗi.",
+          "reading": "いちまんえんをあげたら、つまのきげんがなおった。",
+          "grammar": "～たら = (làm) ~ thì (kết quả); 機嫌が直る = hết giận, vui trở lại",
+          "targets": [
+            "直った"
+          ]
+        },
+        {
+          "id": "7d4496d2830dd10b",
+          "japanese": "発音のくせがなかなか直らない。",
+          "vietnamese": "Tật phát âm mãi không sửa được.",
+          "reading": "はつおんのくせがなかなかなおらない。",
+          "grammar": "なかなか＋V ない = mãi mà không ~",
+          "targets": [
+            "直らない"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "くせ (癖) = Tật — あまりよくない習慣 (あまりよくないしゅうかん, thói quen không tốt lắm)"
+        }
+      ]
+    },
+    {
+      "id": "f942630eef659ea1",
+      "number": 161,
+      "group": "160–167",
+      "particle": "を",
+      "japanese": "直す",
+      "reading": "なおす",
+      "hanViet": "TRỰC",
+      "vietnamese": "Sửa/ Chỉnh/ Dịch",
+      "examples": [
+        {
+          "id": "3af2aa122e3f45a7",
+          "japanese": "こわれた時計を直す。",
+          "vietnamese": "Sửa chiếc đồng hồ bị hỏng.",
+          "reading": "こわれたとけいをなおす。",
+          "grammar": "V た＋N = N đã ~ (こわれた時計 = đồng hồ đã hỏng)",
+          "targets": [
+            "直す"
+          ]
+        },
+        {
+          "id": "8c34046263c2837a",
+          "japanese": "底に穴が空いたくつを直す。",
+          "vietnamese": "Sửa đôi giày bị thủng đế.",
+          "reading": "そこにあながあいたくつをなおす。",
+          "grammar": "穴が空く = bị thủng; cả cụm 底に穴が空いた bổ nghĩa cho くつ",
+          "targets": [
+            "直す"
+          ]
+        },
+        {
+          "id": "a07c93fb5060028e",
+          "japanese": "先生が作文を直してくれた。",
+          "vietnamese": "Thầy đã sửa bài văn cho tôi.",
+          "reading": "せんせいがさくぶんをなおしてくれた。",
+          "grammar": "V てくれる = (ai đó) làm ~ cho mình",
+          "targets": [
+            "直して"
+          ]
+        },
+        {
+          "id": "53612ae6a8086907",
+          "japanese": "ネクタイが曲がっていますよ。直したほうがいいですよ。",
+          "vietnamese": "Cà vạt bị lệch kìa. Anh nên chỉnh lại đi.",
+          "reading": "ネクタイがまがっていますよ。なおしたほうがいいですよ。",
+          "grammar": "V ている = trạng thái (đang bị lệch); V た方がいい = nên ~",
+          "targets": [
+            "直した"
+          ]
+        },
+        {
+          "id": "676f7f963879eeb5",
+          "japanese": "日本語を英語に直す。",
+          "vietnamese": "Dịch tiếng Nhật sang tiếng Anh.",
+          "reading": "にほんごをえいごになおす。",
+          "grammar": "A を B に直す = đổi / dịch A sang B",
+          "targets": [
+            "直す"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "a40e081b93d61e07",
+      "number": 162,
+      "group": "160–167",
+      "particle": "が",
+      "japanese": "治る",
+      "reading": "なおる",
+      "hanViet": "TRỊ",
+      "vietnamese": "Khỏi (bệnh)",
+      "examples": [
+        {
+          "id": "74627a0369db0885",
+          "japanese": "なかなか頭痛が治らない。",
+          "vietnamese": "Mãi mà không khỏi đau đầu.",
+          "reading": "なかなかずつうがなおらない。",
+          "grammar": "なかなか＋V ない = mãi mà không ~",
+          "targets": [
+            "治らない"
+          ]
+        },
+        {
+          "id": "a8ac8b7fc72ff060",
+          "japanese": "5年間、入院していた患者の病気が治る。",
+          "vietnamese": "Bệnh của bệnh nhân nằm viện suốt 5 năm đã khỏi.",
+          "reading": "ごねんかん、にゅういんしていたかんじゃのびょうきがなおる。",
+          "grammar": "V ていた＋N = N đã ~ (suốt khoảng thời gian đó)",
+          "targets": [
+            "治る"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "ff485b12b4d9925f",
+      "number": 163,
+      "group": "160–167",
+      "particle": "を",
+      "japanese": "治す",
+      "reading": "なおす",
+      "hanViet": "TRỊ",
+      "vietnamese": "Chữa khỏi/ Hồi phục",
+      "examples": [
+        {
+          "id": "9dcded10d61cfa06",
+          "japanese": "「よく休んで早くかぜを治してください。」",
+          "vietnamese": "\"Nghỉ ngơi cho tốt rồi mau khỏi cảm nhé.\"",
+          "reading": "「よくやすんではやくかぜをなおしてください。」",
+          "grammar": "V て＋V = ~ rồi ~; V てください = hãy ~",
+          "targets": [
+            "治して"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "使い分け",
+          "text": "直す (なおす) = 病気以外、何でも〇 (びょうきいがい、なんでも — gì cũng được, trừ bệnh): 車を直す・文章を直す"
+        },
+        {
+          "label": "使い分け",
+          "text": "修理 (しゅうり) = 機械 (きかい, máy móc): 車を修理する"
+        },
+        {
+          "label": "使い分け",
+          "text": "治す (なおす) = 病気 (びょうき, bệnh): けがを治す"
+        }
+      ]
+    },
+    {
+      "id": "7488b94e514efae9",
+      "number": 164,
+      "group": "160–167",
+      "particle": "が",
+      "japanese": "亡くなる",
+      "reading": "なくなる",
+      "hanViet": "VONG",
+      "vietnamese": "Chết/ Qua đời",
+      "examples": [
+        {
+          "id": "4d736acd09bc37ab",
+          "japanese": "社長が90歳で亡くなった。",
+          "vietnamese": "Giám đốc đã qua đời ở tuổi 90.",
+          "reading": "しゃちょうがきゅうじゅっさいでなくなった。",
+          "grammar": "～歳で = ở tuổi ~",
+          "targets": [
+            "亡くなった"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "76b9080002ffb4ba",
+      "number": 165,
+      "group": "160–167",
+      "particle": "を",
+      "japanese": "亡くす",
+      "reading": "なくす",
+      "hanViet": "VONG",
+      "vietnamese": "Mất (ai đó)",
+      "examples": [
+        {
+          "id": "2bc8b33c61230fb7",
+          "japanese": "彼は子どものとき、父親を亡くした。",
+          "vietnamese": "Anh ấy mất bố từ khi còn nhỏ.",
+          "reading": "かれはこどものとき、ちちおやをなくした。",
+          "grammar": "～とき = khi ~",
+          "targets": [
+            "亡くした"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "9f30887b0cf7566e",
+      "number": 166,
+      "group": "160–167",
+      "particle": "が",
+      "japanese": "生まれる",
+      "reading": "うまれる",
+      "hanViet": "SINH",
+      "vietnamese": "Được sinh ra/ Ra đời",
+      "examples": [
+        {
+          "id": "fced82df2e5f5e97",
+          "japanese": "先月、兄の子どもが生まれた。",
+          "vietnamese": "Tháng trước, con của anh trai tôi chào đời.",
+          "reading": "せんげつ、あにのこどもがうまれた。",
+          "grammar": "",
+          "targets": [
+            "生まれた"
+          ]
+        },
+        {
+          "id": "c2d6095e9b7b77e1",
+          "japanese": "1990年代、多くのアニメの名作が生まれた。",
+          "vietnamese": "Những năm 1990, nhiều tác phẩm anime nổi tiếng đã ra đời.",
+          "reading": "せんきゅうひゃくきゅうじゅうねんだい、おおくのアニメのめいさくがうまれた。",
+          "grammar": "～年代 = thập niên ~",
+          "targets": [
+            "生まれた"
+          ]
+        },
+        {
+          "id": "69408560a42d909c",
+          "japanese": "生まれは北海道ですが、3歳のときから大阪に住んでいます。",
+          "vietnamese": "Tôi sinh ra ở Hokkaido, nhưng sống ở Osaka từ năm 3 tuổi.",
+          "reading": "うまれはほっかいどうですが、さんさいのときからおおさかにすんでいます。",
+          "grammar": "(mốc)から V ている = đã ~ từ (mốc) tới giờ",
+          "targets": [
+            "生まれ"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "名",
+          "text": "生まれ (うまれ) = Sinh ra — ○年生まれ・○月生まれ (sinh năm ○, sinh tháng ○)"
+        },
+        {
+          "label": "使い分け",
+          "text": "誕生 (たんじょう) = 硬い (かたい, trang trọng): 新政権が誕生した (しんせいけんがたんじょうした, chính quyền mới ra đời)"
+        },
+        {
+          "label": "使い分け",
+          "text": "生まれる (うまれる) = 日常でよく使われる (dùng hằng ngày): 子供が生まれる"
+        }
+      ]
+    },
+    {
+      "id": "4502cdfd6c0eba09",
+      "number": 167,
+      "group": "160–167",
+      "particle": "を",
+      "japanese": "産む/生む",
+      "reading": "うむ/うむ",
+      "hanViet": "SẢN/SINH",
+      "vietnamese": "Sinh/ Đẻ ra/ Tạo ra",
+      "examples": [
+        {
+          "id": "017f448494dd2226",
+          "japanese": "妻が先日元気な女の子を産んだ。",
+          "vietnamese": "Mấy hôm trước vợ tôi đã sinh một bé gái khỏe mạnh.",
+          "reading": "つまがせんじつげんきなおんなのこをうんだ。",
+          "grammar": "",
+          "targets": [
+            "産んだ"
+          ]
+        },
+        {
+          "id": "9b469ef75938ffb8",
+          "japanese": "にわとりが卵を産む。",
+          "vietnamese": "Gà đẻ trứng.",
+          "reading": "にわとりがたまごをうむ。",
+          "grammar": "",
+          "targets": [
+            "産む"
+          ]
+        },
+        {
+          "id": "2a19cc1a83680f74",
+          "japanese": "彼の努力がこの新記録を生んだ。",
+          "vietnamese": "Nỗ lực của anh ấy đã làm nên kỷ lục mới này.",
+          "reading": "かれのどりょくがこのしんきろくをうんだ。",
+          "grammar": "",
+          "targets": [
+            "生んだ"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "使い分け",
+          "text": "産む (うむ) = 子、卵を産む (sinh con, đẻ trứng): カメが卵を産む ＝ 産卵 (さんらん, trang trọng)"
+        },
+        {
+          "label": "使い分け",
+          "text": "生む (うむ) = ＋新しく作り出す (あたらしくつくりだす, tạo ra cái mới): 新しいアイディアが生まれる・私の彼氏は1月1日生まれだ"
+        },
+        {
+          "label": "使い分け",
+          "text": "出産 (しゅっさん) = 子供を出産 (trang trọng hơn 産む): 出産の準備をする"
+        }
+      ]
+    },
+    {
+      "id": "a3b26b386c2f4c3a",
+      "number": 168,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "出会う",
+      "reading": "であう",
+      "hanViet": "XUẤT HỘI",
+      "vietnamese": "Gặp gỡ",
+      "examples": [
+        {
+          "id": "09fad2dc1dbb4ea9",
+          "japanese": "駅で偶然大学時代の友人{に/と}出会った。",
+          "vietnamese": "Tôi tình cờ gặp người bạn thời đại học ở nhà ga.",
+          "reading": "えきでぐうぜんだいがくじだいのゆうじん{に/と}であった。",
+          "grammar": "人に/と出会う = gặp ai (に hoặc と đều được); 偶然 = tình cờ",
+          "targets": [
+            "出会った"
+          ]
+        },
+        {
+          "id": "1b3d9bb04aa07d3a",
+          "japanese": "ここは両親が初めて出会った場所だそうだ。",
+          "vietnamese": "Nghe nói đây là nơi bố mẹ tôi gặp nhau lần đầu.",
+          "reading": "ここはりょうしんがはじめてであったばしょだそうだ。",
+          "grammar": "V た＋N = N (nơi) đã ~; 普通形＋そうだ = nghe nói ~",
+          "targets": [
+            "出会った"
+          ]
+        },
+        {
+          "id": "5693e15921733407",
+          "japanese": "ナカソネ先生に出会ったおかげで私の人生観が完全に変わった。",
+          "vietnamese": "Nhờ gặp thầy Nakasone mà nhân sinh quan của tôi đã thay đổi hoàn toàn.",
+          "reading": "ナカソネせんせいにであったおかげでわたしのじんせいかんがかんぜんにかわった。",
+          "grammar": "V た＋おかげで = nhờ ~ mà (kết quả tốt)",
+          "targets": [
+            "出会った"
+          ]
+        },
+        {
+          "id": "15369a9eb655191c",
+          "japanese": "全ての出会いを大切にしよう、2度と戻れないから。",
+          "vietnamese": "Hãy trân trọng mọi cuộc gặp gỡ, vì sẽ không bao giờ quay lại được.",
+          "reading": "すべてのであいをたいせつにしよう、にどともどれないから。",
+          "grammar": "V よう = hãy ~ (thể ý chí, tự nhủ / rủ rê); 2度と＋V ない = không bao giờ ~ nữa",
+          "targets": [
+            "出会い"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "名",
+          "text": "出会い (であい) = Cuộc gặp gỡ"
+        }
+      ]
+    },
+    {
+      "id": "ddb6274a8273ffb6",
+      "number": 169,
+      "group": "168–180",
+      "particle": "を",
+      "japanese": "訪ねる",
+      "reading": "たずねる",
+      "hanViet": "PHỎNG",
+      "vietnamese": "Ghé thăm",
+      "examples": [
+        {
+          "id": "eefee2e58a62a383",
+          "japanese": "いなかの祖母の家を訪ねた。",
+          "vietnamese": "Tôi về thăm nhà bà ở quê.",
+          "reading": "いなかのそぼのいえをたずねた。",
+          "grammar": "",
+          "targets": [
+            "訪ねた"
+          ]
+        },
+        {
+          "id": "4e4b917b5b959eae",
+          "japanese": "「さっきあなたを訪ねたお客さんがいらっしゃいましたよ。」",
+          "vietnamese": "\"Lúc nãy có vị khách đến tìm anh đấy.\"",
+          "reading": "「さっきあなたをたずねたおきゃくさんがいらっしゃいましたよ。」",
+          "grammar": "いらっしゃる = kính ngữ của 来る (くる)",
+          "targets": [
+            "訪ねた"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "尋ねる (たずねる) = Hỏi — cùng cách đọc, khác chữ"
+        }
+      ]
+    },
+    {
+      "id": "7daa0c0e550c559e",
+      "number": 170,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "付き合う",
+      "reading": "つきあう",
+      "hanViet": "PHÓ HỢP",
+      "vietnamese": "Giao du/ Chơi với/ Cùng làm/ Có hẹn với/ Hẹn hò",
+      "examples": [
+        {
+          "id": "0fc15628e5df7c9b",
+          "japanese": "隣の家の人と親しく付き合っている。",
+          "vietnamese": "Tôi qua lại thân thiết với nhà hàng xóm.",
+          "reading": "となりのいえのひととしたしくつきあっている。",
+          "grammar": "人と付き合う = qua lại với ai; 親しく = một cách thân thiết (A い → く bổ nghĩa cho động từ)",
+          "targets": [
+            "付き合って"
+          ]
+        },
+        {
+          "id": "de1c8fc53922221e",
+          "japanese": "「仕事終わった？」「じゃ、食事に付き合ってよ。」",
+          "vietnamese": "\"Xong việc chưa?\" \"Vậy đi ăn cùng tớ đi.\"",
+          "reading": "「しごとおわった？」「じゃ、しょくじにつきあってよ。」",
+          "grammar": "～に付き合う = đi cùng (ai) làm ~; V てよ = ~ đi (nhờ vả thân mật)",
+          "targets": [
+            "付き合って"
+          ]
+        },
+        {
+          "id": "1c628e2f02cd4439",
+          "japanese": "先週の土曜日は上司のゴルフに付き合わされた。",
+          "vietnamese": "Thứ bảy tuần trước tôi bị bắt đi đánh golf cùng sếp.",
+          "reading": "せんしゅうのどようびはじょうしのゴルフにつきあわされた。",
+          "grammar": "thể bị động sai khiến 付き合わされる = bị bắt phải đi cùng (không muốn)",
+          "targets": [
+            "付き合わされた"
+          ]
+        },
+        {
+          "id": "0f7104ce1867feed",
+          "japanese": "彼らは付き合って5年目に結婚した。",
+          "vietnamese": "Họ cưới nhau vào năm thứ 5 hẹn hò.",
+          "reading": "かれらはつきあってごねんめにけっこんした。",
+          "grammar": "～年目 = năm thứ ~",
+          "targets": [
+            "付き合って"
+          ]
+        },
+        {
+          "id": "c7b9b067cc012733",
+          "japanese": "「日本で告白する時なんと言いますか？」「好きです。付き合ってください。」",
+          "vietnamese": "\"Ở Nhật, khi tỏ tình thì nói thế nào?\" \"Anh thích em. Hãy hẹn hò với anh nhé.\"",
+          "reading": "「にほんでこくはくするときなんといいますか？」「すきです。つきあってください。」",
+          "grammar": "なんと言いますか = nói như thế nào",
+          "targets": [
+            "付き合って"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "交際する (こうさいする) = Giao thiệp, hẹn hò (N2)"
+        }
+      ]
+    },
+    {
+      "id": "3e80dfd7e14d9952",
+      "number": 171,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "効く",
+      "reading": "きく",
+      "hanViet": "HIỆU",
+      "vietnamese": "Có hiệu quả/ Đang chạy",
+      "examples": [
+        {
+          "id": "1ed942f3632dbd30",
+          "japanese": "この薬は頭痛によく効く。",
+          "vietnamese": "Thuốc này rất hiệu quả với đau đầu.",
+          "reading": "このくすりはずつうによくきく。",
+          "grammar": "～に効く = có tác dụng với ~",
+          "targets": [
+            "効く"
+          ]
+        },
+        {
+          "id": "4bf878c02d165671",
+          "japanese": "クーラーが効いていないのか、この部屋はとても暑い。",
+          "vietnamese": "Chắc điều hoà không chạy hay sao mà phòng này nóng quá.",
+          "reading": "クーラーがきいていないのか、このへやはとてもあつい。",
+          "grammar": "～のか、～ = có lẽ vì ~ hay sao mà ~ (đoán nguyên nhân)",
+          "targets": [
+            "効いて"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "効き目 (ききめ) = Độ hiệu quả"
+        }
+      ]
+    },
+    {
+      "id": "46f3721964dd6963",
+      "number": 172,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "はやる",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Lây/ Bùng phát/ Thịnh hành",
+      "examples": [
+        {
+          "id": "23fee7ab796c2654",
+          "japanese": "今、インフルエンザがはやっている。",
+          "vietnamese": "Bây giờ dịch cúm đang lan rộng.",
+          "reading": "いま、インフルエンザがはやっている。",
+          "grammar": "V ている = đang ~ (tình trạng hiện tại)",
+          "targets": [
+            "はやって"
+          ]
+        },
+        {
+          "id": "3a420a125ef34651",
+          "japanese": "この冬は赤色がはやっている。",
+          "vietnamese": "Mùa đông năm nay màu đỏ đang thịnh hành.",
+          "reading": "このふゆはあかいろがはやっている。",
+          "grammar": "",
+          "targets": [
+            "はやって"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "5fc2eac189c7f5b4",
+      "number": 173,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "経つ",
+      "reading": "たつ",
+      "hanViet": "KINH",
+      "vietnamese": "Trôi qua",
+      "examples": [
+        {
+          "id": "e7d10c86a16293f9",
+          "japanese": "日本へ来てから10年が経った。",
+          "vietnamese": "Đã 10 năm trôi qua kể từ khi tôi đến Nhật.",
+          "reading": "にほんへきてからじゅうねんがたった。",
+          "grammar": "V てから = kể từ khi ~",
+          "targets": [
+            "経った"
+          ]
+        },
+        {
+          "id": "c150a18a625586f1",
+          "japanese": "子どもがいつまで経っても帰って来なくて心配だ。",
+          "vietnamese": "Mãi mà con vẫn chưa về, tôi lo quá.",
+          "reading": "こどもがいつまでたってもかえってこなくてしんぱいだ。",
+          "grammar": "いつまで経っても＋V ない = mãi mà vẫn không ~; ～なくて = vì không ~ nên",
+          "targets": [
+            "経って"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "d8029c5196116fa5",
+      "number": 174,
+      "group": "168–180",
+      "particle": "が・に",
+      "japanese": "間に合う",
+      "reading": "まにあう",
+      "hanViet": "GIAN HỢP",
+      "vietnamese": "Kịp",
+      "examples": [
+        {
+          "id": "15cd0dc067de4367",
+          "japanese": "電車が遅れたが、駅から走って、なんとか授業に間に合った。",
+          "vietnamese": "Tàu bị trễ nhưng tôi chạy từ ga nên cuối cùng cũng kịp giờ học.",
+          "reading": "でんしゃがおくれたが、えきからはしって、なんとかじゅぎょうにまにあった。",
+          "grammar": "～に間に合う = kịp ~; なんとか = xoay xở bằng cách nào đó cũng được",
+          "targets": [
+            "間に合った"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "b8904d16d131003c",
+      "number": 175,
+      "group": "168–180",
+      "particle": "を・に",
+      "japanese": "間に合わせる",
+      "reading": "まにあわせる",
+      "hanViet": "GIAN HỢP",
+      "vietnamese": "Làm cho kịp",
+      "examples": [
+        {
+          "id": "d2c727b0edf819f3",
+          "japanese": "レポートを締め切りに間に合わせる。",
+          "vietnamese": "Làm cho kịp báo cáo trước hạn chót.",
+          "reading": "レポートをしめきりにまにあわせる。",
+          "grammar": "A を B に間に合わせる = làm A cho kịp B",
+          "targets": [
+            "間に合わせる"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "b3e8d65055480cec",
+      "number": 176,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "通う",
+      "reading": "かよう",
+      "hanViet": "THÔNG",
+      "vietnamese": "Đi/ Đi học, đi làm/ Hiểu",
+      "examples": [
+        {
+          "id": "3c1c506e63019607",
+          "japanese": "学校・会社・病院…に通う。",
+          "vietnamese": "Đi học / đi làm / đi viện (đều đặn)…",
+          "reading": "がっこう・かいしゃ・びょういん…にかよう。",
+          "grammar": "所に通う = đi tới đâu đều đặn",
+          "targets": [
+            "通う"
+          ]
+        },
+        {
+          "id": "391c2ceafd727007",
+          "japanese": "毎週ピアノのレッスンに通っている。",
+          "vietnamese": "Tuần nào tôi cũng đi học piano.",
+          "reading": "まいしゅうピアノのレッスンにかよっている。",
+          "grammar": "V ている = việc lặp lại thành thói quen",
+          "targets": [
+            "通って"
+          ]
+        },
+        {
+          "id": "d765cf40a1b9133d",
+          "japanese": "うちには小学校に通っている子どもが二人いる。",
+          "vietnamese": "Nhà tôi có hai đứa con đang học tiểu học.",
+          "reading": "うちにはしょうがっこうにかよっているこどもがふたりいる。",
+          "grammar": "",
+          "targets": [
+            "通って"
+          ]
+        },
+        {
+          "id": "74b67696769ab28f",
+          "japanese": "いっしょに働くうちに、彼女と心が通い合うようになった。",
+          "vietnamese": "Làm việc cùng nhau, dần dần tôi và cô ấy hiểu lòng nhau.",
+          "reading": "いっしょにはたらくうちに、かのじょとこころがかよいあうようになった。",
+          "grammar": "V る＋うちに = trong lúc ~ thì (dần dần); V る＋ようになった = đã trở nên ~",
+          "targets": [
+            "通い"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "通学する (つうがくする) = 学校に通うこと (đi học)"
+        },
+        {
+          "label": "関",
+          "text": "通勤する (つうきんする) = 会社に通うこと (đi làm)"
+        },
+        {
+          "label": "関",
+          "text": "通院する (つういんする) = 病院に通うこと (đi viện)"
+        },
+        {
+          "label": "連",
+          "text": "気持ちが通い合う (きもちがかよいあう) = Thấu hiểu tâm trạng nhau"
+        },
+        {
+          "label": "連",
+          "text": "心が通い合う (こころがかよいあう) = Thấu hiểu cảm xúc nhau"
+        }
+      ]
+    },
+    {
+      "id": "7783b693c4b5a1cd",
+      "number": 177,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "混む",
+      "reading": "こむ",
+      "hanViet": "HỖN",
+      "vietnamese": "Đông",
+      "examples": [
+        {
+          "id": "3bd160594471c599",
+          "japanese": "電車・店・道…が混む。",
+          "vietnamese": "Tàu / quán / đường… đông.",
+          "reading": "でんしゃ・みせ・みち…がこむ。",
+          "grammar": "",
+          "targets": [
+            "混む"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "人混み (ひとごみ) = Đám đông"
+        },
+        {
+          "label": "対",
+          "text": "空く (あく) = Vắng, trống"
+        },
+        {
+          "label": "連",
+          "text": "≒ 混雑する (こんざつする) = Đông đúc — xem 347"
+        }
+      ]
+    },
+    {
+      "id": "a3363dafc9fecbd1",
+      "number": 178,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "すれ違う",
+      "reading": "すれちがう",
+      "hanViet": "VI",
+      "vietnamese": "Tránh nhau, đi lướt qua/ Không hiểu nhau/ Lệch (giờ, địa điểm)",
+      "examples": [
+        {
+          "id": "63ff5f6748cf8e58",
+          "japanese": "この道はせまいので、車がすれ違うのは大変だ。",
+          "vietnamese": "Đường này hẹp nên hai xe tránh nhau rất khó.",
+          "reading": "このみちはせまいので、くるまがすれちがうのはたいへんだ。",
+          "grammar": "V る＋のは～だ = việc ~ thì ~ (danh từ hoá động từ)",
+          "targets": [
+            "すれ違う"
+          ]
+        },
+        {
+          "id": "5cf001def2eaf54c",
+          "japanese": "電車と電車がすれ違った。",
+          "vietnamese": "Hai đoàn tàu lướt qua nhau.",
+          "reading": "でんしゃとでんしゃがすれちがった。",
+          "grammar": "",
+          "targets": [
+            "すれ違った"
+          ]
+        },
+        {
+          "id": "18e6b43d18db2b33",
+          "japanese": "彼とはすれ違ってばかりの生活なので、結婚なんて考えられない。",
+          "vietnamese": "Tôi với anh ấy lúc nào cũng lệch nhau, nên chuyện kết hôn thì không nghĩ tới được.",
+          "reading": "かれとはすれちがってばかりのせいかつなので、けっこんなんてかんがえられない。",
+          "grammar": "V て＋ばかり = toàn ~, chỉ toàn ~; ～なんて = (cái chuyện) ~ thì (coi là viển vông)",
+          "targets": [
+            "すれ違って"
+          ]
+        },
+        {
+          "id": "f601699a013e5638",
+          "japanese": "子どもを学校まで迎えに行ったが、すれ違って、会えなかった。",
+          "vietnamese": "Tôi đi đón con ở trường nhưng bị lệch nhau nên không gặp được.",
+          "reading": "こどもをがっこうまでむかえにいったが、すれちがって、あえなかった。",
+          "grammar": "V ます＋に行く = đi để ~",
+          "targets": [
+            "すれ違って"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "3afdf4866b9bd516",
+      "number": 179,
+      "group": "168–180",
+      "particle": "が",
+      "japanese": "掛かる",
+      "reading": "かかる",
+      "hanViet": "QUẢI",
+      "vietnamese": "Phủ, rưới/ Bọc/ Tốn, mất/ Mắc (bệnh)/ Làm phiền/ Bắc qua",
+      "examples": [
+        {
+          "id": "e08faf803ea9a6e6",
+          "japanese": "このサラダには何も掛かっていないようだ。",
+          "vietnamese": "Món salad này hình như chưa rưới gì cả.",
+          "reading": "このサラダにはなにもかかっていないようだ。",
+          "grammar": "何も＋V ない = không ~ gì cả; ～ようだ = hình như ~",
+          "targets": [
+            "掛かって"
+          ]
+        },
+        {
+          "id": "6c6fb9ba332ff2a8",
+          "japanese": "いすにきれいなカバーが掛かっている。",
+          "vietnamese": "Ghế được bọc một tấm áo phủ đẹp.",
+          "reading": "いすにきれいなカバーがかかっている。",
+          "grammar": "tự động từ＋ている = trạng thái còn lại sau hành động",
+          "targets": [
+            "掛かって"
+          ]
+        },
+        {
+          "id": "7e87abba14ca2d60",
+          "japanese": "この調査には時間・費用・人手が掛かる。",
+          "vietnamese": "Cuộc điều tra này tốn thời gian / chi phí / nhân lực.",
+          "reading": "このちょうさにはじかん・ひよう・ひとでがかかる。",
+          "grammar": "",
+          "targets": [
+            "掛かる"
+          ]
+        },
+        {
+          "id": "8a58396b72526823",
+          "japanese": "病気に掛かる。",
+          "vietnamese": "Mắc bệnh.",
+          "reading": "びょうきにかかる。",
+          "grammar": "",
+          "targets": [
+            "掛かる"
+          ]
+        },
+        {
+          "id": "795f4e238486b522",
+          "japanese": "迷惑・エンジン・ブレーキ・音楽・橋…が掛かる。",
+          "vietnamese": "Bị làm phiền / máy nổ / phanh ăn / nhạc được bật / cầu được bắc…",
+          "reading": "めいわく・エンジン・ブレーキ・おんがく・はし…がかかる。",
+          "grammar": "",
+          "targets": [
+            "掛かる"
+          ]
+        },
+        {
+          "id": "e3f1112b6a25ddc5",
+          "japanese": "借金をしたので親に迷惑が掛かる。",
+          "vietnamese": "Vì vay nợ nên gây phiền cho bố mẹ.",
+          "reading": "しゃっきんをしたのでおやにめいわくがかかる。",
+          "grammar": "人に迷惑が掛かる = gây phiền cho ai",
+          "targets": [
+            "掛かる"
+          ]
+        },
+        {
+          "id": "816da9470ff65c26",
+          "japanese": "もうすぐあそこに大きな橋がかかる。",
+          "vietnamese": "Sắp tới, chỗ kia sẽ có một cây cầu lớn được bắc qua.",
+          "reading": "もうすぐあそこにおおきなはしがかかる。",
+          "grammar": "",
+          "targets": [
+            "かかる"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "87bf728610826b0b",
+      "number": 180,
+      "group": "168–180",
+      "particle": "を",
+      "japanese": "掛ける",
+      "reading": "かける",
+      "hanViet": "QUẢI",
+      "vietnamese": "Rưới/ Đắp, bọc/ Tốn, mất/ Làm cho/ Nhân",
+      "examples": [
+        {
+          "id": "b4de3737bb529e2c",
+          "japanese": "料理にしょうゆを掛けて食べる。",
+          "vietnamese": "Rưới xì dầu lên món ăn rồi ăn.",
+          "reading": "りょうりにしょうゆをかけてたべる。",
+          "grammar": "A に B を掛ける = rưới B lên A",
+          "targets": [
+            "掛けて"
+          ]
+        },
+        {
+          "id": "6b986202348638db",
+          "japanese": "ふとんをかけて寝る。",
+          "vietnamese": "Đắp chăn đi ngủ.",
+          "reading": "ふとんをかけてねる。",
+          "grammar": "",
+          "targets": [
+            "かけて"
+          ]
+        },
+        {
+          "id": "ef585a71c3f98dff",
+          "japanese": "（本屋の店員が）「カバーをお掛けしますか。」",
+          "vietnamese": "(Nhân viên hiệu sách:) \"Tôi bọc bìa sách cho quý khách nhé?\"",
+          "reading": "（ほんやのてんいんが）「カバーをおかけしますか。」",
+          "grammar": "お＋V ます＋する = khiêm nhường ngữ (tôi làm ~ cho quý khách)",
+          "targets": [
+            "お掛け"
+          ]
+        },
+        {
+          "id": "e58a9aa768108162",
+          "japanese": "このスープは時間を掛けてゆっくり煮たほうがおいしい。",
+          "vietnamese": "Món súp này nên bỏ thời gian ninh từ từ thì ngon hơn.",
+          "reading": "このスープはじかんをかけてゆっくりにたほうがおいしい。",
+          "grammar": "時間を掛ける = bỏ thời gian; V た方が＋A = ~ thì ~ hơn",
+          "targets": [
+            "掛けて"
+          ]
+        },
+        {
+          "id": "7959810d8f8e1752",
+          "japanese": "迷惑・心配・世話・保険・音楽・橋・声・エンジン・ブレーキ・アイロン・パーマを掛ける。",
+          "vietnamese": "Gây phiền / làm lo lắng / làm phiền người khác chăm lo / mua bảo hiểm / bật nhạc / bắc cầu / bắt chuyện / nổ máy / đạp phanh / là ủi / uốn tóc.",
+          "reading": "めいわく・しんぱい・せわ・ほけん・おんがく・はし・こえ・エンジン・ブレーキ・アイロン・パーマをかける。",
+          "grammar": "",
+          "targets": [
+            "掛ける"
+          ]
+        },
+        {
+          "id": "698c9a35f37629f1",
+          "japanese": "3に3を掛けると9になる。",
+          "vietnamese": "3 nhân 3 bằng 9.",
+          "reading": "さんにさんをかけるときゅうになる。",
+          "grammar": "A に B を掛ける = A nhân B; ～と = hễ ~ thì",
+          "targets": [
+            "掛ける"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "掛け算 (かけざん) = Phép nhân"
         }
       ]
     },
