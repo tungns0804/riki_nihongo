@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-15T13:31:41.644Z",
+  "generatedAt": "2026-12-15T13:51:10.599Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -450,6 +450,17 @@
           "itemCount": 10,
           "order": 202,
           "file": "vocabulary/02-dong-tu-trac-nghiem-141-150.json"
+        },
+        {
+          "id": "02-dong-tu-trac-nghiem-160-167",
+          "name": "Trắc nghiệm 160–167",
+          "description": "Bài tập trắc nghiệm của cụm 160–167 (Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra) — 8 câu về 直る・直す・治る・治す・亡くなる・亡くす・生まれる. Câu 2 hỏi câu dùng đúng từ, đề không có chỗ trống.",
+          "kind": "test",
+          "parent": "02-dong-tu",
+          "group": "160–167",
+          "itemCount": 8,
+          "order": 203,
+          "file": "vocabulary/02-dong-tu-trac-nghiem-160-167.json"
         },
         {
           "id": "02-dong-tu-btvn-461-470",

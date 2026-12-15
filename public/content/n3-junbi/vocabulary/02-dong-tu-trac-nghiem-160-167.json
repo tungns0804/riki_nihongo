@@ -1,0 +1,322 @@
+{
+  "id": "02-dong-tu-trac-nghiem-160-167",
+  "name": "Trắc nghiệm 160–167",
+  "description": "Bài tập trắc nghiệm của cụm 160–167 (Bài 9.1 · Sửa, chữa khỏi; qua đời, sinh ra) — 8 câu về 直る・直す・治る・治す・亡くなる・亡くす・生まれる. Câu 2 hỏi câu dùng đúng từ, đề không có chỗ trống.",
+  "kind": "test",
+  "parent": "02-dong-tu",
+  "group": "160–167",
+  "sections": [
+    {
+      "id": "trac-nghiem-160-167",
+      "title": "文字語彙 — Trắc nghiệm 160–167 (8 câu)",
+      "instructions": "",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dgt-tn-160167-01",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "子どもにおもちゃを買ってあげたら機嫌が（　　　）。",
+          "promptReading": "こどもに おもちゃを かって あげたら きげんが（　　　）。",
+          "promptTranslation": "Mua đồ chơi cho con xong thì con （　　　） (hết dỗi).",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "直った",
+              "translation": "なおった · Được sửa, trở lại như cũ (直る)",
+              "note": "Đúng: 機嫌が直る = hết giận, vui trở lại — như câu mẫu 1万円をあげたら、妻の機嫌が直った。"
+            },
+            {
+              "id": "c2",
+              "text": "直した",
+              "translation": "なおした · Đã sửa (直す)",
+              "note": "Bẫy: trước chỗ trống là が nên cần tự động từ 直る; 直す là tha động từ, đi với を (機嫌を直す)."
+            },
+            {
+              "id": "c3",
+              "text": "治った",
+              "translation": "なおった · Đã khỏi bệnh (治る)",
+              "note": "治る chỉ dùng cho bệnh, vết thương; 機嫌 (tâm trạng) không phải bệnh."
+            },
+            {
+              "id": "c4",
+              "text": "治した",
+              "translation": "なおした · Đã chữa khỏi (治す)",
+              "note": "治す vừa là chữ của bệnh, vừa là tha động từ — sai cả hai chỗ."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "Hai bước chọn: (1) chữ — 治 chỉ dành cho bệnh (病気・けが), mọi thứ khác dùng 直; (2) trợ từ — が＋tự động từ 直る, を＋tha động từ 直す. ～てあげたら = làm ~ cho ai thì (kết quả).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-02",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "生まれる",
+          "promptReading": "うまれる",
+          "promptTranslation": "Được sinh ra/ Ra đời",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "生まれてからもう4年？そろそろ結婚したらどう？",
+              "translation": "\"Sinh ra\" được 4 năm rồi à? Sắp cưới đi chứ nhỉ?",
+              "note": "Rủ kết hôn nên phải là thời gian hẹn hò: 付き合ってからもう4年？ (付き合う = hẹn hò)."
+            },
+            {
+              "id": "c2",
+              "text": "ここは両親が初めて生まれた場所だ",
+              "translation": "Đây là nơi bố mẹ \"sinh ra\" lần đầu.",
+              "note": "Bố mẹ gặp nhau lần đầu: 両親が初めて出会った場所 — như câu mẫu của 出会う; không ai \"sinh ra lần đầu\"."
+            },
+            {
+              "id": "c3",
+              "text": "去年孫が生まれた",
+              "translation": "Năm ngoái cháu tôi đã chào đời.",
+              "note": "Đúng: 孫が生まれた = cháu chào đời — như câu mẫu 先月、兄の子どもが生まれた。"
+            },
+            {
+              "id": "c4",
+              "text": "祖母は90歳で生まれた",
+              "translation": "Bà tôi \"sinh ra\" ở tuổi 90.",
+              "note": "Ở tuổi 90 thì là qua đời: 祖母は90歳で亡くなった — như câu mẫu 社長が90歳で亡くなった。"
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Dạng chọn câu dùng đúng từ (đề không có chỗ trống). Đề gốc in từ 生む, nhưng cả bốn câu đều dùng 生まれる (tự động từ, (が)生まれる = được sinh ra) nên ghi lại thành 生まれる. Ba câu sai mượn chỗ của 付き合う, 出会う và 亡くなる.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-03",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "昨年、とてもかわいがっていたペットを（　　　）。",
+          "promptReading": "さくねん、とても かわいがって いた ペットを（　　　）。",
+          "promptTranslation": "Năm ngoái tôi đã （　　　） con thú cưng mình rất mực yêu thương.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "出合った",
+              "translation": "であった · Đã gặp (出合う)",
+              "note": "出会う／出合う đi với に／と (ペットに出会った), không đi với を; nghĩa cũng không hợp với かわいがっていた (đã nuôi từ trước)."
+            },
+            {
+              "id": "c2",
+              "text": "生んだ",
+              "translation": "うんだ · Đã sinh ra (生む)",
+              "note": "Người không \"sinh ra\" thú cưng; 生む／産む dùng cho con mình, trứng, hoặc tạo ra cái mới."
+            },
+            {
+              "id": "c3",
+              "text": "亡くなった",
+              "translation": "なくなった · Đã qua đời (亡くなる)",
+              "note": "Bẫy: nghĩa đúng nhưng 亡くなる là tự động từ, đi với が (ペットが亡くなった); trước chỗ trống là を."
+            },
+            {
+              "id": "c4",
+              "text": "亡くした",
+              "translation": "なくした · Đã mất (ai đó) (亡くす)",
+              "note": "Đúng: (を)亡くす = mất (người thân, con vật mình yêu quý) — như câu mẫu 父親を亡くした。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "亡くなる (が, người / vật đó qua đời) ↔ 亡くす (を, mình mất đi ai đó). Câu có を nên chọn 亡くした. かわいがる = yêu thương, cưng chiều; V ていた＋N = N mà mình đã (luôn) ~.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-04",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "やっと風邪が（　　　）。",
+          "promptReading": "やっと かぜが（　　　）。",
+          "promptTranslation": "Cuối cùng thì cũng （　　　） cảm.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "下りる",
+              "translation": "おりる · Xuống (下りる)",
+              "note": "下りる là xuống (cầu thang) hoặc được cấp phép; 風邪が下りる không có nghĩa."
+            },
+            {
+              "id": "c2",
+              "text": "治った",
+              "translation": "なおった · Đã khỏi (治る)",
+              "note": "Đúng: 風邪が治る = khỏi cảm — bệnh dùng chữ 治, が＋tự động từ 治る."
+            },
+            {
+              "id": "c3",
+              "text": "直った",
+              "translation": "なおった · Đã được sửa (直る)",
+              "note": "Bẫy: cùng cách đọc なおった, nhưng 直る dùng cho đồ vật, thói quen, tâm trạng — không dùng cho bệnh."
+            },
+            {
+              "id": "c4",
+              "text": "下ろした",
+              "translation": "おろした · Đã hạ xuống, rút (tiền) (下ろす)",
+              "note": "下ろす là tha động từ đi với を (お金を下ろす); 風邪が下ろした sai cả nghĩa lẫn trợ từ."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "直る／治る cùng đọc なおる: bệnh, vết thương → 治る; mọi thứ khác → 直る. やっと = cuối cùng thì (sau bao chờ đợi).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-05",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "ベッドが壊れたからお父さんに（　　　）もらった。",
+          "promptReading": "ベッドが こわれたから おとうさんに（　　　）もらった。",
+          "promptTranslation": "Giường bị hỏng nên tôi đã nhờ bố （　　　） cho.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "直って",
+              "translation": "なおって · Được sửa (直る)",
+              "note": "Bẫy: chữ đúng nhưng 直る là tự động từ; người làm (お父さん) sửa giường cho mình thì cần tha động từ 直す."
+            },
+            {
+              "id": "c2",
+              "text": "治して",
+              "translation": "なおして · Chữa khỏi (治す)",
+              "note": "治す dùng cho bệnh; cái giường không \"chữa\" được."
+            },
+            {
+              "id": "c3",
+              "text": "治って",
+              "translation": "なおって · Khỏi bệnh (治る)",
+              "note": "治る: sai cả chữ (bệnh) lẫn loại động từ (tự động từ)."
+            },
+            {
+              "id": "c4",
+              "text": "直して",
+              "translation": "なおして · Sửa (直す)",
+              "note": "Đúng: (を)直す = sửa đồ hỏng — như câu mẫu こわれた時計を直す; 人に V てもらう = được ai làm ~ cho."
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "人に V てもらう = nhờ / được ai làm ~ cho mình, nên V là hành động của người đó tác động lên vật: tha động từ 直す. Giường là đồ vật nên dùng chữ 直.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-06",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "「あなたの（　　　）はどこですか？」",
+          "promptReading": "「あなたの（　　　）は どこですか？」",
+          "promptTranslation": "\"Bạn （　　　） ở đâu?\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "生まれ",
+              "translation": "うまれ · Nơi sinh, sự sinh ra (danh từ)",
+              "note": "Đúng: sau あなたの cần danh từ — 生まれ (nơi sinh) — như câu mẫu 生まれは北海道ですが…"
+            },
+            {
+              "id": "c2",
+              "text": "生む",
+              "translation": "うむ · Sinh ra, tạo ra (động từ)",
+              "note": "生む là động từ, không đứng sau の và trước は được."
+            },
+            {
+              "id": "c3",
+              "text": "生まれる",
+              "translation": "うまれる · Được sinh ra (động từ)",
+              "note": "生まれる là động từ; muốn dùng làm danh từ phải đổi thành 生まれ (bỏ る)."
+            },
+            {
+              "id": "c4",
+              "text": "産む",
+              "translation": "うむ · Sinh, đẻ (động từ)",
+              "note": "産む là động từ (sinh con, đẻ trứng), không làm danh từ sau の."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "N の N は: chỗ trống nằm giữa の và は nên phải là danh từ. 生まれ là danh từ của 生まれる (V ます bỏ ます): 生まれはどこですか = Bạn sinh ra ở đâu? Còn dùng trong ○年生まれ・○月生まれ.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-07",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "重い病気を（　　　）ための薬を見つけるため、日々研究している。",
+          "promptReading": "おもい びょうきを（　　　）ための くすりを みつける ため、ひび けんきゅうして いる。",
+          "promptTranslation": "Để tìm ra thuốc （　　　） bệnh nặng, ngày nào tôi cũng nghiên cứu.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "直す",
+              "translation": "なおす · Sửa (直す)",
+              "note": "Bẫy: đúng loại động từ (を＋tha động từ) nhưng 直す không dùng cho bệnh."
+            },
+            {
+              "id": "c2",
+              "text": "治す",
+              "translation": "なおす · Chữa khỏi (治す)",
+              "note": "Đúng: 病気を治す = chữa khỏi bệnh — bệnh dùng chữ 治, có を nên là tha động từ 治す."
+            },
+            {
+              "id": "c3",
+              "text": "治る",
+              "translation": "なおる · Khỏi bệnh (治る)",
+              "note": "Chữ đúng nhưng 治る là tự động từ, đi với が (病気が治る); trước chỗ trống là を."
+            },
+            {
+              "id": "c4",
+              "text": "直る",
+              "translation": "なおる · Được sửa (直る)",
+              "note": "Sai cả chữ (直 không dùng cho bệnh) lẫn loại động từ (tự động từ)."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "Bảng 使い分け của sách: 直す = gì cũng được trừ bệnh; 修理 = máy móc; 治す = bệnh (けがを治す). V る＋ための＋N = N dùng để ~; V る＋ため(に) = để ~; 日々 (ひび) = ngày ngày.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-160167-08",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "父方の祖父は９９歳で（　　　）。",
+          "promptReading": "ちちかたの そふは きゅうじゅうきゅうさいで（　　　）。",
+          "promptTranslation": "Ông nội tôi đã （　　　） ở tuổi 99.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "生まれた",
+              "translation": "うまれた · Đã được sinh ra (生まれる)",
+              "note": "Không ai sinh ra ở tuổi 99; ～歳で＋sự kiện cuối đời → qua đời."
+            },
+            {
+              "id": "c2",
+              "text": "治った",
+              "translation": "なおった · Đã khỏi bệnh (治る)",
+              "note": "治った cần chủ ngữ là bệnh (病気が治った); 祖父は99歳で治った không thành nghĩa."
+            },
+            {
+              "id": "c3",
+              "text": "なくした",
+              "translation": "なくした · Đã mất (ai, cái gì) (亡くす／無くす)",
+              "note": "Bẫy: なくす là tha động từ cần を (父を亡くした = mất bố); ở đây chủ ngữ 祖父は là chính người qua đời."
+            },
+            {
+              "id": "c4",
+              "text": "なくなった",
+              "translation": "なくなった · Đã qua đời (亡くなる)",
+              "note": "Đúng: (が)亡くなる = qua đời — như câu mẫu 社長が90歳で亡くなった。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "Người qua đời làm chủ ngữ → 亡くなる (tự động từ); người ở lại mất đi ai đó → 亡くす (を). ～歳で = ở tuổi ~; 父方 (ちちかた) = bên nội, 母方 (ははかた) = bên ngoại.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}
