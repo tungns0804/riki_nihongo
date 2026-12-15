@@ -1,0 +1,168 @@
+{
+  "sections": [
+    {
+      "id": "trac-nghiem-174-180",
+      "title": "文字語彙 — Trắc nghiệm 174–180 (7 câu)",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dgt-tn-174180-01",
+          "promptJapanese": "病気で、毎日病院に（　　　）ている。",
+          "promptReading": "びょうきで、まいにち びょういんに（　　　）ている。",
+          "promptVietnamese": "Vì bị bệnh nên ngày nào tôi cũng （　　　） bệnh viện.",
+          "choices": ["普通", "通院し", "通学し", "通勤し"],
+          "choicesVietnamese": [
+            "ふつう · Bình thường (danh từ)",
+            "つういんし · Đi viện đều đặn (通院する)",
+            "つうがくし · Đi học (通学する)",
+            "つうきんし · Đi làm (通勤する)"
+          ],
+          "choiceNotes": [
+            "普通 là danh từ / tính từ \"bình thường\", không chia thành 普通ている được — chỉ mượn chữ 通 để gây nhiễu.",
+            "Đúng: 通院する = 病院に通うこと (đi viện đều đặn) — dòng 関 của 通う; vì bệnh nên đi viện mỗi ngày.",
+            "通学する = 学校に通うこと; không hợp với 病院.",
+            "通勤する = 会社に通うこと; không hợp với 病院."
+          ],
+          "answer": 2,
+          "explanation": "Ba từ ở dòng 関 của 通う: 通学 (trường), 通勤 (công ty), 通院 (bệnh viện) — chữ thứ hai cho biết đi đâu (学・勤・院). ～で = vì ~ (nguyên nhân); V ている = việc lặp lại đều đặn."
+        },
+        {
+          "id": "dgt-tn-174180-02",
+          "promptJapanese": "人が多すぎて道が大変（　　　）いる。",
+          "promptReading": "ひとが おおすぎて みちが たいへん（　　　）いる。",
+          "promptVietnamese": "Người quá nhiều nên đường đang （　　　） kinh khủng.",
+          "choices": ["片付いて", "働いて", "かかって", "込んで"],
+          "choicesVietnamese": [
+            "かたづいて · Gọn gàng, được dọn (片付く)",
+            "はたらいて · Làm việc (働く)",
+            "かかって · Tốn, mất; bị phủ (掛かる)",
+            "こんで · Đông (込む／混む)"
+          ],
+          "choiceNotes": [
+            "片付く là (phòng, việc) được dọn gọn — ngược với cảnh đông người.",
+            "働く là người làm việc; 道が働く không có nghĩa.",
+            "掛かる cần cái bị tốn hoặc cái được phủ (時間がかかる); 道がかかる không thành nghĩa.",
+            "Đúng: 道が込む／混む = đường đông — như câu mẫu 電車・店・道…が混む。"
+          ],
+          "answer": 4,
+          "explanation": "(が)混む = đông; đề viết chữ 込む, cũng đọc こむ và hay dùng cho đường, tàu xe đông (道が込む). Danh từ: 人混み (đám đông); trái nghĩa: 空く. V すぎる = quá ~; ～て = vì ~ nên."
+        },
+        {
+          "id": "dgt-tn-174180-03",
+          "promptJapanese": "彼と（　　　）てしまい、会うまで時間がかかった。",
+          "promptReading": "かれと（　　　）てしまい、あうまで じかんが かかった。",
+          "promptVietnamese": "Tôi và anh ấy bị （　　　） nhau nên mất một lúc mới gặp được.",
+          "choices": ["足り", "動い", "通っ", "すれ違っ"],
+          "choicesVietnamese": [
+            "たり · Đủ (足りる)",
+            "うごい · Chuyển động (動く)",
+            "かよっ · Đi lại đều đặn (通う)",
+            "すれちがっ · Lướt qua nhau, lệch nhau (すれ違う)"
+          ],
+          "choiceNotes": [
+            "足りる là đủ (お金が足りる); 彼と足りてしまい không có nghĩa.",
+            "動く là di chuyển, chạy (máy); không đi với 彼と để chỉ việc lỡ gặp.",
+            "通う là đi đều đặn tới một nơi (学校に通う); không hợp với 会うまで時間がかかった.",
+            "Đúng: すれ違う nghĩa ③ = lệch (giờ, địa điểm) nên không gặp được — như câu mẫu 迎えに行ったが、すれ違って、会えなかった。"
+          ],
+          "answer": 4,
+          "explanation": "人とすれ違う = lỡ nhau, lệch nhau (hoặc lướt qua nhau). V てしまい = lỡ ~ mất (dạng nối của てしまう); V る＋まで = cho tới khi ~."
+        },
+        {
+          "id": "dgt-tn-174180-04",
+          "promptJapanese": "掛かる",
+          "promptReading": "かかる",
+          "promptVietnamese": "Phủ, rưới/ Bọc/ Tốn, mất/ Mắc (bệnh)/ Làm phiền/ Bắc qua",
+          "choices": [
+            "ご飯にしょうゆがかかっている",
+            "家族と離れてもう十年もかかった",
+            "なんとか授業時間にかかった",
+            "今から写真撮るので、かからないでください"
+          ],
+          "choicesVietnamese": [
+            "Cơm đang được rưới xì dầu.",
+            "Xa gia đình đã \"tốn\" mười năm rồi.",
+            "Cuối cùng cũng \"tốn\" giờ học.",
+            "Giờ tôi chụp ảnh đây, đừng \"tốn\" nhé."
+          ],
+          "choiceNotes": [
+            "Đúng: N に～がかかっている = N được rưới / phủ ~ — như câu mẫu このサラダには何も掛かっていないようだ。",
+            "Bẫy: かかる có nghĩa \"tốn (thời gian)\" nhưng dùng cho việc cần bao lâu (調査に時間がかかる); thời gian đã trôi qua thì dùng 経つ: 家族と離れてもう十年も経った.",
+            "Kịp giờ học là 間に合う: なんとか授業時間に間に合った — như câu mẫu của 間に合う.",
+            "Nhắc người khác đứng yên khi chụp ảnh là 動く: 写真撮るので、動かないでください."
+          ],
+          "answer": 1,
+          "explanation": "Dạng chọn câu dùng đúng từ (đề không có chỗ trống). Ba câu sai mượn chỗ của 経つ, 間に合う và 動く. Đề gốc in しょうゆう — thừa chữ う, chép lại thành しょうゆ (xì dầu)."
+        },
+        {
+          "id": "dgt-tn-174180-05",
+          "promptJapanese": "この仕事を明日までに（　　　）なければならない。",
+          "promptReading": "この しごとを あしたまでに（　　　）なければ ならない。",
+          "promptVietnamese": "Phải （　　　） công việc này trước ngày mai.",
+          "choices": ["直さ", "預け", "間に合わ", "間に合わせ"],
+          "choicesVietnamese": [
+            "なおさ · Sửa (直す)",
+            "あずけ · Gửi (預ける)",
+            "まにあわ · Kịp (間に合う)",
+            "まにあわせ · Làm cho kịp (間に合わせる)"
+          ],
+          "choiceNotes": [
+            "直す là sửa; 仕事を直す không hợp với hạn chót 明日までに — ý câu là làm cho xong kịp.",
+            "預ける là gửi đồ, gửi tiền; 仕事を預ける không phải ý \"cho kịp hạn\".",
+            "Bẫy: nghĩa gần đúng nhưng 間に合う là tự động từ, đi với が／に (授業に間に合う); trước chỗ trống là を.",
+            "Đúng: (を)間に合わせる = làm cho kịp — như câu mẫu レポートを締め切りに間に合わせる。"
+          ],
+          "answer": 4,
+          "explanation": "間に合う (が・に, tự mình kịp) ↔ 間に合わせる (を・に, làm cho việc gì kịp). Câu có この仕事を nên chọn 間に合わせ. V ない＋なければならない = phải ~; ～までに = trước (hạn) ~."
+        },
+        {
+          "id": "dgt-tn-174180-06",
+          "promptJapanese": "掛ける",
+          "promptReading": "かける",
+          "promptVietnamese": "Rưới/ Đắp, bọc/ Tốn, mất/ Làm cho/ Nhân",
+          "choices": [
+            "車と車がかけた大事故だった",
+            "汗をかけたら？びっしょびしょだよ？",
+            "今世界はすごいスピードでかけている",
+            "時間をかけて授業を作っている"
+          ],
+          "choicesVietnamese": [
+            "Đó là vụ tai nạn lớn do hai xe \"bỏ ra\".",
+            "\"Rưới\" mồ hôi đi chứ? Ướt sũng rồi kìa.",
+            "Thế giới bây giờ đang \"rưới\" với tốc độ chóng mặt.",
+            "Tôi bỏ thời gian ra để soạn bài giảng."
+          ],
+          "choiceNotes": [
+            "Hai xe đâm nhau là ぶつかる: 車と車がぶつかった大事故だった.",
+            "Lau mồ hôi là 拭く (ふく): 汗を拭いたら？ Còn \"đổ mồ hôi\" là 汗をかく — động từ かく, không phải かける.",
+            "Thế giới thay đổi nhanh là 変わる: 今世界はすごいスピードで変わっている.",
+            "Đúng: 時間を掛ける = bỏ thời gian ra — như câu mẫu このスープは時間を掛けてゆっくり煮たほうがおいしい。"
+          ],
+          "answer": 4,
+          "explanation": "Dạng chọn câu dùng đúng từ (đề không có chỗ trống). (を)掛ける nghĩa ③: tốn, bỏ ra (時間・お金をかける). Ba câu sai mượn chỗ của ぶつかる, 拭く (hoặc nhầm với 汗をかく) và 変わる."
+        },
+        {
+          "id": "dgt-tn-174180-07",
+          "promptJapanese": "デートに（　　　）ように仕事を終わらせる。",
+          "promptReading": "デートに（　　　）ように しごとを おわらせる。",
+          "promptVietnamese": "Tôi làm xong việc để （　　　） buổi hẹn hò.",
+          "choices": ["間に合う", "かかる", "すれ違う", "込む"],
+          "choicesVietnamese": [
+            "まにあう · Kịp (間に合う)",
+            "かかる · Tốn, mất (掛かる)",
+            "すれちがう · Lướt qua nhau, lệch nhau (すれ違う)",
+            "こむ · Đông (込む)"
+          ],
+          "choiceNotes": [
+            "Đúng: ～に間に合う = kịp ~ — làm xong việc để kịp giờ hẹn hò.",
+            "デートにかかる (tốn cho buổi hẹn hò) cần cái bị tốn (お金がかかる) và không phải lý do để làm xong việc sớm.",
+            "Không ai làm xong việc sớm \"để lỡ nhau\" với buổi hẹn hò — ngược mục đích.",
+            "込む là đông; デートに込む không có nghĩa."
+          ],
+          "answer": 1,
+          "explanation": "(が・に)間に合う = kịp: 授業に間に合った. V る＋ように = để (có thể) ~ — thường đi với tự động từ, thể khả năng hoặc thể ない; 終わらせる = làm cho xong (sai khiến của 終わる)."
+        }
+      ]
+    }
+  ]
+}

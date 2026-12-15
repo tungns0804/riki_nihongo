@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-15T14:31:02.633Z",
+  "generatedAt": "2026-12-15T14:50:59.736Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -476,6 +476,17 @@
           "itemCount": 6,
           "order": 203.5,
           "file": "vocabulary/02-dong-tu-trac-nghiem-168-173.json"
+        },
+        {
+          "id": "02-dong-tu-trac-nghiem-174-180",
+          "name": "Trắc nghiệm 174–180",
+          "description": "Bài tập trắc nghiệm của cụm 174–180 (Bài 9.3 · Kịp giờ; đi lại, đông, lướt qua nhau; tốn, rưới, phủ) — 7 câu về 間に合う・間に合わせる・通う・混む・すれ違う・掛かる・掛ける. Câu 4 và câu 6 hỏi câu dùng đúng từ, đề không có chỗ trống.",
+          "kind": "test",
+          "parent": "02-dong-tu",
+          "group": "174–180",
+          "itemCount": 7,
+          "order": 203.7,
+          "file": "vocabulary/02-dong-tu-trac-nghiem-174-180.json"
         },
         {
           "id": "02-dong-tu-btvn-461-470",
