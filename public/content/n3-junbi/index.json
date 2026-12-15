@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-15T14:15:59.078Z",
+  "generatedAt": "2026-12-15T14:31:02.633Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -465,6 +465,17 @@
           "itemCount": 8,
           "order": 203,
           "file": "vocabulary/02-dong-tu-trac-nghiem-160-167.json"
+        },
+        {
+          "id": "02-dong-tu-trac-nghiem-168-173",
+          "name": "Trắc nghiệm 168–173",
+          "description": "Bài tập trắc nghiệm của cụm 168–173 (Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thịnh hành, thời gian trôi) — 6 câu về 出会う・訪ねる・付き合う・効く・はやる・経つ. Câu 4 hỏi cách nói cùng nghĩa, đề không có chỗ trống.",
+          "kind": "test",
+          "parent": "02-dong-tu",
+          "group": "168–173",
+          "itemCount": 6,
+          "order": 203.5,
+          "file": "vocabulary/02-dong-tu-trac-nghiem-168-173.json"
         },
         {
           "id": "02-dong-tu-btvn-461-470",

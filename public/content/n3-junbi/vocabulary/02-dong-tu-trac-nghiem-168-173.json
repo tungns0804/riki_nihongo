@@ -1,0 +1,246 @@
+{
+  "id": "02-dong-tu-trac-nghiem-168-173",
+  "name": "Trắc nghiệm 168–173",
+  "description": "Bài tập trắc nghiệm của cụm 168–173 (Bài 9.2 · Gặp gỡ, thăm, hẹn hò; hiệu quả, thịnh hành, thời gian trôi) — 6 câu về 出会う・訪ねる・付き合う・効く・はやる・経つ. Câu 4 hỏi cách nói cùng nghĩa, đề không có chỗ trống.",
+  "kind": "test",
+  "parent": "02-dong-tu",
+  "group": "168–173",
+  "sections": [
+    {
+      "id": "trac-nghiem-168-173",
+      "title": "文字語彙 — Trắc nghiệm 168–173 (6 câu)",
+      "instructions": "",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dgt-tn-168173-01",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "最近、AくんがBさんに告白して（　　　）らしい。",
+          "promptReading": "さいきん、Aくんが Bさんに こくはくして（　　　）らしい。",
+          "promptTranslation": "Nghe nói dạo này cậu A tỏ tình với bạn B rồi （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "捕まった",
+              "translation": "つかまった · Bị bắt (捕まる)",
+              "note": "捕まる là bị bắt (犯人が警察に捕まる) hoặc bám vào; tỏ tình xong không \"bị bắt\"."
+            },
+            {
+              "id": "c2",
+              "text": "付き合った",
+              "translation": "つきあった · Hẹn hò (付き合う)",
+              "note": "Đúng: 告白して付き合う = tỏ tình rồi thành đôi — như câu mẫu 好きです。付き合ってください。"
+            },
+            {
+              "id": "c3",
+              "text": "出合った",
+              "translation": "であった · Gặp (出合う)",
+              "note": "Bẫy: đã quen nhau mới tỏ tình được, nên không phải lúc \"gặp\"; hơn nữa gặp người thì viết 出会う."
+            },
+            {
+              "id": "c4",
+              "text": "起こった",
+              "translation": "おこった · Xảy ra (起こる)",
+              "note": "起こる dùng cho sự việc (事故が起こる), không dùng cho người."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "(が)付き合う nghĩa ③ = hẹn hò (quan hệ nam nữ). V て＋V = ~ rồi ~ (告白して付き合った = tỏ tình rồi hẹn hò); 普通形＋らしい = nghe nói ~.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-168173-02",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "カフェで運命の人と（　　　）。",
+          "promptReading": "カフェで うんめいの ひとと（　　　）。",
+          "promptTranslation": "Tôi đã （　　　） người định mệnh ở quán cà phê.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "出合った",
+              "translation": "であった · Gặp gỡ (出合う／出会う)",
+              "note": "Đúng: 人と出会う = gặp gỡ ai — như câu mẫu ナカソネ先生に出会った (gặp gỡ định mệnh). Đề in chữ 出合った; gặp người thì thường viết 出会った."
+            },
+            {
+              "id": "c2",
+              "text": "呼んだ",
+              "translation": "よんだ · Gọi (呼ぶ)",
+              "note": "呼ぶ đi với を (人を呼ぶ = gọi ai), không đi với と; nghĩa cũng không hợp với \"người định mệnh\"."
+            },
+            {
+              "id": "c3",
+              "text": "写した",
+              "translation": "うつした · Chụp, chép (写す)",
+              "note": "写す là chụp, chép, đi với を; 人と写した không thành nghĩa."
+            },
+            {
+              "id": "c4",
+              "text": "見つけた",
+              "translation": "みつけた · Tìm thấy (見つける)",
+              "note": "Bẫy: \"tìm thấy người định mệnh\" nghe hợp, nhưng 見つける đi với を (運命の人を見つけた); trước chỗ trống là と."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "出会う đi với に hoặc と (友人に・と出会った). 出会う (gặp người) và 出合う (bắt gặp sự vật, sự việc) cùng đọc であう; với 運命の人 thì viết 出会う tự nhiên hơn.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-168173-03",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "引っ越し後、挨拶をするために隣の家を（　　　）。",
+          "promptReading": "ひっこしご、あいさつを するために となりの いえを（　　　）。",
+          "promptTranslation": "Sau khi chuyển nhà, tôi （　　　） nhà hàng xóm để chào hỏi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "見つけた",
+              "translation": "みつけた · Tìm thấy (見つける)",
+              "note": "Nhà hàng xóm ở ngay cạnh, không cần \"tìm thấy\"; mục đích là đến chào hỏi."
+            },
+            {
+              "id": "c2",
+              "text": "尋ねた",
+              "translation": "たずねた · Hỏi (尋ねる)",
+              "note": "Bẫy: cùng cách đọc たずねた, nhưng 尋ねる là hỏi (道を尋ねる = hỏi đường) — không dùng cho việc tới thăm nhà."
+            },
+            {
+              "id": "c3",
+              "text": "訪ねた",
+              "translation": "たずねた · Ghé thăm (訪ねる)",
+              "note": "Đúng: (を)訪ねる = ghé thăm — như câu mẫu いなかの祖母の家を訪ねた。"
+            },
+            {
+              "id": "c4",
+              "text": "出合った",
+              "translation": "であった · Gặp (出合う)",
+              "note": "出合う／出会う đi với に／と, không đi với を; và không dùng cho nhà."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "訪ねる (たずねる, PHỎNG) = đến thăm người, nơi chốn; 尋ねる (たずねる, TẦM) = hỏi. V る＋ために = để ~; 引っ越し後 = sau khi chuyển nhà.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-168173-04",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "この薬のおかげで、病気がすぐ治った。",
+          "promptReading": "この くすりの おかげで、びょうきが すぐ なおった。",
+          "promptTranslation": "Nhờ thuốc này mà bệnh đã khỏi ngay.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "間に合う",
+              "translation": "まにあう · Kịp (間に合う)",
+              "note": "間に合う là kịp giờ, kịp hạn; câu không nói về thời hạn."
+            },
+            {
+              "id": "c2",
+              "text": "経つ",
+              "translation": "たつ · Trôi qua (経つ)",
+              "note": "経つ là thời gian trôi qua; câu nói về thuốc chứ không về thời gian."
+            },
+            {
+              "id": "c3",
+              "text": "はやる",
+              "translation": "はやる · Lan rộng, thịnh hành",
+              "note": "Bẫy: はやる có nghĩa \"lây, bùng phát\" dùng cho bệnh (インフルエンザがはやる), nhưng là bệnh lan ra chứ không phải khỏi."
+            },
+            {
+              "id": "c4",
+              "text": "効いた",
+              "translation": "きいた · Đã có hiệu quả (効く)",
+              "note": "Đúng: thuốc làm bệnh khỏi ngay = thuốc có hiệu quả: この薬はよく効いた — như câu mẫu この薬は頭痛によく効く。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "Dạng chọn từ diễn tả đúng ý của câu (đề không có chỗ trống). (が)効く = có hiệu quả, có tác dụng: 薬が効く; 合: 効き目 = độ hiệu quả. ～のおかげで = nhờ ~ mà.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-168173-05",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "いつまで（　　　）も仕事に慣れない。",
+          "promptReading": "いつまで（　　　）も しごとに なれない。",
+          "promptTranslation": "Bao lâu （　　　） rồi mà tôi vẫn chưa quen việc.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "かかって",
+              "translation": "かかって · Tốn, mất (掛かる)",
+              "note": "Bẫy: 時間がかかる cũng nói về thời gian, nhưng cụm cố định là いつまで経っても; いつまでかかっても không phải cách nói này."
+            },
+            {
+              "id": "c2",
+              "text": "経って",
+              "translation": "たって · Trôi qua (経つ)",
+              "note": "Đúng: いつまで経っても＋V ない = mãi mà vẫn không ~ — như câu mẫu 子どもがいつまで経っても帰って来なくて心配だ。"
+            },
+            {
+              "id": "c3",
+              "text": "はやって",
+              "translation": "はやって · Thịnh hành",
+              "note": "はやる là lan rộng, thịnh hành; không đi với いつまで～ても."
+            },
+            {
+              "id": "c4",
+              "text": "効いて",
+              "translation": "きいて · Có hiệu quả (効く)",
+              "note": "効く là có hiệu quả; câu không nói về thuốc hay biện pháp nào."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "いつまで経っても = dù bao lâu trôi qua đi nữa (mãi mà vẫn ~). Đề gốc in 仕事が慣れない — sai trợ từ, chép lại thành 仕事に慣れない (N に慣れる = quen với N).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-168173-06",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "最近、オンライン飲み会が（　　　）いるらしい。",
+          "promptReading": "さいきん、オンライン のみかいが（　　　）いるらしい。",
+          "promptTranslation": "Nghe nói dạo này tiệc nhậu trực tuyến đang （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "かかって",
+              "translation": "かかって · Tốn, mất; bị phủ (掛かる)",
+              "note": "掛かる cần nói rõ cái bị tốn (時間がかかる) hoặc cái được phủ; 飲み会がかかっている không thành nghĩa."
+            },
+            {
+              "id": "c2",
+              "text": "込んで",
+              "translation": "こんで · Đông (込む)",
+              "note": "Bẫy: 込む／混む là đông người ở một chỗ (電車が混む); bữa nhậu trực tuyến không \"đông\" theo kiểu chen chúc."
+            },
+            {
+              "id": "c3",
+              "text": "はやって",
+              "translation": "はやって · Thịnh hành",
+              "note": "Đúng: (が)はやる = thịnh hành, được nhiều người làm theo — như câu mẫu この冬は赤色がはやっている。"
+            },
+            {
+              "id": "c4",
+              "text": "すれ違って",
+              "translation": "すれちがって · Lướt qua nhau (すれ違う)",
+              "note": "すれ違う là lướt qua nhau, lệch nhau; cần hai bên (người, xe), không dùng cho một trào lưu."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "はやる (流行る) có hai nghĩa: bệnh lây lan (インフルエンザがはやる) và mốt, trào lưu thịnh hành (オンライン飲み会がはやる). V ている = đang ~; ～らしい = nghe nói ~.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}
