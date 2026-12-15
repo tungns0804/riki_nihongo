@@ -1,7 +1,7 @@
 {
   "id": "02-dong-tu",
   "name": "Động từ",
-  "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第9課 (160–180), 第24課 (452–470) và 第25課 (471–491)",
+  "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第9課 (160–180), 第10課 (181–201), 第24課 (452–470) và 第25課 (471–491)",
   "kind": "vocabulary",
   "parent": "",
   "group": "",
@@ -33,6 +33,14 @@
     {
       "label": "174–180",
       "title": "Bài 9.3 · Kịp giờ; đi lại, đông, lướt qua nhau; tốn, rưới, phủ"
+    },
+    {
+      "label": "181–191",
+      "title": "Bài 10.1 · Cử động, rời xa, va chạm; làm đổ, lau, dọn dẹp"
+    },
+    {
+      "label": "192–201",
+      "title": "Bài 10.2 · Gói, dán; mất, đủ, thừa, thiu; bong tróc và gọt"
     },
     {
       "label": "452–460",
@@ -2479,6 +2487,888 @@
         {
           "label": "合",
           "text": "掛け算 (かけざん) = Phép nhân"
+        }
+      ]
+    },
+    {
+      "id": "4cf1292c9c12f6ae",
+      "number": 181,
+      "group": "181–191",
+      "particle": "が",
+      "japanese": "動く",
+      "reading": "うごく",
+      "hanViet": "ĐỘNG",
+      "vietnamese": "Cử động/ Hoạt động, chạy/ Hành động/ Di chuyển",
+      "examples": [
+        {
+          "id": "5ccc89a960e09b6f",
+          "japanese": "「写真を撮るから動かないでねー」",
+          "vietnamese": "\"Chụp ảnh đây, đừng cử động nhé!\"",
+          "reading": "「しゃしんをとるからうごかないでねー」",
+          "grammar": "V ないで(ね) = đừng ~ (nhé) — nhờ vả thân mật",
+          "targets": [
+            "動かない"
+          ]
+        },
+        {
+          "id": "d898b6bd5bd57f98",
+          "japanese": "スイッチを入れても機械が動かない。",
+          "vietnamese": "Bật công tắc rồi mà máy vẫn không chạy.",
+          "reading": "スイッチをいれてもきかいがうごかない。",
+          "grammar": "V ても = dù ~ cũng",
+          "targets": [
+            "動かない"
+          ]
+        },
+        {
+          "id": "d8805c5525b17599",
+          "japanese": "いなくなった兄を捜してほしいと言っても、警察はなかなか動いてくれなかった。",
+          "vietnamese": "Dù tôi nhờ tìm giúp người anh bị mất tích, cảnh sát mãi vẫn không chịu hành động.",
+          "reading": "いなくなったあにをさがしてほしいといっても、けいさつはなかなかうごいてくれなかった。",
+          "grammar": "V てほしい = muốn (người khác) làm ~; V てくれない = (người ta) không chịu làm ~ cho mình",
+          "targets": [
+            "動いて"
+          ]
+        },
+        {
+          "id": "e009dbcd3510b67a",
+          "japanese": "今世界はすごいスピードで動いている。",
+          "vietnamese": "Thế giới bây giờ đang chuyển động với tốc độ chóng mặt.",
+          "reading": "いませかいはすごいスピードでうごいている。",
+          "grammar": "",
+          "targets": [
+            "動いて"
+          ]
+        },
+        {
+          "id": "bfaece51fe755d40",
+          "japanese": "その虫は動きが速くてつかまえられなかった。",
+          "vietnamese": "Con côn trùng đó di chuyển nhanh quá nên tôi không bắt được.",
+          "reading": "そのむしはうごきがはやくてつかまえられなかった。",
+          "grammar": "～くて = vì ~ nên; つかまえられない = thể khả năng phủ định của つかまえる",
+          "targets": [
+            "動き"
+          ]
+        },
+        {
+          "id": "ebc725a3e0dc4799",
+          "japanese": "年を取ると、社会の動きについていくのは大変だ。",
+          "vietnamese": "Có tuổi rồi thì theo kịp chuyển động của xã hội thật vất vả.",
+          "reading": "としをとると、しゃかいのうごきについていくのはたいへんだ。",
+          "grammar": "年を取る = có tuổi; ～についていく = theo kịp ~; V る＋のは～だ = việc ~ thì ~",
+          "targets": [
+            "動き"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "名",
+          "text": "動き (うごき) = Sự di chuyển, chuyển động"
+        }
+      ]
+    },
+    {
+      "id": "e9baf8008ef76512",
+      "number": 182,
+      "group": "181–191",
+      "particle": "を",
+      "japanese": "動かす",
+      "reading": "うごかす",
+      "hanViet": "ĐỘNG",
+      "vietnamese": "Cử động/ Lay động/ Thay đổi",
+      "examples": [
+        {
+          "id": "ffd06d13f9178482",
+          "japanese": "ひどいけがをして、体を動かすこともできない。",
+          "vietnamese": "Bị thương nặng, đến cử động cơ thể cũng không được.",
+          "reading": "ひどいけがをして、からだをうごかすこともできない。",
+          "grammar": "V る＋こともできない = đến cả ~ cũng không thể",
+          "targets": [
+            "動かす"
+          ]
+        },
+        {
+          "id": "5e7534ccde770cb8",
+          "japanese": "国民の力で政府を動かすことができる。",
+          "vietnamese": "Bằng sức mạnh của người dân có thể lay động chính phủ.",
+          "reading": "こくみんのちからでせいふをうごかすことができる。",
+          "grammar": "V る＋ことができる = có thể ~",
+          "targets": [
+            "動かす"
+          ]
+        },
+        {
+          "id": "f08e1d4526407909",
+          "japanese": "一人の人間が歴史を動かすこともある。",
+          "vietnamese": "Cũng có khi một con người làm thay đổi cả lịch sử.",
+          "reading": "ひとりのにんげんがれきしをうごかすこともある。",
+          "grammar": "V る＋こともある = cũng có khi ~",
+          "targets": [
+            "動かす"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "動く (うごく) = Cử động, chuyển động"
+        }
+      ]
+    },
+    {
+      "id": "a4d985737f42fcdf",
+      "number": 183,
+      "group": "181–191",
+      "particle": "が",
+      "japanese": "離れる",
+      "reading": "はなれる",
+      "hanViet": "LY",
+      "vietnamese": "Tránh xa/ Xa, rời xa/ Cách",
+      "examples": [
+        {
+          "id": "b8a18c429d452d3f",
+          "japanese": "「危ないから、ストーブから離れて遊びなさい。」",
+          "vietnamese": "\"Nguy hiểm đấy, tránh xa lò sưởi ra mà chơi.\"",
+          "reading": "「あぶないから、ストーブからはなれてあそびなさい。」",
+          "grammar": "～から離れる = rời xa ~; V なさい = hãy ~ (người trên bảo người dưới)",
+          "targets": [
+            "離れて"
+          ]
+        },
+        {
+          "id": "fe8ef2ee8c646970",
+          "japanese": "家族と離れて暮らしている。",
+          "vietnamese": "Tôi sống xa gia đình.",
+          "reading": "かぞくとはなれてくらしている。",
+          "grammar": "人と離れる = xa ai",
+          "targets": [
+            "離れて"
+          ]
+        },
+        {
+          "id": "9b68456b30de0bf7",
+          "japanese": "ふるさとを離れて、もう10年になる。",
+          "vietnamese": "Rời quê hương đã 10 năm rồi.",
+          "reading": "ふるさとをはなれて、もうじゅうねんになる。",
+          "grammar": "所を離れる = rời khỏi nơi nào (を chỉ điểm rời đi); V て、もう～になる = ~ đã được (thời gian)",
+          "targets": [
+            "離れて"
+          ]
+        },
+        {
+          "id": "8ebf844fcb686629",
+          "japanese": "姉とは4歳離れている。",
+          "vietnamese": "Tôi cách chị gái 4 tuổi.",
+          "reading": "あねとはよんさいはなれている。",
+          "grammar": "",
+          "targets": [
+            "離れて"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "ce41cb15e2afd912",
+      "number": 184,
+      "group": "181–191",
+      "particle": "を",
+      "japanese": "離す",
+      "reading": "はなす",
+      "hanViet": "LY",
+      "vietnamese": "Tách ra, tách xa/ Rời, buông",
+      "examples": [
+        {
+          "id": "510660977a312872",
+          "japanese": "テストのときは、机を離して並べる。",
+          "vietnamese": "Khi kiểm tra thì xếp bàn cách xa nhau.",
+          "reading": "テストのときは、つくえをはなしてならべる。",
+          "grammar": "",
+          "targets": [
+            "離して"
+          ]
+        },
+        {
+          "id": "bed8ea388e509052",
+          "japanese": "子どもと歩くときは、手を離さないようにしている。",
+          "vietnamese": "Khi đi cùng con, tôi luôn cố không buông tay con.",
+          "reading": "こどもとあるくときは、てをはなさないようにしている。",
+          "grammar": "V ないようにしている = luôn cố gắng không ~",
+          "targets": [
+            "離さない"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "離れる (はなれる) = Rời xa, cách"
+        }
+      ]
+    },
+    {
+      "id": "288222ca4856b53b",
+      "number": 185,
+      "group": "181–191",
+      "particle": "が",
+      "japanese": "ぶつかる",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Đâm, va chạm/ Bất đồng/ Trùng",
+      "examples": [
+        {
+          "id": "f158ce8a35e41de4",
+          "japanese": "自転車にぶつかってけがをした。",
+          "vietnamese": "Tôi bị va vào xe đạp và bị thương.",
+          "reading": "じてんしゃにぶつかってけがをした。",
+          "grammar": "～にぶつかる = đâm, va vào ~",
+          "targets": [
+            "ぶつかって"
+          ]
+        },
+        {
+          "id": "ff876d3ced0eb396",
+          "japanese": "どこへ旅行するか、友達と意見がぶつかってなかなか決まらない。",
+          "vietnamese": "Đi du lịch ở đâu, ý kiến tôi với bạn bất đồng nên mãi không quyết được.",
+          "reading": "どこへりょこうするか、ともだちといけんがぶつかってなかなかきまらない。",
+          "grammar": "疑問詞＋か = (câu hỏi lồng) đi đâu thì…; 意見がぶつかる = ý kiến va nhau, bất đồng",
+          "targets": [
+            "ぶつかって"
+          ]
+        },
+        {
+          "id": "fd6429633241fc37",
+          "japanese": "仕事とデートの予定がかぶって困っている。",
+          "vietnamese": "Lịch làm việc với lịch hẹn hò bị trùng nhau, khổ quá.",
+          "reading": "しごととデートのよていがかぶってこまっている。",
+          "grammar": "",
+          "targets": []
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "衝突する (しょうとつする) = Va chạm, xung đột — xem 349"
+        }
+      ]
+    },
+    {
+      "id": "d32134e0687e6746",
+      "number": 186,
+      "group": "181–191",
+      "particle": "を",
+      "japanese": "ぶつける",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Đâm vào",
+      "examples": [
+        {
+          "id": "9c79913d0a4f25b7",
+          "japanese": "運転していて、車を電柱にぶつけてしまった。",
+          "vietnamese": "Đang lái xe thì tôi lỡ đâm xe vào cột điện.",
+          "reading": "うんてんしていて、くるまをでんちゅうにぶつけてしまった。",
+          "grammar": "A を B にぶつける = đâm A vào B; V てしまった = lỡ ~ mất",
+          "targets": [
+            "ぶつけて"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "使い分け",
+          "text": "車を電柱にぶつける ≒ 車が電柱に衝突する (しょうとつする) ≒ 衝突事故 (しょうとつじこ, tai nạn va chạm)"
+        },
+        {
+          "label": "対",
+          "text": "ぶつかる = Đâm, va chạm"
+        }
+      ]
+    },
+    {
+      "id": "4c1d832a336f6af0",
+      "number": 187,
+      "group": "181–191",
+      "particle": "が",
+      "japanese": "こぼれる",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Đổ/ Chảy ra, trào ra",
+      "examples": [
+        {
+          "id": "70a019eb35c90538",
+          "japanese": "手がふるえてお茶がこぼれてしまった。",
+          "vietnamese": "Tay run nên trà bị đổ mất.",
+          "reading": "てがふるえておちゃがこぼれてしまった。",
+          "grammar": "～て = vì ~ nên; V てしまった = lỡ ~ mất",
+          "targets": [
+            "こぼれて"
+          ]
+        },
+        {
+          "id": "d872dc773a08f1ae",
+          "japanese": "くやしくて涙がこぼれた。",
+          "vietnamese": "Tức tưởi quá nên nước mắt trào ra.",
+          "reading": "くやしくてなみだがこぼれた。",
+          "grammar": "",
+          "targets": [
+            "こぼれた"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "362ff3090afd1a41",
+      "number": 188,
+      "group": "181–191",
+      "particle": "を",
+      "japanese": "こぼす",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Làm đổ, vãi ra",
+      "examples": [
+        {
+          "id": "df00d264b3798848",
+          "japanese": "私のオッパはうれしさに涙をこぼしていた。",
+          "vietnamese": "Anh ấy của tôi đã rơi nước mắt vì vui sướng.",
+          "reading": "わたしのオッパはうれしさになみだをこぼしていた。",
+          "grammar": "～に = vì ~ (cảm xúc là nguyên nhân); うれしさ = niềm vui (A い bỏ い + さ thành danh từ)",
+          "targets": [
+            "こぼして"
+          ]
+        },
+        {
+          "id": "2ebf572d7b301264",
+          "japanese": "コップを倒して水をこぼしてしまった。",
+          "vietnamese": "Tôi làm đổ cốc, nước vãi ra hết.",
+          "reading": "コップをたおしてみずをこぼしてしまった。",
+          "grammar": "",
+          "targets": [
+            "こぼして"
+          ]
+        },
+        {
+          "id": "832b51ebc74fc8f3",
+          "japanese": "小さな子どもは、はしが上手に使えないので、すぐごはんをこぼしてしまう。",
+          "vietnamese": "Trẻ nhỏ chưa dùng đũa giỏi nên hay làm vãi cơm.",
+          "reading": "ちいさなこどもは、はしがじょうずにつかえないので、すぐごはんをこぼしてしまう。",
+          "grammar": "使える = thể khả năng của 使う; すぐ～てしまう = hay ~ ngay (dễ ~)",
+          "targets": [
+            "こぼして"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "こぼれる = Đổ, trào ra"
+        }
+      ]
+    },
+    {
+      "id": "5378f79b0cfaa139",
+      "number": 189,
+      "group": "181–191",
+      "particle": "を",
+      "japanese": "ふく",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Lau, chùi",
+      "examples": [
+        {
+          "id": "ff25185cdf3277be",
+          "japanese": "汗をふく。",
+          "vietnamese": "Lau mồ hôi.",
+          "reading": "あせをふく。",
+          "grammar": "",
+          "targets": [
+            "ふく"
+          ]
+        },
+        {
+          "id": "6aa5ff4687b18c65",
+          "japanese": "ふきんでテーブルの上をふく。",
+          "vietnamese": "Lau mặt bàn bằng khăn lau.",
+          "reading": "ふきんでテーブルのうえをふく。",
+          "grammar": "～で = bằng (dụng cụ)",
+          "targets": [
+            "ふく"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "合",
+          "text": "汚れをふき取る (よごれをふきとる) = Lau sạch vết bẩn"
+        }
+      ]
+    },
+    {
+      "id": "5a1e22304b7a70c8",
+      "number": 190,
+      "group": "181–191",
+      "particle": "が",
+      "japanese": "片付く",
+      "reading": "かたづく",
+      "hanViet": "PHIẾN PHÓ",
+      "vietnamese": "Dọn dẹp/ Giải quyết",
+      "examples": [
+        {
+          "id": "6f9bf4db36b2321e",
+          "japanese": "大掃除をして、やっと部屋が片付いた。",
+          "vietnamese": "Tổng vệ sinh xong, cuối cùng căn phòng cũng gọn gàng.",
+          "reading": "おおそうじをして、やっとへやがかたづいた。",
+          "grammar": "やっと = cuối cùng thì (sau bao vất vả)",
+          "targets": [
+            "片付いた"
+          ]
+        },
+        {
+          "id": "65060564e4ad2985",
+          "japanese": "仕事・宿題・事件・問題…が片付いた。",
+          "vietnamese": "Công việc / bài tập / vụ việc / vấn đề… đã được giải quyết xong.",
+          "reading": "しごと・しゅくだい・じけん・もんだい…がかたづいた。",
+          "grammar": "",
+          "targets": [
+            "片付いた"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "5df6e06b69c04abb",
+      "number": 191,
+      "group": "181–191",
+      "particle": "を",
+      "japanese": "片付ける",
+      "reading": "かたづける",
+      "hanViet": "PHIẾN PHÓ",
+      "vietnamese": "Dọn dẹp, sắp xếp/ Giải quyết",
+      "examples": [
+        {
+          "id": "6baab3ceecf49c44",
+          "japanese": "机の上を片付ける。",
+          "vietnamese": "Dọn mặt bàn.",
+          "reading": "つくえのうえをかたづける。",
+          "grammar": "",
+          "targets": [
+            "片付ける"
+          ]
+        },
+        {
+          "id": "61ff01ccc3f15ffe",
+          "japanese": "洗った食器を食器棚に片付ける。",
+          "vietnamese": "Cất bát đĩa đã rửa vào tủ bát.",
+          "reading": "あらったしょっきをしょっきだなにかたづける。",
+          "grammar": "A を B に片付ける = cất A vào B",
+          "targets": [
+            "片付ける"
+          ]
+        },
+        {
+          "id": "abf26e162e02db46",
+          "japanese": "仕事・宿題・事件・問題…を片付ける。",
+          "vietnamese": "Giải quyết cho xong công việc / bài tập / vụ việc / vấn đề…",
+          "reading": "しごと・しゅくだい・じけん・もんだい…をかたづける。",
+          "grammar": "",
+          "targets": [
+            "片付ける"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "片付く (かたづく) = Được dọn gọn, được giải quyết"
+        }
+      ]
+    },
+    {
+      "id": "ece05daa679269e2",
+      "number": 192,
+      "group": "192–201",
+      "particle": "を",
+      "japanese": "包む",
+      "reading": "つつむ",
+      "hanViet": "BAO",
+      "vietnamese": "Gói, bọc",
+      "examples": [
+        {
+          "id": "a2c9900d87848c16",
+          "japanese": "プレゼントをきれいな紙{で/に}包む。",
+          "vietnamese": "Gói quà bằng giấy đẹp.",
+          "reading": "プレゼントをきれいなかみ{で/に}つつむ。",
+          "grammar": "紙で包む (gói bằng giấy, で chỉ dụng cụ) / 紙に包む (gói vào trong giấy) — cả hai đều được",
+          "targets": [
+            "包む"
+          ]
+        },
+        {
+          "id": "bee0f421b6b70ef9",
+          "japanese": "残ったおかしを包んで持って帰る。",
+          "vietnamese": "Gói chỗ bánh kẹo còn thừa mang về.",
+          "reading": "のこったおかしをつつんでもってかえる。",
+          "grammar": "V た＋N = N đã ~ (残ったおかし = bánh kẹo còn thừa); 持って帰る = mang về",
+          "targets": [
+            "包んで"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "9e7dc09238946a19",
+      "number": 193,
+      "group": "192–201",
+      "particle": "を",
+      "japanese": "張る",
+      "reading": "はる",
+      "hanViet": "TRƯƠNG",
+      "vietnamese": "Dán",
+      "examples": [
+        {
+          "id": "fb4d034d0d6c69bf",
+          "japanese": "壁にポスターを張る。",
+          "vietnamese": "Dán áp phích lên tường.",
+          "reading": "かべにポスターをはる。",
+          "grammar": "A に B を張る = dán B lên A",
+          "targets": [
+            "張る"
+          ]
+        },
+        {
+          "id": "ebb174900a9ad69a",
+          "japanese": "はがきに切手を張る。",
+          "vietnamese": "Dán tem lên bưu thiếp.",
+          "reading": "はがきにきってをはる。",
+          "grammar": "",
+          "targets": [
+            "張る"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "を剥がす (はがす) = Bóc ra, gỡ ra"
+        }
+      ]
+    },
+    {
+      "id": "1f0f40f36855fa07",
+      "number": 194,
+      "group": "192–201",
+      "particle": "が",
+      "japanese": "無くなる",
+      "reading": "なくなる",
+      "hanViet": "VÔ",
+      "vietnamese": "Mất",
+      "examples": [
+        {
+          "id": "4e554b3afed0e1e7",
+          "japanese": "部屋のかぎが無くなってしまった。",
+          "vietnamese": "Chìa khoá phòng bị mất rồi.",
+          "reading": "へやのかぎがなくなってしまった。",
+          "grammar": "",
+          "targets": [
+            "無くなって"
+          ]
+        },
+        {
+          "id": "c4444bb441a9afb9",
+          "japanese": "やる気が無くなっちゃった。",
+          "vietnamese": "Tôi mất hết động lực rồi.",
+          "reading": "やるきがなくなっちゃった。",
+          "grammar": "V ちゃった = V てしまった (văn nói)",
+          "targets": [
+            "無くなっちゃった"
+          ]
+        },
+        {
+          "id": "af266dcdd47cb6f5",
+          "japanese": "自信・やる気・記憶・食欲…が無くなる。",
+          "vietnamese": "Mất tự tin / động lực / trí nhớ / cảm giác thèm ăn…",
+          "reading": "じしん・やるき・きおく・しょくよく…がなくなる。",
+          "grammar": "",
+          "targets": [
+            "無くなる"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "2731b23baa983c51",
+      "number": 195,
+      "group": "192–201",
+      "particle": "を",
+      "japanese": "無くす",
+      "reading": "なくす",
+      "hanViet": "VÔ",
+      "vietnamese": "Đánh mất",
+      "examples": [
+        {
+          "id": "8be16761a2169bb5",
+          "japanese": "パスポートを無くして困っている。",
+          "vietnamese": "Tôi đánh mất hộ chiếu, đang khổ sở đây.",
+          "reading": "パスポートをなくしてこまっている。",
+          "grammar": "～て困っている = vì ~ nên đang gặp rắc rối",
+          "targets": [
+            "無くして"
+          ]
+        },
+        {
+          "id": "8395d45c96264765",
+          "japanese": "自信・やる気・記憶・食欲…を無くす。",
+          "vietnamese": "Đánh mất tự tin / động lực / trí nhớ / cảm giác thèm ăn…",
+          "reading": "じしん・やるき・きおく・しょくよく…をなくす。",
+          "grammar": "",
+          "targets": [
+            "無くす"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "使い分け",
+          "text": "無くす (なくす) = 自信・やる気・記憶・食欲… (đồ vật, thứ trừu tượng) ; 亡くす (なくす) = 人 (người thân qua đời) — xem 165"
+        },
+        {
+          "label": "対",
+          "text": "無くなる (なくなる) = Mất"
+        }
+      ]
+    },
+    {
+      "id": "87032a7ed5166ca3",
+      "number": 196,
+      "group": "192–201",
+      "particle": "が",
+      "japanese": "足りる",
+      "reading": "たりる",
+      "hanViet": "TÚC",
+      "vietnamese": "Đủ",
+      "examples": [
+        {
+          "id": "8ef6c9d1efdb15ca",
+          "japanese": "この収入では生活するのに全然足りない。",
+          "vietnamese": "Với thu nhập này thì sống hoàn toàn không đủ.",
+          "reading": "このしゅうにゅうではせいかつするのにぜんぜんたりない。",
+          "grammar": "V る＋のに = để ~ (mục đích, đi với 足りる・必要・便利…); 全然＋V ない = hoàn toàn không ~",
+          "targets": [
+            "足りない"
+          ]
+        },
+        {
+          "id": "032ea734d0dc184a",
+          "japanese": "きょうの試験は難しくて、時間が足りなかった。",
+          "vietnamese": "Bài thi hôm nay khó nên không đủ thời gian.",
+          "reading": "きょうのしけんはむずかしくて、じかんがたりなかった。",
+          "grammar": "",
+          "targets": [
+            "足りなかった"
+          ]
+        },
+        {
+          "id": "eb1f8b85355d8484",
+          "japanese": "この仕事をするには、彼女は経験が足りない。",
+          "vietnamese": "Để làm công việc này thì cô ấy chưa đủ kinh nghiệm.",
+          "reading": "このしごとをするには、かのじょはけいけんがたりない。",
+          "grammar": "V る＋には = để ~ thì",
+          "targets": [
+            "足りない"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "86f7235fbf9e6a5c",
+      "number": 197,
+      "group": "192–201",
+      "particle": "が",
+      "japanese": "残る",
+      "reading": "のこる",
+      "hanViet": "TÀN",
+      "vietnamese": "Thừa, còn lại",
+      "examples": [
+        {
+          "id": "90f608a3c32082f4",
+          "japanese": "料理を作りすぎて、たくさん残ってしまった。",
+          "vietnamese": "Nấu nhiều quá nên thừa lại rất nhiều.",
+          "reading": "りょうりをつくりすぎて、たくさんのこってしまった。",
+          "grammar": "V ます＋すぎる = ~ quá mức",
+          "targets": [
+            "残って"
+          ]
+        },
+        {
+          "id": "f186649520bea3b3",
+          "japanese": "宿題は、あと漢字の練習だけが残っている。",
+          "vietnamese": "Bài tập chỉ còn lại phần luyện chữ Hán.",
+          "reading": "しゅくだいは、あとかんじのれんしゅうだけがのこっている。",
+          "grammar": "あと～だけ = chỉ còn ~",
+          "targets": [
+            "残って"
+          ]
+        },
+        {
+          "id": "7b6157d0ff715eca",
+          "japanese": "この地方には、まだ豊かな自然が残っている。",
+          "vietnamese": "Vùng này vẫn còn giữ được thiên nhiên phong phú.",
+          "reading": "このちほうには、まだゆたかなしぜんがのこっている。",
+          "grammar": "",
+          "targets": [
+            "残って"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "23e8ed888e6f4ea7",
+      "number": 198,
+      "group": "192–201",
+      "particle": "を",
+      "japanese": "残す",
+      "reading": "のこす",
+      "hanViet": "TÀN",
+      "vietnamese": "Để thừa lại/ Còn lại",
+      "examples": [
+        {
+          "id": "b2d3f5d7e8d3d062",
+          "japanese": "ごはんを残してしまった。",
+          "vietnamese": "Tôi lỡ ăn không hết cơm.",
+          "reading": "ごはんをのこしてしまった。",
+          "grammar": "",
+          "targets": [
+            "残して"
+          ]
+        },
+        {
+          "id": "2514be70344232ee",
+          "japanese": "今年も、あと二日を残すだけになった。",
+          "vietnamese": "Năm nay cũng chỉ còn lại có hai ngày.",
+          "reading": "ことしも、あとふつかをのこすだけになった。",
+          "grammar": "V る＋だけになった = chỉ còn ~",
+          "targets": [
+            "残す"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "残る (のこる) = Còn lại, thừa"
+        }
+      ]
+    },
+    {
+      "id": "50bfaf58d161269f",
+      "number": 199,
+      "group": "192–201",
+      "particle": "が",
+      "japanese": "腐る",
+      "reading": "くさる",
+      "hanViet": "HỦ",
+      "vietnamese": "Thiu, hỏng",
+      "examples": [
+        {
+          "id": "a982c1b2339cac84",
+          "japanese": "腐ったものを食べて、おなかを壊してしまった。",
+          "vietnamese": "Ăn phải đồ thiu nên bị đau bụng.",
+          "reading": "くさったものをたべて、おなかをこわしてしまった。",
+          "grammar": "おなかを壊す = đau bụng, rối loạn tiêu hoá",
+          "targets": [
+            "腐った"
+          ]
+        },
+        {
+          "id": "fccc79a43759245e",
+          "japanese": "生魚は腐りやすいから、早く食べたほうがいい。",
+          "vietnamese": "Cá sống dễ hỏng nên ăn sớm thì hơn.",
+          "reading": "なまざかなはくさりやすいから、はやくたべたほうがいい。",
+          "grammar": "V ます＋やすい = dễ ~; V た方がいい = nên ~",
+          "targets": [
+            "腐り"
+          ]
+        },
+        {
+          "id": "937a6a8d5b61e02d",
+          "japanese": "畳が腐るとカビもはえる！",
+          "vietnamese": "Chiếu tatami mà mục thì mốc cũng mọc!",
+          "reading": "たたみがくさるとカビもはえる！",
+          "grammar": "～と = hễ ~ thì; カビがはえる = mọc mốc",
+          "targets": [
+            "腐る"
+          ]
+        }
+      ],
+      "notes": []
+    },
+    {
+      "id": "0a3ab42bf28fdd1b",
+      "number": 200,
+      "group": "192–201",
+      "particle": "が",
+      "japanese": "むける",
+      "reading": "",
+      "hanViet": "",
+      "vietnamese": "Bị bong, tróc",
+      "examples": [
+        {
+          "id": "694b71745f4df401",
+          "japanese": "海で日焼けをして、背中の皮がむける。",
+          "vietnamese": "Phơi nắng ở biển nên da lưng bị bong tróc.",
+          "reading": "うみでひやけをして、せなかのかわがむける。",
+          "grammar": "日焼けをする = bị cháy nắng",
+          "targets": [
+            "むける"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "label": "対",
+          "text": "剥く (むく) = Gọt, bóc"
+        }
+      ]
+    },
+    {
+      "id": "38c99a01d4688f4c",
+      "number": 201,
+      "group": "192–201",
+      "particle": "を",
+      "japanese": "剥く",
+      "reading": "むく",
+      "hanViet": "BÁC",
+      "vietnamese": "Gọt, bóc, lột",
+      "examples": [
+        {
+          "id": "86969771bf7a5033",
+          "japanese": "果物の皮を剥く。",
+          "vietnamese": "Gọt vỏ hoa quả.",
+          "reading": "くだもののかわをむく。",
+          "grammar": "",
+          "targets": [
+            "剥く"
+          ]
+        },
+        {
+          "id": "893d04d415b831a2",
+          "japanese": "シールを剥がす。",
+          "vietnamese": "Bóc miếng dán ra.",
+          "reading": "シールをはがす。",
+          "grammar": "",
+          "targets": []
+        }
+      ],
+      "notes": [
+        {
+          "label": "関",
+          "text": "剥がす (はがす) = Bóc ra, gỡ ra (vật dán) — 剥く (むく) là gọt, bóc vỏ"
         }
       ]
     },

@@ -1,5 +1,5 @@
-# N3 JUNBI — 文字語彙 · ĐỘNG TỪ (121–180, 452–491)
-# Nguồn: 第7課, 第8課 (gửi 2026-12-10), 第9課 (gửi 2026-12-15), 第24課 và 第25課 (PDF người dùng gửi 2026-10-13) của tài liệu N3準備 文字語彙
+# N3 JUNBI — 文字語彙 · ĐỘNG TỪ (121–201, 452–491)
+# Nguồn: 第7課, 第8課 (gửi 2026-12-10), 第9課 (gửi 2026-12-15), 第10課 (gửi 2026-12-15), 第24課 và 第25課 (PDF người dùng gửi 2026-10-13) của tài liệu N3準備 文字語彙
 # Định dạng: xem data-source/n3-junbi/vocabulary/README.md
 #
 # Khác file danh từ ở hai chỗ:
@@ -632,6 +632,227 @@
 読: さんにさんをかけるときゅうになる。
 文法: A に B を掛ける = A nhân B; ～と = hễ ~ thì
 合: 掛け算 (かけざん) = Phép nhân
+
+# ── 第10課：181〜201 ────────────────────────────────────────────
+
+# nguồn: bai-101-tu-vung-cai-thien-181-191.pdf (bản PDF này in trọn 第10課: 181–201;
+# tên file cho biết buổi 10.1 là 181–191; 192–201 là phần còn lại của 第10課)
+## 181–191 = Bài 10.1 · Cử động, rời xa, va chạm; làm đổ, lau, dọn dẹp
+181. (が)動く (うごく) = ĐỘNG ; Cử động/ Hoạt động, chạy/ Hành động/ Di chuyển
+# 意味① Cử động: câu 1. 意味② Hoạt động, chạy (máy): câu 2. 意味③ Hành động: câu 3.
+# 意味④ Di chuyển, chuyển động: câu 4. Hai câu cuối dùng danh từ 動き ở dòng 名.
+・「写真を撮るから[動かない]でねー」| "Chụp ảnh đây, đừng cử động nhé!"
+読: 「しゃしんをとるからうごかないでねー」
+文法: V ないで(ね) = đừng ~ (nhé) — nhờ vả thân mật
+・スイッチを入れても機械が[動かない]。| Bật công tắc rồi mà máy vẫn không chạy.
+読: スイッチをいれてもきかいがうごかない。
+文法: V ても = dù ~ cũng
+・いなくなった兄を捜してほしいと言っても、警察はなかなか[動いて]くれなかった。| Dù tôi nhờ tìm giúp người anh bị mất tích, cảnh sát mãi vẫn không chịu hành động.
+読: いなくなったあにをさがしてほしいといっても、けいさつはなかなかうごいてくれなかった。
+文法: V てほしい = muốn (người khác) làm ~; V てくれない = (người ta) không chịu làm ~ cho mình
+・今世界はすごいスピードで[動いて]いる。| Thế giới bây giờ đang chuyển động với tốc độ chóng mặt.
+読: いませかいはすごいスピードでうごいている。
+・その虫は[動き]が速くてつかまえられなかった。| Con côn trùng đó di chuyển nhanh quá nên tôi không bắt được.
+読: そのむしはうごきがはやくてつかまえられなかった。
+文法: ～くて = vì ~ nên; つかまえられない = thể khả năng phủ định của つかまえる
+・年を取ると、社会の[動き]についていくのは大変だ。| Có tuổi rồi thì theo kịp chuyển động của xã hội thật vất vả.
+読: としをとると、しゃかいのうごきについていくのはたいへんだ。
+文法: 年を取る = có tuổi; ～についていく = theo kịp ~; V る＋のは～だ = việc ~ thì ~
+名: 動き (うごき) = Sự di chuyển, chuyển động
+
+182. (を)動かす (うごかす) = ĐỘNG ; Cử động/ Lay động/ Thay đổi
+# 意味① Cử động: câu 1. 意味② Lay động (tác động khiến người khác hành động): câu 2.
+# 意味③ Thay đổi: câu cuối.
+・ひどいけがをして、体を[動かす]こともできない。| Bị thương nặng, đến cử động cơ thể cũng không được.
+読: ひどいけがをして、からだをうごかすこともできない。
+文法: V る＋こともできない = đến cả ~ cũng không thể
+・国民の力で政府を[動かす]ことができる。| Bằng sức mạnh của người dân có thể lay động chính phủ.
+読: こくみんのちからでせいふをうごかすことができる。
+文法: V る＋ことができる = có thể ~
+・一人の人間が歴史を[動かす]こともある。| Cũng có khi một con người làm thay đổi cả lịch sử.
+読: ひとりのにんげんがれきしをうごかすこともある。
+文法: V る＋こともある = cũng có khi ~
+対: 動く (うごく) = Cử động, chuyển động
+
+183. (が)離れる (はなれる) = LY ; Tránh xa/ Xa, rời xa/ Cách
+# 意味① Tránh xa: câu 1. 意味② Xa, rời xa: hai câu tiếp. 意味③ Cách (khoảng cách, tuổi): câu cuối.
+・「危ないから、ストーブから[離れて]遊びなさい。」| "Nguy hiểm đấy, tránh xa lò sưởi ra mà chơi."
+読: 「あぶないから、ストーブからはなれてあそびなさい。」
+文法: ～から離れる = rời xa ~; V なさい = hãy ~ (người trên bảo người dưới)
+・家族と[離れて]暮らしている。| Tôi sống xa gia đình.
+読: かぞくとはなれてくらしている。
+文法: 人と離れる = xa ai
+・ふるさとを[離れて]、もう10年になる。| Rời quê hương đã 10 năm rồi.
+読: ふるさとをはなれて、もうじゅうねんになる。
+文法: 所を離れる = rời khỏi nơi nào (を chỉ điểm rời đi); V て、もう～になる = ~ đã được (thời gian)
+・姉とは4歳[離れて]いる。| Tôi cách chị gái 4 tuổi.
+読: あねとはよんさいはなれている。
+
+184. (を)離す (はなす) = LY ; Tách ra, tách xa/ Rời, buông
+・テストのときは、机を[離して]並べる。| Khi kiểm tra thì xếp bàn cách xa nhau.
+読: テストのときは、つくえをはなしてならべる。
+・子どもと歩くときは、手を[離さない]ようにしている。| Khi đi cùng con, tôi luôn cố không buông tay con.
+読: こどもとあるくときは、てをはなさないようにしている。
+文法: V ないようにしている = luôn cố gắng không ~
+対: 離れる (はなれる) = Rời xa, cách
+
+185. (が)ぶつかる = Đâm, va chạm/ Bất đồng/ Trùng
+# 意味① Đâm, va chạm: câu 1. 意味② Bất đồng: câu 2.
+・自転車に[ぶつかって]けがをした。| Tôi bị va vào xe đạp và bị thương.
+読: じてんしゃにぶつかってけがをした。
+文法: ～にぶつかる = đâm, va vào ~
+・どこへ旅行するか、友達と意見が[ぶつかって]なかなか決まらない。| Đi du lịch ở đâu, ý kiến tôi với bạn bất đồng nên mãi không quyết được.
+読: どこへりょこうするか、ともだちといけんがぶつかってなかなかきまらない。
+文法: 疑問詞＋か = (câu hỏi lồng) đi đâu thì…; 意見がぶつかる = ý kiến va nhau, bất đồng
+# 意味③ Trùng: sách in 仕事とデートの予定が(ぶつかって・かぶって)困っている và gạch bỏ ぶつかって,
+# chọn かぶって (被る = trùng lịch). Câu chép theo lựa chọn của sách, không đánh dấu.
+・仕事とデートの予定がかぶって困っている。| Lịch làm việc với lịch hẹn hò bị trùng nhau, khổ quá.
+読: しごととデートのよていがかぶってこまっている。
+関: 衝突する (しょうとつする) = Va chạm, xung đột — xem 349
+
+186. (を)ぶつける = Đâm vào
+・運転していて、車を電柱に[ぶつけて]しまった。| Đang lái xe thì tôi lỡ đâm xe vào cột điện.
+読: うんてんしていて、くるまをでんちゅうにぶつけてしまった。
+文法: A を B にぶつける = đâm A vào B; V てしまった = lỡ ~ mất
+使い分け: 車を電柱にぶつける ≒ 車が電柱に衝突する (しょうとつする) ≒ 衝突事故 (しょうとつじこ, tai nạn va chạm)
+対: ぶつかる = Đâm, va chạm
+
+187. (が)こぼれる = Đổ/ Chảy ra, trào ra
+・手がふるえてお茶が[こぼれて]しまった。| Tay run nên trà bị đổ mất.
+読: てがふるえておちゃがこぼれてしまった。
+文法: ～て = vì ~ nên; V てしまった = lỡ ~ mất
+・くやしくて涙が[こぼれた]。| Tức tưởi quá nên nước mắt trào ra.
+読: くやしくてなみだがこぼれた。
+
+188. (を)こぼす = Làm đổ, vãi ra
+# オッパ là chữ tiếng Hàn 오빠 (anh — con gái gọi anh trai hoặc người yêu), sách viết bằng katakana.
+・私のオッパはうれしさに涙を[こぼして]いた。| Anh ấy của tôi đã rơi nước mắt vì vui sướng.
+読: わたしのオッパはうれしさになみだをこぼしていた。
+文法: ～に = vì ~ (cảm xúc là nguyên nhân); うれしさ = niềm vui (A い bỏ い + さ thành danh từ)
+・コップを倒して水を[こぼして]しまった。| Tôi làm đổ cốc, nước vãi ra hết.
+読: コップをたおしてみずをこぼしてしまった。
+・小さな子どもは、はしが上手に使えないので、すぐごはんを[こぼして]しまう。| Trẻ nhỏ chưa dùng đũa giỏi nên hay làm vãi cơm.
+読: ちいさなこどもは、はしがじょうずにつかえないので、すぐごはんをこぼしてしまう。
+文法: 使える = thể khả năng của 使う; すぐ～てしまう = hay ~ ngay (dễ ~)
+対: こぼれる = Đổ, trào ra
+
+# Chữ Hán là 拭く; sách viết bằng kana.
+189. (を)ふく = Lau, chùi
+・汗を[ふく]。| Lau mồ hôi.
+読: あせをふく。
+・ふきんでテーブルの上を[ふく]。| Lau mặt bàn bằng khăn lau.
+読: ふきんでテーブルのうえをふく。
+文法: ～で = bằng (dụng cụ)
+合: 汚れをふき取る (よごれをふきとる) = Lau sạch vết bẩn
+
+190. (が)片付く (かたづく) = PHIẾN PHÓ ; Dọn dẹp/ Giải quyết
+# 意味① Được dọn gọn: câu 1. 意味② (Việc) được giải quyết xong xuôi (→ きれいに終わった): câu 2.
+・大掃除をして、やっと部屋が[片付いた]。| Tổng vệ sinh xong, cuối cùng căn phòng cũng gọn gàng.
+読: おおそうじをして、やっとへやがかたづいた。
+文法: やっと = cuối cùng thì (sau bao vất vả)
+・仕事・宿題・事件・問題…が[片付いた]。| Công việc / bài tập / vụ việc / vấn đề… đã được giải quyết xong.
+読: しごと・しゅくだい・じけん・もんだい…がかたづいた。
+
+191. (を)片付ける (かたづける) = PHIẾN PHÓ ; Dọn dẹp, sắp xếp/ Giải quyết
+# 意味① Dọn dẹp, cất gọn: hai câu đầu. 意味② Giải quyết cho xong (→ 終わらせる): câu cuối.
+・机の上を[片付ける]。| Dọn mặt bàn.
+読: つくえのうえをかたづける。
+・洗った食器を食器棚に[片付ける]。| Cất bát đĩa đã rửa vào tủ bát.
+読: あらったしょっきをしょっきだなにかたづける。
+文法: A を B に片付ける = cất A vào B
+・仕事・宿題・事件・問題…を[片付ける]。| Giải quyết cho xong công việc / bài tập / vụ việc / vấn đề…
+読: しごと・しゅくだい・じけん・もんだい…をかたづける。
+対: 片付く (かたづく) = Được dọn gọn, được giải quyết
+
+# nguồn: bai-101-tu-vung-cai-thien-181-191.pdf (cùng bản PDF với cụm trên). Chưa có PDF buổi
+# sau nên tạm gọi là Bài 10.2.
+## 192–201 = Bài 10.2 · Gói, dán; mất, đủ, thừa, thiu; bong tróc và gọt
+192. (を)包む (つつむ) = BAO ; Gói, bọc
+・プレゼントをきれいな紙{で/に}[包む]。| Gói quà bằng giấy đẹp.
+読: プレゼントをきれいなかみ{で/に}つつむ。
+文法: 紙で包む (gói bằng giấy, で chỉ dụng cụ) / 紙に包む (gói vào trong giấy) — cả hai đều được
+・残ったおかしを[包んで]持って帰る。| Gói chỗ bánh kẹo còn thừa mang về.
+読: のこったおかしをつつんでもってかえる。
+文法: V た＋N = N đã ~ (残ったおかし = bánh kẹo còn thừa); 持って帰る = mang về
+
+193. (を)張る (はる) = TRƯƠNG ; Dán
+・壁にポスターを[張る]。| Dán áp phích lên tường.
+読: かべにポスターをはる。
+文法: A に B を張る = dán B lên A
+・はがきに切手を[張る]。| Dán tem lên bưu thiếp.
+読: はがきにきってをはる。
+対: を剥がす (はがす) = Bóc ra, gỡ ra
+
+194. (が)無くなる (なくなる) = VÔ ; Mất
+・部屋のかぎが[無くなって]しまった。| Chìa khoá phòng bị mất rồi.
+読: へやのかぎがなくなってしまった。
+・やる気が[無くなっちゃった]。| Tôi mất hết động lực rồi.
+読: やるきがなくなっちゃった。
+文法: V ちゃった = V てしまった (văn nói)
+・自信・やる気・記憶・食欲…が[無くなる]。| Mất tự tin / động lực / trí nhớ / cảm giác thèm ăn…
+読: じしん・やるき・きおく・しょくよく…がなくなる。
+
+195. (を)無くす (なくす) = VÔ ; Đánh mất
+・パスポートを[無くして]困っている。| Tôi đánh mất hộ chiếu, đang khổ sở đây.
+読: パスポートをなくしてこまっている。
+文法: ～て困っている = vì ~ nên đang gặp rắc rối
+・自信・やる気・記憶・食欲…を[無くす]。| Đánh mất tự tin / động lực / trí nhớ / cảm giác thèm ăn…
+読: じしん・やるき・きおく・しょくよく…をなくす。
+使い分け: 無くす (なくす) = 自信・やる気・記憶・食欲… (đồ vật, thứ trừu tượng) ; 亡くす (なくす) = 人 (người thân qua đời) — xem 165
+対: 無くなる (なくなる) = Mất
+
+196. (が)足りる (たりる) = TÚC ; Đủ
+・この収入では生活するのに全然[足りない]。| Với thu nhập này thì sống hoàn toàn không đủ.
+読: このしゅうにゅうではせいかつするのにぜんぜんたりない。
+文法: V る＋のに = để ~ (mục đích, đi với 足りる・必要・便利…); 全然＋V ない = hoàn toàn không ~
+・きょうの試験は難しくて、時間が[足りなかった]。| Bài thi hôm nay khó nên không đủ thời gian.
+読: きょうのしけんはむずかしくて、じかんがたりなかった。
+・この仕事をするには、彼女は経験が[足りない]。| Để làm công việc này thì cô ấy chưa đủ kinh nghiệm.
+読: このしごとをするには、かのじょはけいけんがたりない。
+文法: V る＋には = để ~ thì
+
+197. (が)残る (のこる) = TÀN ; Thừa, còn lại
+・料理を作りすぎて、たくさん[残って]しまった。| Nấu nhiều quá nên thừa lại rất nhiều.
+読: りょうりをつくりすぎて、たくさんのこってしまった。
+文法: V ます＋すぎる = ~ quá mức
+・宿題は、あと漢字の練習だけが[残って]いる。| Bài tập chỉ còn lại phần luyện chữ Hán.
+読: しゅくだいは、あとかんじのれんしゅうだけがのこっている。
+文法: あと～だけ = chỉ còn ~
+・この地方には、まだ豊かな自然が[残って]いる。| Vùng này vẫn còn giữ được thiên nhiên phong phú.
+読: このちほうには、まだゆたかなしぜんがのこっている。
+
+198. (を)残す (のこす) = TÀN ; Để thừa lại/ Còn lại
+・ごはんを[残して]しまった。| Tôi lỡ ăn không hết cơm.
+読: ごはんをのこしてしまった。
+・今年も、あと二日を[残す]だけになった。| Năm nay cũng chỉ còn lại có hai ngày.
+読: ことしも、あとふつかをのこすだけになった。
+文法: V る＋だけになった = chỉ còn ~
+対: 残る (のこる) = Còn lại, thừa
+
+199. (が)腐る (くさる) = HỦ ; Thiu, hỏng
+・[腐った]ものを食べて、おなかを壊してしまった。| Ăn phải đồ thiu nên bị đau bụng.
+読: くさったものをたべて、おなかをこわしてしまった。
+文法: おなかを壊す = đau bụng, rối loạn tiêu hoá
+・生魚は[腐り]やすいから、早く食べたほうがいい。| Cá sống dễ hỏng nên ăn sớm thì hơn.
+読: なまざかなはくさりやすいから、はやくたべたほうがいい。
+文法: V ます＋やすい = dễ ~; V た方がいい = nên ~
+・畳が[腐る]とカビもはえる！| Chiếu tatami mà mục thì mốc cũng mọc!
+読: たたみがくさるとカビもはえる！
+文法: ～と = hễ ~ thì; カビがはえる = mọc mốc
+
+200. (が)むける = Bị bong, tróc
+・海で日焼けをして、背中の皮が[むける]。| Phơi nắng ở biển nên da lưng bị bong tróc.
+読: うみでひやけをして、せなかのかわがむける。
+文法: 日焼けをする = bị cháy nắng
+対: 剥く (むく) = Gọt, bóc
+
+201. (を)剥く (むく) = BÁC ; Gọt, bóc, lột
+・果物の皮を[剥く]。| Gọt vỏ hoa quả.
+読: くだもののかわをむく。
+# Câu thứ hai sách tô đỏ 剥がす (はがす) — động từ khác cùng chữ 剥, nên không đánh dấu.
+・シールを剥がす。| Bóc miếng dán ra.
+読: シールをはがす。
+関: 剥がす (はがす) = Bóc ra, gỡ ra (vật dán) — 剥く (むく) là gọt, bóc vỏ
 
 # ── 第24課：452〜470 ────────────────────────────────────────────
 

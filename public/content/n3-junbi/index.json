@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-15T14:50:59.736Z",
+  "generatedAt": "2026-12-15T15:41:02.393Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -89,11 +89,11 @@
         {
           "id": "02-dong-tu",
           "name": "Động từ",
-          "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第9課 (160–180), 第24課 (452–470) và 第25課 (471–491)",
+          "description": "Động từ N3準備 文字語彙 — 第7課 (121–140), 第8課 (141–159), 第9課 (160–180), 第10課 (181–201), 第24課 (452–470) và 第25課 (471–491)",
           "kind": "vocabulary",
           "parent": "",
           "group": "",
-          "itemCount": 100,
+          "itemCount": 121,
           "order": 2,
           "file": "vocabulary/02-dong-tu.json",
           "groups": [
@@ -124,6 +124,14 @@
             {
               "label": "174–180",
               "title": "Bài 9.3 · Kịp giờ; đi lại, đông, lướt qua nhau; tốn, rưới, phủ"
+            },
+            {
+              "label": "181–191",
+              "title": "Bài 10.1 · Cử động, rời xa, va chạm; làm đổ, lau, dọn dẹp"
+            },
+            {
+              "label": "192–201",
+              "title": "Bài 10.2 · Gói, dán; mất, đủ, thừa, thiu; bong tróc và gọt"
             },
             {
               "label": "452–460",
