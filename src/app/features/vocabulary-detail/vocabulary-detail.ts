@@ -179,13 +179,10 @@ export class VocabularyDetail {
   });
 
   /**
-   * Cột Hán Việt chỉ có khi bài có dữ liệu cho nó, như bảng của minano. Cách đọc không còn
-   * cột riêng: nó đứng trên mặt chữ như furigana (xem template).
+   * Số cột của bảng — hàng tiêu đề cụm trải hết bề ngang. Ba cột: số thứ tự, từ (cách đọc,
+   * mặt chữ, Hán Việt và nghĩa xếp chồng trong một ô), câu ví dụ. Xem template.
    */
-  protected readonly hasHanViet = computed(() => this.allWords().some((word) => word.hanViet));
-
-  /** Số cột của bảng — hàng tiêu đề cụm trải hết bề ngang. */
-  protected readonly columnCount = computed(() => 4 + (this.hasHanViet() ? 1 : 0));
+  protected readonly columnCount = 3;
 
   /**
    * Tự kiểm tra ngay trên bảng (theo minano_nihongo): che nghĩa (nhìn từ, nhớ nghĩa) hoặc

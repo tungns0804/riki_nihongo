@@ -134,7 +134,9 @@
                           <p class="quick-example">
                             <!-- prettier-ignore -->
                             <span class="jp">@for (part of marked(example.japanese, point); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</span>
-                            <span class="muted"> — {{ example.vietnamese }}</span>
+                            <!-- Bản dịch xuống dòng riêng: viết nối "— bản dịch" sau câu Nhật thì với câu
+                                 hội thoại, dòng "A:" tiếng Việt dính vào cuối dòng "B:" tiếng Nhật. -->
+                            <span class="quick-example-vi muted">{{ example.vietnamese }}</span>
                           </p>
                         }
                         @if (point.notes.length > 0) {

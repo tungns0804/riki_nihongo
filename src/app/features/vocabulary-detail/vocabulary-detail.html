@@ -222,11 +222,7 @@
               <thead>
                 <tr>
                   <th class="col-num"><span class="sr-only">{{ t('vocab.col.number') }}</span>#</th>
-                  @if (hasHanViet()) {
-                    <th class="col-han">{{ t('vocab.col.hanViet') }}</th>
-                  }
-                  <th class="col-jp">{{ t('vocab.col.japanese') }}</th>
-                  <th class="col-meaning">{{ t('vocab.col.meaning') }}</th>
+                  <th class="col-word">{{ t('vocab.col.japanese') }} · {{ t('vocab.col.meaning') }}</th>
                   <th class="col-example">{{ t('vocab.col.example') }}</th>
                 </tr>
               </thead>
@@ -237,7 +233,7 @@
                 <tbody>
                   @if (section.label) {
                     <tr class="group-row">
-                      <th [attr.colspan]="columnCount()" scope="rowgroup">
+                      <th [attr.colspan]="columnCount" scope="rowgroup">
                         {{ t('vocab.group', { name: section.label }) }}
                         @if (section.title) {
                           <span class="group-title">· {{ section.title }}</span>
@@ -255,63 +251,67 @@
                           <span class="word-number tnum">{{ word.number }}</span>
                         }
                       </td>
-                      @if (hasHanViet()) {
-                        <td class="col-han">{{ word.hanViet }}</td>
-                      }
-                      <!-- Cách đọc đứng TRÊN từ như furigana, thay cho một cột riêng (theo
-                           minano_nihongo): ô câu ví dụ đã nhiều dòng nên hàng không cao thêm,
-                           bảng bớt một cột, từ đang học to ra được, và mắt đọc cách đọc với
-                           chữ Hán trong một lần nhìn. -->
+                      <!-- Cột TỪ gộp cả cách đọc, mặt chữ, Hán Việt và nghĩa. Trước đây bốn thứ
+                           này là bốn cột, mỗi cột chỉ một dòng, còn câu ví dụ (thứ dài nhất) bị
+                           dồn vào một phần ba bề ngang — hàng cao vống với một khoảng trống lớn
+                           bên trái. Gộp lại thì cột ví dụ được hơn nửa bảng. Bấm vào ô là lật
+                           phần đang che, dù đang che nghĩa hay che chữ Nhật. -->
                       <td
-                        class="col-jp jp"
-                        [attr.role]="covered && cover() === 'japanese' ? 'button' : null"
-                        [attr.tabindex]="covered && cover() === 'japanese' ? 0 : null"
-                        [attr.aria-label]="covered && cover() === 'japanese' ? t('vocab.cover.reveal') : null"
+                        class="col-word"
+                        [attr.role]="covered ? 'button' : null"
+                        [attr.tabindex]="covered ? 0 : null"
+                        [attr.aria-label]="covered ? t('vocab.cover.reveal') : null"
                         (click)="reveal(word.id)"
                         (keydown.enter)="reveal(word.id)"
                         (keydown.space)="$event.preventDefault(); reveal(word.id)"
                       >
-                        @if (word.reading) {
-                          <span class="jp-reading cover-jp">{{ word.reading }}</span>
+                        <div class="word-head jp">
+                          @if (word.reading) {
+                            <span class="jp-reading cover-jp">{{ word.reading }}</span>
+                          }
+                          <!-- prettier-ignore -->
+                          <span class="jp-word cover-jp">@if (word.particle) {<span class="word-particle">({{ word.particle }})</span>}{{ word.japanese }}</span>
+                        </div>
+                        @if (word.hanViet) {
+                          <span class="word-han">{{ word.hanViet }}</span>
                         }
-                        <!-- prettier-ignore -->
-                        <span class="jp-word cover-jp">@if (word.particle) {<span class="word-particle">({{ word.particle }})</span>}{{ word.japanese }}</span>
-                      </td>
-                      <td
-                        class="col-meaning"
-                        [attr.role]="covered && cover() === 'meaning' ? 'button' : null"
-                        [attr.tabindex]="covered && cover() === 'meaning' ? 0 : null"
-                        [attr.aria-label]="covered && cover() === 'meaning' ? t('vocab.cover.reveal') : null"
-                        (click)="reveal(word.id)"
-                        (keydown.enter)="reveal(word.id)"
-                        (keydown.space)="$event.preventDefault(); reveal(word.id)"
-                      >
-                        <span class="cover-meaning">{{ word.vietnamese }}</span>
+                        <span class="word-meaning cover-meaning">{{ word.vietnamese }}</span>
                       </td>
                       <td class="col-example" (click)="reveal(word.id)">
-                        @for (example of word.examples; track example.id) {
-                          <p class="example">
-                            <!-- Viết dồn một dòng là CỐ Ý: xuống dòng giữa các mảnh thì thành dấu
-                                 cách lọt vào giữa câu tiếng Nhật (xem practice.html). -->
-                            <!-- prettier-ignore -->
-                            <span class="jp cover-jp">@for (part of parts(example); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</span>
-                            @if (example.reading) {
-                              <span class="jp small example-reading cover-jp">{{ example.reading }}</span>
+                        @if (word.examples.length > 0) {
+                          <ol class="example-list">
+                            @for (example of word.examples; track example.id) {
+                              <li class="example">
+                                <!-- Viết dồn một dòng là CỐ Ý: xuống dòng giữa các mảnh thì thành dấu
+                                     cách lọt vào giữa câu tiếng Nhật (xem practice.html). -->
+                                <!-- prettier-ignore -->
+                                <span class="jp example-jp cover-jp">@for (part of parts(example); track $index) {@if (part.hit) {<mark>{{ part.text }}</mark>} @else {<span>{{ part.text }}</span>}}</span>
+                                @if (example.reading) {
+                                  <span class="jp example-reading cover-jp">{{ example.reading }}</span>
+                                }
+                                @if (example.vietnamese) {
+                                  <span class="example-vi cover-meaning">{{ example.vietnamese }}</span>
+                                }
+                                @if (example.grammar) {
+                                  <span class="example-grammar">
+                                    <span class="example-grammar-tag jp" aria-hidden="true">文法</span>
+                                    <span>{{ example.grammar }}</span>
+                                  </span>
+                                }
+                              </li>
                             }
-                            @if (example.vietnamese) {
-                              <span class="muted small example-vi cover-meaning">{{ example.vietnamese }}</span>
-                            }
-                            @if (example.grammar) {
-                              <span class="small example-grammar">{{ example.grammar }}</span>
-                            }
-                          </p>
+                          </ol>
                         }
 
-                        @for (note of word.notes; track $index) {
-                          <p class="note">
-                            <span class="jp note-label">{{ note.label }}</span>
-                            <span class="jp note-text">{{ note.text }}</span>
-                          </p>
+                        @if (word.notes.length > 0) {
+                          <div class="notes">
+                            @for (note of word.notes; track $index) {
+                              <p class="note">
+                                <span class="jp note-label">{{ note.label }}</span>
+                                <span class="jp note-text">{{ note.text }}</span>
+                              </p>
+                            }
+                          </div>
                         }
                       </td>
                     </tr>

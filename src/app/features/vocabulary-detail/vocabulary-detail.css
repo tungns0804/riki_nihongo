@@ -119,13 +119,17 @@
 
 .toolbar {
   position: sticky;
-  top: calc(var(--header-h) + var(--sp-2));
+  /* Dính SÁT đáy header: trước đây chừa một khe --sp-2 phía trên, nội dung cuộn bên dưới
+     lộ ra qua khe đó thành một dải chữ bị cắt ngang trên ô tìm. Khoảng thở giờ nằm trong
+     phần đệm của chính thanh (nền đặc), và một vạch mảnh ngăn nó với bảng đang cuộn. */
+  top: var(--header-h);
   z-index: 10;
   display: flex;
   align-items: center;
   gap: var(--sp-3);
   flex-wrap: wrap;
-  padding-block: var(--sp-2);
+  padding-block: var(--sp-3) var(--sp-2);
+  border-bottom: 1px solid var(--border);
   background: var(--bg);
 }
 
@@ -185,12 +189,12 @@
 }
 
 /* --- Bảng từ ---------------------------------------------------------------
-   Kiểu bảng lấy từ `.word-table` của minano_nihongo: table-layout: fixed để cột không
-   nhảy bề rộng theo từng cụm, kẻ sọc để mắt không lạc dòng, hàng tiêu đề cột nhỏ và nhạt.
+   Ba cột: số thứ tự · từ · câu ví dụ. Cột TỪ xếp chồng cách đọc, mặt chữ, Hán Việt và
+   nghĩa: trước đây đó là bốn cột riêng, mỗi cột chỉ một dòng, còn câu ví dụ — thứ dài nhất
+   — bị dồn vào một phần ba bề ngang, nên hàng nào nhiều ví dụ cũng cao vống, bên trái là
+   một khoảng trống lớn. Giờ cột ví dụ nhận phần lớn bề ngang.
 
-   Bề rộng cột viết theo %, cột Ví dụ nhận phần còn lại: câu ví dụ là thứ dài nhất và
-   dài ngắn nhất, các cột kia gần như cố định. Bài không có Hán Việt / cách đọc thì cột
-   đó không có mặt và phần của nó dồn sang cột Ví dụ. */
+   table-layout: fixed để cột không nhảy bề rộng theo từng cụm. */
 
 /* Cuộn về đây thì chừa chỗ cho header và thanh dính, không để hàng đầu bị che. */
 .list-anchor {
@@ -199,16 +203,14 @@
 
 .word-table {
   width: 100%;
-  /* Dưới mức này sáu cột bắt đầu bóp câu ví dụ còn vài chữ một dòng; `.scroll-x` cho
-     cuộn ngang, còn dưới 720px thì bảng đổi hẳn thành thẻ (xem cuối file). */
-  min-width: 46rem;
+  min-width: 40rem;
   table-layout: fixed;
   border-collapse: collapse;
   font-size: 0.94rem;
 }
 
 .word-table th {
-  padding: 9px 12px;
+  padding: 9px 14px;
   background: var(--bg-subtle);
   border-bottom: 1px solid var(--border-strong);
   text-align: left;
@@ -220,50 +222,37 @@
 }
 
 .word-table td {
-  padding: 10px 12px;
+  padding: 16px 14px;
   border-bottom: 1px solid var(--border);
   vertical-align: top;
 }
 
-.word-table tbody tr:nth-child(even):not(.group-row) {
-  background: color-mix(in srgb, var(--bg-subtle) 45%, transparent);
-}
-
+/* Không kẻ sọc nữa: mỗi hàng đã cao nhiều dòng, sọc xen kẽ chỉ làm bảng loang lổ. Ranh
+   giới giữa các từ là đường kẻ và khoảng đệm rộng hơn. */
 @media (hover: hover) {
   .word-table tbody tr:not(.group-row):hover {
-    background: var(--bg-subtle);
+    background: color-mix(in srgb, var(--bg-subtle) 55%, transparent);
   }
 }
 
 /* Bề rộng chỉ đặt trên Ô TIÊU ĐỀ: table-layout: fixed lấy bề rộng cột từ hàng đầu, còn
-   đặt lên cả <td> thì dưới 720px (bảng thành thẻ, xem cuối file) các ô vẫn giữ 13%, 16%…
-   của bề ngang thẻ và chữ bị bóp thành từng mẩu. */
+   dưới 720px bảng thành thẻ (xem cuối file) và các ô không được giữ bề rộng %. */
 .word-table th.col-num {
-  width: 4rem;
+  width: 3.5rem;
 }
 
-.word-table th.col-han {
-  width: 13%;
-}
-
-/* Cột Cách đọc riêng đã gộp vào cột Từ (cách đọc đứng trên mặt chữ), nên cột Từ rộng
-   thêm một ít cho chữ to, phần còn lại dồn sang cột Ví dụ. */
-.word-table th.col-jp {
-  width: 20%;
-}
-
-.word-table th.col-meaning {
-  width: 22%;
+.word-table th.col-word {
+  width: 30%;
 }
 
 .word-table .col-num {
   text-align: center;
 }
 
-/* Hàng tiêu đề cụm: cùng màu nhấn với vạch chia cụm trước đây, không nền xám như hàng
-   tiêu đề cột để hai loại hàng không lẫn nhau. */
+/* Hàng tiêu đề cụm: màu nhấn, không nền xám như hàng tiêu đề cột để hai loại hàng không
+   lẫn nhau. */
 .word-table .group-row th {
-  padding: var(--sp-4) 12px 6px;
+  padding: var(--sp-5) 14px 8px;
   background: var(--bg);
   border-bottom: 2px solid var(--accent-soft);
   font-size: var(--fs-sm);
@@ -296,30 +285,27 @@
   text-align: center;
 }
 
-/* Âm Hán Việt: chữ nhỏ, viết hoa, màu nhấn — đọc lướt là thấy ngay, mà không tranh chỗ
-   với mặt chữ Nhật. */
-td.col-han {
-  font-size: var(--fs-xs);
-  font-weight: 650;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--accent);
+/* --- Ô từ: cách đọc / mặt chữ / Hán Việt / nghĩa ---------------------------- */
+
+/* Ô vẫn là ô bảng (không đổi sang flex để giữ cột thẳng hàng); khoảng cách giữa các
+   phần xếp chồng đặt bằng margin. */
+.word-table td.col-word > * + * {
+  margin-top: 6px;
 }
 
-/* Từ đang học là thứ to nhất trong hàng (theo minano_nihongo) — trước đây nó cỡ 1.12rem,
-   ngang ngửa chữ nghĩa và chữ ví dụ, nên bảng đọc như một khối chữ đều không có điểm tựa. */
-td.col-jp {
-  font-size: 1.38rem;
+/* Từ đang học là thứ to nhất trong hàng — điểm tựa của mắt. */
+.word-head {
+  display: block;
+  font-size: 1.45rem;
   font-weight: 600;
-  line-height: 1.35;
+  line-height: 1.3;
 }
 
 .jp-word {
   display: block;
 }
 
-/* Cách đọc ngay TRÊN từ, nhỏ và nhạt như furigana: đọc là biết, nhưng không giành mắt.
-   Đứng trên chứ không dưới vì sách và từ điển Nhật đều đặt furigana trên chữ Hán. */
+/* Cách đọc ngay TRÊN từ, nhỏ và nhạt như furigana. */
 .jp-reading {
   display: block;
   font-size: 0.8rem;
@@ -329,30 +315,60 @@ td.col-jp {
   color: var(--text-muted);
 }
 
-/* Nghĩa đậm hơn chữ thường một bậc: mắt đi từ chữ Nhật sang nghĩa, hai điểm neo của mỗi
-   hàng; âm Hán Việt và câu ví dụ là phần phụ, nhạt hơn. */
-td.col-meaning {
-  font-weight: 600;
-}
-
-/* Trợ từ (が)/(を) đứng trước mặt chữ như trong sách, nhỏ và nhạt hơn: nó cho biết
-   tự hay tha động từ, nhưng thứ phải nhớ vẫn là chính từ. */
+/* Trợ từ (が)/(を) trước mặt chữ như trong sách, nhỏ và nhạt hơn. */
 .word-particle {
   margin-right: 2px;
-  font-size: 0.85em;
+  font-size: 0.75em;
   font-weight: 500;
   color: var(--text-muted);
 }
 
-.example,
-.note {
-  margin: 0;
+/* Âm Hán Việt: viên nhỏ, viết hoa, màu nhấn — đọc lướt là thấy, không giành chỗ của từ. */
+.word-han {
+  display: inline-block;
+  width: fit-content;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
-.example + .example,
-.example + .note,
-.note + .note {
-  margin-top: 4px;
+/* Nghĩa: đậm, ngay dưới từ — hai điểm neo của mỗi hàng nằm cạnh nhau. */
+.word-meaning {
+  display: block;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+/* --- Ô ví dụ ----------------------------------------------------------------
+   Mỗi câu là một khối có vạch trái và khoảng cách rõ với câu sau: trước đây bốn dòng của
+   câu này (câu, cách đọc, bản dịch, ngữ pháp) dính liền bốn dòng của câu kế, không biết
+   câu nào hết ở đâu. */
+
+.example-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.example {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-left: 12px;
+  border-left: 2px solid var(--border-strong);
+}
+
+.example-jp {
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 /* Dạng của từ trong câu, tô như chữ đỏ gạch chân của sách. Cùng kiểu với khối câu ví
@@ -365,16 +381,64 @@ td.col-meaning {
   font-weight: 700;
 }
 
-/* Bản dịch xuống dòng riêng: câu Nhật và câu Việt trộn chung một dòng thì không
-   biết chỗ nào hết câu này sang câu kia. */
+/* Cách đọc cả câu: phụ, nhỏ và nhạt nhất. */
+.example-reading {
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--text-faint);
+}
+
 .example-vi {
-  display: block;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+/* Ngữ pháp của câu: nhãn 文法 nhỏ rồi nội dung chữ thường màu nhạt. Trước đây cả dòng tô
+   màu nhấn, cùng màu với chữ được đánh dấu trong câu, nên mắt bị kéo về dòng phụ. */
+.example-grammar {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.example-grammar-tag {
+  flex-shrink: 0;
+  padding: 0 5px;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--text-faint);
+}
+
+/* Ghi chú của sách (合 / 対 / 関 / 使い分け…): khối riêng dưới các câu ví dụ, có vạch ngăn. */
+.notes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-strong);
+}
+
+/* Từ không có câu ví dụ: ghi chú đứng đầu ô, không cần vạch ngăn. */
+td > .notes:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
 }
 
 .note {
   display: flex;
   align-items: baseline;
   gap: var(--sp-2);
+  margin: 0;
   font-size: var(--fs-sm);
 }
 
@@ -442,28 +506,30 @@ td.col-meaning {
   pointer-events: none;
 }
 
-.word-table[data-cover='meaning'] tr.is-covered .col-meaning,
-.word-table[data-cover='japanese'] tr.is-covered .col-jp,
+.word-table:not([data-cover='none']) tr.is-covered .col-word,
 .word-table:not([data-cover='none']) tr.is-covered .col-example {
   cursor: pointer;
 }
 
-/* Ô chính đang che có nền lõm nhẹ: nhìn là biết "chỗ này bấm được, có gì bên dưới". */
-.word-table[data-cover='meaning'] tr.is-covered .col-meaning,
-.word-table[data-cover='japanese'] tr.is-covered .col-jp {
+/* Phần chính đang che trong ô từ có nền lõm nhẹ: nhìn là biết "chỗ này bấm được, có gì
+   bên dưới". Nền đặt trên đúng khối bị che (nghĩa, hoặc cách đọc + mặt chữ) chứ không
+   trên cả ô, vì ô giờ chứa cả hai. */
+.word-table[data-cover='meaning'] tr.is-covered .word-meaning,
+.word-table[data-cover='japanese'] tr.is-covered .word-head {
+  margin: -2px -6px;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
   background: color-mix(in srgb, var(--bg-inset) 70%, transparent);
-  background-clip: padding-box;
 }
 
 @media (hover: hover) {
-  .word-table[data-cover='meaning'] tr.is-covered:hover .col-meaning,
-  .word-table[data-cover='japanese'] tr.is-covered:hover .col-jp {
+  .word-table[data-cover='meaning'] tr.is-covered:hover .word-meaning,
+  .word-table[data-cover='japanese'] tr.is-covered:hover .word-head {
     background: var(--accent-soft);
   }
 }
 
-.word-table[data-cover='meaning'] tr.is-covered .col-meaning:focus-visible,
-.word-table[data-cover='japanese'] tr.is-covered .col-jp:focus-visible {
+.word-table tr.is-covered .col-word:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: -2px;
 }
@@ -475,9 +541,7 @@ td.col-meaning {
 }
 
 /* --- Dưới 720px: mỗi hàng thành một thẻ ------------------------------------
-   Như bảng từ của minano trên điện thoại: sáu cột không vừa, mà cuộn ngang một bảng từ
-   thì không đọc được. Số thứ tự ở cột trái, mặt chữ – cách đọc – nghĩa xếp dọc bên phải,
-   câu ví dụ trải hết bề ngang bên dưới. */
+   Số thứ tự ở góc trái, ô từ bên phải, câu ví dụ trải hết bề ngang bên dưới. */
 @media (max-width: 720px) {
   .scroll-x {
     overflow-x: visible;
@@ -489,7 +553,7 @@ td.col-meaning {
     font-size: 1rem;
   }
 
-  /* Ẩn hàng tiêu đề cột: mỗi ô trong thẻ đã tự nhận ra được nhờ cỡ chữ và màu. */
+  /* Ẩn hàng tiêu đề cột: mỗi phần trong thẻ đã tự nhận ra được nhờ cỡ chữ và màu. */
   .word-table thead {
     display: none;
   }
@@ -507,14 +571,10 @@ td.col-meaning {
   .word-table tr {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
-    gap: 1px 12px;
-    padding: 12px 14px;
+    gap: 0 12px;
+    padding: 14px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    background: var(--bg-elevated);
-  }
-
-  .word-table tbody tr:nth-child(even):not(.group-row) {
     background: var(--bg-elevated);
   }
 
@@ -538,38 +598,26 @@ td.col-meaning {
     border: 0;
   }
 
-  /* Từ không có cách đọc hoặc không có ví dụ thì bỏ hẳn dòng trống đó. */
+  /* Từ không có ví dụ thì bỏ hẳn dòng trống đó. */
   .word-table td:empty {
     display: none;
   }
 
   .word-table td.col-num {
     grid-column: 1;
-    grid-row: 1 / span 2;
+    grid-row: 1;
     text-align: left;
   }
 
-  .word-table td.col-jp {
+  .word-head {
     font-size: 1.4rem;
-  }
-
-  .word-table .jp-reading {
-    font-size: 0.9rem;
-  }
-
-  /* Thẻ điện thoại: nền "đang che" bo góc và chừa lề, không thì nó dính sát mép chữ. */
-  .word-table[data-cover='meaning'] tr.is-covered .col-meaning,
-  .word-table[data-cover='japanese'] tr.is-covered .col-jp {
-    margin: 2px -6px;
-    padding: 2px 6px;
-    border-radius: var(--radius-sm);
   }
 
   .word-table td.col-example {
     grid-column: 1 / -1;
-    margin-top: 8px;
-    padding-left: 10px;
-    border-left: 2px solid var(--border-strong);
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
   }
 
   .list-foot {
@@ -580,16 +628,4 @@ td.col-meaning {
     width: 100%;
     justify-content: center;
   }
-}
-
-/* Cách đọc cả câu và mẫu ngữ pháp, viết như ở màn hình luyện tập. */
-.example-reading,
-.example-grammar {
-  display: block;
-  color: var(--text-muted);
-}
-
-.example-grammar {
-  font-family: var(--font-ui);
-  color: var(--accent);
 }

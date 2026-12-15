@@ -355,6 +355,17 @@
   font-size: 1.05rem;
 }
 
+.quick-example .jp,
+.quick-example-vi {
+  display: block;
+}
+
+.quick-example-vi {
+  margin-top: 4px;
+  font-size: var(--fs-sm);
+  line-height: 1.55;
+}
+
 .quick-warn {
   display: flex;
   flex-wrap: wrap;
