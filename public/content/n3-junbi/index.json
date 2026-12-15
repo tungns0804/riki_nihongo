@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-15T15:41:02.393Z",
+  "generatedAt": "2026-12-15T16:05:23.964Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -495,6 +495,17 @@
           "itemCount": 7,
           "order": 203.7,
           "file": "vocabulary/02-dong-tu-trac-nghiem-174-180.json"
+        },
+        {
+          "id": "02-dong-tu-trac-nghiem-181-191",
+          "name": "Trắc nghiệm 181–191",
+          "description": "Bài tập trắc nghiệm của cụm 181–191 (Bài 10.1 · Cử động, rời xa, va chạm; làm đổ, lau, dọn dẹp) — 11 câu về 動く・動かす・離れる・離す・ぶつかる・ぶつける・こぼれる・こぼす・ふく・片付く・片付ける.",
+          "kind": "test",
+          "parent": "02-dong-tu",
+          "group": "181–191",
+          "itemCount": 11,
+          "order": 203.8,
+          "file": "vocabulary/02-dong-tu-trac-nghiem-181-191.json"
         },
         {
           "id": "02-dong-tu-btvn-461-470",

@@ -1,0 +1,436 @@
+{
+  "id": "02-dong-tu-trac-nghiem-181-191",
+  "name": "Trắc nghiệm 181–191",
+  "description": "Bài tập trắc nghiệm của cụm 181–191 (Bài 10.1 · Cử động, rời xa, va chạm; làm đổ, lau, dọn dẹp) — 11 câu về 動く・動かす・離れる・離す・ぶつかる・ぶつける・こぼれる・こぼす・ふく・片付く・片付ける.",
+  "kind": "test",
+  "parent": "02-dong-tu",
+  "group": "181–191",
+  "sections": [
+    {
+      "id": "trac-nghiem-181-191",
+      "title": "文字語彙 — Trắc nghiệm 181–191 (11 câu)",
+      "instructions": "",
+      "skill": "vocabulary",
+      "questions": [
+        {
+          "id": "dgt-tn-181191-01",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "あっ！ごめん。お茶を机の上に（　　　）ちゃった。",
+          "promptReading": "あっ！ごめん。おちゃを つくえの うえに（　　　）ちゃった。",
+          "promptTranslation": "Á! Xin lỗi. Tớ lỡ （　　　） trà ra bàn mất rồi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "こぼし",
+              "translation": "こぼし · Làm đổ (こぼす)",
+              "note": "Đúng: (を)こぼす = làm đổ, vãi ra — お茶をこぼす; xin lỗi vì lỡ tay — như câu mẫu コップを倒して水をこぼしてしまった。"
+            },
+            {
+              "id": "c2",
+              "text": "片付い",
+              "translation": "かたづい · Được dọn gọn (片付く)",
+              "note": "片付く là tự động từ (が) và nghĩa là được dọn gọn; お茶を片付いた sai cả trợ từ lẫn nghĩa."
+            },
+            {
+              "id": "c3",
+              "text": "ぶつかっ",
+              "translation": "ぶつかっ · Va chạm (ぶつかる)",
+              "note": "ぶつかる là tự động từ đi với に (〜にぶつかる); お茶をぶつかった không thành câu."
+            },
+            {
+              "id": "c4",
+              "text": "離し",
+              "translation": "はなし · Tách ra, buông (離す)",
+              "note": "離す là tách ra, buông (手を離す); \"buông trà ra bàn\" không phải ý xin lỗi vì làm đổ."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "こぼれる (が, tự nó đổ) ↔ こぼす (を, mình làm đổ). Câu có お茶を nên dùng tha động từ こぼす. V ちゃった = V てしまった (văn nói): lỡ ~ mất.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-02",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "お母さんと意見が（　　　）喧嘩になった。",
+          "promptReading": "おかあさんと いけんが（　　　）けんかに なった。",
+          "promptTranslation": "Ý kiến của tôi với mẹ （　　　） nên thành ra cãi nhau.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "離れて",
+              "translation": "はなれて · Rời xa (離れる)",
+              "note": "離れる dùng cho khoảng cách, tuổi tác (姉とは4歳離れている), không dùng cho ý kiến dẫn tới cãi nhau."
+            },
+            {
+              "id": "c2",
+              "text": "ぶつかって",
+              "translation": "ぶつかって · Va nhau, bất đồng (ぶつかる)",
+              "note": "Đúng: 意見がぶつかる = ý kiến va nhau, bất đồng — như câu mẫu 友達と意見がぶつかってなかなか決まらない。"
+            },
+            {
+              "id": "c3",
+              "text": "見つかって",
+              "translation": "みつかって · Được tìm thấy (見つかる)",
+              "note": "意見が見つかる là \"tìm ra ý kiến\" — không dẫn tới cãi nhau."
+            },
+            {
+              "id": "c4",
+              "text": "生まれて",
+              "translation": "うまれて · Được sinh ra (生まれる)",
+              "note": "意見が生まれる là nảy ra ý kiến; không phải nguyên nhân của 喧嘩."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "(が)ぶつかる nghĩa ② = bất đồng: 人と意見がぶつかる. V て＋kết quả = vì ~ nên ~ (ぶつかって喧嘩になった).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-03",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "何をしても携帯が（　　　）。携帯が壊れた。",
+          "promptReading": "なにを しても けいたいが（　　　）。けいたいが こわれた。",
+          "promptTranslation": "Làm gì thì điện thoại cũng （　　　）. Điện thoại hỏng rồi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "直さない",
+              "translation": "なおさない · Không sửa (直す)",
+              "note": "直す là tha động từ (người sửa); 携帯が直さない sai trợ từ — điện thoại không tự \"sửa\"."
+            },
+            {
+              "id": "c2",
+              "text": "治らない",
+              "translation": "なおらない · Không khỏi bệnh (治る)",
+              "note": "治る chỉ dùng cho bệnh, vết thương; điện thoại không \"khỏi bệnh\"."
+            },
+            {
+              "id": "c3",
+              "text": "動かない",
+              "translation": "うごかない · Không chạy (動く)",
+              "note": "Đúng: 動く nghĩa ② = (máy) hoạt động, chạy — như câu mẫu スイッチを入れても機械が動かない。"
+            },
+            {
+              "id": "c4",
+              "text": "効かない",
+              "translation": "きかない · Không có hiệu quả (効く)",
+              "note": "効く dùng cho thuốc, điều hoà, biện pháp (薬が効く); 携帯が効かない không tự nhiên."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "(が)動く: máy móc chạy, hoạt động. 何をしても = dù làm gì đi nữa (疑問詞＋V ても).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-04",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "遊園地では、子どもの手を（　　　）ように！",
+          "promptReading": "ゆうえんちでは、こどもの てを（　　　）ように！",
+          "promptTranslation": "Ở công viên giải trí, nhớ đừng （　　　） tay con nhé!",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "離さない",
+              "translation": "はなさない · Không buông (離す)",
+              "note": "Đúng: 手を離す = buông tay — như câu mẫu 子どもと歩くときは、手を離さないようにしている。"
+            },
+            {
+              "id": "c2",
+              "text": "離れない",
+              "translation": "はなれない · Không rời xa (離れる)",
+              "note": "Bẫy: cùng chữ 離, nhưng 離れる là tự động từ, đi với から／と (子どもから離れない); trước chỗ trống là を."
+            },
+            {
+              "id": "c3",
+              "text": "動かさない",
+              "translation": "うごかさない · Không cử động (動かす)",
+              "note": "手を動かさない = không cử động tay — không phải lời dặn khi dắt trẻ đi chơi."
+            },
+            {
+              "id": "c4",
+              "text": "動かない",
+              "translation": "うごかない · Không cử động (動く)",
+              "note": "動く là tự động từ, không đi với を; 手を動かない sai trợ từ."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "離れる (が, rời xa) ↔ 離す (を, tách ra, buông). V ないように(してください)！ = nhớ đừng ~ (lời dặn).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-05",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "コーヒーが（　　　）しまった！服が汚れた！",
+          "promptReading": "コーヒーが（　　　）しまった！ふくが よごれた！",
+          "promptTranslation": "Cà phê bị （　　　） mất rồi! Bẩn hết quần áo!",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "片付けて",
+              "translation": "かたづけて · Dọn dẹp (片付ける)",
+              "note": "片付ける là dọn dẹp và là tha động từ; không hợp với áo bị bẩn."
+            },
+            {
+              "id": "c2",
+              "text": "こぼして",
+              "translation": "こぼして · Làm đổ (こぼす)",
+              "note": "Bẫy: nghĩa đúng nhưng こぼす là tha động từ, đi với を (コーヒーをこぼして); trước chỗ trống là が."
+            },
+            {
+              "id": "c3",
+              "text": "片付いて",
+              "translation": "かたづいて · Được dọn gọn (片付く)",
+              "note": "片付く là được dọn gọn — ngược với chuyện làm bẩn áo."
+            },
+            {
+              "id": "c4",
+              "text": "こぼれて",
+              "translation": "こぼれて · Bị đổ (こぼれる)",
+              "note": "Đúng: (が)こぼれる = đổ, trào ra — như câu mẫu 手がふるえてお茶がこぼれてしまった。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "Câu có コーヒーが nên dùng tự động từ こぼれる. V てしまった = lỡ ~ mất (tiếc nuối).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-06",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "服についた汚れを（　　　）。",
+          "promptReading": "ふくに ついた よごれを（　　　）。",
+          "promptTranslation": "（　　　） vết bẩn dính trên áo.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "片付く",
+              "translation": "かたづく · Được dọn gọn (片付く)",
+              "note": "片付く là tự động từ (が), không đi với を."
+            },
+            {
+              "id": "c2",
+              "text": "ふく",
+              "translation": "ふく · Lau, chùi (拭く)",
+              "note": "Đúng: 汚れをふく = lau vết bẩn — như dòng 合 汚れをふき取る (lau sạch vết bẩn)."
+            },
+            {
+              "id": "c3",
+              "text": "直して",
+              "translation": "なおして · Sửa (直す)",
+              "note": "直す là sửa đồ hỏng; vết bẩn thì lau chứ không \"sửa\". Câu cũng sẽ cụt ở dạng て."
+            },
+            {
+              "id": "c4",
+              "text": "起こして",
+              "translation": "おこして · Dựng dậy, gây ra (起こす)",
+              "note": "起こす là đánh thức, dựng dậy, gây ra (事故を起こす) — không dùng cho vết bẩn."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "(を)ふく (拭く) = lau, chùi: 汗をふく・テーブルをふく・汚れをふく. 服についた汚れ = vết bẩn dính trên áo (V た＋N).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-07",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "昨日、小指を柱に（　　　）！痛かった！",
+          "promptReading": "きのう、こゆびを はしらに（　　　）！いたかった！",
+          "promptTranslation": "Hôm qua tôi （　　　） ngón út vào cột! Đau quá!",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ぶつけた",
+              "translation": "ぶつけた · Đập vào, đâm vào (ぶつける)",
+              "note": "Đúng: A を B にぶつける = đập A vào B — như câu mẫu 車を電柱にぶつけてしまった。"
+            },
+            {
+              "id": "c2",
+              "text": "離した",
+              "translation": "はなした · Tách ra, buông (離す)",
+              "note": "小指を柱に離した không có nghĩa; tách ngón tay khỏi cột thì không đau."
+            },
+            {
+              "id": "c3",
+              "text": "掛かった",
+              "translation": "かかった · Được phủ, tốn (掛かる)",
+              "note": "掛かる là tự động từ, không đi với を; nghĩa cũng không hợp."
+            },
+            {
+              "id": "c4",
+              "text": "倒れた",
+              "translation": "たおれた · Bị đổ, ngã (倒れる)",
+              "note": "倒れる là tự động từ (người, cây đổ), không đi với 小指を."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "ぶつかる (が, tự va vào) ↔ ぶつける (を, đập cái gì vào đâu). Câu có 小指を và 柱に nên dùng ぶつける.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-08",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "たくさんあった仕事が、やっと昨日（　　　）。",
+          "promptReading": "たくさん あった しごとが、やっと きのう（　　　）。",
+          "promptTranslation": "Đống công việc chất chồng, cuối cùng hôm qua cũng （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "間に合わせた",
+              "translation": "まにあわせた · Làm cho kịp (間に合わせる)",
+              "note": "間に合わせる là tha động từ (を); 仕事が間に合わせた sai trợ từ."
+            },
+            {
+              "id": "c2",
+              "text": "片付いた",
+              "translation": "かたづいた · Đã giải quyết xong (片付く)",
+              "note": "Đúng: 仕事が片付く = công việc được giải quyết xong xuôi — như câu mẫu 仕事・宿題…が片付いた。"
+            },
+            {
+              "id": "c3",
+              "text": "預けた",
+              "translation": "あずけた · Đã gửi (預ける)",
+              "note": "預ける là gửi đồ, gửi tiền (を); không hợp với 仕事が."
+            },
+            {
+              "id": "c4",
+              "text": "間に合った",
+              "translation": "まにあった · Đã kịp (間に合う)",
+              "note": "Bẫy: 間に合う là kịp một mốc giờ (授業に間に合う); câu không có mốc nào, chỉ nói đống việc cuối cùng đã xong."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "(が)片付く nghĩa ② = (việc) được giải quyết xong (→ きれいに終わった). やっと = cuối cùng thì (sau bao vất vả). Đề gốc thiếu dấu 。 cuối câu, đã thêm.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-09",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "「ベトナムを（　　　）、もう何年になるかなあ。日本の生活にもずいぶん慣れた。」",
+          "promptReading": "「ベトナムを（　　　）、もう なんねんに なるかなあ。にほんの せいかつにも ずいぶん なれた。」",
+          "promptTranslation": "\"（　　　） Việt Nam đã bao nhiêu năm rồi nhỉ. Tôi cũng đã quen hẳn với cuộc sống ở Nhật.\"",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "離して",
+              "translation": "はなして · Tách ra (離す)",
+              "note": "Bẫy: 離す là tách vật ra (机を離す), không dùng cho việc mình rời một nơi."
+            },
+            {
+              "id": "c2",
+              "text": "通って",
+              "translation": "かよって · Đi lại đều đặn (通う)",
+              "note": "通う là đi đều đặn tới một nơi (学校に通う), đi với に chứ không phải を."
+            },
+            {
+              "id": "c3",
+              "text": "思い出して",
+              "translation": "おもいだして · Nhớ lại (思い出す)",
+              "note": "思い出す là nhớ lại; \"nhớ lại Việt Nam đã mấy năm\" không hợp với vế sau (đã quen cuộc sống ở Nhật)."
+            },
+            {
+              "id": "c4",
+              "text": "離れて",
+              "translation": "はなれて · Rời xa (離れる)",
+              "note": "Đúng: 所を離れる = rời khỏi nơi nào — như câu mẫu ふるさとを離れて、もう10年になる。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "離れる là tự động từ, nhưng nơi rời đi đánh dấu bằng を (ふるさとを離れる). V て、もう～になる = ~ đã được (bao lâu). Đề gốc thiếu dấu 」 và in 日本の生活もずいぶん慣れた — thêm 」 và sửa trợ từ thành 生活にも (N に慣れる = quen với N).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-10",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "ホーチミンさんはベトナムの歴史を大きく（　　　）。",
+          "promptReading": "ホーチミンさんは ベトナムの れきしを おおきく（　　　）。",
+          "promptTranslation": "Bác Hồ Chí Minh đã làm （　　　） lịch sử Việt Nam rất nhiều.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "動かした",
+              "translation": "うごかした · Làm thay đổi, làm chuyển động (動かす)",
+              "note": "Đúng: 歴史を動かす = làm thay đổi lịch sử — như câu mẫu 一人の人間が歴史を動かすこともある。"
+            },
+            {
+              "id": "c2",
+              "text": "動いた",
+              "translation": "うごいた · Chuyển động (動く)",
+              "note": "Bẫy: cùng chữ 動 nhưng 動く là tự động từ, không đi với 歴史を."
+            },
+            {
+              "id": "c3",
+              "text": "はやった",
+              "translation": "はやった · Thịnh hành",
+              "note": "はやる là tự động từ (thịnh hành), không đi với を."
+            },
+            {
+              "id": "c4",
+              "text": "決まった",
+              "translation": "きまった · Được quyết định (決まる)",
+              "note": "決まる là tự động từ (được quyết định), không đi với を."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "動く (が) ↔ 動かす (を). 動かす nghĩa ③ = thay đổi: 歴史を動かす; nghĩa ② = lay động: 政府を動かす. Đề gốc thiếu dấu 。 cuối câu, đã thêm.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "dgt-tn-181191-11",
+          "skill": "vocabulary",
+          "prompt": "",
+          "promptJapanese": "今日は大掃除だ！このきたない部屋を（　　　）ぞ！",
+          "promptReading": "きょうは おおそうじだ！この きたない へやを（　　　）ぞ！",
+          "promptTranslation": "Hôm nay tổng vệ sinh! Phải （　　　） căn phòng bừa bộn này!",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "残す",
+              "translation": "のこす · Để lại (残す)",
+              "note": "残す là để thừa lại — ngược với ý dọn sạch."
+            },
+            {
+              "id": "c2",
+              "text": "包む",
+              "translation": "つつむ · Gói, bọc (包む)",
+              "note": "包む là gói (プレゼントを包む); không ai \"gói\" căn phòng."
+            },
+            {
+              "id": "c3",
+              "text": "ふく",
+              "translation": "ふく · Lau, chùi (拭く)",
+              "note": "Bẫy: lau cũng là việc dọn vệ sinh, nhưng ふく đi với bề mặt, vết bẩn (テーブルをふく); dọn cả căn phòng bừa bộn thì là 片付ける."
+            },
+            {
+              "id": "c4",
+              "text": "片付ける",
+              "translation": "かたづける · Dọn dẹp (片付ける)",
+              "note": "Đúng: 部屋を片付ける = dọn dẹp phòng — như câu mẫu 机の上を片付ける, và 大掃除をして、やっと部屋が片付いた。"
+            }
+          ],
+          "answerId": "c4",
+          "explanation": "(を)片付ける = dọn dẹp, cất gọn; cặp tự động từ: 部屋が片付く. ～ぞ！ = cuối câu, nhấn mạnh quyết tâm (văn nói, thường của nam).",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}
