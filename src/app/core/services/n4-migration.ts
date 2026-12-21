@@ -24,6 +24,7 @@ const COURSE_ID_MAP: Readonly<Record<string, string>> = {
   'bai-26': 'n4-bai-26',
   'bai-27': 'n4-bai-27',
   'bai-50': 'n4-bai-50',
+  // Học phần chung cũ của N5; migrateN5Split chia tiếp nó ra từng bài (n5-split-migration.ts).
   n5: 'n5-bai-hoc',
   'combo-kanji-n5-n4': 'combo-kanji-n5-n4',
 };

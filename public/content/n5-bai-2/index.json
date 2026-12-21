@@ -1,0 +1,77 @@
+{
+  "course": {
+    "id": "n5-bai-2",
+    "name": "Bài 2 : これ・それ・あれ",
+    "level": "N5"
+  },
+  "generatedAt": "2026-12-21T05:56:43.549Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": []
+    },
+    {
+      "id": "kanji",
+      "units": []
+    },
+    {
+      "id": "grammar",
+      "units": [
+        {
+          "id": "02-ngu-phap-phan-2",
+          "name": "Phần 2",
+          "description": "Chỉ thị từ これ・それ・あれ (câu hỏi xác nhận, なんですか), câu hỏi lựa chọn A ですか、B ですか, N1 の N2 (sở hữu và nội dung), この・その・あの ＋ N.",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 2,
+          "file": "grammar/02-ngu-phap-phan-2.json"
+        },
+        {
+          "id": "02-ngu-phap-phan-2-luyen-tap",
+          "name": "Luyện tập · Phần 2",
+          "description": "20 câu: これ・それ・あれ và câu trả lời はい／いいえ・なん (1–8), A ですか、B ですか (9–11), N1 の N2 sở hữu (12–15), この・その・あの (16–18), 何の N2 (19–20).",
+          "kind": "test",
+          "parent": "02-ngu-phap-phan-2",
+          "group": "",
+          "itemCount": 20,
+          "order": 201,
+          "file": "grammar/02-ngu-phap-phan-2-luyen-tap.json"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "units": [
+        {
+          "id": "01-doc-hieu",
+          "name": "Đọc hiểu · ジュースをお願いします",
+          "description": "Warming up 2: gọi món ở quán, đọc giá trên thực đơn (số đếm 100–1000, 円) — 12 câu trắc nghiệm, kèm TIP hỏi món ngon ở nhà hàng.",
+          "kind": "reading",
+          "parent": "",
+          "group": "",
+          "itemCount": 2,
+          "order": 1,
+          "file": "reading/01-doc-hieu.json"
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "units": [
+        {
+          "id": "01-nghe-hieu",
+          "name": "Nghe hiểu · Phần 1",
+          "description": "4 問題, mỗi 問題 例 và câu 1): これ・それ・あれ, a ですか b ですか, 何の N, だれのですか — 8 đoạn hội thoại có lời thoại và bản dịch. Chưa có file âm thanh.",
+          "kind": "listening",
+          "parent": "",
+          "group": "",
+          "itemCount": 8,
+          "order": 1,
+          "file": "listening/01-nghe-hieu.json"
+        }
+      ]
+    }
+  ]
+}

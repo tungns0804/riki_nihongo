@@ -1,0 +1,810 @@
+{
+  "id": "02-ngu-phap-phan-2-luyen-tap",
+  "name": "Luyện tập · Phần 2",
+  "description": "20 câu: これ・それ・あれ và câu trả lời はい／いいえ・なん (1–8), A ですか、B ですか (9–11), N1 の N2 sở hữu (12–15), この・その・あの (16–18), 何の N2 (19–20).",
+  "kind": "test",
+  "parent": "02-ngu-phap-phan-2",
+  "group": "",
+  "sections": [
+    {
+      "id": "b2-ko-so-a",
+      "title": "Bài 2 · Câu 1–8 — これ・それ・あれ, câu hỏi xác nhận, なんですか",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-01",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "（りんごは わたしの 手に あります。）\n（　　　）は りんごです。",
+          "promptReading": "（りんごは わたしの てに あります。）\n（　　　）は りんごです。",
+          "promptTranslation": "(Quả táo ở trong tay tôi.)\n（　　　） là quả táo.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "これ",
+              "translation": "cái này",
+              "note": "Đúng: vật ở gần người nói dùng これ."
+            },
+            {
+              "id": "c2",
+              "text": "それ",
+              "translation": "cái đó",
+              "note": "それ dùng cho vật ở gần người nghe."
+            },
+            {
+              "id": "c3",
+              "text": "あれ",
+              "translation": "cái kia",
+              "note": "あれ dùng cho vật ở xa cả hai người."
+            },
+            {
+              "id": "c4",
+              "text": "この",
+              "translation": "… này (phải có danh từ đi sau)",
+              "note": "この phải đi kèm danh từ (このりんご), không đứng trước は một mình."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-02",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "（りんごは あなたの 手に あります。）\n（　　　）は りんごです。",
+          "promptReading": "（りんごは あなたの てに あります。）\n（　　　）は りんごです。",
+          "promptTranslation": "(Quả táo ở trong tay bạn.)\n（　　　） là quả táo.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "これ",
+              "translation": "cái này",
+              "note": "これ dùng cho vật ở gần người nói."
+            },
+            {
+              "id": "c2",
+              "text": "それ",
+              "translation": "cái đó",
+              "note": "Đúng: vật ở gần người nghe dùng それ."
+            },
+            {
+              "id": "c3",
+              "text": "あれ",
+              "translation": "cái kia",
+              "note": "あれ dùng cho vật ở xa cả hai người."
+            },
+            {
+              "id": "c4",
+              "text": "この",
+              "translation": "… này (phải có danh từ đi sau)",
+              "note": "この phải đi kèm danh từ, và lại chỉ vật gần người nói."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-03",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "（テレビは 二人から 遠い ところに あります。）\n（　　　）は テレビです。",
+          "promptReading": "（てれびは ふたりから とおい ところに あります。）\n（　　　）は てれびです。",
+          "promptTranslation": "(Cái tivi ở chỗ xa cả hai người.)\n（　　　） là cái tivi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "これ",
+              "translation": "cái này",
+              "note": "これ dùng cho vật ở gần người nói."
+            },
+            {
+              "id": "c2",
+              "text": "それ",
+              "translation": "cái đó",
+              "note": "それ dùng cho vật ở gần người nghe."
+            },
+            {
+              "id": "c3",
+              "text": "あれ",
+              "translation": "cái kia",
+              "note": "Đúng: vật ở xa cả người nói lẫn người nghe dùng あれ."
+            },
+            {
+              "id": "c4",
+              "text": "この",
+              "translation": "… này (phải có danh từ đi sau)",
+              "note": "この phải đi kèm danh từ, và chỉ vật ở gần."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-04",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：これは スマホですか。\nB：はい、（　　　）。",
+          "promptReading": "A：これは すまほですか。\nB：はい、（　　　）。",
+          "promptTranslation": "A: Cái này là điện thoại thông minh phải không?\nB: Vâng, （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "そうです",
+              "translation": "đúng vậy",
+              "note": "Đúng: はい đi với そうです (hoặc スマホです)."
+            },
+            {
+              "id": "c2",
+              "text": "ちがいます",
+              "translation": "không phải",
+              "note": "ちがいます là câu trả lời phủ định, đi với いいえ."
+            },
+            {
+              "id": "c3",
+              "text": "スマホじゃありません",
+              "translation": "không phải điện thoại thông minh",
+              "note": "じゃありません là phủ định, không đi với はい."
+            },
+            {
+              "id": "c4",
+              "text": "スマホですか",
+              "translation": "là điện thoại thông minh à?",
+              "note": "Câu trả lời không kết thúc bằng か."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-05",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：これは ノートですか。\nB：いいえ、（　　　）。",
+          "promptReading": "A：これは のーとですか。\nB：いいえ、（　　　）。",
+          "promptTranslation": "A: Cái này là quyển vở phải không?\nB: Không, （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "そうです",
+              "translation": "đúng vậy",
+              "note": "そうです là khẳng định, đi với はい."
+            },
+            {
+              "id": "c2",
+              "text": "ノートです",
+              "translation": "là quyển vở",
+              "note": "ノートです là khẳng định, mâu thuẫn với いいえ."
+            },
+            {
+              "id": "c3",
+              "text": "ノートじゃありません",
+              "translation": "không phải quyển vở",
+              "note": "Đúng: いいえ đi với N じゃありません (hoặc ちがいます)."
+            },
+            {
+              "id": "c4",
+              "text": "ノートですか",
+              "translation": "là quyển vở à?",
+              "note": "Câu trả lời không kết thúc bằng か."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-06",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：それは お茶ですか。\nB：いいえ、（　　　）。コーヒーです。",
+          "promptReading": "A：それは おちゃですか。\nB：いいえ、（　　　）。こーひーです。",
+          "promptTranslation": "A: Cái đó là trà phải không?\nB: Không, （　　　）. Là cà phê.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ちがいます",
+              "translation": "không phải",
+              "note": "Đúng: いいえ、ちがいます — không phải trà mà là cà phê."
+            },
+            {
+              "id": "c2",
+              "text": "そうです",
+              "translation": "đúng vậy",
+              "note": "そうです là khẳng định, mâu thuẫn với いいえ."
+            },
+            {
+              "id": "c3",
+              "text": "お茶です",
+              "translation": "là trà",
+              "note": "お茶です là khẳng định, mâu thuẫn với câu sau コーヒーです."
+            },
+            {
+              "id": "c4",
+              "text": "はい、お茶です",
+              "translation": "vâng, là trà",
+              "note": "Đã có いいえ rồi, không thêm はい."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-07",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：それは （　　　）ですか。\nB：これは はしです。",
+          "promptReading": "",
+          "promptTranslation": "A: Cái đó là （　　　）?\nB: Cái này là đôi đũa.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "なん",
+              "translation": "cái gì",
+              "note": "Đúng: hỏi tên đồ vật dùng なんですか."
+            },
+            {
+              "id": "c2",
+              "text": "なに",
+              "translation": "cái gì (nhưng không đứng trước です)",
+              "note": "なに đứng trước です thì đọc thành なん — không nói なにですか."
+            },
+            {
+              "id": "c3",
+              "text": "だれ",
+              "translation": "ai",
+              "note": "だれ hỏi người, câu trả lời là đồ vật (đôi đũa)."
+            },
+            {
+              "id": "c4",
+              "text": "どこ",
+              "translation": "ở đâu",
+              "note": "どこ hỏi nơi chốn, chưa học ở bài này."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-08",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：それは なんですか。\nB：（　　　）は はしです。",
+          "promptReading": "",
+          "promptTranslation": "A: Cái đó là cái gì?\nB: （　　　） là đôi đũa.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "これ",
+              "translation": "cái này",
+              "note": "Đúng: người hỏi nói それ (vật gần người nghe) thì người trả lời — đang cầm vật — nói これ."
+            },
+            {
+              "id": "c2",
+              "text": "それ",
+              "translation": "cái đó",
+              "note": "それ là vật gần người nghe; với B, vật đang ở gần chính mình."
+            },
+            {
+              "id": "c3",
+              "text": "あれ",
+              "translation": "cái kia",
+              "note": "あれ chỉ dùng khi vật ở xa cả hai người."
+            },
+            {
+              "id": "c4",
+              "text": "この",
+              "translation": "… này (phải có danh từ đi sau)",
+              "note": "この phải đi kèm danh từ."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "b2-lua-chon",
+      "title": "Bài 2 · Câu 9–11 — A ですか、B ですか",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-09",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "（字は「ぬ」です。）\nA：「ぬ」ですか、「ね」ですか。\nB：（　　　）。",
+          "promptReading": "（じは「ぬ」です。）\nA：「ぬ」ですか、「ね」ですか。\nB：（　　　）。",
+          "promptTranslation": "(Chữ là ぬ.)\nA: Là chữ \"nu\" hay chữ \"ne\"?\nB: （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "はい、そうです",
+              "translation": "vâng, đúng vậy",
+              "note": "Câu hỏi lựa chọn không trả lời はい／そうです."
+            },
+            {
+              "id": "c2",
+              "text": "「ぬ」です",
+              "translation": "là chữ \"nu\"",
+              "note": "Đúng: chọn một vế rồi nói ～です."
+            },
+            {
+              "id": "c3",
+              "text": "いいえ、ちがいます",
+              "translation": "không, không phải",
+              "note": "Câu hỏi lựa chọn không trả lời いいえ／ちがいます."
+            },
+            {
+              "id": "c4",
+              "text": "「ね」です",
+              "translation": "là chữ \"ne\"",
+              "note": "Dạng trả lời đúng, nhưng chữ trong tranh là ぬ."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-10",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：チプさんは ベトナム人（　　　）、韓国人ですか。\nB：ベトナム人です。",
+          "promptReading": "A：ちぷさんは べとなむじん（　　　）、かんこくじんですか。\nB：べとなむじんです。",
+          "promptTranslation": "A: Chi Pu là người Việt Nam （　　　）, hay người Hàn Quốc?\nB: Người Việt Nam.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ですか",
+              "translation": "… phải không / hay",
+              "note": "Đúng: hai vế của câu hỏi lựa chọn đều kết thúc bằng ですか."
+            },
+            {
+              "id": "c2",
+              "text": "です",
+              "translation": "là",
+              "note": "です không có か thì vế đầu thành câu khẳng định, không còn là lựa chọn."
+            },
+            {
+              "id": "c3",
+              "text": "ですね",
+              "translation": "nhỉ",
+              "note": "ですね là hỏi lại để xác nhận, không dùng trong câu lựa chọn."
+            },
+            {
+              "id": "c4",
+              "text": "と",
+              "translation": "và",
+              "note": "と nối hai danh từ (\"và\"), không tạo câu hỏi lựa chọn."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-11",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：これは ボールペンですか、シャープペンシルですか。\nB：（　　　）。",
+          "promptReading": "A：これは ぼーるぺんですか、しゃーぷぺんしるですか。\nB：（　　　）。",
+          "promptTranslation": "A: Cái này là bút bi hay bút chì kim?\nB: （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "はい、ボールペンです",
+              "translation": "vâng, là bút bi",
+              "note": "Câu hỏi lựa chọn không dùng はい."
+            },
+            {
+              "id": "c2",
+              "text": "それは ボールペンです",
+              "translation": "cái đó là bút bi",
+              "note": "Đúng: chọn một vế, nói それは ～です (vật ở gần người hỏi)."
+            },
+            {
+              "id": "c3",
+              "text": "そうです",
+              "translation": "đúng vậy",
+              "note": "そうです không cho biết là A hay B."
+            },
+            {
+              "id": "c4",
+              "text": "いいえ、シャープペンシルじゃありません",
+              "translation": "không, không phải bút chì kim",
+              "note": "Câu hỏi lựa chọn không dùng いいえ, và câu này không nói nó là gì."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "b2-so-huu",
+      "title": "Bài 2 · Câu 12–15 — N1 の N2 (sở hữu)",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-12",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "（チプさんの かばんです。）\nこれは （　　　）です。",
+          "promptReading": "（ちぷさんの かばんです。）\nこれは （　　　）です。",
+          "promptTranslation": "(Túi của Chi Pu.)\nĐây là （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "チプさんの かばん",
+              "translation": "cái túi của Chi Pu",
+              "note": "Đúng: chủ sở hữu (N1) đứng trước の, đồ vật (N2) đứng sau."
+            },
+            {
+              "id": "c2",
+              "text": "かばんの チプさん",
+              "translation": "Chi Pu của cái túi",
+              "note": "Ngược trật tự: N1 là người sở hữu phải đứng trước."
+            },
+            {
+              "id": "c3",
+              "text": "チプさん かばん",
+              "translation": "(thiếu の)",
+              "note": "Thiếu の nối hai danh từ."
+            },
+            {
+              "id": "c4",
+              "text": "チプさんは かばん",
+              "translation": "Chi Pu là cái túi",
+              "note": "は không nối hai danh từ thành \"của\"."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-13",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：これは （　　　）の くつですか。\nB：しずかちゃんの くつです。",
+          "promptReading": "",
+          "promptTranslation": "A: Đây là đôi giày （　　　）?\nB: Là giày của Shizuka.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "だれ",
+              "translation": "của ai",
+              "note": "Đúng: câu trả lời là người sở hữu nên hỏi だれの (của ai)."
+            },
+            {
+              "id": "c2",
+              "text": "なん",
+              "translation": "về cái gì",
+              "note": "なんの hỏi nội dung / thể loại, không hỏi chủ sở hữu."
+            },
+            {
+              "id": "c3",
+              "text": "どれ",
+              "translation": "cái nào",
+              "note": "どれ là \"cái nào\", không đứng trước の để hỏi chủ."
+            },
+            {
+              "id": "c4",
+              "text": "あれ",
+              "translation": "cái kia",
+              "note": "あれ là chỉ thị từ, không phải từ để hỏi."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-14",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：だれの かばんですか。\nB：（　　　）。",
+          "promptReading": "",
+          "promptTranslation": "A: Cái túi này của ai?\nB: （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "わたしのです",
+              "translation": "của tôi",
+              "note": "Đúng: đã rõ là cái túi nên lược N2: わたしのです."
+            },
+            {
+              "id": "c2",
+              "text": "わたしです",
+              "translation": "là tôi",
+              "note": "わたしです là \"là tôi\" — thiếu の nên không còn nghĩa sở hữu."
+            },
+            {
+              "id": "c3",
+              "text": "わたし かばんです",
+              "translation": "(thiếu の)",
+              "note": "Thiếu の giữa わたし và かばん."
+            },
+            {
+              "id": "c4",
+              "text": "かばんの わたしです",
+              "translation": "(sai trật tự)",
+              "note": "Ngược trật tự: phải là わたしの かばん."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-15",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：あの 人は だれですか。\nB：ヒナタさん（　　　）かれしです。",
+          "promptReading": "A：あの ひとは だれですか。\nB：ひなたさん（　　　）かれしです。",
+          "promptTranslation": "A: Người kia là ai vậy?\nB: Là bạn trai （　　　） Hinata.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "の",
+              "translation": "của",
+              "note": "Đúng: ヒナタさんの かれし = bạn trai của Hinata."
+            },
+            {
+              "id": "c2",
+              "text": "は",
+              "translation": "(trợ từ chủ đề)",
+              "note": "は đánh dấu chủ đề, không nối hai danh từ."
+            },
+            {
+              "id": "c3",
+              "text": "か",
+              "translation": "(trợ từ nghi vấn)",
+              "note": "か dùng ở cuối câu hỏi."
+            },
+            {
+              "id": "c4",
+              "text": "も",
+              "translation": "cũng",
+              "note": "も = \"cũng\", không mang nghĩa sở hữu."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "b2-kono",
+      "title": "Bài 2 · Câu 16–18 — この・その・あの ＋ N",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-16",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "あれは レーさんの スマホです。\n＝ （　　　）スマホは レーさんのです。",
+          "promptReading": "あれは れーさんの すまほです。\n＝ （　　　）すまほは れーさんのです。",
+          "promptTranslation": "Cái kia là điện thoại của Lê.\n= Chiếc điện thoại （　　　） là của Lê.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "この",
+              "translation": "này",
+              "note": "この là \"này\", vật ở gần người nói — câu gốc dùng あれ."
+            },
+            {
+              "id": "c2",
+              "text": "その",
+              "translation": "đó",
+              "note": "その là \"đó\", vật ở gần người nghe."
+            },
+            {
+              "id": "c3",
+              "text": "あの",
+              "translation": "kia",
+              "note": "Đúng: あれ (đứng một mình) đổi thành あの ＋ danh từ."
+            },
+            {
+              "id": "c4",
+              "text": "あれ",
+              "translation": "cái kia (đứng một mình)",
+              "note": "あれ không đứng trước danh từ — phải là あの."
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-17",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "（車は 遠い ところに あります。）\nA：（　　　）車は レーさんのですか。\nB：いいえ、レーさんのじゃありません。",
+          "promptReading": "（くるまは とおい ところに あります。）\nA：（　　　）くるまは れーさんのですか。\nB：いいえ、れーさんのじゃありません。",
+          "promptTranslation": "(Chiếc ô tô ở chỗ xa.)\nA: Chiếc ô tô （　　　） là của Lê phải không?\nB: Không, không phải của Lê.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "あれ",
+              "translation": "cái kia",
+              "note": "あれ đứng một mình, không đứng trước danh từ 車."
+            },
+            {
+              "id": "c2",
+              "text": "あの",
+              "translation": "kia",
+              "note": "Đúng: vật ở xa, có danh từ đi sau nên dùng あの."
+            },
+            {
+              "id": "c3",
+              "text": "この",
+              "translation": "này",
+              "note": "この chỉ vật ở gần người nói."
+            },
+            {
+              "id": "c4",
+              "text": "それ",
+              "translation": "cái đó",
+              "note": "それ đứng một mình và chỉ vật gần người nghe."
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-18",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：その かばんは だれのですか。\nB：（　　　）かばんは わたしのです。",
+          "promptReading": "",
+          "promptTranslation": "A: Cái túi đó là của ai?\nB: Cái túi （　　　） là của tôi.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "この",
+              "translation": "này",
+              "note": "Đúng: A nói その (gần người nghe) thì B — đang cầm túi — nói この."
+            },
+            {
+              "id": "c2",
+              "text": "その",
+              "translation": "đó",
+              "note": "その là vật gần người nghe; với B, cái túi ở gần chính mình."
+            },
+            {
+              "id": "c3",
+              "text": "あの",
+              "translation": "kia",
+              "note": "あの dùng khi vật ở xa cả hai."
+            },
+            {
+              "id": "c4",
+              "text": "これ",
+              "translation": "cái này (đứng một mình)",
+              "note": "これ không đứng trước danh từ — phải là この."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "b2-noi-dung",
+      "title": "Bài 2 · Câu 19–20 — N1 の N2 (nội dung), 何の",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-19",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：これは （　　　）の 雑誌ですか。\nB：これは バイトの 雑誌です。",
+          "promptReading": "A：これは （　　　）の ざっしですか。\nB：これは ばいとの ざっしです。",
+          "promptTranslation": "A: Đây là tạp chí （　　　）?\nB: Đây là tạp chí về việc làm thêm.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "なん",
+              "translation": "về cái gì",
+              "note": "Đúng: hỏi nội dung của tạp chí dùng 何の (なんの)."
+            },
+            {
+              "id": "c2",
+              "text": "だれ",
+              "translation": "của ai",
+              "note": "だれの hỏi chủ sở hữu, câu trả lời lại là nội dung (việc làm thêm)."
+            },
+            {
+              "id": "c3",
+              "text": "どれ",
+              "translation": "cái nào",
+              "note": "どれ là \"cái nào\", không đứng trước の."
+            },
+            {
+              "id": "c4",
+              "text": "なに",
+              "translation": "cái gì (nhưng không đứng trước の)",
+              "note": "何 đứng trước の đọc là なん: なんの雑誌."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "b2-20",
+          "skill": "grammar",
+          "prompt": "",
+          "promptJapanese": "A：それは 何の 漫画ですか。\nB：これは （　　　）。",
+          "promptReading": "A：それは なんの まんがですか。\nB：これは （　　　）。",
+          "promptTranslation": "A: Đó là truyện tranh về cái gì?\nB: Đây là （　　　）.",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "サッカーの 漫画です",
+              "translation": "truyện tranh về bóng đá",
+              "note": "Đúng: 何の hỏi nội dung, trả lời bằng nội dung: サッカーの漫画."
+            },
+            {
+              "id": "c2",
+              "text": "わたしの 漫画です",
+              "translation": "truyện tranh của tôi",
+              "note": "わたしの trả lời \"của ai\" — câu hỏi 何の hỏi nội dung."
+            },
+            {
+              "id": "c3",
+              "text": "はい、漫画です",
+              "translation": "vâng, là truyện tranh",
+              "note": "Câu hỏi có từ để hỏi (何) không trả lời はい."
+            },
+            {
+              "id": "c4",
+              "text": "漫画の サッカーです",
+              "translation": "bóng đá của truyện tranh",
+              "note": "Ngược trật tự: nội dung (N1) đứng trước の."
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}

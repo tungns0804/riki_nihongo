@@ -1,0 +1,736 @@
+{
+  "id": "01-doc-hieu",
+  "name": "Đọc hiểu · ジュースをお願いします",
+  "description": "Warming up 2: gọi món ở quán, đọc giá trên thực đơn (số đếm 100–1000, 円) — 12 câu trắc nghiệm, kèm TIP hỏi món ngon ở nhà hàng.",
+  "kind": "reading",
+  "parent": "",
+  "group": "",
+  "passages": [
+    {
+      "id": "0fefd70334a08a72",
+      "title": "ジュースをお願いします",
+      "paragraphs": [
+        "客：ジュースをおねがいします。",
+        "店員：いらっしゃいませ。メニューです。どうぞ。",
+        "メニュー：コーヒー 300円・紅茶 300円・ジュース 350円・ビール 400円・アイスクリーム 350円・サンドイッチ 600円・ハンバーガー 350円・スパゲッティ 700円・カレー 750円・サラダ 400円",
+        "客：ビールとサンドイッチをください。（ビールとサンドイッチをおねがいします。）",
+        "客：いくらですか。",
+        "店員：1000円です。"
+      ],
+      "translation": [
+        "Khách: Cho tôi nước ép.",
+        "Nhân viên: Xin chào quý khách. Thực đơn đây ạ. Mời quý khách.",
+        "Thực đơn: cà phê 300 yên · hồng trà 300 yên · nước ép 350 yên · bia 400 yên · kem 350 yên · bánh sandwich 600 yên · hamburger 350 yên · mì spaghetti 700 yên · cơm cà ri 750 yên · salad 400 yên.",
+        "Khách: Cho tôi bia và bánh sandwich.",
+        "Khách: Bao nhiêu tiền vậy?",
+        "Nhân viên: 1000 yên ạ. (PDF để trống số tiền: bia 400 ＋ sandwich 600 = 1000 yên.)"
+      ],
+      "vocabulary": [
+        {
+          "id": "8dfb144d0796c204",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "円",
+          "reading": "えん",
+          "vietnamese": "yên (tiền Nhật)",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "3049f66baf220d12",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "ドン",
+          "reading": "",
+          "vietnamese": "đồng (tiền Việt Nam)",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "95b5fb1f016b4790",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "ドル",
+          "reading": "",
+          "vietnamese": "đô la (USD)",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "17608ebe7c2bb28e",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "いくらですか",
+          "reading": "",
+          "vietnamese": "bao nhiêu tiền?",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "7df93a52ca1e79b1",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "いらっしゃいませ",
+          "reading": "",
+          "vietnamese": "xin chào quý khách",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "39deba737cb91580",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "どうぞ",
+          "reading": "",
+          "vietnamese": "xin mời",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "08f8c7f95fb6e98c",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "～をください",
+          "reading": "",
+          "vietnamese": "cho tôi ~",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "d9fa68454d55f29c",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "～をおねがいします",
+          "reading": "",
+          "vietnamese": "cho tôi ~ (lịch sự hơn ください)",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "7ddfc5e44b82f20d",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "メニュー",
+          "reading": "",
+          "vietnamese": "thực đơn",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "fd239d2c29adee5f",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "紅茶",
+          "reading": "こうちゃ",
+          "vietnamese": "hồng trà",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "6f5b25d1583b850f",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "百",
+          "reading": "ひゃく",
+          "vietnamese": "100 — 300 さんびゃく · 600 ろっぴゃく · 800 はっぴゃく",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "9667e4e7ea690b31",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "千",
+          "reading": "せん",
+          "vietnamese": "1000",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "4a50ba0d355ea580",
+          "skill": "reading",
+          "prompt": "Cho tôi bia và bánh sandwich. Bao nhiêu tiền?",
+          "promptJapanese": "ビールとサンドイッチをください。いくらですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "900円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "1000円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "1100円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "1300円",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "ビール 400円 ＋ サンドイッチ 600円 ＝ 1000円 (せんえん).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "793bfa1174faad10",
+          "skill": "reading",
+          "prompt": "Cho tôi cà phê và cơm cà ri. Bao nhiêu tiền?",
+          "promptJapanese": "コーヒーとカレーをおねがいします。いくらですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "1000円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "1050円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "1100円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "1150円",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "コーヒー 300円 ＋ カレー 750円 ＝ 1050円 (せんごじゅうえん).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "35a2f9bb63eb35c7",
+          "skill": "reading",
+          "prompt": "Cho tôi hamburger, salad và nước ép. Bao nhiêu tiền?",
+          "promptJapanese": "ハンバーガーとサラダとジュースをください。いくらですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "1050円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "1100円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "1150円",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "750円",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "ハンバーガー 350円 ＋ サラダ 400円 ＋ ジュース 350円 ＝ 1100円.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "fbfc1946df562f7d",
+          "skill": "reading",
+          "prompt": "Món nào giá 350 yên?",
+          "promptJapanese": "350円のものはどれですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "紅茶",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "ビール",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "アイスクリーム",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "サラダ",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Thực đơn: アイスクリーム 350円 (cùng giá với ジュース và ハンバーガー). 紅茶 300円, ビール và サラダ 400円.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "15a11b214c0b4827",
+          "skill": "reading",
+          "prompt": "Món nào đắt nhất?",
+          "promptJapanese": "いちばん高いものはどれですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "スパゲッティ",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "サンドイッチ",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "カレー",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "ビール",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "カレー 750円 là món đắt nhất; スパゲッティ 700円, サンドイッチ 600円, ビール 400円.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "f58fc7485ea26be5",
+          "skill": "reading",
+          "prompt": "\"600円\" đọc thế nào?",
+          "promptJapanese": "「600円」はどう読みますか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ろくひゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "ろっぴゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "ろくびゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "ろっひゃくえん",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "600 đọc ろっぴゃく (biến âm: ろく → ろっ, ひゃく → ぴゃく).",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "5e60d36dc70210ba",
+          "skill": "reading",
+          "prompt": "\"300円\" đọc thế nào?",
+          "promptJapanese": "「300円」はどう読みますか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "さんひゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "さんぴゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "さんびゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "さっぴゃくえん",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "300 đọc さんびゃく (ひゃく → びゃく). Cùng nhóm biến âm: 600 ろっぴゃく, 800 はっぴゃく.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "7446040c157ebfb2",
+          "skill": "reading",
+          "prompt": "Một đồng 500 yên và ba đồng 100 yên. Tất cả bao nhiêu tiền?",
+          "promptJapanese": "500円玉が1つと100円玉が3つです。ぜんぶでいくらですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ろっぴゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "ななひゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "はっぴゃくえん",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "きゅうひゃくえん",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Phần 復習 của PDF: 500 ＋ 100 × 3 ＝ 800円, đọc はっぴゃくえん.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "c1590a18f9887574",
+          "skill": "reading",
+          "prompt": "Câu nhân viên nói đầu tiên khi khách vào là câu nào?",
+          "promptJapanese": "店の人が最初に言うことばはどれですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "いらっしゃいませ",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "いくらですか",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "おねがいします",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "ください",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "いらっしゃいませ = xin chào quý khách. いくらですか, おねがいします, ください là lời của khách.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "be57efa527478d46",
+      "title": "TIP（レストラン）",
+      "paragraphs": [
+        "みなさん：すみません！何がおいしいですか？何が人気ですか？",
+        "店員：カレーがおいしいですよ。カレーが人気です。",
+        "みなさん：じゃ、それをください。（じゃ、それをおねがいします。）"
+      ],
+      "translation": [
+        "Mọi người: Xin lỗi (cho hỏi)! Món nào ngon ạ? Món nào được ưa chuộng ạ?",
+        "Nhân viên: Cơm cà ri ngon lắm ạ. Cà ri được nhiều người gọi nhất. (PDF để trống lời nhân viên — câu gợi ý tự viết.)",
+        "Mọi người: Vậy cho tôi món đó. (PDF in \"おねがしいます\" — đúng là おねがいします.)"
+      ],
+      "vocabulary": [
+        {
+          "id": "cb9bcc50dc2528b3",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "すみません",
+          "reading": "",
+          "vietnamese": "xin lỗi / cho hỏi (gọi nhân viên)",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "59ae9c4e94ec99c4",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "何",
+          "reading": "なに",
+          "vietnamese": "cái gì — 何が ～ですか: cái gì ~?",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "d3e1500191f1e9af",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "おいしい",
+          "reading": "",
+          "vietnamese": "ngon",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "70d50918605d034f",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "人気",
+          "reading": "にんき",
+          "vietnamese": "được ưa chuộng",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "e95f7d1228494bd5",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "店員",
+          "reading": "てんいん",
+          "vietnamese": "nhân viên cửa hàng",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "8e33277bcc3210b7",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "じゃ",
+          "reading": "",
+          "vietnamese": "vậy thì",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "id": "426c1869ba7c7212",
+          "number": 0,
+          "group": "",
+          "particle": "",
+          "japanese": "それ",
+          "reading": "",
+          "vietnamese": "cái đó",
+          "hanViet": "",
+          "examples": [],
+          "notes": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "b842e84bfd5d4e79",
+          "skill": "reading",
+          "prompt": "Khi gọi nhân viên, nói câu gì?",
+          "promptJapanese": "店員を呼ぶとき、何と言いますか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "いらっしゃいませ",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "すみません",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "どうぞ",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "いくらですか",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "すみません! là câu gọi nhân viên. いらっしゃいませ và どうぞ là lời của nhân viên.",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "f8b63797c402dd21",
+          "skill": "reading",
+          "prompt": "\"何が人気ですか\" nghĩa là gì?",
+          "promptJapanese": "「何が人気ですか」はどういう意味ですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "Món nào ngon?",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "Món nào được ưa chuộng?",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "Bao nhiêu tiền?",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "Món đó là gì?",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "人気 (にんき) = được ưa chuộng; 何が人気ですか = Món nào được ưa chuộng?",
+          "passage": [],
+          "passageTranslation": []
+        },
+        {
+          "id": "3a8115c157c4368e",
+          "skill": "reading",
+          "prompt": "\"それ\" trong \"じゃ、それをください\" là món gì?",
+          "promptJapanese": "「じゃ、それをください」の「それ」は何ですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "コーヒー",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "カレー",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "サラダ",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "ビール",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "それ chỉ món nhân viên vừa giới thiệu: カレー.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}

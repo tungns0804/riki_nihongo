@@ -124,12 +124,54 @@ export const MESSAGES = {
     vi: 'Từ vựng cải thiện, kanji, ngữ pháp cải thiện, đọc hiểu và nghe hiểu của Bài 50.',
     ja: '第50課の語彙強化・漢字・文法強化・読解・聴解。',
   },
-  // ── N5 (chuyển từ riki_n4) ──
-  'course.n5-bai-hoc.name': { vi: 'Bài học N5', ja: 'N5のレッスン' },
-  'course.n5-bai-hoc.short': { vi: 'Bài học N5', ja: 'N5レッスン' },
-  'course.n5-bai-hoc.desc': {
-    vi: 'Các bài học N5 theo chủ đề: lý thuyết, bảng từ để luyện và bài luyện tập — bắt đầu với số đếm.',
-    ja: 'テーマ別のN5レッスン：解説・練習用の語彙表・練習問題。まずは助数詞から。',
+  // ── N5: mỗi bài học một học phần ──
+  'course.n5-bai-2.name': { vi: 'Bài 2 : これ・それ・あれ', ja: '第2課：これ・それ・あれ' },
+  'course.n5-bai-2.short': { vi: 'Bài 2', ja: '第2課' },
+  'course.n5-bai-2.desc': {
+    vi: 'Chỉ thị từ これ・それ・あれ, câu hỏi lựa chọn, N1 の N2, この・その・あの; đọc hiểu gọi món và giá tiền.',
+    ja: '指示語「これ・それ・あれ」、選択疑問文、「N1のN2」、「この・その・あの」。読解は注文と値段。',
+  },
+  'course.n5-bai-4.name': { vi: 'Bài 4 : Thời gian', ja: '第4課：時間' },
+  'course.n5-bai-4.short': { vi: 'Bài 4', ja: '第4課' },
+  'course.n5-bai-4.desc': {
+    vi: 'Giờ phút, thứ trong tuần, thì của động từ, に・から・まで: từ vựng, kanji, ngữ pháp kèm luyện tập.',
+    ja: '時刻・曜日・動詞の時制・「に・から・まで」：語彙・漢字・文法と練習問題。',
+  },
+  'course.n5-bai-11.name': { vi: 'Bài 11', ja: '第11課' },
+  'course.n5-bai-11.short': { vi: 'Bài 11', ja: '第11課' },
+  'course.n5-bai-11.desc': {
+    vi: 'Kanji chỉ vị trí 1: 上 下 右 左 中.',
+    ja: '位置を表す漢字①：上・下・右・左・中。',
+  },
+  'course.n5-bai-12.name': { vi: 'Bài 12', ja: '第12課' },
+  'course.n5-bai-12.short': { vi: 'Bài 12', ja: '第12課' },
+  'course.n5-bai-12.desc': {
+    vi: 'Kanji chỉ vị trí 2: 後 前 外 入 出.',
+    ja: '位置を表す漢字②：後・前・外・入・出。',
+  },
+  'course.n5-bai-13.name': { vi: 'Bài 13', ja: '第13課' },
+  'course.n5-bai-13.short': { vi: 'Bài 13', ja: '第13課' },
+  'course.n5-bai-13.desc': {
+    vi: 'Kanji phương hướng 東 西 南 北 方 — đang có bài trắc nghiệm.',
+    ja: '方角の漢字「東・西・南・北・方」— 練習問題あり。',
+  },
+  'course.n5-bai-14.name': { vi: 'Bài 14', ja: '第14課' },
+  'course.n5-bai-14.short': { vi: 'Bài 14', ja: '第14課' },
+  'course.n5-bai-14.desc': {
+    vi: 'Kanji bộ phận cơ thể: 口 目 耳 手 足.',
+    ja: '体の部分の漢字：口・目・耳・手・足。',
+  },
+  'course.n5-bai-25.name': { vi: 'Bài 25 : Cuộc sống 3', ja: '第25課：生活3' },
+  'course.n5-bai-25.short': { vi: 'Bài 25', ja: '第25課' },
+  'course.n5-bai-25.desc': {
+    vi: '(もし)～たら, V1たら V2, (いくら)～ても: từ vựng, kanji, ngữ pháp kèm luyện tập.',
+    ja: '「(もし)～たら」「V1たらV2」「(いくら)～ても」：語彙・漢字・文法と練習問題。',
+  },
+  'course.n5-so-dem.name': { vi: 'Học số đếm tiếng Nhật', ja: '助数詞を学ぼう' },
+  'course.n5-so-dem.short': { vi: 'Số đếm', ja: '助数詞' },
+  'course.n5-so-dem.desc': {
+    vi: 'Chuyên đề số đếm: ～つ, ～枚, ～台, ～人, ～回 — lý thuyết, bảng cách đọc để luyện và bài luyện tập.',
+    ja: '助数詞の特集：～つ・～枚・～台・～人・～回 — 解説・読み方の練習表・練習問題。',
   },
   'course.combo-kanji-n5-n4.name': { vi: 'Combo Kanji N5-N4', ja: 'Combo Kanji N5-N4' },
   'course.combo-kanji-n5-n4.short': { vi: 'Kanji N5-N4', ja: '漢字 N5-N4' },

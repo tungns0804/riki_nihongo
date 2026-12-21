@@ -38,11 +38,18 @@ data-source/
 ├── n4-bai-50/                    Bài 50 : Khiêm nhường ngữ
 │   └── vocabulary/01-phan-1/
 │
-│   ── N5 (chuyển từ riki_n4) ──
-├── n5-bai-hoc/                   Bài học N5 — các bài theo chủ đề
-│   ├── vocabulary/  01-so-dem/ 04-bai-4-phan-1/ 25-bai-25-phan-1/
-│   ├── kanji/       04-buoi-4/ 11-buoi-11/ … 25-buoi-25/ (PDF "Khoá học Online N5 – Kanji")
-│   └── grammar/     01-so-dem/ 04-bai-4-phan-1/ 25-bai-25-phan-1/ (+ bài luyện tập con)
+│   ── N5: mỗi bài học một học phần, như N4 ──
+├── n5-bai-2/                     Bài 2 : これ・それ・あれ
+│   ├── grammar/     02-ngu-phap-phan-2/ (+ -luyen-tap)
+│   ├── reading/     01-doc-hieu/ (README)
+│   └── listening/   01-nghe-hieu/ (chưa có âm thanh)
+├── n5-bai-4/                     Bài 4 : Thời gian
+│   ├── vocabulary/01-tu-vung-phan-1/  kanji/01-kanji/
+│   └── grammar/01-ngu-phap-phan-1/ (+ -luyen-tap)
+├── n5-bai-11/ n5-bai-12/ n5-bai-14/   kanji/01-kanji/
+├── n5-bai-13/                    kanji/01-kanji/ (giữ chỗ) 01-kanji-trac-nghiem/
+├── n5-bai-25/                    Bài 25 : Cuộc sống 3 — như Bài 4
+├── n5-so-dem/                    Học số đếm — vocabulary/01-bang-so-dem/ grammar/01-so-dem/
 └── combo-kanji-n5-n4/            Combo Kanji N5-N4 — chỉ có Kanji: thẻ kanji, đề là bài con
     └── kanji/
         ├── 01-so-dem/ … 25-chu-khac/   bài thẻ (kanji.txt)
@@ -51,7 +58,10 @@ data-source/
 
 Cấp độ của học phần (N3 / N4 / N5) khai ở `level` trong `COURSES` của cả
 `course.config.ts` lẫn `scripts/generate-content.mjs`. Học phần N4 / N5 đặt tiền tố cấp
-độ vào tên thư mục (`n4-bai-26`, `n5-bai-hoc`).
+độ vào tên thư mục (`n4-bai-26`, `n5-bai-2`).
+
+Trong MỘT học phần, id bài không được trùng giữa các phần học: tiến độ tra theo id bài.
+Bài N5 đặt id theo phần học (`01-tu-vung-phan-1`, `01-kanji`, `01-ngu-phap-phan-1`).
 
 Tên thư mục học phần là `id` trong `COURSES` (`src/app/core/course/course.config.ts`),
 và cũng là đoạn đầu địa chỉ trang: `data-source/btvn-co-ban/vocabulary/01-danh-tu/` hiện

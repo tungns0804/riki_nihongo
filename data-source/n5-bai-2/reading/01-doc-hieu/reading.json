@@ -1,0 +1,207 @@
+{
+  "passages": [
+    {
+      "title": "ジュースをお願いします",
+      "paragraphs": [
+        "客：ジュースをおねがいします。",
+        "店員：いらっしゃいませ。メニューです。どうぞ。",
+        "メニュー：コーヒー 300円・紅茶 300円・ジュース 350円・ビール 400円・アイスクリーム 350円・サンドイッチ 600円・ハンバーガー 350円・スパゲッティ 700円・カレー 750円・サラダ 400円",
+        "客：ビールとサンドイッチをください。（ビールとサンドイッチをおねがいします。）",
+        "客：いくらですか。",
+        "店員：1000円です。"
+      ],
+      "translation": [
+        "Khách: Cho tôi nước ép.",
+        "Nhân viên: Xin chào quý khách. Thực đơn đây ạ. Mời quý khách.",
+        "Thực đơn: cà phê 300 yên · hồng trà 300 yên · nước ép 350 yên · bia 400 yên · kem 350 yên · bánh sandwich 600 yên · hamburger 350 yên · mì spaghetti 700 yên · cơm cà ri 750 yên · salad 400 yên.",
+        "Khách: Cho tôi bia và bánh sandwich.",
+        "Khách: Bao nhiêu tiền vậy?",
+        "Nhân viên: 1000 yên ạ. (PDF để trống số tiền: bia 400 ＋ sandwich 600 = 1000 yên.)"
+      ],
+      "vocabulary": [
+        "円 (えん),yên (tiền Nhật)",
+        "ドン,đồng (tiền Việt Nam)",
+        "ドル,đô la (USD)",
+        "いくらですか,bao nhiêu tiền?",
+        "いらっしゃいませ,xin chào quý khách",
+        "どうぞ,xin mời",
+        "～をください,cho tôi ~",
+        "～をおねがいします,cho tôi ~ (lịch sự hơn ください)",
+        "メニュー,thực đơn",
+        "紅茶 (こうちゃ),hồng trà",
+        "百 (ひゃく),100 — 300 さんびゃく · 600 ろっぴゃく · 800 はっぴゃく",
+        "千 (せん),1000"
+      ],
+      "questions": [
+        {
+          "promptJapanese": "ビールとサンドイッチをください。いくらですか。",
+          "prompt": "Cho tôi bia và bánh sandwich. Bao nhiêu tiền?",
+          "choices": [
+            "900円",
+            "1000円",
+            "1100円",
+            "1300円"
+          ],
+          "answer": 2,
+          "explanation": "ビール 400円 ＋ サンドイッチ 600円 ＝ 1000円 (せんえん)."
+        },
+        {
+          "promptJapanese": "コーヒーとカレーをおねがいします。いくらですか。",
+          "prompt": "Cho tôi cà phê và cơm cà ri. Bao nhiêu tiền?",
+          "choices": [
+            "1000円",
+            "1050円",
+            "1100円",
+            "1150円"
+          ],
+          "answer": 2,
+          "explanation": "コーヒー 300円 ＋ カレー 750円 ＝ 1050円 (せんごじゅうえん)."
+        },
+        {
+          "promptJapanese": "ハンバーガーとサラダとジュースをください。いくらですか。",
+          "prompt": "Cho tôi hamburger, salad và nước ép. Bao nhiêu tiền?",
+          "choices": [
+            "1050円",
+            "1100円",
+            "1150円",
+            "750円"
+          ],
+          "answer": 2,
+          "explanation": "ハンバーガー 350円 ＋ サラダ 400円 ＋ ジュース 350円 ＝ 1100円."
+        },
+        {
+          "promptJapanese": "350円のものはどれですか。",
+          "prompt": "Món nào giá 350 yên?",
+          "choices": [
+            "紅茶",
+            "ビール",
+            "アイスクリーム",
+            "サラダ"
+          ],
+          "answer": 3,
+          "explanation": "Thực đơn: アイスクリーム 350円 (cùng giá với ジュース và ハンバーガー). 紅茶 300円, ビール và サラダ 400円."
+        },
+        {
+          "promptJapanese": "いちばん高いものはどれですか。",
+          "prompt": "Món nào đắt nhất?",
+          "choices": [
+            "スパゲッティ",
+            "サンドイッチ",
+            "カレー",
+            "ビール"
+          ],
+          "answer": 3,
+          "explanation": "カレー 750円 là món đắt nhất; スパゲッティ 700円, サンドイッチ 600円, ビール 400円."
+        },
+        {
+          "promptJapanese": "「600円」はどう読みますか。",
+          "prompt": "\"600円\" đọc thế nào?",
+          "choices": [
+            "ろくひゃくえん",
+            "ろっぴゃくえん",
+            "ろくびゃくえん",
+            "ろっひゃくえん"
+          ],
+          "answer": 2,
+          "explanation": "600 đọc ろっぴゃく (biến âm: ろく → ろっ, ひゃく → ぴゃく)."
+        },
+        {
+          "promptJapanese": "「300円」はどう読みますか。",
+          "prompt": "\"300円\" đọc thế nào?",
+          "choices": [
+            "さんひゃくえん",
+            "さんぴゃくえん",
+            "さんびゃくえん",
+            "さっぴゃくえん"
+          ],
+          "answer": 3,
+          "explanation": "300 đọc さんびゃく (ひゃく → びゃく). Cùng nhóm biến âm: 600 ろっぴゃく, 800 はっぴゃく."
+        },
+        {
+          "promptJapanese": "500円玉が1つと100円玉が3つです。ぜんぶでいくらですか。",
+          "prompt": "Một đồng 500 yên và ba đồng 100 yên. Tất cả bao nhiêu tiền?",
+          "choices": [
+            "ろっぴゃくえん",
+            "ななひゃくえん",
+            "はっぴゃくえん",
+            "きゅうひゃくえん"
+          ],
+          "answer": 3,
+          "explanation": "Phần 復習 của PDF: 500 ＋ 100 × 3 ＝ 800円, đọc はっぴゃくえん."
+        },
+        {
+          "promptJapanese": "店の人が最初に言うことばはどれですか。",
+          "prompt": "Câu nhân viên nói đầu tiên khi khách vào là câu nào?",
+          "choices": [
+            "いらっしゃいませ",
+            "いくらですか",
+            "おねがいします",
+            "ください"
+          ],
+          "answer": 1,
+          "explanation": "いらっしゃいませ = xin chào quý khách. いくらですか, おねがいします, ください là lời của khách."
+        }
+      ]
+    },
+    {
+      "title": "TIP（レストラン）",
+      "paragraphs": [
+        "みなさん：すみません！何がおいしいですか？何が人気ですか？",
+        "店員：カレーがおいしいですよ。カレーが人気です。",
+        "みなさん：じゃ、それをください。（じゃ、それをおねがいします。）"
+      ],
+      "translation": [
+        "Mọi người: Xin lỗi (cho hỏi)! Món nào ngon ạ? Món nào được ưa chuộng ạ?",
+        "Nhân viên: Cơm cà ri ngon lắm ạ. Cà ri được nhiều người gọi nhất. (PDF để trống lời nhân viên — câu gợi ý tự viết.)",
+        "Mọi người: Vậy cho tôi món đó. (PDF in \"おねがしいます\" — đúng là おねがいします.)"
+      ],
+      "vocabulary": [
+        "すみません,xin lỗi / cho hỏi (gọi nhân viên)",
+        "何 (なに),cái gì — 何が ～ですか: cái gì ~?",
+        "おいしい,ngon",
+        "人気 (にんき),được ưa chuộng",
+        "店員 (てんいん),nhân viên cửa hàng",
+        "じゃ,vậy thì",
+        "それ,cái đó"
+      ],
+      "questions": [
+        {
+          "promptJapanese": "店員を呼ぶとき、何と言いますか。",
+          "prompt": "Khi gọi nhân viên, nói câu gì?",
+          "choices": [
+            "いらっしゃいませ",
+            "すみません",
+            "どうぞ",
+            "いくらですか"
+          ],
+          "answer": 2,
+          "explanation": "すみません! là câu gọi nhân viên. いらっしゃいませ và どうぞ là lời của nhân viên."
+        },
+        {
+          "promptJapanese": "「何が人気ですか」はどういう意味ですか。",
+          "prompt": "\"何が人気ですか\" nghĩa là gì?",
+          "choices": [
+            "Món nào ngon?",
+            "Món nào được ưa chuộng?",
+            "Bao nhiêu tiền?",
+            "Món đó là gì?"
+          ],
+          "answer": 2,
+          "explanation": "人気 (にんき) = được ưa chuộng; 何が人気ですか = Món nào được ưa chuộng?"
+        },
+        {
+          "promptJapanese": "「じゃ、それをください」の「それ」は何ですか。",
+          "prompt": "\"それ\" trong \"じゃ、それをください\" là món gì?",
+          "choices": [
+            "コーヒー",
+            "カレー",
+            "サラダ",
+            "ビール"
+          ],
+          "answer": 2,
+          "explanation": "それ chỉ món nhân viên vừa giới thiệu: カレー."
+        }
+      ]
+    }
+  ]
+}

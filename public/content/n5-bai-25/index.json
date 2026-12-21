@@ -1,0 +1,95 @@
+{
+  "course": {
+    "id": "n5-bai-25",
+    "name": "Bài 25 : Cuộc sống 3",
+    "level": "N5"
+  },
+  "generatedAt": "2026-12-21T05:56:43.554Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": [
+        {
+          "id": "01-tu-vung-phan-1",
+          "name": "Phần 1",
+          "description": "Cuộc sống 3: 13 từ — 考えます・着きます・年をとります・足ります, 田舎・意味・転勤…, もし (～たら) và lời chào khi chia tay.",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 13,
+          "order": 1,
+          "file": "vocabulary/01-tu-vung-phan-1.json",
+          "groups": [
+            {
+              "label": "01–04",
+              "title": "Động từ"
+            },
+            {
+              "label": "05–09",
+              "title": "Danh từ"
+            },
+            {
+              "label": "10",
+              "title": "Phó từ"
+            },
+            {
+              "label": "11–13",
+              "title": "Từ vựng hội thoại"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "units": [
+        {
+          "id": "01-kanji",
+          "name": "Kanji · Các chữ khác",
+          "description": "5 chữ: 毎 (mỗi), 回 (lần), 午 (giữa trưa — 午前・午後), 同 (giống), 立 (đứng).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 1,
+          "file": "kanji/01-kanji.json"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "units": [
+        {
+          "id": "01-ngu-phap-phan-1",
+          "name": "Phần 1",
+          "description": "Nếu ~ thì: (もし)～たら; khi / sau khi: V1たら、V2; dù ~ vẫn: (いくら)～ても.",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 3,
+          "order": 1,
+          "file": "grammar/01-ngu-phap-phan-1.json"
+        },
+        {
+          "id": "01-ngu-phap-phan-1-luyen-tap",
+          "name": "Luyện tập · Phần 1",
+          "description": "16 câu: chọn dạng ～たら (1–6), V1たら V2 (7–9), ～ても và いくら・もし (10–16).",
+          "kind": "test",
+          "parent": "01-ngu-phap-phan-1",
+          "group": "",
+          "itemCount": 16,
+          "order": 101,
+          "file": "grammar/01-ngu-phap-phan-1-luyen-tap.json"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "units": []
+    },
+    {
+      "id": "listening",
+      "units": []
+    }
+  ]
+}

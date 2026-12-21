@@ -1,0 +1,403 @@
+{
+  "id": "02-ngu-phap-phan-2",
+  "name": "Phần 2",
+  "description": "Chỉ thị từ これ・それ・あれ (câu hỏi xác nhận, なんですか), câu hỏi lựa chọn A ですか、B ですか, N1 の N2 (sở hữu và nội dung), この・その・あの ＋ N.",
+  "kind": "grammar",
+  "parent": "",
+  "group": "",
+  "points": [
+    {
+      "id": "5c45fec696bc5aa2",
+      "title": "これ・それ・あれ は N です。",
+      "summary": "Cái này / cái đó / cái kia là N",
+      "structures": [
+        "これ／それ／あれ ＋ は ＋ N です。",
+        "Hỏi xác nhận: これ／それ／あれ ＋ は ＋ N ですか。",
+        "Hỏi cái gì: これ／それ／あれ ＋ は ＋ なんですか。"
+      ],
+      "explanation": [
+        "これ, それ, あれ là chỉ thị từ, đứng một mình thay cho đồ vật.",
+        "これ (cái này): vật ở gần người nói. それ (cái đó): vật ở gần người nghe. あれ (cái kia): vật ở xa cả người nói lẫn người nghe.",
+        "Câu hỏi xác nhận thêm か vào cuối: これは N ですか (Cái này là N phải không?). Trả lời đúng: はい、そうです／はい、N です. Trả lời sai: いいえ、ちがいます／いいえ、N じゃありません／いいえ、N ではありません.",
+        "Câu hỏi cái gì: これはなんですか (Cái này là cái gì?). なん = cái gì; trả lời bằng tên đồ vật: それは はし です."
+      ],
+      "notes": [
+        "Người hỏi dùng これ (vật gần mình) thì người trả lời đứng đối diện dùng それ, và ngược lại; あれ thì hai bên đều dùng あれ.",
+        "じゃありません là cách nói thường ngày, ではありません trang trọng hơn — nghĩa như nhau.",
+        "PDF in câu 2 của ví dụ xác nhận là \"これはノートです\" (thiếu か) và khung 1.2 dịch \"Cái đó là N cái gì?\" — ở đây đã sửa thành これはノートですか và \"Cái đó là cái gì?\"."
+      ],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "これ・それ・あれ は N です",
+          "detail": "Nói đồ vật ở gần mình, gần người nghe hay ở xa cả hai.",
+          "examples": [
+            {
+              "id": "2893925b15080043",
+              "japanese": "これはりんごです。",
+              "reading": "これはりんごです。",
+              "vietnamese": "Cái này là quả táo.",
+              "note": "Tranh PDF: quả táo trong tay người nói."
+            },
+            {
+              "id": "26c6b6f927024ac0",
+              "japanese": "それはりんごです。",
+              "reading": "それはりんごです。",
+              "vietnamese": "Cái đó là quả táo.",
+              "note": "Tranh PDF: quả táo trong tay người nghe."
+            },
+            {
+              "id": "99c215242b04a9f5",
+              "japanese": "あれはりんごです。",
+              "reading": "あれはりんごです。",
+              "vietnamese": "Cái kia là quả táo.",
+              "note": "Tranh PDF: quả táo ở xa cả hai người."
+            },
+            {
+              "id": "549b6c6f0cad4b3d",
+              "japanese": "これはビールです。",
+              "reading": "これはびーるです。",
+              "vietnamese": "Cái này là bia.",
+              "note": "例文 PDF: người đàn ông nói về cốc bia trước mặt mình — PDF để trống, đáp án gợi ý tự viết."
+            },
+            {
+              "id": "ccf9cfeb5c002c3d",
+              "japanese": "あれはテレビです。",
+              "reading": "あれはてれびです。",
+              "vietnamese": "Cái kia là cái tivi.",
+              "note": "例文 PDF: cậu bé chỉ vào cái tivi ở xa — PDF để trống, đáp án gợi ý tự viết."
+            }
+          ]
+        },
+        {
+          "id": "u2",
+          "title": "Câu hỏi xác nhận: ～ですか",
+          "detail": "Hỏi \"có phải là N không?\", trả lời はい／いいえ.",
+          "examples": [
+            {
+              "id": "1e3805fb453cc51b",
+              "japanese": "A：これはスマホですか。\nB：はい、そうです。",
+              "reading": "A：これはすまほですか。\nB：はい、そうです。",
+              "vietnamese": "A: Cái này là điện thoại thông minh phải không?\nB: Vâng, đúng vậy.",
+              "note": ""
+            },
+            {
+              "id": "024e57c7694ed6a9",
+              "japanese": "A：これはスマホですか。\nB：はい、スマホです。",
+              "reading": "A：これはすまほですか。\nB：はい、すまほです。",
+              "vietnamese": "A: Cái này là điện thoại thông minh phải không?\nB: Vâng, là điện thoại thông minh.",
+              "note": ""
+            },
+            {
+              "id": "eeb068e4f6668247",
+              "japanese": "A：これはノートですか。\nB：いいえ、ちがいます。",
+              "reading": "A：これはのーとですか。\nB：いいえ、ちがいます。",
+              "vietnamese": "A: Cái này là quyển vở phải không?\nB: Không, không phải.",
+              "note": "PDF để trống câu trả lời — đáp án gợi ý tự viết."
+            },
+            {
+              "id": "4f6535f9282a4e2d",
+              "japanese": "A：これはノートですか。\nB：いいえ、ノートじゃありません。",
+              "reading": "A：これはのーとですか。\nB：いいえ、のーとじゃありません。",
+              "vietnamese": "A: Cái này là quyển vở phải không?\nB: Không, không phải quyển vở.",
+              "note": "PDF để trống câu trả lời — đáp án gợi ý tự viết."
+            },
+            {
+              "id": "6a2b8c84519b2252",
+              "japanese": "A：それはお茶ですか。\nB：いいえ、お茶じゃありません。コーヒーです。",
+              "reading": "A：それはおちゃですか。\nB：いいえ、おちゃじゃありません。こーひーです。",
+              "vietnamese": "A: Cái đó là trà phải không?\nB: Không, không phải trà. Là cà phê.",
+              "note": "Luyện tập 1 · đáp án gợi ý tự viết (PDF không in đáp án)."
+            },
+            {
+              "id": "fcde0db19c9d3ac9",
+              "japanese": "A：それはお茶ですか。\nB：はい、そうです。",
+              "reading": "A：それはおちゃですか。\nB：はい、そうです。",
+              "vietnamese": "A: Cái đó là trà phải không?\nB: Vâng, đúng vậy.",
+              "note": "Luyện tập 2 · đáp án gợi ý tự viết."
+            }
+          ]
+        },
+        {
+          "id": "u3",
+          "title": "Câu hỏi cái gì: なんですか",
+          "detail": "Hỏi tên đồ vật; trả lời bằng chính tên đó, không dùng はい／いいえ.",
+          "examples": [
+            {
+              "id": "d08906c8ecca2c09",
+              "japanese": "A：それはなんですか。\nB：これははしです。",
+              "reading": "A：それはなんですか。\nB：これははしです。",
+              "vietnamese": "A: Cái đó là cái gì?\nB: Cái này là đôi đũa.",
+              "note": ""
+            },
+            {
+              "id": "9a9cf7c09aba9335",
+              "japanese": "A：これはなんですか。\nB：それははしです。",
+              "reading": "A：これはなんですか。\nB：それははしです。",
+              "vietnamese": "A: Cái này là cái gì?\nB: Cái đó là đôi đũa.",
+              "note": ""
+            },
+            {
+              "id": "357932ca14f9abaa",
+              "japanese": "A：あれはなんですか。\nB：あれははしです。",
+              "reading": "A：あれはなんですか。\nB：あれははしです。",
+              "vietnamese": "A: Cái kia là cái gì?\nB: Cái kia là đôi đũa.",
+              "note": ""
+            },
+            {
+              "id": "710fccbe6eb5dd2b",
+              "japanese": "A：あれはなんですか。\nB：あれはスマホです。",
+              "reading": "A：あれはなんですか。\nB：あれはすまほです。",
+              "vietnamese": "A: Cái kia là cái gì?\nB: Cái kia là điện thoại thông minh.",
+              "note": "Luyện tập 3 · đáp án gợi ý tự viết."
+            },
+            {
+              "id": "ee37328292b639ab",
+              "japanese": "A：あれはテレビですか。\nB：いいえ、あれはパソコンです。",
+              "reading": "A：あれはてれびですか。\nB：いいえ、あれはぱそこんです。",
+              "vietnamese": "A: Cái kia là cái tivi phải không?\nB: Không, cái kia là máy tính.",
+              "note": "Luyện tập 4 · câu tự viết theo khung ＿は＿ですか／＿は＿です."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f9ac0a1da19592e",
+      "title": "A ですか、B ですか。",
+      "summary": "Là A hay là B?",
+      "structures": [
+        "A ですか、B ですか。",
+        "Trả lời: A です。／B です。"
+      ],
+      "explanation": [
+        "Câu hỏi lựa chọn: đưa ra hai khả năng A và B, mỗi vế đều kết thúc bằng ですか.",
+        "Trả lời bằng cách chọn một vế rồi nói ～です."
+      ],
+      "notes": [
+        "Không trả lời はい／いいえ, cũng không dùng そうです — người hỏi muốn biết là A hay B chứ không hỏi đúng / sai.",
+        "PDF in câu ボールペン là hai câu tách bằng 。 — câu lựa chọn nối hai vế bằng 、: ボールペンですか、シャープペンシルですか."
+      ],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "A ですか、B ですか。",
+          "detail": "",
+          "examples": [
+            {
+              "id": "4062f160bc319525",
+              "japanese": "A：これは６ですか、９ですか。\nB：６です。",
+              "reading": "A：これはろくですか、きゅうですか。\nB：ろくです。",
+              "vietnamese": "A: Đây là số 6 hay số 9?\nB: Số 6.",
+              "note": "Câu ở tên mục của PDF: \"Đây là số 6 hay số 9?\"."
+            },
+            {
+              "id": "fa59bd497d740d12",
+              "japanese": "A：「ぬ」ですか、「ね」ですか。\nB：「ぬ」です。",
+              "reading": "A：「ぬ」ですか、「ね」ですか。\nB：「ぬ」です。",
+              "vietnamese": "A: Là chữ \"nu\" hay chữ \"ne\"?\nB: Chữ \"nu\".",
+              "note": "Luyện tập · tranh PDF: con thỏ băn khoăn trước chữ ぬ. PDF viết hai lựa chọn bằng romaji nu / ne."
+            },
+            {
+              "id": "6a7c435a6e3c8fa2",
+              "japanese": "A：チプさんはベトナム人ですか、韓国人ですか。\nB：ベトナム人です。",
+              "reading": "A：ちぷさんはべとなむじんですか、かんこくじんですか。\nB：べとなむじんです。",
+              "vietnamese": "A: Chi Pu là người Việt Nam hay người Hàn Quốc?\nB: Người Việt Nam.",
+              "note": "Luyện tập · điền ですか vào hai chỗ trống."
+            },
+            {
+              "id": "12b199bf942e3662",
+              "japanese": "A：これはボールペンですか、シャープペンシルですか。\nB：それはボールペンです。",
+              "reading": "A：これはぼーるぺんですか、しゃーぷぺんしるですか。\nB：それはぼーるぺんです。",
+              "vietnamese": "A: Cái này là bút bi hay bút chì kim?\nB: Cái đó là bút bi.",
+              "note": "Luyện tập · đáp án gợi ý tự viết theo tranh (PDF không in đáp án)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "943305adf28d18a5",
+      "title": "N1 の N2 です。",
+      "summary": "(Là) N2 của N1 — sở hữu",
+      "structures": [
+        "N1 の N2 です。",
+        "Hỏi: だれの N2 ですか。",
+        "Lược N2: N1 のです。"
+      ],
+      "explanation": [
+        "の nối hai danh từ, N1 là chủ sở hữu của N2: わたしのかばん = cái túi của tôi.",
+        "N1 là danh từ chỉ người, con vật, tổ chức (công ty, trường…).",
+        "Hỏi chủ sở hữu dùng だれ (ai): だれのかばんですか (Túi của ai?).",
+        "Khi đã rõ đang nói về đồ vật nào thì lược N2: わたしのです (Của tôi)."
+      ],
+      "notes": [
+        "Trật tự ngược với tiếng Việt: \"túi của tôi\" là わたしのかばん, không phải かばんのわたし."
+      ],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "N1 の N2 です。",
+          "detail": "",
+          "examples": [
+            {
+              "id": "b9a0def9c5069f67",
+              "japanese": "A：だれのかばんですか。\nB：わたしのです。",
+              "reading": "A：だれのかばんですか。\nB：わたしのです。",
+              "vietnamese": "A: Cái túi này của ai?\nB: Của tôi.",
+              "note": ""
+            },
+            {
+              "id": "0e0d2f775f938f8b",
+              "japanese": "これはチプさんのかばんです。",
+              "reading": "これはちぷさんのかばんです。",
+              "vietnamese": "Đây là cái túi của Chi Pu.",
+              "note": "Luyện tập · tranh PDF: một chiếc túi xách và ảnh Chi Pu — đáp án gợi ý tự viết."
+            },
+            {
+              "id": "1f4ce7aa9add257e",
+              "japanese": "A：これはだれのくつですか。\nB：しずかちゃんのくつです。",
+              "reading": "A：これはだれのくつですか。\nB：しずかちゃんのくつです。",
+              "vietnamese": "A: Đây là đôi giày của ai?\nB: Là giày của Shizuka.",
+              "note": "Luyện tập · tranh PDF: Nobita cầm đôi giày, Shizuka cười — đáp án gợi ý tự viết."
+            },
+            {
+              "id": "d6a337cf2f0a02b0",
+              "japanese": "A：あの人はだれですか。\nB：ヒナタさんのかれしです。",
+              "reading": "A：あのひとはだれですか。\nB：ひなたさんのかれしです。",
+              "vietnamese": "A: Người kia là ai vậy?\nB: Là bạn trai của Hinata.",
+              "note": "Luyện tập · tranh PDF: Sakura hỏi về Naruto đang ăn mì — đáp án gợi ý tự viết."
+            },
+            {
+              "id": "94609f43934a2902",
+              "japanese": "これはわたしの本です。",
+              "reading": "これはわたしのほんです。",
+              "vietnamese": "Đây là quyển sách của tôi.",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "55bbb9b2b57db97b",
+      "title": "この／その／あの ＋ N1 は ～。",
+      "summary": "N1 này / đó / kia (là) ~",
+      "structures": [
+        "この／その／あの ＋ N1 ＋ は ～です。"
+      ],
+      "explanation": [
+        "この, その, あの luôn đứng TRƯỚC một danh từ để chỉ đồ vật đó: このかばん (cái túi này), そのかばん (cái túi đó), あのかばん (cái túi kia).",
+        "Khoảng cách như これ・それ・あれ: この gần người nói, その gần người nghe, あの xa cả hai.",
+        "Đổi câu: あれはレーさんのスマホです (Cái kia là điện thoại của Lê) ＝ あのスマホはレーさんのです (Chiếc điện thoại kia là của Lê)."
+      ],
+      "notes": [
+        "これ・それ・あれ đứng một mình, この・その・あの phải có danh từ đi sau: nói あのスマホは, không nói あれスマホは hay あのは."
+      ],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "この／その／あの ＋ N1 は ～。",
+          "detail": "",
+          "examples": [
+            {
+              "id": "62d745e8afbfda2f",
+              "japanese": "あれはレーさんのスマホです。",
+              "reading": "あれはれーさんのすまほです。",
+              "vietnamese": "Cái kia là điện thoại của Lê.",
+              "note": ""
+            },
+            {
+              "id": "b1d736f1dd1a6c6f",
+              "japanese": "あのスマホはレーさんのです。",
+              "reading": "あのすまほはれーさんのです。",
+              "vietnamese": "Chiếc điện thoại kia là của Lê.",
+              "note": ""
+            },
+            {
+              "id": "18451af98fde0ca3",
+              "japanese": "A：あの車はレーさんのですか。\nB：いいえ、レーさんのじゃありません。",
+              "reading": "A：あのくるまはれーさんのですか。\nB：いいえ、れーさんのじゃありません。",
+              "vietnamese": "A: Chiếc ô tô kia là của Lê phải không?\nB: Không, không phải của Lê.",
+              "note": "Luyện tập 1 · đáp án gợi ý tự viết."
+            },
+            {
+              "id": "51370e8271a0da70",
+              "japanese": "A：そのかばんはだれのですか。\nB：このかばんはわたしのです。",
+              "reading": "A：そのかばんはだれのですか。\nB：このかばんはわたしのです。",
+              "vietnamese": "A: Cái túi đó là của ai?\nB: Cái túi này là của tôi.",
+              "note": "Luyện tập 2 · đáp án gợi ý tự viết."
+            },
+            {
+              "id": "4c132418f09f83af",
+              "japanese": "A：このかさはだれのですか。\nB：そのかさはマイさんのです。",
+              "reading": "A：このかさはだれのですか。\nB：そのかさはまいさんのです。",
+              "vietnamese": "A: Cái ô này là của ai?\nB: Cái ô đó là của Mai.",
+              "note": "Luyện tập 3 · câu tự viết."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "56804a324d0d571e",
+      "title": "N1 の N2",
+      "summary": "N2 về N1 — nội dung, thể loại",
+      "structures": [
+        "N1 の N2",
+        "Hỏi: 何（なん）の N2 ですか。"
+      ],
+      "explanation": [
+        "の còn cho biết N2 thuộc loại gì, nói về cái gì: バイトの雑誌 = tạp chí về việc làm thêm, 日本語の本 = sách tiếng Nhật.",
+        "Hỏi nội dung / thể loại dùng 何の (なんの): 何の雑誌ですか (Tạp chí về cái gì?)."
+      ],
+      "notes": [
+        "Phân biệt: だれの N hỏi chủ sở hữu (của ai), 何の N hỏi nội dung (về cái gì)."
+      ],
+      "usages": [
+        {
+          "id": "u1",
+          "title": "N1 の N2",
+          "detail": "",
+          "examples": [
+            {
+              "id": "4b02432cfa6ebc2e",
+              "japanese": "これはバイトの雑誌です。",
+              "reading": "これはばいとのざっしです。",
+              "vietnamese": "Đây là tạp chí về việc làm thêm.",
+              "note": ""
+            },
+            {
+              "id": "f79ead83e30ca14b",
+              "japanese": "A：これは何の雑誌ですか。\nB：これはバイトの雑誌です。",
+              "reading": "A：これはなんのざっしですか。\nB：これはばいとのざっしです。",
+              "vietnamese": "A: Đây là tạp chí về cái gì?\nB: Đây là tạp chí về việc làm thêm.",
+              "note": ""
+            },
+            {
+              "id": "fc19b584cd954b5b",
+              "japanese": "これは日本語の本です。",
+              "reading": "これはにほんごのほんです。",
+              "vietnamese": "Đây là sách tiếng Nhật.",
+              "note": "Luyện tập 1 · câu tự viết."
+            },
+            {
+              "id": "88e9eb111405bd28",
+              "japanese": "A：それは何の漫画ですか。\nB：これはサッカーの漫画です。",
+              "reading": "A：それはなんのまんがですか。\nB：これはさっかーのまんがです。",
+              "vietnamese": "A: Đó là truyện tranh về cái gì?\nB: Đây là truyện tranh về bóng đá.",
+              "note": "Luyện tập 2 · đáp án gợi ý tự viết."
+            },
+            {
+              "id": "50b480632aef4174",
+              "japanese": "A：お～、それは何のCDですか。\nB：これは日本の歌のCDです。",
+              "reading": "A：お～、それはなんのしーでぃーですか。\nB：これはにほんのうたのしーでぃーです。",
+              "vietnamese": "A: Ồ, đó là đĩa CD gì thế?\nB: Đây là đĩa CD nhạc Nhật.",
+              "note": "Luyện tập 3 · câu tự viết."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

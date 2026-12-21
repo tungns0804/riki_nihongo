@@ -113,11 +113,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-11",
           "module": "kanji",
-          "unit": "11-buoi-11",
-          "name": "Buổi 11 · Vị trí 1",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 1",
+          "courseName": "Bài 11"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -144,11 +144,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-11",
           "module": "kanji",
-          "unit": "11-buoi-11",
-          "name": "Buổi 11 · Vị trí 1",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 1",
+          "courseName": "Bài 11"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -207,11 +207,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-11",
           "module": "kanji",
-          "unit": "11-buoi-11",
-          "name": "Buổi 11 · Vị trí 1",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 1",
+          "courseName": "Bài 11"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -1567,11 +1567,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-12",
           "module": "kanji",
-          "unit": "12-buoi-12",
-          "name": "Buổi 12 · Vị trí 2",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 2",
+          "courseName": "Bài 12"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -1788,11 +1788,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-12",
           "module": "kanji",
-          "unit": "12-buoi-12",
-          "name": "Buổi 12 · Vị trí 2",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 2",
+          "courseName": "Bài 12"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -1967,11 +1967,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-12",
           "module": "kanji",
-          "unit": "12-buoi-12",
-          "name": "Buổi 12 · Vị trí 2",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 2",
+          "courseName": "Bài 12"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -2252,11 +2252,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-25",
           "module": "kanji",
-          "unit": "25-buoi-25",
-          "name": "Buổi 25 · Các chữ khác",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Các chữ khác",
+          "courseName": "Bài 25 : Cuộc sống 3"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -2462,11 +2462,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-14",
           "module": "kanji",
-          "unit": "14-buoi-14",
-          "name": "Buổi 14 · Bộ phận",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Bộ phận",
+          "courseName": "Bài 14"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -2551,11 +2551,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-11",
           "module": "kanji",
-          "unit": "11-buoi-11",
-          "name": "Buổi 11 · Vị trí 1",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 1",
+          "courseName": "Bài 11"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -2620,11 +2620,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-25",
           "module": "kanji",
-          "unit": "25-buoi-25",
-          "name": "Buổi 25 · Các chữ khác",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Các chữ khác",
+          "courseName": "Bài 25 : Cuộc sống 3"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -2861,11 +2861,11 @@
           "courseName": "N3 JUNBI"
         },
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-25",
           "module": "kanji",
-          "unit": "25-buoi-25",
-          "name": "Buổi 25 · Các chữ khác",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Các chữ khác",
+          "courseName": "Bài 25 : Cuộc sống 3"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -3334,11 +3334,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-12",
           "module": "kanji",
-          "unit": "12-buoi-12",
-          "name": "Buổi 12 · Vị trí 2",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 2",
+          "courseName": "Bài 12"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -4059,11 +4059,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-11",
           "module": "kanji",
-          "unit": "11-buoi-11",
-          "name": "Buổi 11 · Vị trí 1",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 1",
+          "courseName": "Bài 11"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -4589,11 +4589,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-12",
           "module": "kanji",
-          "unit": "12-buoi-12",
-          "name": "Buổi 12 · Vị trí 2",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Vị trí 2",
+          "courseName": "Bài 12"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -5185,11 +5185,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-14",
           "module": "kanji",
-          "unit": "14-buoi-14",
-          "name": "Buổi 14 · Bộ phận",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Bộ phận",
+          "courseName": "Bài 14"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -5857,11 +5857,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-4",
           "module": "kanji",
-          "unit": "04-buoi-4",
-          "name": "Buổi 4 · Thời gian",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Thời gian",
+          "courseName": "Bài 4 : Thời gian"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -6067,11 +6067,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-4",
           "module": "kanji",
-          "unit": "04-buoi-4",
-          "name": "Buổi 4 · Thời gian",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Thời gian",
+          "courseName": "Bài 4 : Thời gian"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -6133,11 +6133,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-4",
           "module": "kanji",
-          "unit": "04-buoi-4",
-          "name": "Buổi 4 · Thời gian",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Thời gian",
+          "courseName": "Bài 4 : Thời gian"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -6687,11 +6687,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-25",
           "module": "kanji",
-          "unit": "25-buoi-25",
-          "name": "Buổi 25 · Các chữ khác",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Các chữ khác",
+          "courseName": "Bài 25 : Cuộc sống 3"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -6750,11 +6750,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-4",
           "module": "kanji",
-          "unit": "04-buoi-4",
-          "name": "Buổi 4 · Thời gian",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Thời gian",
+          "courseName": "Bài 4 : Thời gian"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -7429,11 +7429,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-4",
           "module": "kanji",
-          "unit": "04-buoi-4",
-          "name": "Buổi 4 · Thời gian",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Thời gian",
+          "courseName": "Bài 4 : Thời gian"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -7992,11 +7992,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-14",
           "module": "kanji",
-          "unit": "14-buoi-14",
-          "name": "Buổi 14 · Bộ phận",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Bộ phận",
+          "courseName": "Bài 14"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -8419,11 +8419,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-25",
           "module": "kanji",
-          "unit": "25-buoi-25",
-          "name": "Buổi 25 · Các chữ khác",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Các chữ khác",
+          "courseName": "Bài 25 : Cuộc sống 3"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -8836,11 +8836,11 @@
       "parts": [],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-14",
           "module": "kanji",
-          "unit": "14-buoi-14",
-          "name": "Buổi 14 · Bộ phận",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Bộ phận",
+          "courseName": "Bài 14"
         },
         {
           "course": "combo-kanji-n5-n4",
@@ -10198,11 +10198,11 @@
       ],
       "units": [
         {
-          "course": "n5-bai-hoc",
+          "course": "n5-bai-14",
           "module": "kanji",
-          "unit": "14-buoi-14",
-          "name": "Buổi 14 · Bộ phận",
-          "courseName": "Bài học N5"
+          "unit": "01-kanji",
+          "name": "Kanji · Bộ phận",
+          "courseName": "Bài 14"
         },
         {
           "course": "combo-kanji-n5-n4",

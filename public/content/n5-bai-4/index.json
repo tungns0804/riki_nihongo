@@ -1,0 +1,99 @@
+{
+  "course": {
+    "id": "n5-bai-4",
+    "name": "Bài 4 : Thời gian",
+    "level": "N5"
+  },
+  "generatedAt": "2026-12-21T05:56:43.551Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": [
+        {
+          "id": "01-tu-vung-phan-1",
+          "name": "Phần 1",
+          "description": "Thời gian: 47 từ — nơi chốn, động từ 起きます・寝ます・働きます…, cách nói giờ phút, các buổi và các ngày, thứ trong tuần.",
+          "kind": "vocabulary",
+          "parent": "",
+          "group": "",
+          "itemCount": 47,
+          "order": 1,
+          "file": "vocabulary/01-tu-vung-phan-1.json",
+          "groups": [
+            {
+              "label": "01–06",
+              "title": "Danh từ chỉ nơi chốn"
+            },
+            {
+              "label": "07–11",
+              "title": "Động từ"
+            },
+            {
+              "label": "12–17",
+              "title": "Cách nói giờ, phút"
+            },
+            {
+              "label": "18–43",
+              "title": "Danh từ chỉ thời gian"
+            },
+            {
+              "label": "44–47",
+              "title": "Danh từ khác"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kanji",
+      "units": [
+        {
+          "id": "01-kanji",
+          "name": "Kanji · Thời gian",
+          "description": "5 chữ của các thứ trong tuần: 日 (ngày, mặt trời), 月 (trăng), 火 (lửa), 水 (nước), 木 (cây).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 1,
+          "file": "kanji/01-kanji.json"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "units": [
+        {
+          "id": "01-ngu-phap-phan-1",
+          "name": "Phần 1",
+          "description": "Thời gian: nói giờ phút (～時～分です), thứ trong tuần (～曜日), thì của động từ (ます・ました・ません・ませんでした), N thời gian に V, N1 から N2 まで.",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 1,
+          "file": "grammar/01-ngu-phap-phan-1.json"
+        },
+        {
+          "id": "01-ngu-phap-phan-1-luyen-tap",
+          "name": "Luyện tập · Phần 1",
+          "description": "19 câu: chọn cách đọc giờ phút (1–8), thứ trong tuần (9–12), trợ từ に・から・まで và thì của động từ (13–19).",
+          "kind": "test",
+          "parent": "01-ngu-phap-phan-1",
+          "group": "",
+          "itemCount": 19,
+          "order": 101,
+          "file": "grammar/01-ngu-phap-phan-1-luyen-tap.json"
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "units": []
+    },
+    {
+      "id": "listening",
+      "units": []
+    }
+  ]
+}

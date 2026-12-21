@@ -1,0 +1,539 @@
+{
+  "sections": [
+    {
+      "id": "b2-ko-so-a",
+      "title": "Bài 2 · Câu 1–8 — これ・それ・あれ, câu hỏi xác nhận, なんですか",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-01",
+          "promptJapanese": "（りんごは わたしの 手に あります。）\n（　　　）は りんごです。",
+          "promptReading": "（りんごは わたしの てに あります。）\n（　　　）は りんごです。",
+          "promptVietnamese": "(Quả táo ở trong tay tôi.)\n（　　　） là quả táo.",
+          "choices": [
+            "これ",
+            "それ",
+            "あれ",
+            "この"
+          ],
+          "choicesVietnamese": [
+            "cái này",
+            "cái đó",
+            "cái kia",
+            "… này (phải có danh từ đi sau)"
+          ],
+          "choiceNotes": [
+            "Đúng: vật ở gần người nói dùng これ.",
+            "それ dùng cho vật ở gần người nghe.",
+            "あれ dùng cho vật ở xa cả hai người.",
+            "この phải đi kèm danh từ (このりんご), không đứng trước は một mình."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-02",
+          "promptJapanese": "（りんごは あなたの 手に あります。）\n（　　　）は りんごです。",
+          "promptReading": "（りんごは あなたの てに あります。）\n（　　　）は りんごです。",
+          "promptVietnamese": "(Quả táo ở trong tay bạn.)\n（　　　） là quả táo.",
+          "choices": [
+            "これ",
+            "それ",
+            "あれ",
+            "この"
+          ],
+          "choicesVietnamese": [
+            "cái này",
+            "cái đó",
+            "cái kia",
+            "… này (phải có danh từ đi sau)"
+          ],
+          "choiceNotes": [
+            "これ dùng cho vật ở gần người nói.",
+            "Đúng: vật ở gần người nghe dùng それ.",
+            "あれ dùng cho vật ở xa cả hai người.",
+            "この phải đi kèm danh từ, và lại chỉ vật gần người nói."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "b2-03",
+          "promptJapanese": "（テレビは 二人から 遠い ところに あります。）\n（　　　）は テレビです。",
+          "promptReading": "（てれびは ふたりから とおい ところに あります。）\n（　　　）は てれびです。",
+          "promptVietnamese": "(Cái tivi ở chỗ xa cả hai người.)\n（　　　） là cái tivi.",
+          "choices": [
+            "これ",
+            "それ",
+            "あれ",
+            "この"
+          ],
+          "choicesVietnamese": [
+            "cái này",
+            "cái đó",
+            "cái kia",
+            "… này (phải có danh từ đi sau)"
+          ],
+          "choiceNotes": [
+            "これ dùng cho vật ở gần người nói.",
+            "それ dùng cho vật ở gần người nghe.",
+            "Đúng: vật ở xa cả người nói lẫn người nghe dùng あれ.",
+            "この phải đi kèm danh từ, và chỉ vật ở gần."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "b2-04",
+          "promptJapanese": "A：これは スマホですか。\nB：はい、（　　　）。",
+          "promptReading": "A：これは すまほですか。\nB：はい、（　　　）。",
+          "promptVietnamese": "A: Cái này là điện thoại thông minh phải không?\nB: Vâng, （　　　）.",
+          "choices": [
+            "そうです",
+            "ちがいます",
+            "スマホじゃありません",
+            "スマホですか"
+          ],
+          "choicesVietnamese": [
+            "đúng vậy",
+            "không phải",
+            "không phải điện thoại thông minh",
+            "là điện thoại thông minh à?"
+          ],
+          "choiceNotes": [
+            "Đúng: はい đi với そうです (hoặc スマホです).",
+            "ちがいます là câu trả lời phủ định, đi với いいえ.",
+            "じゃありません là phủ định, không đi với はい.",
+            "Câu trả lời không kết thúc bằng か."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-05",
+          "promptJapanese": "A：これは ノートですか。\nB：いいえ、（　　　）。",
+          "promptReading": "A：これは のーとですか。\nB：いいえ、（　　　）。",
+          "promptVietnamese": "A: Cái này là quyển vở phải không?\nB: Không, （　　　）.",
+          "choices": [
+            "そうです",
+            "ノートです",
+            "ノートじゃありません",
+            "ノートですか"
+          ],
+          "choicesVietnamese": [
+            "đúng vậy",
+            "là quyển vở",
+            "không phải quyển vở",
+            "là quyển vở à?"
+          ],
+          "choiceNotes": [
+            "そうです là khẳng định, đi với はい.",
+            "ノートです là khẳng định, mâu thuẫn với いいえ.",
+            "Đúng: いいえ đi với N じゃありません (hoặc ちがいます).",
+            "Câu trả lời không kết thúc bằng か."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "b2-06",
+          "promptJapanese": "A：それは お茶ですか。\nB：いいえ、（　　　）。コーヒーです。",
+          "promptReading": "A：それは おちゃですか。\nB：いいえ、（　　　）。こーひーです。",
+          "promptVietnamese": "A: Cái đó là trà phải không?\nB: Không, （　　　）. Là cà phê.",
+          "choices": [
+            "ちがいます",
+            "そうです",
+            "お茶です",
+            "はい、お茶です"
+          ],
+          "choicesVietnamese": [
+            "không phải",
+            "đúng vậy",
+            "là trà",
+            "vâng, là trà"
+          ],
+          "choiceNotes": [
+            "Đúng: いいえ、ちがいます — không phải trà mà là cà phê.",
+            "そうです là khẳng định, mâu thuẫn với いいえ.",
+            "お茶です là khẳng định, mâu thuẫn với câu sau コーヒーです.",
+            "Đã có いいえ rồi, không thêm はい."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-07",
+          "promptJapanese": "A：それは （　　　）ですか。\nB：これは はしです。",
+          "promptVietnamese": "A: Cái đó là （　　　）?\nB: Cái này là đôi đũa.",
+          "choices": [
+            "なん",
+            "なに",
+            "だれ",
+            "どこ"
+          ],
+          "choicesVietnamese": [
+            "cái gì",
+            "cái gì (nhưng không đứng trước です)",
+            "ai",
+            "ở đâu"
+          ],
+          "choiceNotes": [
+            "Đúng: hỏi tên đồ vật dùng なんですか.",
+            "なに đứng trước です thì đọc thành なん — không nói なにですか.",
+            "だれ hỏi người, câu trả lời là đồ vật (đôi đũa).",
+            "どこ hỏi nơi chốn, chưa học ở bài này."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-08",
+          "promptJapanese": "A：それは なんですか。\nB：（　　　）は はしです。",
+          "promptVietnamese": "A: Cái đó là cái gì?\nB: （　　　） là đôi đũa.",
+          "choices": [
+            "これ",
+            "それ",
+            "あれ",
+            "この"
+          ],
+          "choicesVietnamese": [
+            "cái này",
+            "cái đó",
+            "cái kia",
+            "… này (phải có danh từ đi sau)"
+          ],
+          "choiceNotes": [
+            "Đúng: người hỏi nói それ (vật gần người nghe) thì người trả lời — đang cầm vật — nói これ.",
+            "それ là vật gần người nghe; với B, vật đang ở gần chính mình.",
+            "あれ chỉ dùng khi vật ở xa cả hai người.",
+            "この phải đi kèm danh từ."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-lua-chon",
+      "title": "Bài 2 · Câu 9–11 — A ですか、B ですか",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-09",
+          "promptJapanese": "（字は「ぬ」です。）\nA：「ぬ」ですか、「ね」ですか。\nB：（　　　）。",
+          "promptReading": "（じは「ぬ」です。）\nA：「ぬ」ですか、「ね」ですか。\nB：（　　　）。",
+          "promptVietnamese": "(Chữ là ぬ.)\nA: Là chữ \"nu\" hay chữ \"ne\"?\nB: （　　　）.",
+          "choices": [
+            "はい、そうです",
+            "「ぬ」です",
+            "いいえ、ちがいます",
+            "「ね」です"
+          ],
+          "choicesVietnamese": [
+            "vâng, đúng vậy",
+            "là chữ \"nu\"",
+            "không, không phải",
+            "là chữ \"ne\""
+          ],
+          "choiceNotes": [
+            "Câu hỏi lựa chọn không trả lời はい／そうです.",
+            "Đúng: chọn một vế rồi nói ～です.",
+            "Câu hỏi lựa chọn không trả lời いいえ／ちがいます.",
+            "Dạng trả lời đúng, nhưng chữ trong tranh là ぬ."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "b2-10",
+          "promptJapanese": "A：チプさんは ベトナム人（　　　）、韓国人ですか。\nB：ベトナム人です。",
+          "promptReading": "A：ちぷさんは べとなむじん（　　　）、かんこくじんですか。\nB：べとなむじんです。",
+          "promptVietnamese": "A: Chi Pu là người Việt Nam （　　　）, hay người Hàn Quốc?\nB: Người Việt Nam.",
+          "choices": [
+            "ですか",
+            "です",
+            "ですね",
+            "と"
+          ],
+          "choicesVietnamese": [
+            "… phải không / hay",
+            "là",
+            "nhỉ",
+            "và"
+          ],
+          "choiceNotes": [
+            "Đúng: hai vế của câu hỏi lựa chọn đều kết thúc bằng ですか.",
+            "です không có か thì vế đầu thành câu khẳng định, không còn là lựa chọn.",
+            "ですね là hỏi lại để xác nhận, không dùng trong câu lựa chọn.",
+            "と nối hai danh từ (\"và\"), không tạo câu hỏi lựa chọn."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-11",
+          "promptJapanese": "A：これは ボールペンですか、シャープペンシルですか。\nB：（　　　）。",
+          "promptReading": "A：これは ぼーるぺんですか、しゃーぷぺんしるですか。\nB：（　　　）。",
+          "promptVietnamese": "A: Cái này là bút bi hay bút chì kim?\nB: （　　　）.",
+          "choices": [
+            "はい、ボールペンです",
+            "それは ボールペンです",
+            "そうです",
+            "いいえ、シャープペンシルじゃありません"
+          ],
+          "choicesVietnamese": [
+            "vâng, là bút bi",
+            "cái đó là bút bi",
+            "đúng vậy",
+            "không, không phải bút chì kim"
+          ],
+          "choiceNotes": [
+            "Câu hỏi lựa chọn không dùng はい.",
+            "Đúng: chọn một vế, nói それは ～です (vật ở gần người hỏi).",
+            "そうです không cho biết là A hay B.",
+            "Câu hỏi lựa chọn không dùng いいえ, và câu này không nói nó là gì."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "b2-so-huu",
+      "title": "Bài 2 · Câu 12–15 — N1 の N2 (sở hữu)",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-12",
+          "promptJapanese": "（チプさんの かばんです。）\nこれは （　　　）です。",
+          "promptReading": "（ちぷさんの かばんです。）\nこれは （　　　）です。",
+          "promptVietnamese": "(Túi của Chi Pu.)\nĐây là （　　　）.",
+          "choices": [
+            "チプさんの かばん",
+            "かばんの チプさん",
+            "チプさん かばん",
+            "チプさんは かばん"
+          ],
+          "choicesVietnamese": [
+            "cái túi của Chi Pu",
+            "Chi Pu của cái túi",
+            "(thiếu の)",
+            "Chi Pu là cái túi"
+          ],
+          "choiceNotes": [
+            "Đúng: chủ sở hữu (N1) đứng trước の, đồ vật (N2) đứng sau.",
+            "Ngược trật tự: N1 là người sở hữu phải đứng trước.",
+            "Thiếu の nối hai danh từ.",
+            "は không nối hai danh từ thành \"của\"."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-13",
+          "promptJapanese": "A：これは （　　　）の くつですか。\nB：しずかちゃんの くつです。",
+          "promptVietnamese": "A: Đây là đôi giày （　　　）?\nB: Là giày của Shizuka.",
+          "choices": [
+            "だれ",
+            "なん",
+            "どれ",
+            "あれ"
+          ],
+          "choicesVietnamese": [
+            "của ai",
+            "về cái gì",
+            "cái nào",
+            "cái kia"
+          ],
+          "choiceNotes": [
+            "Đúng: câu trả lời là người sở hữu nên hỏi だれの (của ai).",
+            "なんの hỏi nội dung / thể loại, không hỏi chủ sở hữu.",
+            "どれ là \"cái nào\", không đứng trước の để hỏi chủ.",
+            "あれ là chỉ thị từ, không phải từ để hỏi."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-14",
+          "promptJapanese": "A：だれの かばんですか。\nB：（　　　）。",
+          "promptVietnamese": "A: Cái túi này của ai?\nB: （　　　）.",
+          "choices": [
+            "わたしのです",
+            "わたしです",
+            "わたし かばんです",
+            "かばんの わたしです"
+          ],
+          "choicesVietnamese": [
+            "của tôi",
+            "là tôi",
+            "(thiếu の)",
+            "(sai trật tự)"
+          ],
+          "choiceNotes": [
+            "Đúng: đã rõ là cái túi nên lược N2: わたしのです.",
+            "わたしです là \"là tôi\" — thiếu の nên không còn nghĩa sở hữu.",
+            "Thiếu の giữa わたし và かばん.",
+            "Ngược trật tự: phải là わたしの かばん."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-15",
+          "promptJapanese": "A：あの 人は だれですか。\nB：ヒナタさん（　　　）かれしです。",
+          "promptReading": "A：あの ひとは だれですか。\nB：ひなたさん（　　　）かれしです。",
+          "promptVietnamese": "A: Người kia là ai vậy?\nB: Là bạn trai （　　　） Hinata.",
+          "choices": [
+            "の",
+            "は",
+            "か",
+            "も"
+          ],
+          "choicesVietnamese": [
+            "của",
+            "(trợ từ chủ đề)",
+            "(trợ từ nghi vấn)",
+            "cũng"
+          ],
+          "choiceNotes": [
+            "Đúng: ヒナタさんの かれし = bạn trai của Hinata.",
+            "は đánh dấu chủ đề, không nối hai danh từ.",
+            "か dùng ở cuối câu hỏi.",
+            "も = \"cũng\", không mang nghĩa sở hữu."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-kono",
+      "title": "Bài 2 · Câu 16–18 — この・その・あの ＋ N",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-16",
+          "promptJapanese": "あれは レーさんの スマホです。\n＝ （　　　）スマホは レーさんのです。",
+          "promptReading": "あれは れーさんの すまほです。\n＝ （　　　）すまほは れーさんのです。",
+          "promptVietnamese": "Cái kia là điện thoại của Lê.\n= Chiếc điện thoại （　　　） là của Lê.",
+          "choices": [
+            "この",
+            "その",
+            "あの",
+            "あれ"
+          ],
+          "choicesVietnamese": [
+            "này",
+            "đó",
+            "kia",
+            "cái kia (đứng một mình)"
+          ],
+          "choiceNotes": [
+            "この là \"này\", vật ở gần người nói — câu gốc dùng あれ.",
+            "その là \"đó\", vật ở gần người nghe.",
+            "Đúng: あれ (đứng một mình) đổi thành あの ＋ danh từ.",
+            "あれ không đứng trước danh từ — phải là あの."
+          ],
+          "answer": 3
+        },
+        {
+          "id": "b2-17",
+          "promptJapanese": "（車は 遠い ところに あります。）\nA：（　　　）車は レーさんのですか。\nB：いいえ、レーさんのじゃありません。",
+          "promptReading": "（くるまは とおい ところに あります。）\nA：（　　　）くるまは れーさんのですか。\nB：いいえ、れーさんのじゃありません。",
+          "promptVietnamese": "(Chiếc ô tô ở chỗ xa.)\nA: Chiếc ô tô （　　　） là của Lê phải không?\nB: Không, không phải của Lê.",
+          "choices": [
+            "あれ",
+            "あの",
+            "この",
+            "それ"
+          ],
+          "choicesVietnamese": [
+            "cái kia",
+            "kia",
+            "này",
+            "cái đó"
+          ],
+          "choiceNotes": [
+            "あれ đứng một mình, không đứng trước danh từ 車.",
+            "Đúng: vật ở xa, có danh từ đi sau nên dùng あの.",
+            "この chỉ vật ở gần người nói.",
+            "それ đứng một mình và chỉ vật gần người nghe."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "b2-18",
+          "promptJapanese": "A：その かばんは だれのですか。\nB：（　　　）かばんは わたしのです。",
+          "promptVietnamese": "A: Cái túi đó là của ai?\nB: Cái túi （　　　） là của tôi.",
+          "choices": [
+            "この",
+            "その",
+            "あの",
+            "これ"
+          ],
+          "choicesVietnamese": [
+            "này",
+            "đó",
+            "kia",
+            "cái này (đứng một mình)"
+          ],
+          "choiceNotes": [
+            "Đúng: A nói その (gần người nghe) thì B — đang cầm túi — nói この.",
+            "その là vật gần người nghe; với B, cái túi ở gần chính mình.",
+            "あの dùng khi vật ở xa cả hai.",
+            "これ không đứng trước danh từ — phải là この."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "b2-noi-dung",
+      "title": "Bài 2 · Câu 19–20 — N1 の N2 (nội dung), 何の",
+      "instructions": "Chọn đáp án đúng điền vào chỗ trống.",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "b2-19",
+          "promptJapanese": "A：これは （　　　）の 雑誌ですか。\nB：これは バイトの 雑誌です。",
+          "promptReading": "A：これは （　　　）の ざっしですか。\nB：これは ばいとの ざっしです。",
+          "promptVietnamese": "A: Đây là tạp chí （　　　）?\nB: Đây là tạp chí về việc làm thêm.",
+          "choices": [
+            "なん",
+            "だれ",
+            "どれ",
+            "なに"
+          ],
+          "choicesVietnamese": [
+            "về cái gì",
+            "của ai",
+            "cái nào",
+            "cái gì (nhưng không đứng trước の)"
+          ],
+          "choiceNotes": [
+            "Đúng: hỏi nội dung của tạp chí dùng 何の (なんの).",
+            "だれの hỏi chủ sở hữu, câu trả lời lại là nội dung (việc làm thêm).",
+            "どれ là \"cái nào\", không đứng trước の.",
+            "何 đứng trước の đọc là なん: なんの雑誌."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "b2-20",
+          "promptJapanese": "A：それは 何の 漫画ですか。\nB：これは （　　　）。",
+          "promptReading": "A：それは なんの まんがですか。\nB：これは （　　　）。",
+          "promptVietnamese": "A: Đó là truyện tranh về cái gì?\nB: Đây là （　　　）.",
+          "choices": [
+            "サッカーの 漫画です",
+            "わたしの 漫画です",
+            "はい、漫画です",
+            "漫画の サッカーです"
+          ],
+          "choicesVietnamese": [
+            "truyện tranh về bóng đá",
+            "truyện tranh của tôi",
+            "vâng, là truyện tranh",
+            "bóng đá của truyện tranh"
+          ],
+          "choiceNotes": [
+            "Đúng: 何の hỏi nội dung, trả lời bằng nội dung: サッカーの漫画.",
+            "わたしの trả lời \"của ai\" — câu hỏi 何の hỏi nội dung.",
+            "Câu hỏi có từ để hỏi (何) không trả lời はい.",
+            "Ngược trật tự: nội dung (N1) đứng trước の."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

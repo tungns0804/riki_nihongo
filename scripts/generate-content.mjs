@@ -93,13 +93,15 @@ const COURSES = [
     level: 'N4',
     modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'],
   },
-  // ── N5 (chuyển từ riki_n4) ──
-  {
-    id: 'n5-bai-hoc',
-    name: 'Bài học N5',
-    level: 'N5',
-    modules: ['vocabulary', 'kanji', 'grammar'],
-  },
+  // ── N5: mỗi bài học một học phần, như N4 ──
+  { id: 'n5-bai-2', name: 'Bài 2 : これ・それ・あれ', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-bai-4', name: 'Bài 4 : Thời gian', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-bai-11', name: 'Bài 11', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-bai-12', name: 'Bài 12', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-bai-13', name: 'Bài 13', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-bai-14', name: 'Bài 14', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-bai-25', name: 'Bài 25 : Cuộc sống 3', level: 'N5', modules: ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'] },
+  { id: 'n5-so-dem', name: 'Học số đếm tiếng Nhật', level: 'N5', modules: ['vocabulary', 'grammar'] },
   { id: 'combo-kanji-n5-n4', name: 'Combo Kanji N5-N4', level: 'N5', modules: ['kanji'] },
 ];
 

@@ -1,0 +1,42 @@
+{
+  "course": {
+    "id": "n5-bai-11",
+    "name": "Bài 11",
+    "level": "N5"
+  },
+  "generatedAt": "2026-12-21T05:56:43.551Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": []
+    },
+    {
+      "id": "kanji",
+      "units": [
+        {
+          "id": "01-kanji",
+          "name": "Kanji · Vị trí 1",
+          "description": "5 chữ chỉ vị trí: 上⇔下 (trên, dưới), 右⇔左 (phải, trái) và 中 (trong, giữa).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 1,
+          "file": "kanji/01-kanji.json"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "units": []
+    },
+    {
+      "id": "reading",
+      "units": []
+    },
+    {
+      "id": "listening",
+      "units": []
+    }
+  ]
+}

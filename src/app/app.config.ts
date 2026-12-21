@@ -18,6 +18,7 @@ import {
 import { routes } from './app.routes';
 import { AppTitleStrategy } from './core/app-title';
 import { migrateRikiN4Progress } from './core/services/n4-migration';
+import { migrateN5Split } from './core/services/n5-split-migration';
 
 /** Trang đang được mở trực tiếp từ ổ đĩa (double-click index.html) chứ không qua web server. */
 const isFileProtocol = typeof location !== 'undefined' && location.protocol === 'file:';
@@ -41,6 +42,8 @@ export const appConfig: ApplicationConfig = {
     // Tiến độ đã học bên riki_n4 (đã gộp vào đây) → mã học phần mới. Chạy một lần, trước
     // khi store nào đọc localStorage.
     provideAppInitializer(migrateRikiN4Progress),
+    // Rồi tách học phần chung `n5-bai-hoc` thành từng bài N5 — phải chạy SAU bước trên.
+    provideAppInitializer(migrateN5Split),
     provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes, ...routerFeatures),
     provideHttpClient(withFetch()),

@@ -1,0 +1,53 @@
+{
+  "course": {
+    "id": "n5-bai-13",
+    "name": "Bài 13",
+    "level": "N5"
+  },
+  "generatedAt": "2026-12-21T05:56:43.552Z",
+  "modules": [
+    {
+      "id": "vocabulary",
+      "units": []
+    },
+    {
+      "id": "kanji",
+      "units": [
+        {
+          "id": "01-kanji",
+          "name": "Kanji",
+          "description": "Chờ PDF Kanji Buổi 13 — bài trắc nghiệm đã có (東 西 南 北 方).",
+          "kind": "kanji",
+          "parent": "",
+          "group": "",
+          "itemCount": 0,
+          "order": 1,
+          "file": "kanji/01-kanji.json"
+        },
+        {
+          "id": "01-kanji-trac-nghiem",
+          "name": "Bài trắc nghiệm",
+          "description": "20 câu ôn 東 西 南 北 方: chọn cách đọc (問題1, câu 1–10), chọn chữ Hán (問題2, câu 11–20).",
+          "kind": "test",
+          "parent": "01-kanji",
+          "group": "",
+          "itemCount": 20,
+          "order": 101,
+          "file": "kanji/01-kanji-trac-nghiem.json"
+        }
+      ]
+    },
+    {
+      "id": "grammar",
+      "units": []
+    },
+    {
+      "id": "reading",
+      "units": []
+    },
+    {
+      "id": "listening",
+      "units": []
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import {
   ModuleDef,
   modulesOf,
 } from './core/course/course.config';
+import { N5_LEGACY_COURSE_ID, N5_LEGACY_UNITS } from './core/course/n5-legacy';
 import { practiceGuard, resultGuard } from './core/guards/session.guards';
 import type { UnitKind } from './core/models/content.model';
 import { ContentStore } from './core/services/content-store';
@@ -174,6 +175,17 @@ export const routes: Routes = [
   ...MODULES.map(
     (module): Route => ({ path: module.path, redirectTo: `${LEGACY_COURSE_ID}/${module.path}` }),
   ),
+
+  // Bài N5 cũ, từ hồi mọi bài N5 nằm chung học phần `n5-bai-hoc`:
+  // /n5-bai-hoc/grammar/04-bai-4-phan-1 → /n5-bai-4/grammar/01-ngu-phap-phan-1.
+  ...Object.entries(N5_LEGACY_UNITS).map(([moduleAndUnit, target]): Route => {
+    const [moduleId, unitId] = moduleAndUnit.split('/');
+    const path = MODULES.find((module) => module.id === moduleId)?.path ?? moduleId;
+    return {
+      path: `${N5_LEGACY_COURSE_ID}/${path}/${unitId}`,
+      redirectTo: `${target.courseId}/${path}/${target.unitId}`,
+    };
+  }),
 
   { path: '**', redirectTo: '' },
 ];

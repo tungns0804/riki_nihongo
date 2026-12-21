@@ -64,8 +64,8 @@ export interface CourseDef {
 }
 
 /**
- * Các mục của một bài học N4 trên web Riki, đúng thứ tự trong bài, và tên Riki đặt cho
- * từng mục. Mọi bài (Bài 26, Bài 27…) dùng chung. Riki còn hai mục "Luyện Tập" và
+ * Các mục của một bài học N4 / N5 trên web Riki, đúng thứ tự trong bài, và tên Riki đặt
+ * cho từng mục ở N4. Mọi bài (Bài 26, Bài 27…, Bài 2 N5…) dùng chung. Riki còn hai mục "Luyện Tập" và
  * "Kaiwa - Giáo Viên Nhật": chưa có loại phần học nào chứa được, thêm khi có nội dung.
  */
 const LESSON_MODULES: readonly ModuleId[] = ['vocabulary', 'kanji', 'grammar', 'reading', 'listening'];
@@ -84,10 +84,11 @@ const LESSON_MODULE_LABELS: Partial<Record<ModuleId, MessageKey>> = {
  * N3 là nội dung gốc của trang: năm học phần theo đúng thứ tự Riki liệt kê (BTVN N4
  * CHUYÊN SÂU cũng thuộc lộ trình N3 của Riki nên nằm ở đây). N4 và N5 chuyển từ project
  * riki_n4 sang: bài kiểm tra nhập môn N4, rồi từng bài học N4 (Bài 26…) — mỗi bài một
- * học phần, các mục của bài là các phần học của nó; N5 gồm các bài học N5 theo chủ đề và
- * khoá Combo Kanji N5-N4 (nội dung hiện có là phạm vi N5: Bài 1–25, 125 chữ).
+ * học phần, các mục của bài là các phần học của nó. N5 cũng vậy (Bài 2, Bài 4…), thêm
+ * chuyên đề số đếm và khoá Combo Kanji N5-N4 (nội dung hiện có là phạm vi N5: Bài 1–25,
+ * 125 chữ).
  *
- * Mã học phần N4 / N5 có tiền tố cấp độ (`n4-bai-26`) để địa chỉ và thư mục nội dung tự
+ * Mã học phần N4 / N5 có tiền tố cấp độ (`n4-bai-26`, `n5-bai-2`) để địa chỉ và thư mục nội dung tự
  * nói học phần thuộc cấp nào. Tiến độ đã học bên riki_n4 tự chuyển sang mã mới — xem
  * core/services/n4-migration.ts.
  *
@@ -190,17 +191,90 @@ export const COURSES: readonly CourseDef[] = [
   },
 
   // ── N5 ──
+  // Như N4: mỗi bài học N5 của Riki là một học phần, các mục của bài (từ vựng, kanji,
+  // ngữ pháp, đọc hiểu, nghe hiểu) là các phần học. Không đè tên phần học như N4: tài
+  // liệu N5 của Riki gọi các mục bằng tên chung ("Kanji", "Đọc hiểu").
+  // Trước đây mọi bài N5 nằm chung học phần `n5-bai-hoc` — xem n5-legacy.ts.
   {
-    // Các bài học N5 theo chủ đề (số đếm…): một học phần chung, mỗi chủ đề là một bài
-    // trong từng phần học, chứ không mỗi bài một học phần như bài học N4.
-    id: 'n5-bai-hoc',
-    icon: '五',
+    id: 'n5-bai-2',
+    icon: '2',
     level: 'N5',
-    nameKey: 'course.n5-bai-hoc.name',
-    shortKey: 'course.n5-bai-hoc.short',
-    descKey: 'course.n5-bai-hoc.desc',
+    nameKey: 'course.n5-bai-2.name',
+    shortKey: 'course.n5-bai-2.short',
+    descKey: 'course.n5-bai-2.desc',
     status: 'active',
-    modules: ['vocabulary', 'kanji', 'grammar'],
+    modules: LESSON_MODULES,
+  },
+  {
+    id: 'n5-bai-4',
+    icon: '4',
+    level: 'N5',
+    nameKey: 'course.n5-bai-4.name',
+    shortKey: 'course.n5-bai-4.short',
+    descKey: 'course.n5-bai-4.desc',
+    status: 'active',
+    modules: LESSON_MODULES,
+  },
+  {
+    id: 'n5-bai-11',
+    icon: '11',
+    level: 'N5',
+    nameKey: 'course.n5-bai-11.name',
+    shortKey: 'course.n5-bai-11.short',
+    descKey: 'course.n5-bai-11.desc',
+    status: 'active',
+    modules: LESSON_MODULES,
+  },
+  {
+    id: 'n5-bai-12',
+    icon: '12',
+    level: 'N5',
+    nameKey: 'course.n5-bai-12.name',
+    shortKey: 'course.n5-bai-12.short',
+    descKey: 'course.n5-bai-12.desc',
+    status: 'active',
+    modules: LESSON_MODULES,
+  },
+  {
+    id: 'n5-bai-13',
+    icon: '13',
+    level: 'N5',
+    nameKey: 'course.n5-bai-13.name',
+    shortKey: 'course.n5-bai-13.short',
+    descKey: 'course.n5-bai-13.desc',
+    status: 'active',
+    modules: LESSON_MODULES,
+  },
+  {
+    id: 'n5-bai-14',
+    icon: '14',
+    level: 'N5',
+    nameKey: 'course.n5-bai-14.name',
+    shortKey: 'course.n5-bai-14.short',
+    descKey: 'course.n5-bai-14.desc',
+    status: 'active',
+    modules: LESSON_MODULES,
+  },
+  {
+    id: 'n5-bai-25',
+    icon: '25',
+    level: 'N5',
+    nameKey: 'course.n5-bai-25.name',
+    shortKey: 'course.n5-bai-25.short',
+    descKey: 'course.n5-bai-25.desc',
+    status: 'active',
+    modules: LESSON_MODULES,
+  },
+  {
+    // Chuyên đề số đếm của Riki, không gắn với số bài nào.
+    id: 'n5-so-dem',
+    icon: '数',
+    level: 'N5',
+    nameKey: 'course.n5-so-dem.name',
+    shortKey: 'course.n5-so-dem.short',
+    descKey: 'course.n5-so-dem.desc',
+    status: 'active',
+    modules: ['vocabulary', 'grammar'],
   },
   {
     // Khoá kanji sơ cấp riêng của Riki: chỉ một phần Kanji, mỗi bài 5 thẻ chữ; đề trắc

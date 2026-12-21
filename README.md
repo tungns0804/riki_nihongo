@@ -66,9 +66,27 @@ một phần học (bài kiểm tra nhập môn) thì bấm vào là vào thẳn
 
 **N5**
 
-- **Bài học N5** (`/n5-bai-hoc`): bài theo chủ đề — Học số đếm (lý thuyết, bảng 55 cách đọc,
-  15 câu luyện tập), Bài 4 · Thời gian, Bài 25 · Cuộc sống 3 (từ vựng, ngữ pháp kèm luyện
-  tập); Kanji theo buổi (Buổi 4, 11, 12, 13, 14, 25).
+Như N4, mỗi **bài học N5** của Riki là một học phần riêng (`/n5-bai-2`, `/n5-bai-4`…), các
+mục của bài là các phần học Từ vựng, Kanji, Ngữ pháp, Đọc hiểu, Nghe hiểu (tên chung, không
+đè `moduleLabels`). Bài mới: thêm học phần vào `COURSES` của cả `course.config.ts` lẫn
+`scripts/generate-content.mjs`, ba khoá tên trong `messages.ts`, rồi đặt nội dung ở
+`data-source/n5-bai-N/<phần học>/`.
+
+| Học phần                           | Đường dẫn    | Nội dung |
+| ---------------------------------- | ------------ | -------- |
+| Bài 2 : これ・それ・あれ           | `/n5-bai-2`  | Ngữ pháp Phần 2 (5 mẫu, 20 câu luyện tập), Đọc hiểu ジュースをお願いします (12 câu), Nghe hiểu Phần 1 (8 đoạn hội thoại, chưa có âm thanh) |
+| Bài 4 : Thời gian                  | `/n5-bai-4`  | Từ vựng Phần 1 (47 từ), Kanji (5 chữ), Ngữ pháp Phần 1 (19 câu luyện tập) |
+| Bài 11, 12, 14                     | `/n5-bai-11`… | Kanji (5 chữ mỗi bài) |
+| Bài 13                             | `/n5-bai-13` | Kanji: bài giữ chỗ chờ PDF, đã có bài trắc nghiệm 20 câu |
+| Bài 25 : Cuộc sống 3               | `/n5-bai-25` | Từ vựng Phần 1 (13 từ), Kanji (5 chữ), Ngữ pháp Phần 1 (16 câu luyện tập) |
+| Học số đếm tiếng Nhật              | `/n5-so-dem` | Chuyên đề không gắn số bài: lý thuyết, bảng 55 cách đọc, 15 câu luyện tập |
+
+Kanji "Buổi N" trong PDF "Khoá học Online N5 – Kanji" xếp vào Bài N.
+
+Trước đây mọi bài N5 nằm chung học phần `n5-bai-hoc`. Địa chỉ cũ tự chuyển sang bài mới, và
+tiến độ, ghi chú, cụm từ vựng, bài mở gần đây được chép sang một lần
+(`core/course/n5-legacy.ts`, `core/services/n5-split-migration.ts`); khoá cũ giữ nguyên.
+
 - **Combo Kanji N5-N4** (`/combo-kanji-n5-n4`): khoá kanji sơ cấp, chỉ một phần Kanji. Phạm
   vi N5 là Bài 1–25, 125 chữ, mỗi bài 5 thẻ kanji (âm On/Kun, từ ghép, cách nhớ, câu ví
   dụ). Đề trắc nghiệm 20 câu của bài là bài con — đang có đề Bài 2, 3, 4, 6, 7, 14, 16

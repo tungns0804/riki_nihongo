@@ -1,0 +1,305 @@
+{
+  "tracks": [
+    {
+      "title": "問題1 · 例 — 「これ・それ・あれ」は何ですか",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "これは何ですか。名刺ですか。",
+          "vietnamese": "Cái này là cái gì? Là danh thiếp à?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "いいえ、かぎです。",
+          "vietnamese": "Không, là chìa khoá."
+        },
+        {
+          "speaker": "A",
+          "japanese": "へえ。",
+          "vietnamese": "Ồ."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "これは何ですか。",
+          "prompt": "Cái này là cái gì?",
+          "choices": [
+            "名刺",
+            "かぎ",
+            "カメラ"
+          ],
+          "answer": 2,
+          "explanation": "B nói いいえ、かぎです — không phải danh thiếp mà là chìa khoá. Từ mới: 名刺 (めいし) danh thiếp, カメラ máy ảnh.",
+          "choicesVietnamese": [
+            "danh thiếp",
+            "chìa khoá",
+            "máy ảnh"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "問題1 · 1)",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "あれは日本語ですか。",
+          "vietnamese": "Cái kia là tiếng Nhật à?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "いいえ、あれは韓国語です。",
+          "vietnamese": "Không, cái kia là tiếng Hàn."
+        },
+        {
+          "speaker": "A",
+          "japanese": "ふーん、韓国語ですか。",
+          "vietnamese": "Hừm, tiếng Hàn à."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "どの絵ですか。",
+          "prompt": "Tranh nào đúng với đoạn hội thoại?",
+          "choices": [
+            "a. 韓国語（ラジオは近くにあります）",
+            "b. 日本語（ラジオは遠くにあります）",
+            "c. 韓国語（ラジオは遠くにあります）"
+          ],
+          "answer": 3,
+          "explanation": "Hai người dùng あれ nên chiếc đài ở xa cả hai, và B nói あれは韓国語です → tranh c. Tranh a đài ở gần (これ), tranh b là tiếng Nhật.",
+          "choicesVietnamese": [
+            "a. tiếng Hàn — chiếc đài ở gần",
+            "b. tiếng Nhật — chiếc đài ở xa",
+            "c. tiếng Hàn — chiếc đài ở xa"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "問題2 · 例 — a ですか、b ですか",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "初めまして、中島です。これ、名刺です。どうぞ。",
+          "vietnamese": "Rất vui được gặp anh, tôi là Nakashima. Đây là danh thiếp của tôi. Xin mời."
+        },
+        {
+          "speaker": "B",
+          "japanese": "ありがとうございます。えーと、お名前は「なかしま」さんですか、「なかじま」さんですか。",
+          "vietnamese": "Cảm ơn anh. Ờ, tên anh đọc là \"Nakashima\" hay \"Nakajima\" ạ?"
+        },
+        {
+          "speaker": "A",
+          "japanese": "「なかしま」です。",
+          "vietnamese": "\"Nakashima\" ạ."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "名刺の名前「中島」は何と読みますか。",
+          "prompt": "Tên 中島 trên danh thiếp đọc thế nào?",
+          "choices": [
+            "なかしま",
+            "なかじま"
+          ],
+          "answer": 1,
+          "explanation": "A trả lời 「なかしま」です. PDF in \"名詞\" (danh từ) trong lời A — đúng là 名刺 (danh thiếp). Từ mới: 名刺交換 (めいしこうかん) — trao danh thiếp: đứng nghiêm, đưa bằng hai tay (tay phải cầm, tay trái đỡ)."
+        }
+      ]
+    },
+    {
+      "title": "問題2 · 1)",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "会社の名前は「いちにっさん電気」ですか、「ひふみ電気」ですか。",
+          "vietnamese": "Tên công ty là \"Ichinissan Denki\" hay \"Hifumi Denki\"?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "「ひふみ電気」です。",
+          "vietnamese": "\"Hifumi Denki\"."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "会社の名前（一二三電気）は何と読みますか。",
+          "prompt": "Tên công ty 一二三電気 đọc thế nào?",
+          "choices": [
+            "ひふみでんき",
+            "いちにっさんでんき"
+          ],
+          "answer": 1,
+          "explanation": "B trả lời 「ひふみ電気」です. Từ mới: 電気 (でんき) điện, 電話 (でんわ) điện thoại, 会社 (かいしゃ) công ty."
+        }
+      ]
+    },
+    {
+      "title": "問題3 · 例 — これは何ですか",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "それは何ですか。",
+          "vietnamese": "Đó là cái gì?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "雑誌です。",
+          "vietnamese": "Là tạp chí."
+        },
+        {
+          "speaker": "A",
+          "japanese": "何の雑誌ですか。",
+          "vietnamese": "Tạp chí về cái gì?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "車の雑誌です。",
+          "vietnamese": "Tạp chí về ô tô."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "何の雑誌ですか。",
+          "prompt": "Tạp chí về cái gì?",
+          "choices": [
+            "a. 車の雑誌（じどうしゃ）",
+            "b. カメラの雑誌"
+          ],
+          "answer": 1,
+          "explanation": "B nói 車の雑誌です — tranh a (trang tạp chí in じどうしゃ, ô tô). Từ mới: 雑誌 (ざっし) tạp chí.",
+          "choicesVietnamese": [
+            "a. tạp chí ô tô",
+            "b. tạp chí máy ảnh"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "問題3 · 1)",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "それは何ですか。",
+          "vietnamese": "Đó là cái gì?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "これですか。カードです。",
+          "vietnamese": "Cái này à? Là cái thẻ."
+        },
+        {
+          "speaker": "A",
+          "japanese": "何のカードですか。",
+          "vietnamese": "Thẻ gì vậy?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "病院のカードです。",
+          "vietnamese": "Thẻ của bệnh viện."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "何のカードですか。",
+          "prompt": "Thẻ gì?",
+          "choices": [
+            "a. 病院のカード（○○びょういん）",
+            "b. テレホンカード"
+          ],
+          "answer": 1,
+          "explanation": "B nói 病院のカードです — tranh a (thẻ in ○○びょういん). Tranh b là thẻ điện thoại. Từ mới: カード thẻ, 本 (ほん) sách, 時計 (とけい) đồng hồ.",
+          "choicesVietnamese": [
+            "a. thẻ bệnh viện",
+            "b. thẻ điện thoại"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "問題4 · 例 — だれのですか",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "終わりましょう。",
+          "vietnamese": "Chúng ta kết thúc nhé."
+        },
+        {
+          "speaker": "B・C",
+          "japanese": "さようなら。",
+          "vietnamese": "Chào cô ạ."
+        },
+        {
+          "speaker": "A",
+          "japanese": "あ、タワポンさん、この鉛筆はあなたのですか。",
+          "vietnamese": "À, Thawaphon, cây bút chì này là của em à?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "いいえ、わたしのじゃありません。リンさんのです。",
+          "vietnamese": "Không, không phải của em. Là của Lin ạ."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "鉛筆はだれのですか。",
+          "prompt": "Cây bút chì là của ai?",
+          "choices": [
+            "エド",
+            "リン",
+            "ジャン",
+            "タワポン",
+            "先生"
+          ],
+          "answer": 2,
+          "explanation": "タワポン nói わたしのじゃありません。リンさんのです. Từ mới: 鉛筆 (えんぴつ) bút chì, かばん cặp sách.",
+          "choicesVietnamese": [
+            "Edo",
+            "Lin",
+            "Jean",
+            "Thawaphon",
+            "cô giáo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "問題4 · 1)",
+      "script": [
+        {
+          "speaker": "A",
+          "japanese": "この本はだれのですか。",
+          "vietnamese": "Quyển sách này là của ai?"
+        },
+        {
+          "speaker": "B",
+          "japanese": "これはジャンさんのです。ジャンさんの本です。",
+          "vietnamese": "Cái này là của Jean. Là sách của Jean."
+        }
+      ],
+      "questions": [
+        {
+          "promptJapanese": "本（1）はだれのですか。",
+          "prompt": "Quyển sách (số 1 trong tranh) là của ai?",
+          "choices": [
+            "エド",
+            "リン",
+            "ジャン",
+            "タワポン",
+            "先生"
+          ],
+          "answer": 3,
+          "explanation": "B nói ジャンさんの本です.",
+          "choicesVietnamese": [
+            "Edo",
+            "Lin",
+            "Jean",
+            "Thawaphon",
+            "cô giáo"
+          ]
+        }
+      ]
+    }
+  ]
+}

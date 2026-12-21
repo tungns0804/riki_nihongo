@@ -1,0 +1,488 @@
+{
+  "id": "01-nghe-hieu",
+  "name": "Nghe hiểu · Phần 1",
+  "description": "4 問題, mỗi 問題 例 và câu 1): これ・それ・あれ, a ですか b ですか, 何の N, だれのですか — 8 đoạn hội thoại có lời thoại và bản dịch. Chưa có file âm thanh.",
+  "kind": "listening",
+  "parent": "",
+  "group": "",
+  "tracks": [
+    {
+      "id": "aa7d0af992588365",
+      "title": "問題1 · 例 — 「これ・それ・あれ」は何ですか",
+      "audio": "",
+      "script": [
+        {
+          "id": "f79de7b2e8e255b9",
+          "speaker": "A",
+          "japanese": "これは何ですか。名刺ですか。",
+          "vietnamese": "Cái này là cái gì? Là danh thiếp à?"
+        },
+        {
+          "id": "696e415e80ddb545",
+          "speaker": "B",
+          "japanese": "いいえ、かぎです。",
+          "vietnamese": "Không, là chìa khoá."
+        },
+        {
+          "id": "a6550eeda07a4635",
+          "speaker": "A",
+          "japanese": "へえ。",
+          "vietnamese": "Ồ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "d3b229355ed6dda4",
+          "skill": "listening",
+          "prompt": "Cái này là cái gì?",
+          "promptJapanese": "これは何ですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "名刺",
+              "translation": "danh thiếp",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "かぎ",
+              "translation": "chìa khoá",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "カメラ",
+              "translation": "máy ảnh",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "B nói いいえ、かぎです — không phải danh thiếp mà là chìa khoá. Từ mới: 名刺 (めいし) danh thiếp, カメラ máy ảnh.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "4d2ebe64dc181369",
+      "title": "問題1 · 1)",
+      "audio": "",
+      "script": [
+        {
+          "id": "58e5b1c8b0b2c16d",
+          "speaker": "A",
+          "japanese": "あれは日本語ですか。",
+          "vietnamese": "Cái kia là tiếng Nhật à?"
+        },
+        {
+          "id": "b86f47d047070f2d",
+          "speaker": "B",
+          "japanese": "いいえ、あれは韓国語です。",
+          "vietnamese": "Không, cái kia là tiếng Hàn."
+        },
+        {
+          "id": "ece82a27713f1fba",
+          "speaker": "A",
+          "japanese": "ふーん、韓国語ですか。",
+          "vietnamese": "Hừm, tiếng Hàn à."
+        }
+      ],
+      "questions": [
+        {
+          "id": "1f92f9d9eb649bf9",
+          "skill": "listening",
+          "prompt": "Tranh nào đúng với đoạn hội thoại?",
+          "promptJapanese": "どの絵ですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "a. 韓国語（ラジオは近くにあります）",
+              "translation": "a. tiếng Hàn — chiếc đài ở gần",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "b. 日本語（ラジオは遠くにあります）",
+              "translation": "b. tiếng Nhật — chiếc đài ở xa",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "c. 韓国語（ラジオは遠くにあります）",
+              "translation": "c. tiếng Hàn — chiếc đài ở xa",
+              "note": ""
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "Hai người dùng あれ nên chiếc đài ở xa cả hai, và B nói あれは韓国語です → tranh c. Tranh a đài ở gần (これ), tranh b là tiếng Nhật.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "7c72b91f8ff562bc",
+      "title": "問題2 · 例 — a ですか、b ですか",
+      "audio": "",
+      "script": [
+        {
+          "id": "03cac423c7b02574",
+          "speaker": "A",
+          "japanese": "初めまして、中島です。これ、名刺です。どうぞ。",
+          "vietnamese": "Rất vui được gặp anh, tôi là Nakashima. Đây là danh thiếp của tôi. Xin mời."
+        },
+        {
+          "id": "758b0fbc7bbab2c4",
+          "speaker": "B",
+          "japanese": "ありがとうございます。えーと、お名前は「なかしま」さんですか、「なかじま」さんですか。",
+          "vietnamese": "Cảm ơn anh. Ờ, tên anh đọc là \"Nakashima\" hay \"Nakajima\" ạ?"
+        },
+        {
+          "id": "5d41d322be7f92b7",
+          "speaker": "A",
+          "japanese": "「なかしま」です。",
+          "vietnamese": "\"Nakashima\" ạ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "17adee5746a93e31",
+          "skill": "listening",
+          "prompt": "Tên 中島 trên danh thiếp đọc thế nào?",
+          "promptJapanese": "名刺の名前「中島」は何と読みますか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "なかしま",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "なかじま",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "A trả lời 「なかしま」です. PDF in \"名詞\" (danh từ) trong lời A — đúng là 名刺 (danh thiếp). Từ mới: 名刺交換 (めいしこうかん) — trao danh thiếp: đứng nghiêm, đưa bằng hai tay (tay phải cầm, tay trái đỡ).",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "50e34204e48e6b64",
+      "title": "問題2 · 1)",
+      "audio": "",
+      "script": [
+        {
+          "id": "65c0cdb53e10c406",
+          "speaker": "A",
+          "japanese": "会社の名前は「いちにっさん電気」ですか、「ひふみ電気」ですか。",
+          "vietnamese": "Tên công ty là \"Ichinissan Denki\" hay \"Hifumi Denki\"?"
+        },
+        {
+          "id": "04fd491d2c2808e0",
+          "speaker": "B",
+          "japanese": "「ひふみ電気」です。",
+          "vietnamese": "\"Hifumi Denki\"."
+        }
+      ],
+      "questions": [
+        {
+          "id": "72709211055b9453",
+          "skill": "listening",
+          "prompt": "Tên công ty 一二三電気 đọc thế nào?",
+          "promptJapanese": "会社の名前（一二三電気）は何と読みますか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "ひふみでんき",
+              "translation": "",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "いちにっさんでんき",
+              "translation": "",
+              "note": ""
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "B trả lời 「ひふみ電気」です. Từ mới: 電気 (でんき) điện, 電話 (でんわ) điện thoại, 会社 (かいしゃ) công ty.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "99b746777cb35782",
+      "title": "問題3 · 例 — これは何ですか",
+      "audio": "",
+      "script": [
+        {
+          "id": "08b5d8bbf8da4c14",
+          "speaker": "A",
+          "japanese": "それは何ですか。",
+          "vietnamese": "Đó là cái gì?"
+        },
+        {
+          "id": "4b52262111403bbf",
+          "speaker": "B",
+          "japanese": "雑誌です。",
+          "vietnamese": "Là tạp chí."
+        },
+        {
+          "id": "071ebdc01bfe2ec6",
+          "speaker": "A",
+          "japanese": "何の雑誌ですか。",
+          "vietnamese": "Tạp chí về cái gì?"
+        },
+        {
+          "id": "0d7949400634ce36",
+          "speaker": "B",
+          "japanese": "車の雑誌です。",
+          "vietnamese": "Tạp chí về ô tô."
+        }
+      ],
+      "questions": [
+        {
+          "id": "148165e0e96f2962",
+          "skill": "listening",
+          "prompt": "Tạp chí về cái gì?",
+          "promptJapanese": "何の雑誌ですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "a. 車の雑誌（じどうしゃ）",
+              "translation": "a. tạp chí ô tô",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "b. カメラの雑誌",
+              "translation": "b. tạp chí máy ảnh",
+              "note": ""
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "B nói 車の雑誌です — tranh a (trang tạp chí in じどうしゃ, ô tô). Từ mới: 雑誌 (ざっし) tạp chí.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "366c726cd18ed33f",
+      "title": "問題3 · 1)",
+      "audio": "",
+      "script": [
+        {
+          "id": "08b5d8bbf8da4c14",
+          "speaker": "A",
+          "japanese": "それは何ですか。",
+          "vietnamese": "Đó là cái gì?"
+        },
+        {
+          "id": "3f31cee3839c3d76",
+          "speaker": "B",
+          "japanese": "これですか。カードです。",
+          "vietnamese": "Cái này à? Là cái thẻ."
+        },
+        {
+          "id": "0ce4ab9ac6135b89",
+          "speaker": "A",
+          "japanese": "何のカードですか。",
+          "vietnamese": "Thẻ gì vậy?"
+        },
+        {
+          "id": "2dd93f64bb311bdd",
+          "speaker": "B",
+          "japanese": "病院のカードです。",
+          "vietnamese": "Thẻ của bệnh viện."
+        }
+      ],
+      "questions": [
+        {
+          "id": "284a35705049d787",
+          "skill": "listening",
+          "prompt": "Thẻ gì?",
+          "promptJapanese": "何のカードですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "a. 病院のカード（○○びょういん）",
+              "translation": "a. thẻ bệnh viện",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "b. テレホンカード",
+              "translation": "b. thẻ điện thoại",
+              "note": ""
+            }
+          ],
+          "answerId": "c1",
+          "explanation": "B nói 病院のカードです — tranh a (thẻ in ○○びょういん). Tranh b là thẻ điện thoại. Từ mới: カード thẻ, 本 (ほん) sách, 時計 (とけい) đồng hồ.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "64e8a8d88693e0a6",
+      "title": "問題4 · 例 — だれのですか",
+      "audio": "",
+      "script": [
+        {
+          "id": "fded4c0fc37cf658",
+          "speaker": "A",
+          "japanese": "終わりましょう。",
+          "vietnamese": "Chúng ta kết thúc nhé."
+        },
+        {
+          "id": "1bc170ed790357d6",
+          "speaker": "B・C",
+          "japanese": "さようなら。",
+          "vietnamese": "Chào cô ạ."
+        },
+        {
+          "id": "97c8bd2425fdd637",
+          "speaker": "A",
+          "japanese": "あ、タワポンさん、この鉛筆はあなたのですか。",
+          "vietnamese": "À, Thawaphon, cây bút chì này là của em à?"
+        },
+        {
+          "id": "1a0ad9604b7b7828",
+          "speaker": "B",
+          "japanese": "いいえ、わたしのじゃありません。リンさんのです。",
+          "vietnamese": "Không, không phải của em. Là của Lin ạ."
+        }
+      ],
+      "questions": [
+        {
+          "id": "b55210f2cea2af0c",
+          "skill": "listening",
+          "prompt": "Cây bút chì là của ai?",
+          "promptJapanese": "鉛筆はだれのですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "エド",
+              "translation": "Edo",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "リン",
+              "translation": "Lin",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "ジャン",
+              "translation": "Jean",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "タワポン",
+              "translation": "Thawaphon",
+              "note": ""
+            },
+            {
+              "id": "c5",
+              "text": "先生",
+              "translation": "cô giáo",
+              "note": ""
+            }
+          ],
+          "answerId": "c2",
+          "explanation": "タワポン nói わたしのじゃありません。リンさんのです. Từ mới: 鉛筆 (えんぴつ) bút chì, かばん cặp sách.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    },
+    {
+      "id": "c4fc871b8fef76ec",
+      "title": "問題4 · 1)",
+      "audio": "",
+      "script": [
+        {
+          "id": "f650d0aee2f6a983",
+          "speaker": "A",
+          "japanese": "この本はだれのですか。",
+          "vietnamese": "Quyển sách này là của ai?"
+        },
+        {
+          "id": "8da95a980cb438f6",
+          "speaker": "B",
+          "japanese": "これはジャンさんのです。ジャンさんの本です。",
+          "vietnamese": "Cái này là của Jean. Là sách của Jean."
+        }
+      ],
+      "questions": [
+        {
+          "id": "72e4f78025644b08",
+          "skill": "listening",
+          "prompt": "Quyển sách (số 1 trong tranh) là của ai?",
+          "promptJapanese": "本（1）はだれのですか。",
+          "promptReading": "",
+          "promptTranslation": "",
+          "choices": [
+            {
+              "id": "c1",
+              "text": "エド",
+              "translation": "Edo",
+              "note": ""
+            },
+            {
+              "id": "c2",
+              "text": "リン",
+              "translation": "Lin",
+              "note": ""
+            },
+            {
+              "id": "c3",
+              "text": "ジャン",
+              "translation": "Jean",
+              "note": ""
+            },
+            {
+              "id": "c4",
+              "text": "タワポン",
+              "translation": "Thawaphon",
+              "note": ""
+            },
+            {
+              "id": "c5",
+              "text": "先生",
+              "translation": "cô giáo",
+              "note": ""
+            }
+          ],
+          "answerId": "c3",
+          "explanation": "B nói ジャンさんの本です.",
+          "passage": [],
+          "passageTranslation": []
+        }
+      ]
+    }
+  ]
+}
