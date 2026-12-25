@@ -4,7 +4,7 @@
     "name": "N3 JUNBI",
     "level": "N3"
   },
-  "generatedAt": "2026-12-21T05:56:43.528Z",
+  "generatedAt": "2026-12-25T03:53:37.699Z",
   "modules": [
     {
       "id": "entrance-test",
@@ -782,6 +782,17 @@
           "file": "grammar/21-bai-21.json"
         },
         {
+          "id": "22-bai-22",
+          "name": "Bài 22",
+          "description": "咳に加えて熱も出てきた — ～に決まっている · ～に関して · ～に加えて · ～かわりに · ～はもちろん／～はもとより",
+          "kind": "grammar",
+          "parent": "",
+          "group": "",
+          "itemCount": 5,
+          "order": 220,
+          "file": "grammar/22-bai-22.json"
+        },
+        {
           "id": "04-bai-4-luyen-tap",
           "name": "Luyện tập Bài 4",
           "description": "Các câu chọn đáp án của Bài 4 — 12 câu, kể cả câu đố ở trang bìa.",
@@ -890,6 +901,17 @@
           "itemCount": 12,
           "order": 21001,
           "file": "grammar/21-bai-21-luyen-tap.json"
+        },
+        {
+          "id": "22-bai-22-luyen-tap",
+          "name": "Luyện tập Bài 22",
+          "description": "Các câu chọn đáp án của Bài 22 — 13 câu, kể cả câu đố ở trang bìa.",
+          "kind": "test",
+          "parent": "22-bai-22",
+          "group": "",
+          "itemCount": 13,
+          "order": 22001,
+          "file": "grammar/22-bai-22-luyen-tap.json"
         }
       ]
     },

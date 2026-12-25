@@ -1,0 +1,287 @@
+{
+  "points": [
+    {
+      "title": "～に決まっている",
+      "summary": "Nhất định là… / Chắc chắn là…",
+      "structures": [
+        "V／Aい／Aな／N 普通形 ＋ に決まっている",
+        "Aな／N ＋ に決まっている（bỏ だ）",
+        "Aな／N ＋ である ＋ に決まっている"
+      ],
+      "explanation": [
+        "Khẳng định mạnh mẽ của người nói.",
+        "Sử dụng trong văn nói."
+      ],
+      "notes": [
+        "Phân biệt「～に違いない」và「～に決まっている」: ～に違いない — khách quan, có căn cứ nhất định; ～に決まっている — chủ quan, cảm tính của người nói.",
+        "例：山田さんは車を7台も持っているから、お金持ちに違いない。／ 紙に書いても、忘れるに決まっている。"
+      ],
+      "examples": [
+        {
+          "japanese": "将来歌手になりたがってるが、そんなこと無理に決まっている。",
+          "reading": "しょうらいかしゅになりたがってるが、そんなことむりにきまっている。",
+          "vietnamese": "Nó muốn sau này làm ca sĩ, nhưng chuyện đó chắc chắn là không thể."
+        },
+        {
+          "japanese": "A：新しい服を買いたいんですが、UNIQLOは高いか、安いか。\nB：UNIQLOは安いに決まっているよ。",
+          "reading": "A：あたらしいふくをかいたいんですが、ゆにくろはたかいか、やすいか。\nB：ゆにくろはやすいにきまっているよ。",
+          "vietnamese": "A: Tôi muốn mua quần áo mới, UNIQLO đắt hay rẻ nhỉ?\nB: UNIQLO thì chắc chắn là rẻ rồi."
+        },
+        {
+          "japanese": "俺の飲みかけのミルクティーはだれが飲み切ったの？俺たちしかいないから、お前に決まってる。",
+          "reading": "おれののみかけのみるくてぃーはだれがのみきったの？おれたちしかいないから、おまえにきまってる。",
+          "vietnamese": "Ai uống hết cốc trà sữa tao đang uống dở rồi? Chỉ có hai đứa mình thôi nên chắc chắn là mày.",
+          "note": "Văn nói: に決まっている → に決まってる. 飲みかけ (đang uống dở) là mẫu ～かけ của Bài 21."
+        },
+        {
+          "japanese": "紙に書いても、忘れるに決まっている。",
+          "reading": "かみにかいても、わすれるにきまっている。",
+          "vietnamese": "Có viết ra giấy thì chắc chắn cũng quên thôi.",
+          "note": "プラス · Phân biệt「～に違いない」và「～に決まっている」— phán đoán chủ quan, cảm tính của người nói."
+        },
+        {
+          "japanese": "A：あの二人は顔がそっくりだね。\nB：そうだね。双子に決まっているだろう。",
+          "reading": "A：あのふたりはかおがそっくりだね。\nB：そうだね。ふたごにきまっているだろう。",
+          "vietnamese": "A: Hai đứa bé kia mặt giống hệt nhau nhỉ.\nB: Ừ nhỉ. Chắc chắn là sinh đôi rồi.",
+          "note": "Luyện tập 問題2 · Đuổi hình bắt chữ (hai cô gái ngắm tấm ảnh hai em bé giống hệt nhau, mặc đồ giống nhau) — phần 双子に決まっている là đáp án gợi ý, PDF không in đáp án."
+        },
+        {
+          "japanese": "そんなにたくさん食べたら、太るに決まっている。",
+          "reading": "そんなにたくさんたべたら、ふとるにきまっている。",
+          "vietnamese": "Ăn nhiều như thế thì chắc chắn là béo rồi.",
+          "note": "チャレンジ 1 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    },
+    {
+      "title": "～に関して",
+      "summary": "Về… / Liên quan đến…",
+      "structures": [
+        "N ＋ に関して",
+        "N ＋ に関する ＋ N"
+      ],
+      "explanation": [
+        "Nêu ra đề tài câu chuyện, vấn đề nào đó…",
+        "Trang trọng, lịch sự, văn viết."
+      ],
+      "examples": [
+        {
+          "japanese": "新型コロナウイルスの対応に関してのガイドライン",
+          "reading": "しんがたころなういるすのたいおうにかんしてのがいどらいん",
+          "vietnamese": "Hướng dẫn về việc ứng phó với virus corona chủng mới",
+          "note": "PDF in 新制 — chép lại thành 新型 (chủng mới). Bổ nghĩa cho danh từ còn dùng được ～に関しての N như câu này."
+        },
+        {
+          "japanese": "A：すみません。日本語の文法に関する本を探しているんですが…。\nB：それなら、「新完全マスター」がおすすめですよ。",
+          "reading": "A：すみません。にほんごのぶんぽうにかんするほんをさがしているんですが…。\nB：それなら、「しんかんぜんますたー」がおすすめですよ。",
+          "vietnamese": "A: Xin lỗi. Tôi đang tìm sách về ngữ pháp tiếng Nhật…\nB: Nếu vậy thì tôi gợi ý cuốn \"Shin Kanzen Master\" đấy."
+        },
+        {
+          "japanese": "A：会議の日時に関して、もう一度連絡いたします。\nB：はい、わかりました。",
+          "reading": "A：かいぎのにちじにかんして、もういちどれんらくいたします。\nB：はい、わかりました。",
+          "vietnamese": "A: Về ngày giờ cuộc họp, tôi sẽ liên lạc lại một lần nữa.\nB: Vâng, tôi hiểu rồi."
+        },
+        {
+          "japanese": "子育てに関して相談したい。",
+          "reading": "こそだてにかんしてそうだんしたい。",
+          "vietnamese": "Tôi muốn được tư vấn về việc nuôi dạy con.",
+          "note": "Luyện tập 問題2 · Đuổi hình bắt chữ (người mẹ mệt mỏi bế đứa con đang khóc, trong bóng nghĩ là cảnh hai vợ chồng bàn chuyện cho con ăn) — phần 子育てに関して là đáp án gợi ý, PDF không in đáp án."
+        },
+        {
+          "japanese": "売り上げが減っている問題に関して、報告させていただきます。",
+          "reading": "うりあげがへっているもんだいにかんして、ほうこくさせていただきます。",
+          "vietnamese": "Tôi xin phép được báo cáo về vấn đề doanh thu giảm.",
+          "note": "チャレンジ 2 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    },
+    {
+      "title": "～に加えて",
+      "summary": "Không chỉ… mà còn… / Thêm vào đó…",
+      "structures": [
+        "N ＋ に加えて"
+      ],
+      "explanation": [
+        "Không chỉ A mà còn có B.",
+        "Thường dùng trong văn viết.",
+        "Vế sau hay đi với も."
+      ],
+      "examples": [
+        {
+          "japanese": "咳に加えて熱も出てきた。",
+          "reading": "せきにくわえてねつもでてきた。",
+          "vietnamese": "Không chỉ ho mà còn sốt nữa.",
+          "note": "Câu tiêu đề của Bài 22."
+        },
+        {
+          "japanese": "このアニメは内容に加えて、音楽も素晴らしい。",
+          "reading": "このあにめはないようにくわえて、おんがくもすばらしい。",
+          "vietnamese": "Bộ anime này không chỉ nội dung mà cả âm nhạc cũng tuyệt vời."
+        },
+        {
+          "japanese": "最近、ガソリン代に加えて、野菜値段も高くなっている。",
+          "reading": "さいきん、がそりんだいにくわえて、やさいねだんもたかくなっている。",
+          "vietnamese": "Gần đây không chỉ tiền xăng mà giá rau cũng đang tăng lên."
+        },
+        {
+          "japanese": "A：今月の給料を出してくれよ！\nB：出勤に加えて、給料も奥さんに出さないと。",
+          "reading": "A：こんげつのきゅうりょうをだしてくれよ！\nB：しゅっきんにくわえて、きゅうりょうもおくさんにださないと。",
+          "vietnamese": "A: Đưa lương tháng này ra đây nào!\nB: Đã phải đi làm, lại còn phải nộp cả lương cho vợ nữa."
+        },
+        {
+          "japanese": "今日から朝、ランニングに加えて、ヨガも始める。",
+          "reading": "きょうからあさ、らんにんぐにくわえて、よがもはじめる。",
+          "vietnamese": "Từ hôm nay, buổi sáng ngoài chạy bộ tôi sẽ bắt đầu tập cả yoga nữa.",
+          "note": "Luyện tập 問題3 · Hoàn thành câu 今日から／朝／ランニング／ヨガ／始める (ảnh một người chạy bộ và một người tập yoga, ở giữa là nhân vật bốc lửa quyết tâm「今日から」) — PDF không in đáp án, đây là đáp án gợi ý."
+        },
+        {
+          "japanese": "彼女は英語に加えて、フランス語も話せる。",
+          "reading": "かのじょはえいごにくわえて、ふらんすごもはなせる。",
+          "vietnamese": "Cô ấy không chỉ nói được tiếng Anh mà còn cả tiếng Pháp nữa.",
+          "note": "チャレンジ 3 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    },
+    {
+      "title": "～かわりに",
+      "summary": "Thay cho, thay vì… / Đổi lại… / Mặc dù… nhưng…",
+      "structures": [
+        "Vる／Nの ＋ 代わりに（thay cho, thay vì）",
+        "V 普通形 ＋ 代わりに（đổi lại）",
+        "Aい／Aな ＋ 代わりに（mặc dù… nhưng…）"
+      ],
+      "notes": [
+        "⚠ N にかわって／かわり: thay cho N — lấy vật sau thay thế vật trước.",
+        "例：最近はメールに代わって、LINEやMessengerなどを連絡手段に使う人が増えた。"
+      ],
+      "usages": [
+        {
+          "title": "Thay cho… / Thay vì…",
+          "detail": "Nói về sự thay thế, thay mặt, đại diện (Vる／Nの ＋ 代わりに)",
+          "examples": [
+            {
+              "japanese": "課長の代わりに、私が会議に出席します。",
+              "reading": "かちょうのかわりに、わたしがかいぎにしゅっせきします。",
+              "vietnamese": "Tôi sẽ dự họp thay cho trưởng phòng."
+            },
+            {
+              "japanese": "今日は妻の誕生日なので、プレゼントをあげるかわりに、料理を作ってあげるつもりだ。",
+              "reading": "きょうはつまのたんじょうびなので、ぷれぜんとをあげるかわりに、りょうりをつくってあげるつもりだ。",
+              "vietnamese": "Hôm nay là sinh nhật vợ nên thay vì tặng quà, tôi định nấu ăn cho cô ấy."
+            },
+            {
+              "japanese": "最近はメールに代わって、LINEやMessengerなどを連絡手段に使う人が増えた。",
+              "reading": "さいきんはめーるにかわって、らいんやめっせんじゃーなどをれんらくしゅだんにつかうひとがふえた。",
+              "vietnamese": "Gần đây ngày càng nhiều người dùng LINE, Messenger… làm phương tiện liên lạc thay cho email.",
+              "note": "⚠ N に代わって: vật sau (LINE, Messenger) thay thế vật trước (email)."
+            },
+            {
+              "japanese": "友達と遊びに行く代わりに、家で勉強する。",
+              "reading": "ともだちとあそびにいくかわりに、いえでべんきょうする。",
+              "vietnamese": "Thay vì đi chơi với bạn, tôi ở nhà học bài.",
+              "note": "Luyện tập 問題3 ① · Đuổi hình bắt chữ (ảnh nhóm bạn tụ tập ăn uống bị gạch chéo đỏ, bên cạnh là ảnh cô gái ngồi học ở nhà) — PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            },
+            {
+              "japanese": "ご飯の代わりに、野菜や果物を食べるようにしている。",
+              "reading": "ごはんのかわりに、やさいやくだものをたべるようにしている。",
+              "vietnamese": "Tôi đang cố gắng ăn rau và hoa quả thay cơm.",
+              "note": "チャレンジ 4 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        },
+        {
+          "title": "Đổi lại…",
+          "detail": "Bồi thường, điều kiện trao đổi (V 普通形 ＋ 代わりに)",
+          "examples": [
+            {
+              "japanese": "A：え？今日は月曜日だよ！なんで仕事行かないの？\nB：日曜日に出勤したかわりに、月曜日が休みになったから。",
+              "reading": "A：え？きょうはげつようびだよ！なんでしごといかないの？\nB：にちようびにしゅっきんしたかわりに、げつようびがやすみになったから。",
+              "vietnamese": "A: Ơ? Hôm nay thứ Hai mà! Sao không đi làm?\nB: Vì tớ đi làm Chủ nhật, đổi lại được nghỉ thứ Hai."
+            },
+            {
+              "japanese": "A：私がご飯をおごるよ！\nB：え？なんで？\nA：先週、払ってもらったかわりに、今日は私がおごるの！",
+              "reading": "A：わたしがごはんをおごるよ！\nB：え？なんで？\nA：せんしゅう、はらってもらったかわりに、きょうはわたしがおごるの！",
+              "vietnamese": "A: Để tớ khao bữa này!\nB: Hả? Sao thế?\nA: Tuần trước cậu trả cho tớ rồi, đổi lại hôm nay tớ khao!"
+            }
+          ]
+        },
+        {
+          "title": "Mặc dù… nhưng…",
+          "detail": "Diễn tả hai mặt đối lập của sự việc (Aい／Aな ＋ 代わりに)",
+          "examples": [
+            {
+              "japanese": "息子は運動が得意な代わりに、勉強があまりできない。",
+              "reading": "むすこはうんどうがとくいなかわりに、べんきょうがあまりできない。",
+              "vietnamese": "Con trai tôi giỏi thể thao nhưng học thì không tốt lắm."
+            },
+            {
+              "japanese": "この仕事は給料が安い代わりに、色んな勉強になる。",
+              "reading": "このしごとはきゅうりょうがやすいかわりに、いろんなべんきょうになる。",
+              "vietnamese": "Công việc này tuy lương thấp nhưng học được nhiều điều."
+            },
+            {
+              "japanese": "A：私の家は駅に近くて便利な代わりに家賃が高い。\nB：そうなんだ！",
+              "reading": "A：わたしのいえはえきにちかくてべんりなかわりにやちんがたかい。\nB：そうなんだ！",
+              "vietnamese": "A: Nhà tôi gần ga, tiện lợi nhưng tiền thuê lại đắt.\nB: Ra là vậy!"
+            },
+            {
+              "japanese": "ベトナムでは、野球はあまり人気がない代わりに、サッカーがとても人気がある。",
+              "reading": "べとなむでは、やきゅうはあまりにんきがないかわりに、さっかーがとてもにんきがある。",
+              "vietnamese": "Ở Việt Nam, bóng chày không được ưa chuộng lắm nhưng bù lại bóng đá rất được yêu thích.",
+              "note": "Luyện tập 問題3 ② · Đuổi hình bắt chữ (ảnh trận bóng chày bị gạch chéo đỏ, bên cạnh là đội tuyển bóng đá Việt Nam ăn mừng và biển người cầm cờ đỏ sao vàng) — PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "～はもちろん／～はもとより",
+      "summary": "… là đương nhiên nhưng … cũng…",
+      "structures": [
+        "N ＋ はもちろん",
+        "N ＋ はもとより"
+      ],
+      "explanation": [
+        "A là điều đương nhiên, B khẳng định thêm.",
+        "はもちろん：văn nói; はもとより：văn viết.",
+        "Đằng sau hay đi với も."
+      ],
+      "examples": [
+        {
+          "japanese": "A：彼は歌うのはもちろん、踊るのも上手だよ。\nB：なるほど、人気があるわけだね。",
+          "reading": "A：かれはうたうのはもちろん、おどるのもじょうずだよ。\nB：なるほど、にんきがあるわけだね。",
+          "vietnamese": "A: Anh ấy hát thì đương nhiên rồi, nhảy cũng giỏi nữa.\nB: Ra thế, thảo nào được yêu thích.",
+          "note": "Động từ thêm の để thành danh từ: 歌うのはもちろん. Câu B dùng わけだ (thảo nào) của Bài 21."
+        },
+        {
+          "japanese": "タバコは本人はもとより、周りの人にも害を及ぼす。",
+          "reading": "たばこはほんにんはもとより、まわりのひとにもがいをおよぼす。",
+          "vietnamese": "Thuốc lá không chỉ gây hại cho bản thân người hút mà cả những người xung quanh."
+        },
+        {
+          "japanese": "私の彼氏は顔はもちろん性格も完璧。",
+          "reading": "わたしのかれしはかおはもちろんせいかくもかんぺき。",
+          "vietnamese": "Bạn trai tôi ngoại hình thì đương nhiên rồi, tính cách cũng hoàn hảo."
+        },
+        {
+          "japanese": "海外へ留学するなら、言葉はもとより文化や習慣も学んでほしい。",
+          "reading": "かいがいへりゅうがくするなら、ことばはもとよりぶんかやしゅうかんもまなんでほしい。",
+          "vietnamese": "Nếu đi du học nước ngoài, tôi mong bạn không chỉ học ngôn ngữ mà cả văn hóa và phong tục nữa.",
+          "note": "Câu đố trang bìa — trang cuối PDF in đáp án 2. はもとより."
+        },
+        {
+          "japanese": "ドラえもんは日本はもちろん、海外でも人気がある。",
+          "reading": "どらえもんはにほんはもちろん、かいがいでもにんきがある。",
+          "vietnamese": "Doraemon ở Nhật thì đương nhiên rồi, ở nước ngoài cũng được yêu thích.",
+          "note": "Luyện tập 問題2 · Hoàn thành câu ドラえもん／日本／海外／人気がある (ảnh Doraemon ở Nhật, bên cạnh là các sự kiện Doraemon ở Hàn Quốc và Việt Nam) — PDF không in đáp án, đây là đáp án gợi ý."
+        },
+        {
+          "japanese": "このドレスはデザインはもちろん、素材もいい。",
+          "reading": "このどれすはでざいんはもちろん、そざいもいい。",
+          "vietnamese": "Cái đầm này thiết kế thì đương nhiên, chất liệu cũng tốt.",
+          "note": "チャレンジ 5 · Dịch sang tiếng Nhật — câu tiếng Việt của PDF; PDF không in đáp án, câu tiếng Nhật là đáp án gợi ý."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "sections": [
+    {
+      "id": "b22-bia",
+      "title": "Trang bìa — Đố bạn làm đúng!",
+      "instructions": "Đố bạn làm đúng!",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-01",
+          "promptJapanese": "海外へ留学するなら、言葉（　　　）文化や習慣も学んでほしい。",
+          "promptReading": "かいがいへりゅうがくするなら、ことば（　　　）ぶんかやしゅうかんもまなんでほしい。",
+          "promptVietnamese": "Nếu đi du học nước ngoài, tôi mong bạn không chỉ học ngôn ngữ mà cả văn hóa và phong tục nữa.",
+          "choices": ["中心", "はもとより", "はじめ"],
+          "choicesVietnamese": ["trung tâm", "… là đương nhiên", "bắt đầu, đầu tiên là"],
+          "choiceNotes": [
+            "中心 phải có trợ từ: 言葉を中心に = lấy ngôn ngữ làm trọng tâm. Đứng trơ sau 言葉 thì sai ngữ pháp.",
+            "Đúng: 言葉はもとより文化や習慣も = ngôn ngữ là đương nhiên, văn hóa và phong tục cũng ~, đi với も.",
+            "はじめ phải có を: 言葉をはじめ = trước hết là ngôn ngữ. Thiếu を nên không dùng được."
+          ],
+          "answer": 2,
+          "explanation": "Trang cuối PDF in đáp án 2. はもとより. N＋はもとより／はもちろん, vế sau hay đi với も."
+        }
+      ]
+    },
+    {
+      "id": "b22-nikimatteiru",
+      "title": "1. ～に決まっている · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-02",
+          "promptJapanese": "こんなにたくさんの仕事、1日では（　　　）に決まっている。",
+          "promptReading": "こんなにたくさんのしごと、いちにちでは（　　　）にきまっている。",
+          "promptVietnamese": "Nhiều việc thế này, một ngày thì chắc chắn là không làm xong được.",
+          "choices": ["できないかもしれません", "できそうもない", "できない"],
+          "choicesVietnamese": ["có lẽ không làm được", "khó mà làm được", "không làm được"],
+          "choiceNotes": [
+            "かもしれません (có lẽ) là phỏng đoán không chắc, mâu thuẫn với に決まっている (chắc chắn); lại là thể lịch sự, không đứng trước に決まっている.",
+            "できそうもない (có vẻ khó làm được) đã là một phỏng đoán, không ghép thêm に決まっている (chắc chắn).",
+            "Đúng: thể thường できない＋に決まっている = chắc chắn là không làm được."
+          ],
+          "answer": 3,
+          "explanation": "普通形＋に決まっている. Trước に決まっている là điều người nói khẳng định chắc chắn, không dùng thêm từ phỏng đoán."
+        },
+        {
+          "id": "n3j-b22-03",
+          "promptJapanese": "私たちのチームが優勝するのは（　　　）決まっている。",
+          "promptReading": "わたしたちのちーむがゆうしょうするのは（　　　）きまっている。",
+          "promptVietnamese": "Đội chúng ta mà vô địch thì chắc chắn là không thể.",
+          "choices": ["無理な", "無理に", "無理だ"],
+          "choicesVietnamese": ["không thể (＋な)", "không thể (＋に)", "không thể (＋だ)"],
+          "choiceNotes": [
+            "無理な chỉ đứng trước danh từ; ở đây còn thiếu に của に決まっている.",
+            "Đúng: 無理＋に決まっている — tính từ な bỏ だ rồi nối thẳng với に決まっている.",
+            "Trước に決まっている phải bỏ だ, và câu cũng thiếu に."
+          ],
+          "answer": 2,
+          "explanation": "Chỗ trống đứng ngay trước 決まっている nên phải có cả に: Aな／N (bỏ だ)＋に決まっている."
+        }
+      ]
+    },
+    {
+      "id": "b22-nikanshite",
+      "title": "2. ～に関して · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-04",
+          "promptJapanese": "ここには日本語能力試験（　　　）ことが詳しく書いてある。",
+          "promptReading": "ここにはにほんごのうりょくしけん（　　　）ことがくわしくかいてある。",
+          "promptVietnamese": "Ở đây có viết chi tiết những điều liên quan đến kỳ thi năng lực tiếng Nhật.",
+          "choices": ["に関して", "に関する", "に関した"],
+          "choicesVietnamese": ["về… (bổ nghĩa cho động từ)", "về… (đứng trước danh từ)", "về… (dạng た)"],
+          "choiceNotes": [
+            "に関して bổ nghĩa cho động từ, câu; muốn nối với danh từ こと thì phải là に関しての hoặc に関する.",
+            "Đúng: sau chỗ trống là danh từ こと → N＋に関する＋N.",
+            "に関した＋N có gặp trong tiếng Nhật nhưng ít dùng; bài chỉ dạy に関するN, và đây là dạng chuẩn."
+          ],
+          "answer": 2,
+          "explanation": "N＋に関する＋N: ~ liên quan đến ~. に関することが書いてある = có viết những điều về ~."
+        },
+        {
+          "id": "n3j-b22-05",
+          "promptJapanese": "選挙結果に関する（　　　）。",
+          "promptReading": "せんきょけっかにかんする（　　　）。",
+          "promptVietnamese": "Tôi muốn xem dữ liệu về kết quả bầu cử.",
+          "choices": ["データを見たい", "何か意見はありませんか", "インターネットで調べる"],
+          "choicesVietnamese": ["muốn xem dữ liệu", "có ý kiến gì không?", "tra trên mạng"],
+          "choiceNotes": [
+            "Đúng: ngay sau に関する là danh từ データ → 選挙結果に関するデータ = dữ liệu về kết quả bầu cử.",
+            "何か意見はありませんか là cả một câu hỏi, đi với に関して: 選挙結果に関して、何か意見はありませんか.",
+            "\"Tra (về cái gì) trên mạng\" bổ nghĩa cho động từ 調べる nên phải là 選挙結果に関してインターネットで調べる."
+          ],
+          "answer": 1,
+          "explanation": "に関する phải bổ nghĩa cho danh từ đứng sau; に関して bổ nghĩa cho động từ hoặc cả câu."
+        }
+      ]
+    },
+    {
+      "id": "b22-nikuwaete-1",
+      "title": "3. ～に加えて · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-06",
+          "promptJapanese": "あのレストランは味の良さに加えて、（　　　）。",
+          "promptReading": "あのれすとらんはあじのよさにくわえて、（　　　）。",
+          "promptVietnamese": "Nhà hàng đó không chỉ ngon mà giá cũng rẻ nên được ưa chuộng.",
+          "choices": ["サービスも良くない", "１週間に一度行っている", "他の店よりもいいと思う", "値段も安いので人気がある"],
+          "choicesVietnamese": ["phục vụ cũng không tốt", "mỗi tuần đi một lần", "tôi nghĩ là tốt hơn quán khác", "giá cũng rẻ nên được ưa chuộng"],
+          "choiceNotes": [
+            "Vế trước là điểm tốt (味の良さ), vế sau lại là điểm xấu — に加えて phải thêm một điều cùng chiều.",
+            "Đi mỗi tuần một lần không phải là điều được thêm vào bên cạnh \"vị ngon\".",
+            "Chỉ là nhận xét chung, không nêu thêm điểm nào khác của nhà hàng.",
+            "Đúng: thêm một điểm tốt nữa, có も: 味の良さに加えて、値段も安い."
+          ],
+          "answer": 4,
+          "explanation": "A に加えて、B も～: không chỉ A mà còn B — B cùng loại, cùng chiều với A."
+        }
+      ]
+    },
+    {
+      "id": "b22-nikuwaete-2",
+      "title": "3. ～に加えて · 問題2",
+      "instructions": "Chọn đáp án thích hợp trong khung điền vào chỗ trống",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-07",
+          "promptJapanese": "アンケート（　　　）加え、インタビューも行った。",
+          "promptReading": "あんけーと（　　　）くわえ、いんたびゅーもおこなった。",
+          "promptVietnamese": "Ngoài khảo sát bằng phiếu, chúng tôi còn tiến hành cả phỏng vấn.",
+          "choices": ["に", "の", "✕"],
+          "choicesVietnamese": ["trợ từ に", "trợ từ の", "không điền gì"],
+          "choiceNotes": [
+            "Đúng: N＋に加え(て). に加え là dạng rút gọn, dùng trong văn viết.",
+            "の chỉ nối danh từ với danh từ, không đứng trước 加え.",
+            "Sau chỗ trống chỉ có 加え nên vẫn thiếu に."
+          ],
+          "answer": 1,
+          "explanation": "に加えて có thể bỏ て thành に加え trong văn viết."
+        },
+        {
+          "id": "n3j-b22-08",
+          "promptJapanese": "のどの痛み（　　　）に加えて、熱も出てきたので会社を休むしかない。",
+          "promptReading": "のどのいたみ（　　　）にくわえて、ねつもでてきたのでかいしゃをやすむしかない。",
+          "promptVietnamese": "Không chỉ đau họng mà còn sốt nữa nên chỉ còn cách nghỉ làm.",
+          "choices": ["に", "の", "✕"],
+          "choicesVietnamese": ["trợ từ に", "trợ từ の", "không điền gì"],
+          "choiceNotes": [
+            "Sau chỗ trống đã có sẵn に加えて; điền thêm に thì thừa.",
+            "Danh từ nối thẳng với に加えて, không qua の.",
+            "Đúng: 痛み (nỗi đau) đã là danh từ nên nối thẳng: 痛みに加えて."
+          ],
+          "answer": 3,
+          "explanation": "N＋に加えて. 痛み là danh từ của tính từ 痛い. Vしかない = chỉ còn cách ~."
+        }
+      ]
+    },
+    {
+      "id": "b22-kawarini-1",
+      "title": "4. ～かわりに · 問題1",
+      "instructions": "Chọn đáp án thích hợp trong khung điền vào chỗ trống",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-09",
+          "promptJapanese": "友達に引っ越しの手伝いをしてもらった代わりに（　　　）。",
+          "promptReading": "ともだちにひっこしのてつだいをしてもらったかわりに（　　　）。",
+          "promptVietnamese": "Bạn đã giúp tôi chuyển nhà, đổi lại tôi mời bạn ăn tối.",
+          "choices": ["荷物を運んだ", "夕食をごちそうした", "数学の宿題をしてもらった"],
+          "choicesVietnamese": ["đã khuân đồ", "đã mời ăn tối", "được làm hộ bài tập toán"],
+          "choiceNotes": [
+            "Khuân đồ chính là một phần của việc chuyển nhà, không phải là điều đáp lại cho người bạn.",
+            "Đúng: nhận sự giúp đỡ (してもらった) → đáp lại bằng việc mời ăn tối (ごちそうした).",
+            "してもらった là lại được nhờ thêm một việc nữa, không phải là đáp lại."
+          ],
+          "answer": 2,
+          "explanation": "V普通形＋代わりに = đổi lại: một bên nhận, một bên đáp lại. ～てもらう (nhận) ↔ ごちそうする (mời)."
+        },
+        {
+          "id": "n3j-b22-10",
+          "promptJapanese": "妹に料理を作る代わりに、（　　　）。",
+          "promptReading": "いもうとにりょうりをつくるかわりに、（　　　）。",
+          "promptVietnamese": "Tôi nấu ăn cho em gái, đổi lại được em làm hộ bài tập toán.",
+          "choices": ["荷物を運んだ", "夕食をごちそうした", "数学の宿題をしてもらった"],
+          "choicesVietnamese": ["đã khuân đồ", "đã mời ăn tối", "được làm hộ bài tập toán"],
+          "choiceNotes": [
+            "Mình nấu cho em rồi lại khuân đồ thì không có gì được đổi lại.",
+            "Nấu ăn và mời ăn tối đều là việc mình làm cho em, không thành trao đổi.",
+            "Đúng: mình nấu ăn cho em (作る) → đổi lại em làm bài tập toán cho mình (してもらった)."
+          ],
+          "answer": 3,
+          "explanation": "Điều kiện trao đổi: mình làm cho em một việc, đổi lại nhận được một việc (～てもらう)."
+        }
+      ]
+    },
+    {
+      "id": "b22-kawarini-2",
+      "title": "4. ～かわりに · 問題2",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-11",
+          "promptJapanese": "エアコンを使うと（　　　）かわりに、電気代も高くなるし、環境にも悪い。",
+          "promptReading": "えあこんをつかうと（　　　）かわりに、でんきだいもたかくなるし、かんきょうにもわるい。",
+          "promptVietnamese": "Dùng điều hòa thì dễ chịu, nhưng bù lại tiền điện tăng mà cũng không tốt cho môi trường.",
+          "choices": ["快適な", "快適の", "快適に", "快適"],
+          "choicesVietnamese": ["dễ chịu (＋な)", "dễ chịu (＋の)", "một cách dễ chịu", "dễ chịu (không trợ từ)"],
+          "choiceNotes": [
+            "Đúng: 快適 là tính từ な → 快適な＋かわりに, nêu hai mặt đối lập: dễ chịu ↔ tốn điện, hại môi trường.",
+            "の chỉ dùng cho danh từ (Nの代わりに); 快適 là tính từ な.",
+            "快適に là trạng từ, bổ nghĩa cho động từ, không đứng trước かわりに.",
+            "Tính từ な phải giữ な trước かわりに."
+          ],
+          "answer": 1,
+          "explanation": "Aい／Aな＋代わりに = mặc dù… nhưng…. PDF in dấu phẩy trước かわりに (「（　）、かわりに電気代も…」); ở đây chuyển dấu phẩy ra sau かわりに cho đúng mẫu đang học."
+        }
+      ]
+    },
+    {
+      "id": "b22-wamochiron",
+      "title": "5. ～はもちろん／～はもとより · 問題1",
+      "instructions": "Chọn đáp án đúng",
+      "skill": "grammar",
+      "questions": [
+        {
+          "id": "n3j-b22-12",
+          "promptJapanese": "敬語の使い方は、（　　　）難しいようだ。",
+          "promptReading": "けいごのつかいかたは、（　　　）むずかしいようだ。",
+          "promptVietnamese": "Cách dùng kính ngữ có vẻ khó với cả người Nhật chứ không riêng gì người nước ngoài.",
+          "choices": ["社会人はもとより学生にも", "外国人はもとより日本人にも", "大人はもとより10代の人たちにも"],
+          "choicesVietnamese": ["người đi làm là đương nhiên, học sinh cũng", "người nước ngoài là đương nhiên, người Nhật cũng", "người lớn là đương nhiên, các bạn tuổi teen cũng"],
+          "choiceNotes": [
+            "Người đi làm dùng kính ngữ hằng ngày, học sinh mới là người thấy khó hơn — đặt ngược thứ tự.",
+            "Đúng: người nước ngoài thấy khó là đương nhiên; điều đáng nói thêm là cả người Nhật cũng thấy khó.",
+            "Các bạn tuổi teen ít dùng kính ngữ nên thấy khó mới là đương nhiên — đặt ngược thứ tự."
+          ],
+          "answer": 2,
+          "explanation": "A はもとより B も: A là trường hợp hiển nhiên, B là trường hợp ít ngờ tới hơn được nêu thêm."
+        },
+        {
+          "id": "n3j-b22-13",
+          "promptJapanese": "息子がやっと合格しました。（　　　）喜んでいます。",
+          "promptReading": "むすこがやっとごうかくしました。（　　　）よろこんでいます。",
+          "promptVietnamese": "Con trai tôi cuối cùng cũng đỗ rồi. Bản thân cháu thì đương nhiên, cả nhà cũng rất vui.",
+          "choices": ["家族はもちろん、本人も", "本人はもちろん、家族も", "私はもちろん、本人も"],
+          "choicesVietnamese": ["gia đình là đương nhiên, bản thân cháu cũng", "bản thân cháu là đương nhiên, gia đình cũng", "tôi là đương nhiên, bản thân cháu cũng"],
+          "choiceNotes": [
+            "Người vui một cách đương nhiên nhất là chính người thi đỗ, không phải gia đình — đặt ngược thứ tự.",
+            "Đúng: người thi đỗ (本人) vui là đương nhiên, gia đình cũng vui theo.",
+            "Bản thân người đỗ phải là vế đương nhiên, không phải vế nêu thêm."
+          ],
+          "answer": 2,
+          "explanation": "A はもちろん、B も: 本人 (đương sự — ở đây là con trai) là vế đương nhiên."
+        }
+      ]
+    }
+  ]
+}
